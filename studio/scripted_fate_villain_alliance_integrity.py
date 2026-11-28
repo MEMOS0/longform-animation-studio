@@ -1,0 +1,83 @@
+"""Scripted-fate rewrite with villain-alliance integrity checks.
+
+Derived from ThroneFlix hit/medium/low evidence. Creative warnings, not
+performance predictions.
+"""
+from __future__ import annotations
+
+import re
+from typing import Any
+
+
+def _text(value: Any) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return "\n".join(_text(v) for v in value.values())
+    if isinstance(value, list):
+        return "\n".join(_text(v) for v in value)
+    return "" if value is None else str(value)
+
+
+def _end_text(architecture: Any, scenes: list[dict[str, Any]], full: str) -> str:
+    parts = []
+    if isinstance(architecture, dict):
+        for key in ("ending", "ending_payoff", "resolution", "final_image"):
+            if key in architecture:
+                parts.append(_text(architecture[key]))
+        if isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+            parts.append(_text(architecture["sequences"][-2:]))
+    parts.append(_text(scenes[-2:]))
+    return "\n".join(parts).lower() or full[-max(1, len(full) // 4):]
+
+
+def evaluate_scripted_fate_villain_alliance_integrity(
+    premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
+) -> dict[str, Any]:
+    full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
+    meta_story = bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|original heroine|tragic heroine|timeline|scripted ending|rewriting|drama world|fate script", full))
+    villain_ally = bool(re.search(r"villain|mafia|mob boss|crime lord|dangerous enemy", full))
+    betrayal_reversal = bool(re.search(r"cheat\w*|mistress|affair|betray\w*|ex[- ]husband|husband", full)) and bool(re.search(r"revenge|payback|take .*down|rewrite|divorce|expose", full))
+    if not (meta_story and villain_ally and betrayal_reversal):
+        return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
+
+    opening = "\n".join([_text(premise), _text(scenes[:2])]).lower()
+    ending = _end_text(architecture, scenes, full)
+    checks = {
+        "tragic_original_endpoint_is_dramatized_before_rewrite": bool(re.search(r"worst ending|tragic ending|dies? in prison|scapegoat|washed up|rot in|bad ending|original ending|sacrificial wife|goes down", opening or full)),
+        "meta_knowledge_is_specific_not_omniscient": bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|land bidding|fatal weakness|secret identity|still getting married|timeline|canon|original heroine", full)),
+        "initial_betrayal_is_reputational_and_material": bool(re.search(r"mistress|affair|cheat\w*|pregnant|miscarriage|media|press|stock|company shares|reputation|scandal|online", full)),
+        "protagonist_counterperforms_with_evidence": bool(re.search(r"medical report|proof|evidence|press conference|lawyer|attorney|records?|dna test|video|live stream|receipts", full)),
+        "villain_alliance_begins_transactional_and_distrustful": bool(re.search(r"ally|trust|debt|convince me|if you lie|gun|threat|deal|transaction|help you secure|using me", full)),
+        "villain_has_independent_vendetta_and_vulnerability": bool(re.search(r"revenge|vengeance|enemy|family.*kicked out|fatal weakness|protect|bullet|mother|father|uncle|bastard|backstory", full)),
+        "heroine_competence_extends_beyond_romantic_seduction": bool(re.search(r"grammy|songwriting|music|business|company|design|strategy|legal|lawyer|violin|career|competence|stock|bid", full)),
+        "family_repair_is_independent_of_romance": bool(re.search(r"parents|mom|dad|father|mother|family love|best parents|love them for her", full)),
+        "institutional_power_struggle_is_procedural": bool(re.search(r"bidding|shares|board|dna|lawyer|court|police|arrest|company|stock|proposal|inheritance", full)),
+        "canon_fate_reasserts_pressure_after_deviation": bool(re.search(r"timeline unchangeable|still getting married|changed the script|script.*changed|destined|canon|fate.*unchanged|same ending", full)),
+        "ending_converts_reversal_into_legal_or_financial_consequences": bool(re.search(r"arrest|sentenced|prison|fraud|money laundering|financial crime|bankrupt|assets|court|judge|shares", ending)),
+        "ex_regression_is_not_rewarded_with_reunion": bool(re.search(r"killed that version|that .* is dead|dead long ago|you killed her|not falling|never forgive|good ex.*ghost|don.?t deserve|refuse", ending or full)),
+        "romance_is_chosen_after_autonomy_not_payment_for_revenge": bool(re.search(r"i want to spend|marry me|yes\b|love you|choose|free|freedom|not because|rest of my life", ending)),
+    }
+    labels = {
+        "tragic_original_endpoint_is_dramatized_before_rewrite": "the rewrite premise lacks a concrete original tragic endpoint to overturn",
+        "meta_knowledge_is_specific_not_omniscient": "story knowledge is vague omniscience rather than specific plot landmarks, identity secrets, or canon events",
+        "initial_betrayal_is_reputational_and_material": "the original betrayal is private rudeness rather than public reputation, media, assets, pregnancy, or corporate harm",
+        "protagonist_counterperforms_with_evidence": "the heroine wins by outburst rather than counterperformance backed by reports, proof, lawyers, records, video, or public procedure",
+        "villain_alliance_begins_transactional_and_distrustful": "the villain alliance becomes instant trust/romance instead of a tested transaction with distrust, debt, threat, or proof",
+        "villain_has_independent_vendetta_and_vulnerability": "the villain ally is a powerful accessory rather than a person with independent vendetta, backstory, and vulnerability",
+        "heroine_competence_extends_beyond_romantic_seduction": "the heroine's competence is only desirability rather than creative, legal, corporate, strategic, or craft capability",
+        "family_repair_is_independent_of_romance": "family repair is absent or used only as a romance accessory",
+        "institutional_power_struggle_is_procedural": "power reversal lacks bidding, shares, board, DNA, court, police, proposal, or inheritance procedure",
+        "canon_fate_reasserts_pressure_after_deviation": "once the plot is changed, fate stops resisting, removing the central meta-narrative tension",
+        "ending_converts_reversal_into_legal_or_financial_consequences": "the ending remains emotional rather than converting exposure into legal, corporate, or financial consequences",
+        "ex_regression_is_not_rewarded_with_reunion": "the cheating ex's late regression is rewarded instead of recognizing that the prior loving self is gone",
+        "romance_is_chosen_after_autonomy_not_payment_for_revenge": "the villain romance reads as payment for alliance/revenge rather than a chosen relationship after autonomy",
+    }
+    warnings = [label for key, label in labels.items() if not checks[key]]
+    return {
+        "applies": True,
+        "score_0_to_1": round(sum(checks.values()) / len(checks), 3),
+        "warnings": warnings,
+        "checks": checks,
+        "craft_rule": "Scripted-fate villain-alliance drama works when the original tragic endpoint is dramatized, meta-knowledge is limited to specific canon landmarks, the heroine counterperforms betrayal with evidence and institutional procedure, the villain alliance starts distrustful and transactional, both parties retain independent wounds and competence, canon fate keeps reasserting pressure, and the ending converts reversal into legal/financial consequences before freely chosen romance.",
+    }

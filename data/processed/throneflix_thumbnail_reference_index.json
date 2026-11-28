@@ -1,0 +1,46 @@
+{
+  "channel": "ThroneFlix",
+  "measured_at": "2026-11-28",
+  "evidence_note": "Visual packaging observations are hypotheses only; no CTR/retention data. Low/medium performance is not treated as proof of creative failure.",
+  "items": [
+    {
+      "video_id": "xhG6BqDb07A",
+      "title": "Rewrite My Happy Ending with the Villain",
+      "role": "hit",
+      "duration_s": 6766,
+      "thumbnail": "data/raw/thumbnails/throneflix/xhG6BqDb07A.jpg",
+      "observations": [
+        "ornate royal ballroom packaging despite contemporary corporate/mafia film",
+        "white-gowned heroine held by dark prince/villain; red-dress rival and shocked men clarify triangle",
+        "gold script title remains readable in montage",
+        "mismatch is packaging evidence, not proven CTR benefit or harm"
+      ]
+    },
+    {
+      "video_id": "xxrUKQJ1cgY",
+      "title": "Three Brothers Chose the Maid’s Daughter Again—She Married the Wolf King and Became His Princess!",
+      "role": "medium",
+      "views": 115473,
+      "duration_s": 4112,
+      "thumbnail": "data/raw/thumbnails/throneflix/xxrUKQJ1cgY.jpg",
+      "observations": [
+        "royal/wolf fantasy packaging accurately signals rejected-Luna supernatural romance",
+        "heroine/alpha embrace plus literal wolf makes genre immediate",
+        "dense cast/text may reduce small-screen hierarchy, but no CTR inference is made"
+      ]
+    },
+    {
+      "video_id": "tG07iLiIV7M",
+      "title": "Humiliated by her fiancé and his first love, she was unwanted—until a CEO married her on the spot!",
+      "role": "low",
+      "views": 4335,
+      "duration_s": 5118,
+      "thumbnail": "data/raw/thumbnails/throneflix/tG07iLiIV7M.jpg",
+      "observations": [
+        "contemporary city skyline and central CEO/heroine pairing are polished/readable",
+        "packaging foregrounds Ballerina/Dangerous Don romance but not switched-daughter endgame",
+        "low discovery cannot be blamed on absent polish or missing couple"
+      ]
+    }
+  ]
+}
