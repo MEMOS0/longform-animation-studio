@@ -6834,3 +6834,18 @@ def test_pr9_relic_and_shop_review_regressions():
 
     base={'logline':'A billionaire CEO pretending to be poor helps a humiliated daughter start a food stall after family exclusion. Samples improve sales. They work together cooking.'}
     assert evm(base,{'ending_payoff':'She keeps her tailoring shop open.'},[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is True
+
+
+def test_pr9_relic_fifth_review_regressions():
+    import json
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    storm=json.load(open('examples/stormglass_project/premise.json',encoding='utf8'))
+    assert ev(storm,{},[])['applies'] is False
+    assert ev({'logline':'A relic hunt seeks a plain key to awaken an ancient mechanical guardian before raiders control it.'},{},[])['applies'] is True
+
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    neg={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':'They calibrate the seals instead of destroying the Titan. They rebuild a guardian craft and look beyond the horizon.'}
+    assert ev(base,neg,[])['checks']['climax_prefers_communication_or_calibration_over_conquest'] is True
+    destructive={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':'They listen for a signal and then destroy the Titan.'}
+    assert ev(base,destructive,[])['checks']['climax_prefers_communication_or_calibration_over_conquest'] is False
+    assert ev(base,{},[])['checks']['opening_starts_inside_active_expedition_not_exposition'] is True
