@@ -6770,3 +6770,21 @@ def test_pr9_third_review_regressions():
     assert out['checks']['climax_converts_control_into_liberation_or_communication'] is True
     premise={'logline':'Her husband says the family needs sacrifice for the wedding. She leaves her jobless fiance and chooses her medical research career.'}
     assert evc(premise,{},[])['applies'] is True
+
+
+def test_pr9_microenterprise_review_regressions():
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as ev
+    dragon={'logline':'An heir secretly raises a dragon in a workshop while his family pressures him.'}
+    assert ev(dragon,{},[])['applies'] is False
+
+    bare={'logline':'A billionaire CEO pretending to be poor meets a woman. Her family is poor and she starts a market stall.'}
+    out=ev(bare,{},[])
+    assert out['applies'] is True
+    assert out['checks']['hidden_wealth_motivation_is_epistemic_not_random_deception'] is False
+    assert out['checks']['identity_reveal_creates_informed_consent_conflict'] is False
+    assert out['checks']['market_feedback_is_procedural_not_instant_success'] is False
+    assert out['checks']['relationship_is_built_through_joint_labor_not_luxury_dates'] is False
+
+    closed={'logline':'A billionaire CEO pretending to be poor helps a woman start a food stall after family exclusion. Samples improve sales. They work together cooking.'}
+    end={'ending_payoff':'They close the stall and live on inherited wealth.'}
+    assert ev(closed,end,[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is False

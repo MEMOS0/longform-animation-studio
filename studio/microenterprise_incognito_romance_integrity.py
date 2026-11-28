@@ -33,7 +33,7 @@ def evaluate_microenterprise_incognito_romance_integrity(
     incognito_power = bool(re.search(r"ceo|billionaire|heir|owner|rich man|powerful", full)) and bool(
         re.search(r"pretend|disguis|incognito|assistant|secretly|hidden identity|pos\w+ as", full)
     )
-    microenterprise = bool(re.search(r"street food|food stall|stall|noodles|dumplings|small business|start\w* a business|market stall|vendor|shop", full))
+    microenterprise = bool(re.search(r"street food|food stall|noodles|dumplings|small business|start\w* a business|market stall|vendor|(?:food|coffee|repair|craft|produce|flower|bakery) shop", full))
     family_or_class_exclusion = bool(re.search(r"sister|parents|family|humiliat|embarrass|thrown out|escorted out|luxury|boutique|poor|unemployed", full))
     if not (incognito_power and microenterprise and family_or_class_exclusion):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
@@ -50,16 +50,21 @@ def evaluate_microenterprise_incognito_romance_integrity(
         "public_blame_inversion_exposes_family_epistemology": bool(re.search(r"pushed me|wasn't blaming|accident|tray|glasses|embarrassing|can't even stand beside|not what happened|blam", full)),
         "incognito_ally_pays_cost_before_any_reward": bool(re.search(r"take the blame|lost your job|fired|dismissed|unemployed|risk|sacrific|defend", full)),
         "enterprise_starts_from_constrained_capital_and_competence": bool(re.search(r"\$\d+|savings|sale|camping stove|ingredients|cook|recipe|love making|skill", full)),
-        "market_feedback_is_procedural_not_instant_success": bool(re.search(r"zero bowls|sold exactly zero|afraid to try|sample|customer|sales|made \$|profit|market", full)),
-        "relationship_is_built_through_joint_labor_not_luxury_dates": bool(re.search(r"cook together|chop|onions|leeks|stall|sold|customer|business|work together|our future", full)),
-        "hidden_wealth_motivation_is_epistemic_not_random_deception": bool(re.search(r"interested in what i owned|who i was|love me when|had nothing|test|pretend|didn't know i was rich", full)),
+        "market_feedback_is_procedural_not_instant_success": bool(re.search(r"zero bowls|sold exactly zero|afraid to try|sample|customer hesitat|nobody (?:buys|bought)|customers? (?:ignore|walk)|sales|made \$|profit|counting cash|sold out|feedback", full)),
+        "relationship_is_built_through_joint_labor_not_luxury_dates": bool(re.search(r"cook together|chop|onions|leeks|ingredients|sold|serving|work together|our future|counting cash|joint labor|shared labor", full)),
+        "hidden_wealth_motivation_is_epistemic_not_random_deception": bool(re.search(r"interested in what i owned|who i was|love me when|had nothing|didn't know i was rich|whether.*love|love.*money|test whether", full)),
         "luxury_confrontation_exposes_hypocritical_status_sorting": bool(re.search(r"boutique|luxury|what money|not here to purchase|actual customers|thrown out|escorted|disturbing|costs more", full)),
-        "identity_reveal_creates_informed_consent_conflict": bool(re.search(r"pretending|impossible|why|tell you|need to tell|deceiv|lied|truth", full)),
+        "identity_reveal_creates_informed_consent_conflict": bool(
+            re.search(r"pretend(?:ing|ed)?.{0,90}(?:impossible|whole time|why|trust|lied|deceiv)|(?:impossible|whole time|why|trust|lied|deceiv).{0,90}pretend", full)
+            or re.search(r"need to tell you|didn't tell|you lied|can't trust|deception", full)
+        ),
         "protagonist_rejects_wealth_contingent_family_love": bool(
             re.search(r"just because.*rich man|love me when i was just me|treated.*whole life|escorted out|not.*standing next", full)
-            or (re.search(r"wanted", full) and re.search(r"love me", full) and re.search(r"just me", full))
+            or (re.search(r"wanted", full) and re.search(r"love (?:me|her|him|them)", full) and re.search(r"just me", full))
         ),
-        "ending_preserves_enterprise_or_competence_inside_romance": bool(re.search(r"business|turn .* into|stall|noodles|sold|stubborn|work|career|built|our first", end)),
+        "ending_preserves_enterprise_or_competence_inside_romance": (
+            not re.search(r"close[sd]? the stall|shutter\w* (?:the )?(?:stall|business)|abandon\w* (?:the )?(?:stall|business)|gave up (?:the )?(?:stall|business)", end)
+        ) and bool(re.search(r"turn\w* .* into|sold|stubborn|career|built|our first|continue|expand|reopen|keep|preserve|still run|ownership|noodles", end)),
     }
     labels = {
         "opening_exclusion_is_material_labor_not_generic_rudeness": "family exclusion is generic cruelty rather than material service labor/status exclusion",
