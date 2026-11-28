@@ -10,3 +10,7 @@ The quarterback hit thumbnail compresses sport, queer kiss, jealous rival, and p
 ## YNA Tagalog melodrama thumbnail lesson
 
 The hidden-child hit thumbnail literalizes class geography: mansion/car/black-suited wealth against rural earth/village imagery, with the couple embedded in that spatial divide. The medium workplace romance thumbnail is glossy luxury-couple imagery; the low time-travel thumbnail is also highly polished and mechanism-legible. As with other clusters, packaging quality alone does not explain discovery. Reference index: `data/processed/yna_thumbnail_reference_index.json`.
+
+### Endless Heartbeat legal-status romance packaging lesson
+
+Hit, medium, and low thumbnails are all polished. Medium has the clearest farm-versus-mansion class geography; hit's embedded text foregrounds hidden-child secret-dad rather than the visa/wrong-man mechanism in the title; low uses generic luxury billionaire romance. This confirms that packaging polish alone does not rank performance and title-thumbnail mechanism alignment cannot be inferred as CTR without private data. Archive: `data/processed/endless_thumbnail_reference_index.json`.

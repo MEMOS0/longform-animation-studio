@@ -1,0 +1,104 @@
+"""Creative warnings for legal-status/contract-marriage dependent-care melodrama.
+
+Transparent heuristic, not a performance predictor.
+"""
+from typing import Any
+import re
+
+
+def _text(value: Any) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return "\n".join(_text(v) for v in value.values())
+    if isinstance(value, list):
+        return "\n".join(_text(v) for v in value)
+    return "" if value is None else str(value)
+
+
+def evaluate_legal_status_care_transaction_integrity(
+    premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
+) -> dict[str, Any]:
+    premise_text = _text(premise).lower()
+    arch_text = _text(architecture).lower()
+    scene_text = _text(scenes).lower()
+    full = "\n".join([premise_text, arch_text, scene_text])
+    ending_fields = "\n".join(
+        _text(architecture.get(key, ""))
+        for key in ("ending_payoff", "ending", "resolution", "final_image", "future_image")
+    ).lower()
+    final_outline_unit = ""
+    expected_units = 0
+    for key in ("sequences", "acts", "episodes", "structure"):
+        value = architecture.get(key)
+        if isinstance(value, list) and value:
+            expected_units = max(expected_units, len(value))
+            final_outline_unit += "\n" + _text(value[-1]).lower()
+        elif isinstance(value, dict) and value:
+            expected_units = max(expected_units, len(value))
+            final_outline_unit += "\n" + _text(list(value.values())[-1]).lower()
+    final_scene = _text(scenes[-1]).lower() if scenes else ""
+    outline_end = ending_fields + "\n" + final_outline_unit
+    partial_draft = bool(scenes and expected_units and len(scenes) < expected_units)
+    end = (outline_end + "\n" + final_scene).strip() if (not scenes or partial_draft) else final_scene
+    end_flat = re.sub(r"\s+", " ", end)
+    opening_premise = "\n".join(
+        _text(source.get(key, ""))
+        for source in (premise, architecture)
+        for key in ("opening_event", "opening", "hook", "inciting_incident", "first_minute", "first_60_seconds")
+    ).lower()
+    opening = opening_premise + "\n" + arch_text[: max(1, len(arch_text) * 2 // 5)]
+    if scenes:
+        opening += "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
+    late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
+
+    legal_status = bool(re.search(r"visa|residency|immigration|legal family status|citizenship|green card|paperwork|marriage certificate", full))
+    transaction = bool(re.search(r"contract marriage|marriage of convenience|marry\w* (?:a )?stranger|fake wife|fake husband|arranged marriage|register\w* (?:a )?marriage", full))
+    dependent_care = bool(re.search(r"child|son|daughter|single mom|single mother|school|preschool|custody|dependent|mother|family", full))
+    if not (legal_status and transaction and dependent_care):
+        return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
+
+    checks = {
+        "opening_establishes_bureaucratic_deadline_and_material_consequence": bool(
+            re.search(r"visa|residency|paperwork|deadline|enrollment review|school place|public preschool|custody|application|file|register|without legal", opening)
+        ),
+        "transaction_is_dependent_care_not_lifestyle_upgrade": bool(
+            re.search(r"school|preschool|medicine|hospital|surgery|custody|child|son|daughter|mother|family residency|legal family", full)
+        ),
+        "contract_terms_consent_and_exit_are_explicit": bool(
+            re.search(r"one year|contract states|agreement|terms|separate after|exit|divorce|consent|willing|sign any agreement|choose|choice", full)
+        ),
+        "wrong_person_or_identity_error_is_procedural_not_vague_fate": bool(
+            re.search(r"wrong certificate|wrong man|wrong person|city hall|paperwork|registry|mistaken|mix.?up|clerical|booked|appointment", full)
+        ),
+        "hidden_status_deception_has_information_cost": bool(
+            re.search(r"secret billionaire|hidden identity|small brewery|lied|lie|fraud|don't know the man|hid my identity|afraid of losing|maneuvered", full)
+        ),
+        "child_or_dependent_needs_remain_active_after_marriage": bool(
+            re.search(r"school|preschool|take him to school|custody|child|son|daughter|mother|care|pick up|drop off", late)
+        ),
+        "antagonists_exploit_institutional_vulnerability": bool(
+            re.search(r"judge|court|custody|visa|residency|school|testing agency|report|blackmail|threat|sue|paperwork|public information", full)
+        ),
+        "evidence_and_procedure_drive_reversal": bool(
+            re.search(r"dna|test|testing agency|report|records|documents|public information|verify|court|evidence|investigation|certificate", full)
+        ),
+        "ordinary_care_builds_love_before_wealth_resolution": bool(
+            re.search(r"flower|school run|meal|cake|care|protect|help|daily|take care|brought|pick up|emotional|hospital", full)
+        ),
+        "repair_requires_truth_and_agency_not_only_apology_or_money": bool(
+            re.search(r"truth|believe me|finish one sentence|consent|choice|choose|on (?:her|his|their) own terms|not because|fraud|maneuvered|sorry|forgive", late)
+        ),
+        "legal_or_school_or_custody_resolution_is_visible": bool(
+            re.search(r"residency|school papers|custody|court|certificate|paperwork|legal|title|proper title|enrolled", late)
+        ),
+        "ending_converts_transaction_into_chosen_shared_family_burden": bool(
+            re.search(r"(?:child|son|daughter|family|mommy|daddy).{0,80}(?:together|cake|home|school|family|chosen|shared)|(?:together|cake|home|school|family|chosen|shared).{0,80}(?:child|son|daughter|family|mommy|daddy)|carried by two people|stay together", end_flat)
+        ),
+    }
+    missing = [k for k, v in checks.items() if not v]
+    score = round(sum(1 for v in checks.values() if v) / len(checks), 3)
+    warnings = []
+    if missing:
+        warnings.append("Legal-status dependent-care transaction risks weakening: " + ", ".join(missing[:5]))
+    return {"applies": True, "score_0_to_1": score, "warnings": warnings, "checks": checks}
