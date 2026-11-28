@@ -35,7 +35,7 @@ def evaluate_service_dignity_institutional_repair_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    service_worker = bool(re.search(r"\b(?:waitress|server|dishwasher|cashier|maid|cleaner|worker|clerk|nurse|staff)\b", full))
+    service_worker = bool(re.search(r"\b(?:waitress(?:es)?|servers?|dishwashers?|cashiers?|maids?|cleaners?|workers?|clerks?|nurses?|staff)\b", full))
     hidden_power = bool(re.search(r"\b(?:billionaire|millionaire|ceo|owner|boss|rich|wealthy)\b", full)) and bool(re.search(r"\bpretend\w*\b|hidden identity|\bsecretly\b|dead card|card bounced|\bincognito\b|doesn.?t know|without the money", full))
     payment_dignity = bool(re.search(r"\b(?:cards?|checks?|bills?|tips?|wages?|paychecks?|payments?|money|debts?|rent|rice|credit)\b", full)) and bool(re.search(r"\b(?:laugh\w*|humiliat\w*|embarrass\w*|shame\w*|mock\w*|filmed|video|camera|public)\b", full))
     if not (service_worker and hidden_power and payment_dignity):
@@ -46,7 +46,7 @@ def evaluate_service_dignity_institutional_repair_integrity(
     ending = _ending_text(architecture, scenes, full)
     checks = {
         "opening_humiliation_is_object_specific_and_public": bool(re.search(r"card|check|bill|billfold|register|receipt|payment|lobster|grocer", opening)) and bool(re.search(r"laugh|camera|video|filmed|public|embarrass|humiliat|mock", opening)),
-        "kindness_costs_the_worker_before_any_reward": bool(re.search(r"(?:paid|pays|paying|covered|covers) (?:the |his |her )?(?:check|bill)|own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full)),
+        "kindness_costs_the_worker_before_any_reward": bool(re.search(r"(?:waitress|server|worker|cashier|maid|cleaner|she|her|woman)\s+(?:paid|pays|paying|covered|covers)\s+(?:the |his |her )?(?:check|bill)|own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full)),
         "covert_testing_is_ethically_contested_not_romanticized": bool(re.search(r"test|keeping score|deciding for me|you ask me|without telling me|manipulat|not a test|i'm scared of you deciding", full)),
         "worker_competence_is_procedural_not decorative": bool(re.search(r"notebook|stub|payroll|ledger|records?|receipts?|bank|numbers on paper|shift|tables|work|labor|schedule", full)),
         "institutional_exploitation_has_a_named_mechanism": bool(re.search(r"house share|tips? .*never reached|unpaid wages?|wage theft|payroll|skim\w*|fifteen percent|took .*tips|stolen wages", full)),
