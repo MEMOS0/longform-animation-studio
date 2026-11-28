@@ -38,15 +38,47 @@ def _architecture_parts(architecture: Any, positive: re.Pattern[str], negative: 
     return "\n".join(parts)
 
 
+def _sequence_slice(architecture: Any, index: int) -> str:
+    if isinstance(architecture, dict):
+        sequences = architecture.get("sequences")
+        if isinstance(sequences, list) and sequences:
+            return _text(sequences[index])
+    return ""
+
+
+def _victim_names(text: str) -> set[str]:
+    roles = r"(?:victim|protagonist|heroine|wife|fiancée|fiancee|mother|woman)"
+    names: set[str] = set()
+    patterns = [
+        roles + r" (?:named|called) ([a-z][a-z-]{2,})",
+        r"([a-z][a-z-]{2,}), the " + roles,
+        r"the " + roles + r", ([a-z][a-z-]{2,}),",
+    ]
+    for pattern in patterns:
+        names.update(match.group(1) for match in re.finditer(pattern, text))
+    return names
+
+
 def _victim_evidence_action(text: str) -> bool:
-    victim = r"(?:she|her|victim|protagonist|heroine|wife|fiancée|fiancee|mother|woman)"
+    victim_actor = r"(?:she|her|victim|protagonist|heroine|wife|fiancée|fiancee|mother|woman)"
     action = r"clung|cling|preserv\w+|hid|hide|hidden|record\w+|sent|send|saved|save|protect\w+|kept|keep|carried|carry|left behind|planted"
     evidence = r"evidence|proof|fingerprints?|recording|message|sample|parachute|document|letter|camera|phone"
+    names = _victim_names(text)
     for sentence in re.split(r"[.\n]+", text):
-        if re.search(victim, sentence) and re.search(action, sentence) and re.search(evidence, sentence):
-            return True
-        if re.search(action, sentence) and re.search(evidence, sentence) and re.search(r"before (?:she|her|the victim|the heroine) (?:died|jumped|fell)|while dying|final act", sentence):
-            return True
+        if not re.search(evidence, sentence):
+            continue
+        for action_match in re.finditer(action, sentence):
+            prefix = sentence[: action_match.start()].strip()
+            actor_pattern = r"\b(she|her|victim|protagonist|heroine|wife|fiancée|fiancee|mother|woman|detective|police|officer|investigator|husband|betrayer|antagonist|he)\b"
+            actors = list(re.finditer(actor_pattern, prefix))
+            for name in names:
+                actors.extend(re.finditer(r"(?<!\w)" + re.escape(name) + r"(?!\w)", prefix))
+            if actors:
+                nearest = max(actors, key=lambda match: match.start())
+                nearest_actor = nearest.group(0)
+                tail_tokens = re.findall(r"[a-zà-ÿ'-]+", prefix[nearest.end():])
+                if len(tail_tokens) <= 4 and not re.fullmatch(r"detective|police|officer|investigator|husband|betrayer|antagonist|he", nearest_actor):
+                    return True
     return False
 
 
@@ -65,8 +97,8 @@ def evaluate_fatal_choice_ghost_testimony_integrity(
 
     arch_open = _architecture_parts(architecture, re.compile(r"opening|inciting|first|act[_ -]?1|sequence[_ -]?1"))
     arch_end = _architecture_parts(architecture, re.compile(r"ending|finale|final|resolution|epilogue|closing|last"))
-    opening = "\n".join([_text(premise), arch_open, _text(scenes[:2])]).lower()
-    end = "\n".join([arch_end, _text(scenes[-2:])]).lower() or full[-max(1, len(full) // 4):]
+    opening = "\n".join([_text(premise), arch_open, _sequence_slice(architecture, 0), _text(scenes[:2])]).lower()
+    end = "\n".join([arch_end, _sequence_slice(architecture, -1), _text(scenes[-2:])]).lower() or full[-max(1, len(full) // 4):]
 
     reversal = bool(re.search(r"secretly survived|was alive all along|reborn and prevents the death|miraculously resurrect\w*|brought back to life|comes? back to life|returned to life|revived|wakes? up alive", full))
     refusal_positive = bool(re.search(r"no longer love|do(?:es)? not forgive|never want(?:s)? to see|never see (?:him|her|them) again|walk(?:s|ed)? away|turn(?:s|ed)? away|release[sd]?|free[sd]? (?:herself|himself|themselves)|final boundary|not going back", end))
