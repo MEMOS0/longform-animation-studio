@@ -6788,3 +6788,19 @@ def test_pr9_microenterprise_review_regressions():
     closed={'logline':'A billionaire CEO pretending to be poor helps a woman start a food stall after family exclusion. Samples improve sales. They work together cooking.'}
     end={'ending_payoff':'They close the stall and live on inherited wealth.'}
     assert ev(closed,end,[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is False
+
+
+def test_pr9_microenterprise_fourth_review_regressions():
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as ev
+    tailor={'logline':'A billionaire CEO pretending to be poor meets a humiliated daughter whose family rejects her. She opens a tailoring shop.'}
+    assert ev(tailor,{},[])['applies'] is True
+
+    base='A billionaire CEO pretending to be poor helps a humiliated daughter start a food stall after family exclusion. Samples improve sales. They work together cooking.'
+    upgrade={'ending_payoff':'They close the stall and reopen as a restaurant she owns.'}
+    assert ev({'logline':base},upgrade,[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is True
+
+    luxury={'ending_payoff':'They keep the mansion and live on inherited wealth.'}
+    assert ev({'logline':base},luxury,[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is False
+
+    scenes=[{'action':'He confesses pretending.'},{'action':'How could you deceive me?'}]
+    assert ev({'logline':base},{'ending_payoff':'They continue the business.'},scenes)['checks']['identity_reveal_creates_informed_consent_conflict'] is True

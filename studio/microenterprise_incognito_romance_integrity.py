@@ -33,7 +33,7 @@ def evaluate_microenterprise_incognito_romance_integrity(
     incognito_power = bool(re.search(r"ceo|billionaire|heir|owner|rich man|powerful", full)) and bool(
         re.search(r"pretend|disguis|incognito|assistant|secretly|hidden identity|pos\w+ as", full)
     )
-    microenterprise = bool(re.search(r"street food|food stall|noodles|dumplings|small business|start\w* a business|market stall|vendor|(?:food|coffee|repair|craft|produce|flower|bakery) shop", full))
+    microenterprise = bool(re.search(r"street food|food stall|noodles|dumplings|small business|start\w* a business|market stall|vendor|(?:food|coffee|repair|craft|produce|flower|bakery|tailor(?:ing)?|dress|seamstress) shop", full))
     family_or_class_exclusion = bool(re.search(r"sister|parents|family|humiliat|embarrass|thrown out|escorted out|luxury|boutique|poor|unemployed", full))
     if not (incognito_power and microenterprise and family_or_class_exclusion):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
@@ -44,6 +44,9 @@ def evaluate_microenterprise_incognito_romance_integrity(
         _text(scenes[-2:]),
         _text({key: architecture.get(key) for key in ("ending", "ending_payoff", "resolution", "final_image") if isinstance(architecture, dict)}),
     ]).lower() or full[-max(1, len(full) // 4):]
+    enterprise_closure = bool(re.search(r"close[sd]? the stall|shutter\w* (?:the )?(?:stall|business)|abandon\w* (?:the )?(?:stall|business)|gave up (?:the )?(?:stall|business)", end))
+    enterprise_upgrade = bool(re.search(r"reopen\w*|restaurant|expand\w*|new location|franchise|owned by|she owns|he owns|they own", end))
+    enterprise_continues = bool(re.search(r"turn\w* .* into|sold|stubborn|career|built|our first|continue|expand|reopen|preserve|still run|ownership|noodles|keep\w* (?:the )?(?:stall|business|shop)", end))
     checks = {
         "opening_exclusion_is_material_labor_not_generic_rudeness": bool(re.search(r"clean|housekeeper|scrub|stain|serve|servant|staying home|not allowed|work", opening)),
         "family_favoritism_is_tied_to_economic_rescue_or_marriage_market": bool(re.search(r"company.*struggling|investor|marry|wife|husband|party|choose|heir|rich|billionaire|connection", opening)),
@@ -55,16 +58,14 @@ def evaluate_microenterprise_incognito_romance_integrity(
         "hidden_wealth_motivation_is_epistemic_not_random_deception": bool(re.search(r"interested in what i owned|who i was|love me when|had nothing|didn't know i was rich|whether.*love|love.*money|test whether", full)),
         "luxury_confrontation_exposes_hypocritical_status_sorting": bool(re.search(r"boutique|luxury|what money|not here to purchase|actual customers|thrown out|escorted|disturbing|costs more", full)),
         "identity_reveal_creates_informed_consent_conflict": bool(
-            re.search(r"pretend(?:ing|ed)?.{0,90}(?:impossible|whole time|why|trust|lied|deceiv)|(?:impossible|whole time|why|trust|lied|deceiv).{0,90}pretend", full)
+            re.search(r"pretend(?:ing|ed)?[\s\S]{0,90}(?:impossible|whole time|why|trust|lied|deceiv)|(?:impossible|whole time|why|trust|lied|deceiv)[\s\S]{0,90}pretend", full)
             or re.search(r"need to tell you|didn't tell|you lied|can't trust|deception", full)
         ),
         "protagonist_rejects_wealth_contingent_family_love": bool(
             re.search(r"just because.*rich man|love me when i was just me|treated.*whole life|escorted out|not.*standing next", full)
             or (re.search(r"wanted", full) and re.search(r"love (?:me|her|him|them)", full) and re.search(r"just me", full))
         ),
-        "ending_preserves_enterprise_or_competence_inside_romance": (
-            not re.search(r"close[sd]? the stall|shutter\w* (?:the )?(?:stall|business)|abandon\w* (?:the )?(?:stall|business)|gave up (?:the )?(?:stall|business)", end)
-        ) and bool(re.search(r"turn\w* .* into|sold|stubborn|career|built|our first|continue|expand|reopen|keep|preserve|still run|ownership|noodles", end)),
+        "ending_preserves_enterprise_or_competence_inside_romance": enterprise_continues and (not enterprise_closure or enterprise_upgrade),
     }
     labels = {
         "opening_exclusion_is_material_labor_not_generic_rudeness": "family exclusion is generic cruelty rather than material service labor/status exclusion",
