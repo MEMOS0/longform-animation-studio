@@ -34,7 +34,8 @@ def evaluate_supernatural_consent_rules_integrity(
         _text(architecture.get(key, ""), False)
         for key in ("ending_payoff", "ending", "resolution", "final_image", "future_image")
     ).lower()
-    end = ending_fields + "\n" + final_outline_unit.lower() + "\n" + final_scene
+    outline_end = ending_fields + "\n" + final_outline_unit.lower()
+    end = final_scene if final_scene else outline_end
 
     supernatural = bool(re.search(r"\bdemons?\b|\bspirits?\b|\bmonsters?\b|\bghosts?\b|\bshamans?\b|\bfae\b|\bcreatures?\b|supernatural|\bgods?\b|cursed", full))
     courtship = bool(

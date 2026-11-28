@@ -5936,11 +5936,14 @@ def test_supernatural_consent_rules_precision():
  assert out['checks']['community_or_witnesses_protect_the_choice_afterward'] is False
  assert out['checks']['ending_preserves_memory_or_continuing_agency'] is False
  a2={'ending_payoff':'She says no out loud, chooses freedom, witnesses protect her choice, and seashells at the shrine preserve memory.'}
- out2=ev(p,a2,[sc])
+ out2=ev(p,a2,[])
  assert out2['checks']['rescue_creates_capacity_for_self_direction']
  assert out2['checks']['community_or_witnesses_protect_the_choice_afterward']
  assert out2['checks']['ending_preserves_memory_or_continuing_agency']
  assert ev({'logline':'Ghosts take brides through forced marriage rules.'},{},[])['applies']
  a3={'sequences':[{'summary':'opening rules'},{'summary':'Closing ritual: seashells at the shrine preserve memory as she chooses freedom and witnesses protect her choice.'}]}
- out3=ev(p,a3,[sc])
+ out3=ev(p,a3,[])
  assert out3['checks']['ending_preserves_memory_or_continuing_agency']
+ rewritten={'summary':'The final scene ends quietly on the road.'}
+ out4=ev(p,a2,[rewritten])
+ assert out4['checks']['ending_preserves_memory_or_continuing_agency'] is False
