@@ -6145,3 +6145,27 @@ def test_hidden_child_cross_class_integrity_regressions():
  out2=ev(premise,strong_arch,[])
  assert out2['checks']['kinship_reveal_requires_evidence_not_only_resemblance'] is True
  assert out2['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+
+def test_hidden_child_cross_class_first_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ # Resemblance plus an explicit absence of proof is not evidence.
+ p={'logline':'A wealthy man discovers that the poor boy he helps is his own son.'}
+ out=ev(p,{},[{'scene_number':1,'action':'He recognizes the boy by resemblance, but there is no proof.'}])
+ assert out['applies'] is True
+ assert out['checks']['kinship_reveal_requires_evidence_not_only_resemblance'] is False
+ # A partial draft does not erase the planned ending, but a complete final screenplay supersedes it.
+ arch={'sequences':[{'name':'opening'},{'name':'middle'},{'name':'finale','summary':'The family shares care at home.'}], 'ending_payoff':'The family shares care at home.'}
+ opening_scene=[{'scene_number':1,'action':'The boy buys medicine.'}]
+ out_partial=ev(p,arch,opening_scene)
+ assert out_partial['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ three_scenes=[{'scene_number':1,'action':'opening'},{'scene_number':2,'action':'middle'},{'scene_number':3,'action':'The adults leave without the boy during the last shot.'}]
+ out_complete=ev(p,arch,three_scenes)
+ assert out_complete['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # Forced marriage is not autonomy.
+ out_forced=ev(p,{},[{'scene_number':1,'action':'The mother has no choice but to marry him.'}])
+ assert out_forced['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
+ # A non-kinship hidden-child kidnapping rescue does not trigger paternity validation.
+ assert ev({'logline':'A detective rescues a hidden child in a village.'},{},[])['applies'] is False
+ # Bonding only after learning identity is not pre-reveal bonding.
+ out_after=ev(p,{},[{'scene_number':1,'action':'After learning the boy is his son, he bonds with the child.'}])
+ assert out_after['checks']['caregiver_bonds_with_child_before_identity_reveal'] is False
