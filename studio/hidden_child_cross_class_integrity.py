@@ -62,7 +62,7 @@ def evaluate_hidden_child_cross_class_integrity(
     reveal_match = re.search(r"learn(?:s|ed|ing)?|discover(?:s|ed|ing)?|reveal(?:s|ed|ing)?|identity|paternity|dna|biological", narrative_order)
     ordered_pre_reveal_bond = bool(bond_match and reveal_match and bond_match.start() < reveal_match.start())
     end_flat = re.sub(r"\s+", " ", end)
-    separated_ending = bool(re.search(r"remaining with strangers|(?<!refuses to )(?<!refused to )(?<!will not )(?<!won't )leaves? (?:the )?(?:the |his |her |their )?(?:boy|child|son|daughter) (?:behind|alone|with strangers)|(?<!refuses to )(?<!refused to )(?<!will not )(?<!won't )left (?:the )?(?:the |his |her |their )?(?:boy|child|son|daughter) (?:behind|alone|with strangers)|without (?:the )?(?:boy|child|son|daughter)|goes home alone", end_flat))
+    separated_ending = bool(re.search(r"remaining with strangers|(?<!refuses to )(?<!refused to )(?<!will not )(?<!won't )(?<!never to )leaves? (?:the )?(?:the |his |her |their )?(?:boy|child|son|daughter) (?:behind|alone|with strangers)|(?<!refuses to )(?<!refused to )(?<!will not )(?<!won't )left (?:the )?(?:the |his |her |their )?(?:boy|child|son|daughter) (?:behind|alone|with strangers)|without (?:the )?(?:boy|child|son|daughter)|goes home alone", end_flat))
 
     checks = {
         "opening_seeds_cross_class_care_through_concrete_need": bool(
@@ -90,7 +90,7 @@ def evaluate_hidden_child_cross_class_integrity(
             re.search(r"time with|presence|care|protect|responsibility|school|education|home|medicine|support|provide|shows up|keeps promise", full)
         ),
         "romance_reunion_preserves_child_and_parent_autonomy": bool(
-            re.search(r"consent is|gives consent|asks consent|mother decides|child decides|(?:son|daughter|child|mother).{0,30}?(?:agree\w*|choose\w*|decide\w*|accept\w*)[^\n]{0,20}on (?:his|her|their) own terms|freely chooses|chooses freely|chooses to remarry|on (?:her|their) own terms|not property|cannot force|no forced reconciliation|right to refuse|not because of the child", full)
+            re.search(r"consent is|gives consent|asks consent|mother decides|child decides|(?:son|daughter|child|mother).{0,30}?(?:agree\w*|choose\w*|decide\w*|accept\w*)[^\n]{0,20}on (?:his|her|their) own terms|(?:son|daughter|child|mother)\W{0,10}(?:returns?|came back|comes back|goes home|went home)[^\n]{0,20}on (?:his|her|their) own terms|freely chooses|chooses freely|chooses to remarry|on (?:her|their) own terms|not property|cannot force|no forced reconciliation|right to refuse|not because of the child", full)
         ),
         "public_or_family_consequences_resolve_class_breach": bool(
             re.search(r"public|family confrontation|expos\w+|legal|custody|inheritance|truth|witnesses|acceptance|consequences|fired|stripped", late)

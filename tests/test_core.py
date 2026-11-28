@@ -6286,3 +6286,16 @@ def test_legal_status_and_hidden_child_seventh_review_regressions():
  # Breaking a promise and leaving a possessively referenced son behind is separation.
  arch={'ending_payoff':'The father breaks his promise not to leave his son behind.','final_image':'He builds a new home while the boy stays in foster care.'}
  assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_legal_status_and_hidden_child_eighth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # A vow never to leave is protective.
+ arch={'ending_payoff':'The father vows never to leave his son behind.','final_image':'They build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # A voluntary return home counts as autonomy.
+ out=hev(hp,{},[{'scene_number':1,'action':'The son returns home on his own terms.'}])
+ assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
+ # Police fighting for custody after an arrest is not dependent care.
+ assert lev({'logline':'A spy enters a marriage of convenience while police fight for custody after an arrest.'},{},[])['applies'] is False
