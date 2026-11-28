@@ -6048,3 +6048,24 @@ def test_rebirth_chosen_contract_review_regressions():
  # A forced marriage refusal does not count as freely chosen consent.
  out4=ev(p2,{'ending_payoff':'I do not want to marry you, but the bond forces the marriage.'},[])
  assert out4['checks']['ending_separates_title_power_or_bond_from_choice'] is False
+
+def test_queer_visibility_autonomy_integrity():
+ from studio.queer_visibility_autonomy_integrity import evaluate_queer_visibility_autonomy_integrity as ev
+ p={'logline':'BL sports romance: after the quarterback hides their secret boyfriend in the equipment room, a teammate claims him publicly.'}
+ a={'ending_payoff':'Real love does not require anyone to hide; the championship ring belongs with his partner in the light.'}
+ sc={'summary':'He sneaks through the side door because draft season, sponsors, coach, and campus paper pressure Ryan. Noah says he is too cowardly to claim him, there is always a choice, asks consent, cares when he is hurt, and Ethan says he did not choose Noah because Ryan failed but because Noah was there at his lowest. They make a public statement and build a domestic future.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.55
+ assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+
+
+def test_rebirth_chosen_contract_second_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ p={'logline':'Reborn, she forms a dragon blood bond in a binding ritual.'}
+ assert ev(p,{},[])['applies'] is True
+ # A one-chance binding opening counts as concrete stakes even before backstory is revealed.
+ a={'opening_event':{'first_60_seconds':'She has one chance to bind the dragon; if she fails, the pact is gone.'}}
+ assert ev(p,a,[])['checks']['opening_states_prior_betrayal_or_contract_stakes'] is True
+ # Choosing someone because of rank does not prove independence from title/power.
+ out=ev(p,{'ending_payoff':'I choose you because you are the king.'},[])
+ assert out['checks']['ending_separates_title_power_or_bond_from_choice'] is False

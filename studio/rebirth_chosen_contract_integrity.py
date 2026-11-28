@@ -49,7 +49,7 @@ def evaluate_rebirth_chosen_contract_integrity(
         opening += "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
-    contract = bool(re.search(r"contract|pact|mate", full))
+    contract = bool(re.search(r"contract|pact|mate|blood bond|blood pact|binding ritual|become bound", full))
     autonomy = bool(re.search(r"reborn|rebirth|last life|choose|choice|consent|coercion|forced contract|right to say no|control my fate", full))
     creature = bool(re.search(r"phoenix|dragon|egg|cub|leopard|beast|creature|guardian|demon|spirit", full))
     if not (contract and autonomy and creature):
@@ -57,7 +57,7 @@ def evaluate_rebirth_chosen_contract_integrity(
 
     checks = {
         "opening_states_prior_betrayal_or_contract_stakes": bool(
-            re.search(r"last life|reborn|betray\w*|executed|crime i never|control my fate|forced contract|coercion|burn her alive|zero mana|lowest|insignificant|mocked", opening)
+            re.search(r"last life|reborn|betray\w*|executed|crime i never|control my fate|forced contract|coercion|burn her alive|zero mana|lowest|insignificant|mocked|one chance|if you fail|failure cost|blood pact|binding ritual", opening)
         ),
         "devalued_creature_or_object_has_hidden_intrinsic_worth": bool(
             re.search(r"black egg|useless|lowest|zero mana|insignificant|cursed flower|hidden|ancient|missing|crown prince|forbidden mark|cubs?", full)
@@ -84,7 +84,7 @@ def evaluate_rebirth_chosen_contract_integrity(
             re.search(r"sacrifice|council|system|forced|forbidden arts|collapses|public|evidence|six clans|working together|saved the world", late)
         ),
         "ending_separates_title_power_or_bond_from_choice": bool(
-            re.search(r"not because of our bond|because i want to|choose my own path|i choose you|if i were only|only titles|right to say no|independent|stay on as caretaker|always have the right", end)
+            re.search(r"not because of our bond|because i want to|choose my own path|if i were only|only titles|right to say no|independent|stay on as caretaker|always have the right", end)
         ),
         "low_status_or_young_characters_gain_collective_agency": bool(
             re.search(r"zero mana maid|lowest nanny|cubs? from all|children|think and choose for themselves|side characters|students|clans working together|caretaker", full)
