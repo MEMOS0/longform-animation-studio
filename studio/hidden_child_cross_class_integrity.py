@@ -63,7 +63,7 @@ def evaluate_hidden_child_cross_class_integrity(
     ordered_pre_reveal_bond = bool(bond_match and reveal_match and bond_match.start() < reveal_match.start())
     end_flat = re.sub(r"\s+", " ", end)
     broken_departure_vow = bool(
-        re.search(r"(?:breaks|broke|broken|betrayed|violates?)[^\n]{0,30}(?:vow|promise)[^\n]{0,50}(?:never to leave|not to leave|to (?:stay|remain) with|(?:stay|remain) by|to protect|to care)[^.\n]{0,80}(?:son|daughter|child|boy|girl)", end_flat)
+        re.search(r"(?:breaks|broke|broken|betrayed|violates?)[^\n]{0,30}(?:vow|promise)[^\n]{0,50}(?:never to leave|not to leave|to (?:stay|remain) (?:with|by)|to protect|to care)[^.\n]{0,80}(?:son|daughter|child|boy|girl)", end_flat)
         or re.search(r"(?:breaks|broke|broken|betrayed|violates?)[^\n]{0,30}(?:vow|promise)[^\n]{0,50}(?:and )?(?:left|leaves|leaving)[^.\n]{0,30}(?:his|her|the|their)?\s*(?:son|daughter|child|boy|girl)[^.\n]{0,20}(?:behind|alone|with strangers)", end_flat)
     )
     separated_ending = broken_departure_vow or bool(re.search(r"remaining with strangers|(?<!refuses to )(?<!refused to )(?<!will not )(?<!won't )(?<!never to )(?<!promise to )(?<!promised to )leaves? (?:the )?(?:the |his |her |their )?(?:boy|child|son|daughter) (?:behind|alone|with strangers)|(?<!refuses to )(?<!refused to )(?<!will not )(?<!won't )left (?:the )?(?:the |his |her |their )?(?:boy|child|son|daughter) (?:behind|alone|with strangers)|without (?:the )?(?:boy|child|son|daughter)|goes home alone", end_flat))
