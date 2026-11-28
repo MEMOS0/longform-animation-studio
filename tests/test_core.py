@@ -6410,3 +6410,29 @@ def test_twelfth_review_validator_regressions():
  hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
  arch={'ending_payoff':'The father breaks his promise to leave his son with strangers and brings him home.','final_image':'The child and family share a home together.'}
  assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+
+def test_thirteenth_review_validator_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Introducing a pregnant wife as an employee is kinship denial; an ordinary maternity-leave employee story is not.
+ assert pev({'logline':'A founder introduces his pregnant wife as an employee to take her company.'},{},[])['applies'] is True
+ assert pev({'logline':'A pregnant employee wins paid maternity leave from her company.'},{},[])['applies'] is False
+ p={'logline':'A husband denies his pregnant wife and tries to control the company.'}
+ out=pev(p,{},[{'scene_number':1,'action':'Because she is pregnant, he removes her name from the investor presentation without permission.'}])
+ assert out['checks']['pregnancy_affects_autonomy_work_or_consent_not_only_appearance'] is True
+ out=pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly and lists her as an employee in investor materials.'}])
+ assert out['checks']['public_denial_and_paper_erasure_mirror_each_other'] is True
+ # Breaking a promise to stay away can be reunion rather than abandonment.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise to stay away from his son and comes home.','final_image':'The father, son, and family build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ cp={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ # Two titles for the same sole caregiver are not a protection handoff.
+ assert cev(cp,{},[{'scene_number':1,'action':'The princess raises the dragon alone as its only guardian.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ # “career” is not dependent care.
+ assert lev({'logline':'She enters a contract marriage for residency while her family objects to her career.'},{},[])['applies'] is False
+ # Food eggs are not the wolf's birth origin, but dragon eggs are creature-origin evidence.
+ assert cev({'logline':'A girl protects a wolf from hunters and sells eggs for repairs.'},{},[])['applies'] is False
+ assert cev({'logline':'A guardian protects dragon eggs from hunters who want to sell them.'},{},[])['applies'] is True
