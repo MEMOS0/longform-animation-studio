@@ -7341,6 +7341,13 @@ def test_legal_status_care_contract_chosen_kinship_regressions():
     assert negated['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
     forced=ev(premise,{'ending_payoff':'The adult forces a name change on a child who refuses to join the family.'},[])
     assert forced['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+    medical={'opening_event':'The surgery deposit is due in 48 hours and the contract states no sex.','ending_payoff':'The hospital completes the surgery and recovery; the daughter refuses an inheritance and chooses to call him Dad.'}
+    medical_out=ev(surgery_only,medical,[])
+    assert medical_out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is True
+    assert medical_out['checks']['legal_or_school_or_custody_resolution_is_visible'] is True
+    assert medical_out['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is True
+    enforced=ev(surgery_only,{'opening_event':'He enforces a no sex rule from the first contract scene.','ending_payoff':'The hospital completes surgery.'},[])
+    assert enforced['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
     weak=ev(premise,{'ending_payoff':'He bought her jewelry and everyone admired their wealth.'},[])
     assert weak['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
     assert weak['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False

@@ -22,7 +22,7 @@ def _positive_match(pattern: str, text: str, negated_window: int = 18) -> bool:
         window = text[max(0, match.start() - negated_window) : match.end() + negated_window]
         if re.search(r"(?:no|not|never|without|lack(?:s|ed|ing)?)\s*$", prefix):
             continue
-        if re.search(r"(?:forc(?:e|ed|es)|coerc\w+|refus\w+|against (?:the|her|his|their) will)", window):
+        if re.search(r"\bforc(?:e|ed|es|ing)\b|\bcoerc\w+\b|\brefus\w+\s+to\s+(?:join|choose|accept|call|take)\b|against (?:the|her|his|their) will", window):
             continue
         return True
     return False
@@ -82,7 +82,7 @@ def evaluate_legal_status_care_transaction_integrity(
 
     checks = {
         "opening_establishes_bureaucratic_deadline_and_material_consequence": bool(
-            re.search(r"visa|residency|paperwork|deadline|school enrollment|enrollment review|school place|public preschool|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|application|file|register|without legal", opening)
+            re.search(r"visa|residency|paperwork|deadline|school enrollment|enrollment review|school place|public preschool|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|application|file|register|without legal|surgery|medical|hospital|treatment|operation|deposit|payment due|medication|transplant", opening)
         ),
         "transaction_is_dependent_care_not_lifestyle_upgrade": bool(
             re.search(r"school|preschool|medicine|hospital|healthcare|surgery|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|\b(?:child|children|son|sons|daughter|daughters|twin|twins|mother)\b|family residency|legal family", full)
@@ -122,7 +122,7 @@ def evaluate_legal_status_care_transaction_integrity(
             re.search(r"truth|believe me|finish one sentence|consent|choice|choose|on (?:her|his|their) own terms|not because|fraud|maneuvered|sorry|forgive", late)
         ),
         "legal_or_school_or_custody_resolution_is_visible": bool(
-            re.search(r"residency|school papers|custody|court|certificate|paperwork|legal|title|proper title|enrolled", late)
+            re.search(r"residency|school papers|custody|court|certificate|paperwork|legal|title|proper title|enrolled|surgery|medical|hospital|treatment|operation|deposit|medication|rehab|recovery|transplant", late)
         ),
         "ending_converts_transaction_into_chosen_shared_family_burden": bool(
             re.search(r"(?:child|children|son|sons|daughter|daughters|twin|twins|family|mommy|daddy).{0,80}(?:together|cake|home|school|family|chosen|shared)|(?:together|cake|home|school|family|chosen|shared).{0,80}(?:child|children|son|sons|daughter|daughters|twin|twins|family|mommy|daddy)|carried by two people|stay together", end_flat)
