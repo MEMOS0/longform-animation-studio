@@ -7106,3 +7106,25 @@ def test_pr9_sixteenth_review_ultimatum_signal_and_named_worker():
         return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
     assert climax('They remove the control chip, leaving the Titan’s command signal dead, then free and calm the Titan.') is True
     assert climax('They destroy the Titan’s control chip, leaving it dead, then calibrate the relic.') is False
+
+
+def test_pr9_seventeenth_review_semantic_boundaries():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    assert _has_coerced_romance('There is no debt, so she says yes.') is False
+    assert _has_coerced_romance('There is no debt relief unless she accepts his proposal. She says yes.') is True
+
+    def service_check(text):
+        p={'logline':'Anna is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+        a={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}],'ending':text}
+        return sv(p,a,[])['checks']['kindness_costs_the_worker_before_any_reward']
+    assert service_check('Anna watches Hanna pay his check.') is False
+    assert service_check('Anna pays his check out of her pocket. Later he rewards her.') is True
+    assert service_check('He rewards Anna. Then Anna pays his check out of her pocket.') is False
+
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('They destroy the control chip, leaving the ancient Guardian lifeless, then calibrate the relic.') is False
+    assert climax('They remove the control chip, leaving the Titan’s command signal dead, then free and calm the Titan.') is True
