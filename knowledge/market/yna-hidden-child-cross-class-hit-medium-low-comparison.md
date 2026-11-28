@@ -8,11 +8,11 @@ Evidence tier: 3–4. Full videos were downloaded. Public Filipino subtitles wer
 
 | tier | id | title | views at measurement | runtime | format |
 |---|---|---|---:|---:|---|
-| hit | `UYPP1XrjaTs` | *TAGALOG FULL AI DRAMA / KUNG ANG LANGIT AY UMIBIG SA LUPA* | ~1.31m | 11,476s / 3h11m | multi-generational cross-class hidden-child family melodrama |
-| medium | `kEETG0Plx0A` | *TAGALOG FULL AI DRAMA / MAGING SINO KAMAN* | ~696k | 9,594s / 2h40m | workplace/corporate romance-family revenge melodrama |
+| hit | `UYPP1XrjaTs` | *TAGALOG FULL AI DRAMA / KUNG ANG LANGIT AY UMIBIG SA LUPA* | ~1.31m | 11,476s / 3h11m | serialized multi-generational cross-class hidden-child family melodrama compilation |
+| medium | `kEETG0Plx0A` | *TAGALOG FULL AI DRAMA / MAGING SINO KAMAN* | ~696k | 9,594s / 2h40m | serialized workplace/corporate romance-family revenge melodrama compilation |
 | low | `RkbntGOHSNU` | *TAGALOG FULL AI DRAMA / WHEN TIME BRINGS YOU BACK* | ~38k | 3,807s / 1h03m | compressed time-return musician/destiny romance |
 
-This is not a same-length comparison. The hit and medium are both very long melodramas; the low film is a compact one-hour fantasy romance. Therefore runtime/format is a confound, not a proven cause.
+This is not a same-length comparison. The hit and medium are both very long melodramas; the low film is a compact one-hour fantasy romance. Therefore runtime/format is a confound, not a proven cause. In addition, sampled visual inspection shows serialized episode grammar inside the hit upload: `contact_020` has an explicit “To be continued” card around 02:16:40 followed by a “Previously...” recap around 02:17:00. The medium upload similarly shows “Previously...” recap cards around 02:35:40–02:36:00 in `contact_023`. Both long uploads should therefore be treated as serialized compilations or stitched episodic seasons, not as single continuously plotted standalone films. This materially affects retention interpretation: the upload can use repeated closure/recap/hook cycles rather than one uninterrupted three-hour dramatic build.
 
 ## Hit opening: class compassion before blood revelation
 
@@ -63,14 +63,14 @@ The kinship reveal is not only resemblance: DNA, court threats, kidnapping, prop
 
 At 03:08:05–03:08:37, after the core ending begins resolving, the hit introduces a bantering “Rule number one, bawal jowa” / “no boyfriend” epilogue involving Tristan Buenavista, a future boss/assistant relationship, and romantic teasing. The medium film *Maging Sino Kaman* is explicitly labeled “Tristan and Rose Story” on its thumbnail and opens with Rose joining TrisCorp as Tristan’s executive assistant.
 
-This is strong evidence of a next-generation/shared-universe sequel bridge:
+This is evidence of a next-generation/shared-universe sequel bridge or serialized arc handoff. Because the hit is a stitched episodic compilation, this should not be over-read as a single-film post-credits scene:
 
 1. the hit closes its family-kinship objective;
 2. it briefly restores domestic warmth;
 3. then it opens a separate workplace-romance mechanism through named/next-generation characters;
 4. the medium film pays that bridge off as a long standalone melodrama.
 
-This is different from a generic cliffhanger. The first film completes the hidden-child/family reunion arc before expanding the universe. Production implication: epilogue sequel seeding works best when it is a relational premise transfer, not an unresolved interruption of the main film.
+This is different from a generic cliffhanger if the primary hidden-child/family reunion objective has already closed before the new relationship mechanism begins. Production implication: epilogue or next-arc seeding works best when it is a relational premise transfer, not an unresolved interruption of the main objective. The exact boundary between closing one arc and opening the next needs scene-level care because the compilation format can blur arc transitions.
 
 ## Medium comparison: *Maging Sino Kaman*
 
@@ -87,7 +87,7 @@ The medium film opens in a materially different register:
 - 02:35:28–02:35:33: the protagonist refuses to let someone be alone and says the father has received justice.
 - 02:38:11–02:38:46: the ending shifts to family domesticity, labor/birth, and “It’s a baby girl.”
 
-Compared with the hit, the medium is less centered on hidden-child recognition and more centered on workplace power, family abandonment, corporate/criminal revenge, and birth/family continuity. It is a sequel/spinoff mechanism but not merely a repeat of the hit.
+Compared with the hit, the medium is less centered on hidden-child recognition and more centered on workplace power, family abandonment, corporate/criminal revenge, and birth/family continuity. Sampled visual inspection confirms this register: `contact_000` opens in mansion/office/corporate spaces with executive assistants, formal black workplace clothing, and nightlife power imagery; `contact_023` moves from armed/violent revenge and “Previously...” recap grammar into church wedding, pregnancy, baby, family meal, and multigenerational continuity. It is a sequel/spinoff mechanism but not merely a repeat of the hit.
 
 ## Low comparison: *When Time Brings You Back*
 
@@ -103,6 +103,8 @@ The low film is not weakly written at first inspection. It is compact, mechanism
 - 01:02:29–01:02:38: the final song was written in darkness and tears; it calls the unknown listener destiny.
 - 01:02:55–01:03:03: “I said I would find you in the song and you found me”; seven years of waiting on both sides completes the loop.
 - 01:03:09–01:03:12: thanks to grandmother; the promise not to forget is fulfilled.
+
+Sampled visual inspection reinforces that craft judgment. `contact_000` opens with an explicit “Episode 1 / Ang Kwintas ni Lola” card, newspaper/poster memory imagery, grandmother, necklace, guitar performance, costume/sewing space, and ordinary urban intimacy. `contact_009` ends through letters, the locket/pendant, costume handling, stage performance, and the final song/destiny imagery. The object system is visually sustained.
 
 This low film has a strong opening, legible stakes, concrete objects, procedural sabotage, family/class backstory, and a thematically coherent ending. Its low discovery must not be read as proof of weak writing. More plausible hypotheses to investigate are format mismatch, narrower fantasy-musician appeal, weaker broad melodrama immediacy, or packaging/discovery differences. Those are hypotheses, not established causes.
 
@@ -121,7 +123,8 @@ Important anti-overfit point: the low thumbnail is also polished and mechanism-l
 Machine indexing uses descriptive machine metrics, not quality judgments. Contact sheets are sampled full-runtime visual inspection, not continuous frame-by-frame annotation.
 
 - Hit `UYPP1XrjaTs`: 346 shots, median shot length 10.0s, visual motion mean .136, brightness mean .316, 3,387 subtitle cues.
-- Medium and low machine metrics: pending completion of the analyzer at this checkpoint.
+- Medium `kEETG0Plx0A`: 289 shots, median shot length 11.0s, visual motion mean .143, brightness mean .327, 2,402 subtitle cues.
+- Low `RkbntGOHSNU`: 116 shots, median shot length 10.5s, visual motion mean .152, brightness mean .302, 1,345 subtitle cues.
 
 Confirmed visual inspection for hit `contact_000`: luxury car/street/medicine/sick mother/mansion/servant/grandfather/class contrast are visible in the first 6 minutes, aligning subtitles and images. Ending sheet `contact_028` visually confirms domestic breakfast/family warmth, travel/public transition, wedding attire, Bogs in formalwear standing between the couple, the public kiss, and child-inclusive family celebration. The child is not only discussed in dialogue; he is visually centered inside the ending family formation.
 
