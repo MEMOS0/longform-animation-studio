@@ -23,16 +23,23 @@ def evaluate_supernatural_consent_rules_integrity(
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise, False), _text(architecture, False), _text(scenes, False)]).lower()
     final_scene = _text(scenes[-1], False).lower() if scenes else ""
+    final_outline_unit = ""
+    for key in ("sequences", "acts", "episodes", "structure"):
+        value = architecture.get(key)
+        if isinstance(value, list) and value:
+            final_outline_unit += "\n" + _text(value[-1], False)
+        elif isinstance(value, dict) and value:
+            final_outline_unit += "\n" + _text(list(value.values())[-1], False)
     ending_fields = "\n".join(
         _text(architecture.get(key, ""), False)
         for key in ("ending_payoff", "ending", "resolution", "final_image", "future_image")
     ).lower()
-    end = ending_fields + "\n" + final_scene
+    end = ending_fields + "\n" + final_outline_unit.lower() + "\n" + final_scene
 
-    supernatural = bool(re.search(r"\bdemon\b|\bspirit\b|\bmonster\b|\bghost\b|\bshaman\b|\bfae\b|\bcreature\b|supernatural|\bgod\b|cursed", full))
+    supernatural = bool(re.search(r"\bdemons?\b|\bspirits?\b|\bmonsters?\b|\bghosts?\b|\bshamans?\b|\bfae\b|\bcreatures?\b|supernatural|\bgods?\b|cursed", full))
     courtship = bool(
         re.search(
-            r"\bbride\b|\bgroom\b|\bwedding\b|\bmarry\b|\bmarriage\b|\bprincess\b|betroth\w*|\bconsent\b|ask\w*[^.\n]{0,20}(?:her|bride|woman)",
+            r"\bbrides?\b|\bgrooms?\b|\bweddings?\b|\bmarry\b|\bmarriages?\b|\bprincesses?\b|betroth\w*|\bconsent\b|ask\w*[^.\n]{0,20}(?:her|bride|woman)",
             full,
         )
     )
