@@ -16,6 +16,16 @@ def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _has_successor_action(text: str) -> bool:
+    roles = r"apprentice|captain|crew|community|village|mother|father"
+    actions = r"takes? over|takes? [^\n.]{0,30} in|protects?|cares? for|shelters?|continues? (?:the )?(?:protection|care|work)|joins? (?:the )?(?:protection|care)"
+    negations = r"refus\w*|won't|will not|does not|did not|denies|denied|never"
+    for sentence in re.split(r"[.\n]+", text):
+        if re.search(roles, sentence) and re.search(actions, sentence) and not re.search(negations, sentence):
+            return True
+    return False
+
+
 def evaluate_creature_birth_cost_protection_chain_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
@@ -66,8 +76,8 @@ def evaluate_creature_birth_cost_protection_chain_integrity(
 
     transfer_language = bool(re.search(r"look after what|protected us both|entrust|takes? over|passes? (?:care|protection)|hands? (?:him|her|the creature)|takes? (?:him|her|it|the creature|the dragon) in|chain of care|community shelters|(?:guardian|mother|father|caregiver|captain|princess)[^\n]{0,60}(?:entrusts?|asks?|begs?|passes?|hands?)[^\n]{0,60}(?:protect|care|look after|shelter|keep safe)", full))
     single_caregiver = bool(re.search(r"only guardian|sole guardian|raises?[^\n]{0,50}alone|cares?[^\n]{0,50}alone|alone as (?:its|the) guardian", full))
-    successor_present = bool(re.search(r"apprentice|captain|crew|community|village|mother|father", full))
-    role_count = sum(bool(re.search(pattern, full)) for pattern in (r"\bmother\b", r"\bfather\b", r"\bprincess\b", r"caregiver", r"guardian", r"protector", r"apprentice", r"captain", r"crew", r"community|village"))
+    successor_present = _has_successor_action(full)
+    role_count = sum(bool(re.search(pattern, full)) for pattern in (r"\bmother\b", r"\bfather\b", r"\bprincess\b", r"apprentice", r"captain", r"crew", r"community|village"))
     captive_ending = bool(re.search(r"chains?|cage|captive|captivity|owned|owns the|belongs to (?:the )?(?:king|merchant|hunter|captain|queen)|(?<!not )(?<!no longer )property|locked", end))
     checks = {
         "opening_establishes_active_threat_to_vulnerable_creature_or_caregiver": bool(
@@ -80,7 +90,7 @@ def evaluate_creature_birth_cost_protection_chain_integrity(
             re.search(r"afraid|frightened|misses?|hungry|feed|play|trust|choice|chooses|voice|cries|looks for|grief|attached|little one", full)
         ),
         "protection_transfers_through_relational_chain": bool(
-            transfer_language or (role_count >= 2 and (not single_caregiver or successor_present))
+            transfer_language or successor_present or (role_count >= 2 and not single_caregiver)
         ),
         "hunters_commodify_or_institutionalize_the_creature": bool(
             re.search(r"belongs to me|fortune|gold|bounty|sell|buyer|king|merchant|collector|experiment|weapon|alive|bring me|capture", full)
