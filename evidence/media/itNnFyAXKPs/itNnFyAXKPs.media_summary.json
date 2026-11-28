@@ -1,0 +1,87 @@
+{
+  "video_id": "itNnFyAXKPs",
+  "probe": {
+    "duration": 2496.005805,
+    "size": 114799776,
+    "width": 202,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\itNnFyAXKPs\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\itNnFyAXKPs\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\itNnFyAXKPs\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\itNnFyAXKPs\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\itNnFyAXKPs\\contact_sheets\\contact_004.jpg",
+    "evidence\\media\\itNnFyAXKPs\\contact_sheets\\contact_005.jpg",
+    "evidence\\media\\itNnFyAXKPs\\contact_sheets\\contact_006.jpg"
+  ],
+  "seconds_indexed": 2496,
+  "shot_count": 76,
+  "shot_length_mean_seconds": 32.8421052631579,
+  "shot_length_median_seconds": 15.0,
+  "shot_length_p90_seconds": 71.0,
+  "visual_motion_mean": 0.17504914734831217,
+  "visual_brightness_mean": 0.32518791820112153,
+  "dialogue_cues": 1139,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 153.292,
+      "text": "as well just die."
+    },
+    "first_power_or_identity_language": {
+      "time": 6.6,
+      "text": "insisted on taking a risk and flying to"
+    },
+    "first_care_or_belonging_language": {
+      "time": 2.7,
+      "text": "balloon pilot. His first love, Michelle"
+    },
+    "dialogue_words_per_minute": [
+      128,
+      124,
+      138,
+      132,
+      142,
+      166,
+      151,
+      147,
+      161,
+      139,
+      162,
+      182,
+      161,
+      179,
+      128,
+      106,
+      148,
+      177,
+      189,
+      169,
+      158,
+      152,
+      149,
+      144,
+      182,
+      152,
+      145,
+      129,
+      154,
+      134,
+      150,
+      137,
+      183,
+      186,
+      188,
+      168,
+      169,
+      152,
+      154,
+      184,
+      187,
+      97
+    ],
+    "cue_count": 1139
+  }
+}

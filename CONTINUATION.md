@@ -687,3 +687,7 @@ Completed hit/medium/low full-media analysis for Epic Cinema `XhOb_myamfc`, `xVp
 ## 2026-11-28 Drama Encore care-debt fake engagement checkpoint
 - Added Drama Encore serial-compilation analysis/evidence for `SmlX3W4Oj9I`, `hyBOIgqce6Y`, `tJ6sB3UIgfk`; doctrine integrated into skill and thumbnail intelligence.
 - Next: triage review if any; implement compact care-debt fake-relationship validator; continue another uncovered low-subscriber breakout.
+
+## 2026-11-28 fatal-choice checkpoint
+
+Drama Spotlight `itNnFyAXKPs` analyzed as a fresh low-subscriber breakout: fatal-choice ghost testimony, evidence-preserving victim agency, procedural homicide aftermath, no reconciliation. Integrated as `fatal_choice_ghost_testimony_integrity`; 657 tests pass. Next: if Devin Review findings arrive, triage them first. Then compare same-channel hit/medium/low `itNnFyAXKPs` / `NytJWQA-cb0` / `d4Z-yWtYOIc` more deeply, because channel cache is already stored at `data/raw/piped/channel_UCJITw6OnqSl9NjHsiHjl9yA.json`. Do not duplicate Story Vault: `knowledge/market/storyvault-trauma-informed-child-voice-hit-medium-low-comparison.md` and its validator already exist.

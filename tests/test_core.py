@@ -6533,3 +6533,11 @@ def test_seventeenth_review_validator_regressions():
  hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
  arch={'ending_payoff':'He never breaks his promise that he would stay with his son.','final_image':'They move into a home together.'}
  assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+
+def test_fatal_choice_ghost_testimony_integrity():
+ from studio.fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity as ev
+ p={'logline':'A pregnant woman becomes a ghost after her fiance abandons her in a fatal balloon accident to save his first love.'}
+ a={'sequences':[{'purpose':'opening','action':'The parachute is damaged and leaking at height.'},{'purpose':'ending','action':'She says she no longer loves him.'}]}
+ s=[{'scene_number':1,'action':'She learned skydiving, but he calls her dramatic and says just jump while rescue pilots are fully booked. She clung to evidence with fingerprints. He was unaware and avoids prison, but is fired, ashamed, and not worthy to touch her body.'}]
+ assert ev(p,a,s)['applies'] is True
+ assert ev({'logline':'A couple argues at a wedding.'},{},[])['applies'] is False
