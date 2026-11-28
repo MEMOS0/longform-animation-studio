@@ -6101,3 +6101,28 @@ def test_rebirth_chosen_contract_fourth_review_regressions():
  # Choosing the person rather than the crown still counts.
  out2=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I choose you, not your crown.'},[])
  assert out2['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+
+def test_queer_and_rebirth_fifth_review_regressions():
+ from studio.queer_visibility_autonomy_integrity import evaluate_queer_visibility_autonomy_integrity as q
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ # Straight boyfriend pressure alone is not queer evidence.
+ assert q({'logline':'A woman hides her boyfriend from the public.'},{},[])['applies'] is False
+ # Explicit lesbian romance can be in scope.
+ assert q({'logline':'A lesbian romance hidden from family and career pressure.'},{},[])['applies'] is True
+ # Coercive wording alone cannot satisfy consent/resistance/recognition checks.
+ base={'logline':'A gay secret romance under public career pressure.'}
+ out=q(base,{'opening_event':'Total obedience is required.','ending_payoff':'He claimed me like property without consent.'},[])
+ assert out['checks']['coercion_or_forced_choice_is_named_and_resisted'] is False
+ assert out['checks']['direct_consent_is_asked_and_refusal_is_possible'] is False
+ assert out['checks']['claiming_means_visibility_not_possession'] is False
+ # A drafted final scene supersedes the planned ending when the screenplay drops visibility.
+ arch={'ending_payoff':'They become public partners.'}
+ hidden_scene=[{'scene_number':1,'action':'They keep hiding and separate secretly.'}]
+ out2=q(base,arch,hidden_scene)
+ assert out2['checks']['ending_builds_chosen_visibility_family_or_domestic_future'] is False
+ # Refusal must carry a stated consequence, not merely occur.
+ a={'opening_event':{'first_60_seconds':'The ceremony continues unchanged if the dragon refuses.'}}
+ assert ev({'logline':'Reborn, she forms a dragon contract.'},a,[])['checks']['opening_states_prior_betrayal_or_contract_stakes'] is False
+ # Explicit love rather than rank counts as separation from title.
+ out3=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I love you, not your title.'},[])
+ assert out3['checks']['ending_separates_title_power_or_bond_from_choice'] is True

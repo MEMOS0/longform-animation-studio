@@ -58,7 +58,7 @@ def evaluate_rebirth_chosen_contract_integrity(
 
     checks = {
         "opening_states_prior_betrayal_or_contract_stakes": bool(
-            re.search(r"last life|reborn|betray\w*|executed|crime i never|control my fate|forced contract|coercion|burn her alive|zero mana|lowest|insignificant|mocked|one chance|if you fail|failure cost|will kill|kill her|kill him|kill them|if\w*[^.\n]{0,30}refuses", opening)
+            re.search(r"last life|reborn|betray\w*|executed|crime i never|control my fate|forced contract|coercion|burn her alive|zero mana|lowest|insignificant|mocked|one chance|if you fail|failure cost|will kill|kill her|kill him|kill them|(?:if|when)[^.\n]{0,40}refuses?[^.\n]{0,40}(?:kill|die|death|lose|cost|fail|punish|destroy)|(?:kill|die|death|lose|cost|fail|punish|destroy)[^.\n]{0,40}(?:if|when)[^.\n]{0,40}refuses?", opening)
         ),
         "devalued_creature_or_object_has_hidden_intrinsic_worth": bool(
             re.search(r"black egg|useless|lowest|zero mana|insignificant|cursed flower|hidden|ancient|missing|crown prince|forbidden mark|cubs?", full)
@@ -85,7 +85,7 @@ def evaluate_rebirth_chosen_contract_integrity(
             re.search(r"sacrifice|council|system|forced|forbidden arts|collapses|public|evidence|six clans|working together|saved the world", late)
         ),
         "ending_separates_title_power_or_bond_from_choice": bool(
-            re.search(r"not because of our bond|because i want to|choose my own path|choose you[^.\n]{0,20}not your (?:crown|title)|not for your crown|not because of your crown|not because you are king|if i were only|only titles|right to say no|independent|stay on as caretaker|always have the right", end)
+            re.search(r"not because of our bond|because i want to|choose my own path|(?:choose|love|want) you\b[^.\n]{0,20}not your (?:crown|title)|not for your crown|not because of your crown|not because you are king|if i were only|only titles|right to say no|independent|stay on as caretaker|always have the right", end)
         ),
         "low_status_or_young_characters_gain_collective_agency": bool(
             re.search(r"zero mana maid|lowest nanny|cubs? from all|children|think and choose for themselves|side characters|students|clans working together|caretaker", full)
