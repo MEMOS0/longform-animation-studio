@@ -1,3 +1,12 @@
+## Rotation checkpoint 2026-11-28 review semantics fixed
+
+Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/9
+Latest pushed commit: `2ea4324`; tests **683 passed**. Latest review findings on `3973fda` were fixed, triaged resolved, and end-triaged. A newer review on `2ea4324` may be running; handle it first if notified.
+
+Next analysis candidate selected but download was not completed before rotation: `xhG6BqDb07A` (ThroneFlix, rebirth tragic heroine marries villain / revenge alliance). Before proceeding, verify no dedicated coverage (inventory mentions do not count), restart `python tools/download_piped_archive.py --ids xhG6BqDb07A --media-dir /c/Users/Administrator/evidence_tmp/media_queue --workers 1`, then full audiovisual analysis/report/thumbnail/validator only if mechanism is distinct. Alternative candidates are in the Sudo checkpoint below.
+
+---
+
 ## Rotation checkpoint 2026-11-28 Sudo ranked-power integration
 
 Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/9
