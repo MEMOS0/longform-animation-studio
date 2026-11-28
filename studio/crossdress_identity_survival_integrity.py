@@ -38,7 +38,7 @@ def evaluate_crossdress_identity_survival_integrity(
         + "\n"
         + opening_arch
         + "\n"
-        + scene_text[: max(1, len(scene_text) // 5)]
+        + (_text(scenes[: max(1, len(scenes) // 3)]).lower() if scenes else scene_text)
     )
     late = late_arch + "\n" + scene_text[-max(1, len(scene_text) // 3) :]
     ending_fields = "\n".join(
@@ -62,18 +62,18 @@ def evaluate_crossdress_identity_survival_integrity(
 
     disguise = bool(
         re.search(
-            r"cross-?dress|disguised as a boy|disguised as a girl|disguised as a man|disguised as a woman|disguised as cinderella|posing as a boy|posing as a girl|passing as a boy|passing as a girl|pretending to be a boy|pretending to be a girl|pretending to be boys|male hunter.*cinderella",
+            r"cross-?dress|disguised as a boy|disguised as a girl|disguised as boys|disguised as girls|disguised as a man|disguised as a woman|disguised as cinderella|posing as a boy|posing as a girl|posing as boys|posing as girls|passing as a boy|passing as a girl|pretending to be a boy|pretending to be a girl|pretending to be boys|male hunter.*cinderella",
             full,
         )
     )
     gender = bool(re.search(r"\bboys?\b|\bgirls?\b|\bman\b|\bmen\b|\bwoman\b|\bwomen\b|gender|cinderella|princess|prince", full))
-    stakes = bool(re.search(r"academy|dorm|roommate|tribe|royal|estate|inherit|reputation|expelled|dead meat|honor|survive|cover|army|war|father's place|take her father's place", full))
+    stakes = bool(re.search(r"academy|dorm|roommate|tribe|royal|estate|inherit|reputation|expelled|expulsion|dead meat|honor|survive|cover|\barmy\b|\bwar\b|father's place|take her father's place", full))
     if not (disguise and gender and stakes):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     checks = {
         "opening_states_disguise_necessity_and_concrete_consequences": bool(
-            re.search(r"cover\w*[^.\n]{0,30}(?:blown|exposed)|reputations?[^.\n]{0,30}trashed|dead meat|tribe's honor|hungry|estate|title|inherit|expelled|army|war|father's place", opening)
+            re.search(r"cover\w*[^.\n]{0,30}(?:blown|exposed)|reputations?[^.\n]{0,30}trashed|dead meat|tribe's honor|hungry|estate|title|inherit|expelled|expulsion|\barmy\b|\bwar\b|father's place", opening)
         ),
         "disguise_is_systemic_survival_not_a_prank": bool(
             re.search(r"survive|forced|honor|hungr\w+|less and less game|novel[^.\n]{0,40}(?:death|dead|reputation)|ungrateful|estate|royal family", full)

@@ -5984,3 +5984,26 @@ def test_crossdress_partial_draft_uses_outline_ending_and_opening_stakes_are_pos
  out=ev(p,a,[{'summary':'Roommate proximity begins, but no early consequence is stated.'}])
  assert out['checks']['ending_redefines_role_or_identity_beyond_binary_restoration'] is True
  assert out['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is False
+
+def test_crossdress_accepts_plural_group_disguise():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'Girls disguised as boys enter an academy because discovery means expulsion.'}
+ a={'ending_payoff':'Truth is honored and identity is redefined.'}
+ sc={'summary':'Dorm proximity grows; medical exam creates exposure risk; evidence and repair follow.'}
+ assert ev(p,a,[sc])['applies'] is True
+
+
+def test_crossdress_opening_scene_is_not_truncated():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy enters an academy.'}
+ a={'sequences':[{'summary':'She enters the dorm.'},{'summary':'Truth is honored and identity redefined.'}], 'ending_payoff':'Truth is honored and identity redefined.'}
+ long_scene={'summary':'Roommate proximity begins. '+'awkward small talk '*80+'At the end she admits discovery means expulsion.'}
+ assert ev(p,a,[long_scene])['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is True
+
+
+def test_crossdress_awkward_greeting_does_not_count_as_war_stakes():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy survives an academy romance.'}
+ a={'sequences':[{'summary':'She enters the dorm.'},{'summary':'Truth is honored and identity redefined.'}], 'ending_payoff':'Truth is honored and identity redefined.'}
+ sc={'summary':'An awkward greeting begins the roommate proximity, but no consequence is stated.'}
+ assert ev(p,a,[sc])['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is False
