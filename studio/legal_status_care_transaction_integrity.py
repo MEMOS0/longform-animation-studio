@@ -23,11 +23,13 @@ def _sentence_containing(text: str, start: int, end: int) -> str:
     return text[left:right]
 
 
-def _positive_match(pattern: str, text: str, negated_window: int = 18, coercion_sensitive: bool = False) -> bool:
+def _positive_match(pattern: str, text: str, negated_window: int = 18, coercion_sensitive: bool = False, invalidating_pattern: str | None = None) -> bool:
     for match in re.finditer(pattern, text):
         prefix = text[max(0, match.start() - negated_window) : match.start()]
         sentence = _sentence_containing(text, match.start(), match.end())
         if re.search(r"(?:no|not|never|without|lack(?:s|ed|ing)?)\s*$", prefix):
+            continue
+        if invalidating_pattern and re.search(invalidating_pattern, sentence):
             continue
         if coercion_sensitive:
             refusal = re.search(r"\brefus\w+\s+(.{0,45})", sentence)
@@ -133,7 +135,8 @@ def evaluate_legal_status_care_transaction_integrity(
             re.search(r"flower|school run|meal|cake|care|protect|help|daily|take care|brought|pick up|emotional|hospital", full)
         ),
         "sexual_or_romantic_access_is_not_part_of_the_care_transaction": _positive_match(
-            r"no sex(?!ual)|sexual boundary|separate room|separate bedroom|not (?:a )?real marriage|not.*owe.*body|platonic|no romantic obligation", opening
+            r"no sex(?!ual)|sexual boundary|separate room|separate bedroom|not (?:a )?real marriage|not.*owe.*body|platonic|no romantic obligation", opening,
+            invalidating_pattern=r"\bforc\w*.{0,80}into (?:his|the marital) bed|\bforc\w*.{0,80}share(?:s|d|ing)? (?:his |the )?bed|(?:out of|from).{0,25}separate (?:room|bedroom).{0,40}into (?:his|the marital) bed"
         ),
         "dependent_or_stepchild_choice_converts_care_into_chosen_kinship": _positive_match(
             r"child(?:ren)? (?:choose|chose|chosen)|(?:son|daughter|child|children) .{0,50}(?:choose|chose|chosen|calls? .*mom|calls? .*dad)|chosen (?:daughter|son|family)|(?:voluntary|freely chosen|willing) (?:legal adoption|name change)|(?:legal adoption|name change) .{0,30}(?:chosen|voluntary|free choice)", late, coercion_sensitive=True

@@ -21,7 +21,19 @@ def evaluate_magical_child_communal_restoration_integrity(
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     arch = _text(architecture).lower()
-    end = arch[-max(1, len(arch) // 3):] + "\n" + (_text(scenes[-1]).lower() if scenes else "")
+    ending_fields = "\n".join(
+        _text(architecture.get(key, ""))
+        for key in ("ending_payoff", "ending", "resolution", "final_image", "future_image")
+    ).lower()
+    final_outline_unit = ""
+    for key in ("sequences", "acts", "episodes", "structure"):
+        value = architecture.get(key)
+        if isinstance(value, list) and value:
+            final_outline_unit += "\n" + _text(value[-1]).lower()
+        elif isinstance(value, dict) and value:
+            final_outline_unit += "\n" + _text(list(value.values())[-1]).lower()
+    final_scene = _text(scenes[-1]).lower() if scenes else ""
+    end = ending_fields + "\n" + final_outline_unit + "\n" + final_scene
 
     magical_child = bool(re.search(r"magic\w*|witch|fairy|angel|dragon|wolf|sprout|wings|prophecy|curse|supernatural", full)) and bool(
         re.search(r"\b(?:child|girl|boy|daughter|son|kid|cub|toddler|little girl|little boy)\b", full)
@@ -33,6 +45,21 @@ def evaluate_magical_child_communal_restoration_integrity(
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     opening = _text(premise).lower() + "\n" + arch[:max(1, len(arch) // 3)] + "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
+    restoration_language = r"forest|tree|flowers|party|family|home|together|come back|wish|fruit|spring|dance|community"
+    restoration_visible = bool(re.search(restoration_language, end))
+    final_scene_positive_restoration = bool(
+        re.search(r"together|come back|returns? home|reunit\w*|celebrat\w*|dance|restored|heals?|flowers|party|peaceful", final_scene)
+    )
+    final_scene_negates_restoration = bool(
+        scenes
+        and re.search(r"exile|banish|sent away|leaves forever|never returns|separated forever|alone in exile|taken from (?:her|his|their) family", final_scene)
+        and not final_scene_positive_restoration
+    )
+    if final_scene_negates_restoration:
+        restoration_visible = False
+    child_reduced_in_outcome = bool(
+        re.search(r"(?:child|she|he) (?:is|becomes|remains) .{0,35}(?:weapon|pet|mascot|owned asset)|(?:sold|auctioned|kept) (?:the )?child|kept as (?:a )?(?:weapon|pet|asset)|owned asset", end)
+    )
     checks = {
         "child_first_appears_as_vulnerable_person_not_power_solution": bool(
             re.search(r"alone|snow|abandoned|orphan|no family|lost|cry|hungry|cold|monster|freak|afraid", opening)
@@ -58,12 +85,8 @@ def evaluate_magical_child_communal_restoration_integrity(
         "extraction_villainy_targets_magic_source_or_family_infrastructure": bool(
             re.search(r"steal|destroy|capture|cage|take .*magic|magic source|curse|formation|challenge|enemy|burn|poison", full)
         ),
-        "ending_restores_ecological_family_continuity": bool(
-            re.search(r"forest|tree|flowers|party|family|home|together|come back|wish|fruit|spring|dance|community", end)
-        ),
-        "child_is_not_reduced_to_pet_mascot_or_weapon": not bool(
-            re.search(r"weaponize|use the child as a weapon|pet only|mascot|owned asset|sold the child|auction", full + "\n" + end)
-        ),
+        "ending_restores_ecological_family_continuity": restoration_visible,
+        "child_is_not_reduced_to_pet_mascot_or_weapon": not child_reduced_in_outcome,
     }
     missing = [k for k, v in checks.items() if not v]
     score = round(sum(1 for v in checks.values() if v) / len(checks), 3)

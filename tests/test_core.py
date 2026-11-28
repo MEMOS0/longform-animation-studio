@@ -7339,6 +7339,8 @@ def test_legal_status_care_contract_chosen_kinship_regressions():
     assert ending_only['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
     negated=ev(premise,{'opening_event':'The arrangement has no sexual boundaries and no separate rooms.'},[])
     assert negated['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    forced_bed=ev(premise,{'opening_event':'He forces her out of a separate bedroom and into his bed.'},[])
+    assert forced_bed['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
     forced=ev(premise,{'ending_payoff':'The adult forces a name change on a child who refuses to join the family.'},[])
     assert forced['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
     medical={'opening_event':'The surgery deposit is due in 48 hours and the contract states no sex.','ending_payoff':'The hospital completes the surgery and recovery; the daughter refuses an inheritance and chooses to call him Dad.'}
@@ -7389,3 +7391,14 @@ def test_magical_child_communal_restoration_integrity_regressions():
     assert out['checks']['ending_restores_ecological_family_continuity'] is True
     weak=ev(premise,{'ending_payoff':'They weaponize the child as an owned asset and sell her magic.'},[])
     assert weak['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is False
+
+
+def test_magical_child_outcome_and_final_scene_review_regressions():
+    import json
+    from studio.magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity as ev
+    arch=json.load(open('examples/stormglass_keepers/architecture.json',encoding='utf8'))
+    premise={'logline':'A magical child and protective chosen family restore a cursed coastal village forest and water system.'}
+    storm=ev(premise,arch,[])
+    assert storm['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is True
+    rewritten=ev(premise,arch,[{'scene_number':99,'action':'The child is sent away into permanent exile, never returns, and the family remains separated forever.'}])
+    assert rewritten['checks']['ending_restores_ecological_family_continuity'] is False
