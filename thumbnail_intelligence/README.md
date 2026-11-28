@@ -29,3 +29,7 @@ Drama Encore episodes and the hit compilation share the same luxury-office almos
 ## Drama Spotlight physical-jeopardy packaging lesson
 
 `data/raw/thumbnails/drama_spotlight/montage.jpg` compares a hit, medium, and low comparator from the same channel. The hit thumbnail encodes altitude, parachute escape, crying pregnancy stakes, and “HE LEFT HER AT 1,000 METERS FOR HIS EX!” in one glance. The medium airport/wedding image is clear but more socially conventional; the low comparator is polished but sells generalized self-choice (“THIS TIME, I CHOOSE ME!”) rather than a specific irreversible dilemma. Treat this as a packaging hypothesis, not CTR proof: visual specificity of irreversible cost may outperform generic empowerment even when all three images are technically polished.
+
+## Meem AI sensory-survival packaging lesson
+
+`data/raw/thumbnails/meem_ai/montage.jpg` compares a fresh hit, medium creature-horror film, and low jungle-spectacle comparator from a 641-subscriber channel. The hit encodes relational protection (child + dog + survivor group + pursuers) inside urban disaster; the medium is legible but generic cabin-creature horror; the low comparator is polished dinosaur spectacle that reads closer to franchise pastiche. Treat this as a hypothesis, not CTR proof: relational specificity may communicate narrative necessity better than scale alone.

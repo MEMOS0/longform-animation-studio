@@ -1,0 +1,54 @@
+{
+  "video_id": "Cyoy7gkdCH0",
+  "probe": {
+    "duration": 911.708299,
+    "size": 60408475,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\Cyoy7gkdCH0\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\Cyoy7gkdCH0\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\Cyoy7gkdCH0\\contact_sheets\\contact_002.jpg"
+  ],
+  "seconds_indexed": 912,
+  "shot_count": 29,
+  "shot_length_mean_seconds": 31.448275862068964,
+  "shot_length_median_seconds": 10.0,
+  "shot_length_p90_seconds": 62.199999999999996,
+  "visual_motion_mean": 0.09458815547693296,
+  "visual_brightness_mean": 0.19367532096854925,
+  "dialogue_cues": 126,
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 245.694,
+      "text": "Oh my god."
+    },
+    "first_care_or_belonging_language": {
+      "time": 81.3,
+      "text": "Just one rule, nobody gets scared"
+    },
+    "dialogue_words_per_minute": [
+      8,
+      59,
+      43,
+      41,
+      66,
+      46,
+      38,
+      31,
+      17,
+      35,
+      25,
+      2,
+      10,
+      18,
+      20,
+      17
+    ],
+    "cue_count": 126
+  }
+}
