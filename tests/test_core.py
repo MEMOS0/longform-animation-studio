@@ -7145,3 +7145,16 @@ def test_pr9_eighteenth_review_chronology_and_debt_bargains():
     assert check([{'description':'Anna pays his check out of her pocket.'}]) is True
     assert check([{'description':'Anna proposes splitting the check, then Anna pays his check.'}]) is True
     assert check([{'description':'He rewards Anna.'},{'description':'Anna pays his check.'}]) is False
+
+
+def test_pr9_nineteenth_review_life_conditional_and_named_proposal():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    assert _has_coerced_romance('There is no debt, so she says yes to a life together.') is False
+    assert _has_coerced_romance('There is no debt forgiveness unless she accepts his proposal. She says yes.') is True
+    p={'logline':'Anna is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+    a={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}]}
+    scenes=[{'description':'He kneels and proposes to Anna. Then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is False
+    scenes=[{'description':'Anna proposes splitting the check, then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is True
