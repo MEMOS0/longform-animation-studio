@@ -56,10 +56,29 @@ def evaluate_service_dignity_institutional_repair_integrity(
     if worker_names:
         worker_subjects += "|" + "|".join(re.escape(name) for name in sorted(set(worker_names)))
     worker_cost_re = rf"\b(?:{worker_subjects})\b\s+(?:paid|pays|paying|covered|covers)\s+(?:the |his |her )?(?:check|bill)"
+    reward_re = r"\breward(?:ed|s)?\b|promot\w*|rais\w+ (?:her|his)|offers? (?:her|him) (?:a )?(?:job|promotion)|makes? (?:her|him) (?:partner|manager)|gives? (?:her|him) (?:the )?(?:restaurant|job|shop)|proposes? (?:to (?:her|him)|marriage)|marriage proposal|accepts? (?:his|her) proposal|marri\w+"
     payment_match = re.search(worker_cost_re, full)
     other_cost_before_reward = bool(re.search(r"own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full))
-    reward_match = re.search(r"\breward(?:ed|s)?\b|promot\w*|rais\w+ (?:her|his)|offers? (?:her|him) (?:a )?(?:job|promotion)|makes? (?:her|him) (?:partner|manager)|gives? (?:her|him) (?:the )?(?:restaurant|job|shop)|propos\w*|marri\w+", full)
-    payment_before_reward = bool(payment_match) and not (reward_match and reward_match.start() < payment_match.start())
+    scene_texts = [_text(scene).lower() for scene in scenes]
+    payment_before_reward = False
+    scene_payment: tuple[int, re.Match[str]] | None = None
+    scene_reward: tuple[int, re.Match[str]] | None = None
+    for index, scene_text in enumerate(scene_texts):
+        pay = re.search(worker_cost_re, scene_text)
+        reward = re.search(reward_re, scene_text)
+        if pay and scene_payment is None:
+            scene_payment = (index, pay)
+        if reward and scene_reward is None:
+            scene_reward = (index, reward)
+    if scene_payment:
+        payment_before_reward = True
+        if scene_reward:
+            pay_index, pay_match = scene_payment
+            reward_index, reward_scene_match = scene_reward
+            payment_before_reward = reward_index > pay_index or (reward_index == pay_index and reward_scene_match.start() > pay_match.start())
+    elif payment_match:
+        reward_match = re.search(reward_re, full)
+        payment_before_reward = not (reward_match and reward_match.start() < payment_match.start())
     ending = _ending_text(architecture, scenes, full)
     checks = {
         "opening_humiliation_is_object_specific_and_public": bool(re.search(r"card|check|bill|billfold|register|receipt|payment|lobster|grocer", opening)) and bool(re.search(r"laugh|camera|video|filmed|public|embarrass|humiliat|mock", opening)),
