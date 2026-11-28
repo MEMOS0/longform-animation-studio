@@ -96,6 +96,7 @@ from .elder_remittance_care_integrity import evaluate_elder_remittance_care_inte
 from .folk_ecological_reciprocity_integrity import evaluate_folk_ecological_reciprocity_integrity
 from .education_theft_false_poverty_integrity import evaluate_education_theft_false_poverty_integrity
 from .funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity
+from .supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
 from .scale_community_integrity import evaluate_scale_community_integrity
@@ -442,6 +443,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "folk_ecological_reciprocity_integrity": evaluate_folk_ecological_reciprocity_integrity(premise, architecture, scenes),
     "education_theft_false_poverty_integrity": evaluate_education_theft_false_poverty_integrity(premise, architecture, scenes),
     "funeral_fake_death_reversal_integrity": evaluate_funeral_fake_death_reversal_integrity(premise, architecture, scenes),
+    "supernatural_consent_rules_integrity": evaluate_supernatural_consent_rules_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }

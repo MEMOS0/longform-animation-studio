@@ -5858,8 +5858,6 @@ def test_precognitive_child_kinship_integrity():
  out=ev(p,a,[{'summary':'A tampered DNA report says 0%, but a carved necklace, death certificate, foundation payment, witness, and security footage corroborate identity. She says I do not lie on the live stream and ruins the image event. The adults refuse to use her for PR and tell her you are my daughter, not my bodyguard.'}])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
- assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
- assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 def test_elder_remittance_care_integrity():
  from studio.elder_remittance_care_integrity import evaluate_elder_remittance_care_integrity as ev
@@ -5869,8 +5867,6 @@ def test_elder_remittance_care_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
- assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
- assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 
 def test_folk_ecological_reciprocity_integrity():
@@ -5881,8 +5877,6 @@ def test_folk_ecological_reciprocity_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
- assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
- assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 
 def test_education_theft_false_poverty_integrity():
@@ -5893,8 +5887,6 @@ def test_education_theft_false_poverty_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
- assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
- assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 
 def test_funeral_fake_death_reversal_integrity():
