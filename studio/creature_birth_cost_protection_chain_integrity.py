@@ -58,15 +58,15 @@ def evaluate_creature_birth_cost_protection_chain_integrity(
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
     creature = bool(re.search(r"dragon|creature|beast|griffin|phoenix|wolf|serpent|monster|hatchling|egg", full))
-    birth_origin = bool(re.search(r"born|birth|hatch\w*|pregnancy|pregnant|\begg\b|forbidden pact|last of (?:his|her|their|its) kind|last dragon|extinct|vanished", full))
+    birth_origin = bool(re.search(r"born|birth|hatch\w*|pregnancy|pregnant|\beggs?\b|forbidden pact|last of (?:his|her|their|its) kind|last dragon|extinct|vanished", full))
     protection = bool(re.search(r"protect|save|hide|shelter|guard|look after|care for|keep safe|defend", full))
     pursuit = bool(re.search(r"hunt\w*|capture|bounty|king|merchant|poacher|slaver|collector|weapon|experiment|sell|buyer|belongs to", full))
     if not (creature and birth_origin and protection and pursuit):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    transfer_language = bool(re.search(r"look after what|protected us both|entrust|takes? over|passes? (?:care|protection)|hands? (?:him|her|the creature)|chain of care|community shelters", full))
-    role_count = sum(bool(re.search(pattern, full)) for pattern in (r"\bmother\b", r"\bfather\b", r"\bprincess\b", r"caregiver", r"captain", r"crew", r"community|village"))
-    captive_ending = bool(re.search(r"chains?|cage|captive|captivity|owned|owns the|belongs to (?:the )?(?:king|merchant|hunter|captain|queen)|property|locked", end))
+    transfer_language = bool(re.search(r"look after what|protected us both|entrust|takes? over|passes? (?:care|protection)|hands? (?:him|her|the creature)|chain of care|community shelters|(?:guardian|mother|father|caregiver|captain|princess)[^\n]{0,60}(?:entrusts?|asks?|begs?|passes?|hands?)[^\n]{0,60}(?:protect|care|look after|shelter|keep safe)", full))
+    role_count = sum(bool(re.search(pattern, full)) for pattern in (r"\bmother\b", r"\bfather\b", r"\bprincess\b", r"caregiver", r"guardian", r"protector", r"captain", r"crew", r"community|village"))
+    captive_ending = bool(re.search(r"chains?|cage|captive|captivity|owned|owns the|belongs to (?:the )?(?:king|merchant|hunter|captain|queen)|(?<!not )(?<!no longer )property|locked", end))
     checks = {
         "opening_establishes_active_threat_to_vulnerable_creature_or_caregiver": bool(
             re.search(r"hunt|chase|pursu|capture|catch|kill|dead|danger|tracks|soldiers|hunters|hide|escape|protect", opening)
