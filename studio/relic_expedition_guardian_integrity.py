@@ -27,26 +27,39 @@ def _sequence_text(architecture: Any, indexes: list[int]) -> str:
 
 
 def _active_destructive_force(text: str) -> bool:
-    target_present = bool(re.search(r"titan|guardian|machine|ancient power|engine", text))
     clauses = [part.strip() for part in re.split(r"[.!?\n]+|\bbut\b|\band then\b|\bthen\b", text) if part.strip()]
     for clause in clauses:
-        action = re.search(r"\b(?:destroy\w*|kill\w*)\b|\bdefeat\w*\b", clause)
-        if not action:
-            continue
-        prefix = clause[: action.start()]
-        if re.search(r"instead of|rather than|refus\w* to|choos\w* not to|not to|avoid\w*|prevent\w*|isn.?t|is not|aren.?t|are not|never", prefix):
-            continue
-        if re.search(r"through communication|by communication|through calming|by calming|through listening|by listening", clause):
-            continue
-        if re.search(r"threaten\w*|vow\w*|promis\w*|plan\w*|intend\w*|try(?:ing)? to|attempt\w*", prefix):
-            continue
-        if re.search(r"\b(?:will|would|could|might|may)\b", prefix):
-            continue
-        remainder = clause[action.end():]
-        object_part = re.split(r"\band\b|\bbut\b|\bthen\b|,", remainder, maxsplit=1)[0]
-        target_in_object = bool(re.search(r"titan|guardian|machine|ancient power|engine|\bit\b|him|them", object_part))
-        passive_target = bool(re.search(r"titan|guardian|machine|ancient power|engine", prefix) and re.search(r"\b(?:is|was|were|are|gets?|got)\b", prefix))
-        if target_in_object or passive_target:
+        for action in re.finditer(r"\b(?:destroy\w*|kill\w*)\b|\bdefeat\w*\b", clause):
+            prefix = clause[: action.start()]
+            if re.search(r"instead of|rather than|refus\w* to|choos\w* not to|not to|avoid\w*|prevent\w*|isn.?t|is not|aren.?t|are not|never", prefix):
+                continue
+            verb = action.group(0)
+            if verb.startswith("defeat") and re.search(r"through communication|by communication|through calming|by calming|through listening|by listening", clause):
+                continue
+            if re.search(r"threaten\w*|vow\w*|promis\w*|plan\w*|intend\w*|try(?:ing)? to|attempt\w*", prefix):
+                continue
+            if re.search(r"\b(?:will|would|could|might|may)\b", prefix):
+                continue
+            remainder = clause[action.end():]
+            object_part = re.split(r"\band\b|\bbut\b|\bthen\b|,", remainder, maxsplit=1)[0]
+            target_in_object = bool(re.search(r"titan|guardian|machine|ancient power|engine|\bit\b|him|them", object_part))
+            passive_target = bool(re.search(r"titan|guardian|machine|ancient power|engine", prefix) and re.search(r"\b(?:is|was|were|are|gets?|got)\b", prefix))
+            if target_in_object or passive_target:
+                return True
+    return False
+
+
+def _active_control_seizure(text: str) -> bool:
+    control_re = re.compile(r"seize\w* control|takes? control|take control|control of the (?:titan|guardian|machine)|force\w* .*control")
+    clauses = [part.strip() for part in re.split(r"[.!?\n]+", text) if part.strip()]
+    for clause in clauses:
+        for match in control_re.finditer(clause):
+            prefix = clause[: match.start()]
+            suffix = clause[match.end():]
+            if re.search(r"refus\w*|never|not|stop\w*|prevent\w*|undo\w*|undid|break|broke|free\w*|release\w*", prefix[-100:]):
+                continue
+            if re.search(r"undo\w*|stop\w*|prevent\w*|break|broke|free\w*|release\w*|calm\w*|listen", suffix[:120]):
+                continue
             return True
     return False
 
@@ -74,8 +87,8 @@ def evaluate_relic_expedition_guardian_integrity(
         end = full[-max(1, len(full) // 4):]
     climax_force = _active_destructive_force(end)
     restraint_text = re.sub(r"(?:stop\w*|cease\w*|abandon\w*|no longer)\s+(?:listening|communication|communicating|calming)[^.\n]*", " ", end)
-    climax_control = bool(re.search(r"seize\w* control|takes? control|take control|control of the (?:titan|guardian|machine)|force\w* .*control", end))
-    climax_restraint = bool(re.search(r"not to control.*calm|calm\w* the|pulse matches|guardian craft|protect|listen|communicat", restraint_text))
+    climax_control = _active_control_seizure(end)
+    climax_restraint = bool(re.search(r"not to control.*calm|calm\w* (?:the|it)|pulse matches|guardian craft|protect|listen|communicat", restraint_text))
     climax_technical = bool(re.search(r"sequence|calibrat|it's working|working", end))
     checks = {
         "opening_starts_inside_active_expedition_not_exposition": bool(re.search(r"signal|tracks|smoke|steady|almost there|route|entrance|pursuit|hold on|move fast", opening)),

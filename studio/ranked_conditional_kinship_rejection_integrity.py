@@ -38,21 +38,24 @@ def evaluate_ranked_conditional_kinship_rejection_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     ranked_power = bool(re.search(r"\b[fdcbas]{1,3}[- ]?rank\b|s[- ]?class|f[- ]?class|esper|awaken\w*|ability bureau|power test|combat power|god legacy|legacy awakening", full))
     kinship = bool(re.search(r"father|mother|son|daughter|family|grandfather|uncle|brother|parent", full))
-    conditional_devaluation = bool(re.search(r"powerless|no powers?|useless|dud|abandon\w*|treated .*like dirt|rot in the attic|ashamed|low rank|f[- ]?rank|shaman|ordinary kid", full))
+    conditional_devaluation = bool(re.search(r"powerless|no powers?|useless|dud|abandon\w*|treat\w* .*like dirt|rot in the attic|ashamed|shaman|ordinary kid|love.*only.*(?:rank|power|class)|only.*love.*(?:rank|power|class)|powers? .*love", full))
     if not (ranked_power and kinship and conditional_devaluation):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     ending = _ending_text(architecture, scenes, full)
     opening = "\n".join([_text(premise), _text(scenes[:2])]).lower()
+    refusal_text = ending or full
+    boundary_refusal = bool(re.search(r"never forgive|done carrying|never share|cut ties|throw (?:him|her|them|the father) out|lost that right|reject\w* (?:his |her |their )?(?:reconciliation|apology|offer|claim)|refus\w* to share|refus\w* (?:his |her )?(?:apology|reconciliation|forgiveness)|not coming home", refusal_text))
+    reunion_reversal = bool(re.search(r"welcom\w* (?:him|her|them|father|dad) home|forgiv\w* (?:his |her |the )?father|reconcil\w* with (?:his |her )?father|brings? (?:his |her )?father home", ending))
     checks = {
         "rank_system_is_institutional_and_testable": bool(re.search(r"testing center|ability bureau|awakening ceremony|crystal|registration|retest|score|combat power|public test|test records|legacy awakening", full)),
         "devaluation_is_tied_to_conditional_family_love": bool(re.search(r"do i need powers? .*love|all you care about is powers?|powerless .*never measure|ashamed .*seen with you|never wanted you born|treat\w* .*like dirt|love.*power", full)),
         "caregiver_sacrifice_is_material_not_generic_devotion": bool(re.search(r"pay\w* (?:the )?(?:bills|mortgage)|worked herself sick|worked .*bone|hid(?:e|den)? .*name|10 years|ten years|savings|medicine|pass|cleaned .*pipes|begged .*for you", full)),
         "abandonment_carries_irreversible_cost": bool(re.search(r"left (?:his |her |their )?(?:mother|mom|wife|him|her|them)? ?to die|mother.*dead|mom.*dead|funeral|hospital|passed away|dying|irreversible|too late", full)),
-        "false_or_favored_claimant_is_procedurally_exposed": bool(re.search(r"b[- ]?class|fraud|misconduct|imposter|cheat|testify|records?|retest|crystal.*accurate|screen|public test|verified", full)),
+        "false_or_favored_claimant_is_procedurally_exposed": bool(re.search(r"fraud|misconduct|imposter|cheat|testify|records?|retest|crystal.*accurate|screen|public test|verified", full)),
         "power_reveal_does_not_retroactively_create_love": bool(re.search(r"never forgive|not falling|too late|now i.?m your son|where was (?:my|his|her) father|love me when|power.*not.*love|doesn.?t change", full)),
         "late_kinship_claim_is_exposed_as_instrumental": bool(re.search(r"steward|assistant|start over|share in my power|share .*success|use .*son|get back on top|resources|estates|flesh and blood", full)),
-        "protagonist_refuses_reconciliation_or_access": bool(re.search(r"never forgive|done carrying|never share|reject|refuse|cut ties|throw .*out|lost that right|not coming home|you can.?t do this", ending or full)),
+        "protagonist_refuses_reconciliation_or_access": boundary_refusal and not reunion_reversal,
         "betrayer_consequences_are_institutional_and_measurable": bool(re.search(r"revoked|frozen|prison|tribunal|treason|barred|struck from|assets|bankrupt|privileges|registration|abuse of power", full)),
         "caregiver_lineage_or_labor_is_restored_in_identity": bool(re.search(r"mother.*name|ven family|honor this name|everything mom gave|grandfather|uncle|family is in your hands|father.*sacrifice|medical coverage|sky city", ending or full)),
         "ending_turns_power_toward_communal_defense_not_only_revenge": bool(re.search(r"defense of|protect humanity|legion|settlement|swarm|monsters|command|safe zones|residents|emperor.*dead|protect", ending)),
