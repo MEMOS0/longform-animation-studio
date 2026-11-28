@@ -7061,3 +7061,30 @@ def test_pr9_fourteenth_review_scope_and_cross_sentence_negations():
         return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
     assert climax('The crew removes the collar as the signal dies, then calibrates the Titan.') is True
     assert climax('They destroy the circuit vital to the Titan’s survival, then the ruins fall silent.') is False
+
+
+def test_pr9_fifteenth_review_subject_binding_and_negations():
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as sf
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+
+    p={'logline':'Waitresses watch a billionaire secretly use a dead card while a camera crew laughs.'}
+    arch={'sequences':[{'function':'The declined card is filmed and ridiculed publicly.'}], 'ending':'The waitress pays the check with her own money. He asks first, and she freely chooses him.'}
+    out=sv(p,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['kindness_costs_the_worker_before_any_reward'] is True
+    selfish={'ending':'The billionaire covers the check himself. The waitress only watches.'}
+    assert sv(p,{'sequences':arch['sequences'],'ending':selfish['ending']},[])['checks']['kindness_costs_the_worker_before_any_reward'] is False
+
+    inside={'logline':'A betrayed wife finds herself inside a novel and joins forces with the mafia villain to rewrite the scripted ending.'}
+    assert sf(inside,{},[])['applies'] is True
+    assert _has_coerced_romance('she owes him nothing. so she says yes.') is False
+    assert _has_coerced_romance('she says yes, not to repay what she owes him.') is False
+    assert _has_coerced_romance('she did not marry him to repay a debt, but because she owed him.') is True
+
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('They destroy the Titan’s control chip, leaving it dead, then calibrate the relic.') is False
+    assert climax('They destroy the Titan’s control chip, freeing it from the signal, then calm and calibrate it.') is True
