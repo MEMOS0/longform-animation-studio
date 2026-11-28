@@ -7026,3 +7026,38 @@ def test_service_dignity_institutional_repair_integrity():
     assert out['applies'] is True
     assert out['score_0_to_1'] >= 0.75
     assert ev({'logline':'A billionaire romances a model in Paris.'},{},[])['applies'] is False
+
+
+def test_pr9_fourteenth_review_scope_and_cross_sentence_negations():
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as sf
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+
+    import json
+    creature=json.load(open('examples/generated_creature_concepts/salt_window_garden_premise.json',encoding='utf8'))
+    assert sv(creature,{},[])['applies'] is False
+
+    p={'logline':'A waitress sees a billionaire secretly use a dead card while the camera crew laughs.'}
+    outline={'sequences':[{'function':'The declined card is filmed and the date publicly ridicules him.'}], 'ending':'The waitress pays the check with her own money. He asks first, and she freely chooses him.'}
+    out=sv(p,outline,[])
+    assert out['applies'] is True
+    assert out['checks']['opening_humiliation_is_object_specific_and_public'] is True
+    assert out['checks']['kindness_costs_the_worker_before_any_reward'] is True
+
+    novelist={'logline':'A novelist describing her book joins forces with a crime lord to expose her cheating husband.'}
+    assert sf(novelist,{},[])['applies'] is False
+    base={'logline':'After waking inside a novel, a betrayed wife joins forces with the mafia villain to rewrite the scripted ending.'}
+    free={'ending':'She refuses to take him back. She freely chooses love, not because she owes him a debt.'}
+    coerced={'ending':'Her father owed him money. So she accepts his proposal to settle the debt.'}
+    assert sf(base,free,[])['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is True
+    assert sf(base,coerced,[])['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is False
+
+    kin={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(kin,{'ending':'Noah rejects the apology and refuses to let his father control the estate, but invites him to move back in.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew removes the collar as the signal dies, then calibrates the Titan.') is True
+    assert climax('They destroy the circuit vital to the Titan’s survival, then the ruins fall silent.') is False
