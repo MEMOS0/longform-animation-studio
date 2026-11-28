@@ -779,3 +779,8 @@ Next selected fresh breakout candidate: KJ NOVA FRAME STUDIOS `eRUwisrG5wk` — 
 ## 2026-11-28 KJ Nova relic-expedition checkpoint
 
 KJ Nova Frame hit/medium/low comparison completed. Corpus: `eRUwisrG5wk` fresh velocity lead, `3m67-a0B9MM` channel hit comparator, `hePvxjegpL0` low comparator. Report: `knowledge/market/kj-nova-scifi-western-expedition-hit-medium-low-comparison.md`. New validator wired: `relic_expedition_guardian_integrity`; suite 677 tests before checkpoint commit. Important anti-overfit result: low comparator is visually polished and morally coherent; differentiation issue is conventional princess/ancient-power epic vs specific working-adventurer sci-fi-western procedural grammar, not weak writing. PR9 microenterprise review rounds fixed/triaged through `0dad515`; newer review may arrive. Next: commit evidence, triage any new review findings, continue fresh scan or semantic-validator hardening.
+
+
+## Rotation checkpoint before fresh scan
+
+Latest pushed commit includes ThroneFlix integration and transient audio cleanup. PR #9 remains active. A newer Devin Review is running; handle it first if findings arrive. Next research candidate: Nightfall Drama `qVXG1XlPYcw` (51m, ~12.17M views/10.86d) with same-channel comparators `GJK-iy4jPVA` and `pT9NHcgjJnI`; dedupe existing microenterprise/incognito doctrines before deciding whether service-dignity/public-payment humiliation needs a new validator. Continue fresh low-subscriber breakout scan; do not treat inventory mentions as coverage.
