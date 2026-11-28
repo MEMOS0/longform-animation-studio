@@ -5962,3 +5962,25 @@ def test_crossdress_identity_survival_integrity():
  out=ev(p,a,[sc])
  assert out['applies'] and out['score_0_to_1']>.55
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+
+def test_crossdress_rejects_non_gender_delivery_disguise():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A detective goes undercover as a delivery man inside an academy to investigate smuggling.'}
+ assert ev(p,{'ending_payoff':'The smugglers are exposed.'},[{'summary':'Records and evidence expose the gang.'}])['applies'] is False
+
+
+def test_crossdress_accepts_army_family_substitution_stakes():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy takes her father\'s place in the army, where discovery means death in war.'}
+ a={'ending_payoff':'Her truth is honored and she redefines service beyond gender.'}
+ sc=[{'summary':'Daily camp proximity creates intimacy, records create procedural exposure, evidence exposes betrayal, trust is repaired, and low-status soldiers gain agency.'}]
+ assert ev(p,a,[sc])['applies'] is True
+
+
+def test_crossdress_partial_draft_uses_outline_ending_and_opening_stakes_are_positional():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy survives an academy romance.'}
+ a={'sequences':[{'summary':'She enters the dorm.'},{'summary':'At the finale, inheritance is revealed and the truth is honored, trust repaired, and identity redefined.'}], 'ending_payoff':'The truth is honored, trust repaired, and identity redefined beyond gender.'}
+ out=ev(p,a,[{'summary':'Roommate proximity begins, but no early consequence is stated.'}])
+ assert out['checks']['ending_redefines_role_or_identity_beyond_binary_restoration'] is True
+ assert out['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is False
