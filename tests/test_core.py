@@ -6214,3 +6214,15 @@ def test_hidden_child_cross_class_third_review_regressions():
  # Endings that separate mother and child are not child-inclusive care even when fields mention home/son.
  arch={'ending_payoff':'The mother goes home alone.','final_image':'Their son is remaining with strangers.'}
  assert ev(p,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_hidden_child_cross_class_fourth_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ p={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # Inheritance/bequest wording is not child abandonment.
+ arch={'ending_payoff':'Grandmother left the boy her house.','final_image':'The boy and his parents make the house their home.'}
+ assert ev(p,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Bullying another child is not a family-identity discovery.
+ assert ev({'logline':'A wealthy mother discovers a boy bullying her son.'},{},[])['applies'] is False
+ # A child can set reunion terms without hiding coercion behind the father's terms.
+ out=ev(p,{},[{'scene_number':1,'action':'The son agrees to reunite on his own terms.'}])
+ assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
