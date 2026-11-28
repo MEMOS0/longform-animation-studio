@@ -786,3 +786,7 @@ For fake-death revenge stories, make the betrayal procedural and ritualized: for
 ### Supernatural consent-rules
 
 When a supernatural predator uses ritual courtship/consent rules, make the rules actionable (number of asks, silence rules, limits, cost) and mirror real human coercion. Being asked can feel seductive to someone who has never been allowed refusal, but ritual consent is not freedom. Protectors should restore self-direction rather than claim the victim; endings should preserve agency and material memory. Validator: `supernatural_consent_rules_integrity`.
+
+### Cross-dress identity survival
+
+For gender-disguise stories, tie the disguise to systemic survival (school rules, inheritance law, tribal hunger, royal succession, plot determinism), build intimacy through daily proximity, make exposure procedural through exams/proof/records/ceremony, stagger secret knowledge, confront gendered assumptions and trust cost, and end by redefining identity/role rather than restoring the old binary. Validator: `crossdress_identity_survival_integrity`.

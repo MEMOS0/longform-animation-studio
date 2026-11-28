@@ -629,3 +629,10 @@ Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15
 - Added Artilleon hit/low report, guardian-bond/contact-sheet evidence, thumbnail archive/index, fresh scan outputs, and `supernatural_consent_rules_integrity`.
 - Tests: 618 passed locally before report/evidence docs.
 - Next: continue fresh breakout analysis; handle new review findings.
+
+## Puffy crossdress integration complete
+
+- Added Puffy hit/medium/low report, crossdress validator, full media evidence, thumbnail index, and skill/thumbnail doctrine.
+- Hit/medium/low metrics: 119 shots/9s/.136/.352/1223 cues; 193/14s/.107/.311/2031; 85/12s/.139/.319/1140.
+- Tests: 620 passed before evidence/report docs.
+- Next: continue fresh breakout scan; handle review findings.

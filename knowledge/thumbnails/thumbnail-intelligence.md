@@ -287,3 +287,7 @@ The hit thumbnail physically dramatizes education theft: a parent tugs textbooks
 ### Artilleon guardian/consent lesson
 
 `Home Guardian` shows strongest mechanism legibility: two brothers, one home, paired guardians, and explicit stakes in one frame. `Storm Keeper` is cleaner but more relational than conflict-specific. The low Shaman film is polished yet broader; low discovery cannot be reduced to thumbnail unreadability. See `data/processed/artilleon_thumbnail_reference_index.json`.
+
+### Puffy crossdress lesson
+
+`Two Besties Disguised as Boys` shows high mechanism legibility through paired disguised protagonists, academy uniforms, fake moustache, romantic dormmates, neon school iconography. The low male-Cinderella comparator is also visually singular, proving again that thumbnail readability does not guarantee discovery. See `data/processed/puffy_crossdress_thumbnail_reference_index.json`.
