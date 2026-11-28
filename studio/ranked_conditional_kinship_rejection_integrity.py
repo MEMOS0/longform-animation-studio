@@ -45,8 +45,9 @@ def evaluate_ranked_conditional_kinship_rejection_integrity(
     ending = _ending_text(architecture, scenes, full)
     opening = "\n".join([_text(premise), _text(scenes[:2])]).lower()
     refusal_text = ending or full
-    boundary_refusal = bool(re.search(r"never forgive|done carrying|never share|cut ties|throw (?:him|her|them|the father) out|lost that right|reject\w* (?:his |her |their )?(?:reconciliation|apology|offer|claim)|refus\w* to share|refus\w* (?:his |her )?(?:apology|reconciliation|forgiveness)|not coming home", refusal_text))
-    reunion_reversal = bool(re.search(r"welcom\w* (?:him|her|them|father|dad) home|forgiv\w* (?:his |her |the )?father|reconcil\w* with (?:his |her )?father|brings? (?:his |her )?father home", ending))
+    boundary_refusal = bool(re.search(r"never forgive|done carrying|never share|cut ties|throw (?:him|her|them|the father) out|lost that right|reject\w* (?:his |her |their |an |the )?(?:reconciliation|apology|offer|claim)|refus\w* to share|refus\w* (?:his |her )?(?:apology|reconciliation|forgiveness)|not coming home|refus\w* to let .*return|never let .*return", refusal_text))
+    reunion_scan = re.sub(r"never forgiv\w*|refus\w* to forgiv\w*|will not forgiv\w*|won.?t forgiv\w*", " ", ending)
+    reunion_reversal = bool(re.search(r"welcom\w* (?:him|her|them|father|dad) home|forgiv\w* (?:his |her |the )?father|reconcil\w* with (?:his |her )?father|brings? (?:his |her )?father home", reunion_scan))
     checks = {
         "rank_system_is_institutional_and_testable": bool(re.search(r"testing center|ability bureau|awakening ceremony|crystal|registration|retest|score|combat power|public test|test records|legacy awakening", full)),
         "devaluation_is_tied_to_conditional_family_love": bool(re.search(r"do i need powers? .*love|all you care about is powers?|powerless .*never measure|ashamed .*seen with you|never wanted you born|treat\w* .*like dirt|love.*power", full)),

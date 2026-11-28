@@ -6902,3 +6902,17 @@ def test_pr9_ranked_and_relic_eighth_review_regressions():
     assert rv({'logline':'A father will love his son only if he reaches S-rank.'},{},[])['applies'] is True
     p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
     assert rv(p,{'ending':'He refuses to leave his father and welcomes him home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+
+
+def test_pr9_ninth_review_boundary_and_climax_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew seizes control of the Titan and listens for its command signal.') is False
+    assert climax('The crew defeats raiders and destroys the Titan’s collar, then calms it.') is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'He vows to never forgive his father.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'He rejects an apology and refuses to let his father return.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
