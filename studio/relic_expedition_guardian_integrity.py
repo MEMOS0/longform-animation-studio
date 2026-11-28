@@ -1,0 +1,76 @@
+"""Relic-expedition guardian integrity checks.
+
+Derived from KJ Nova Frame's sci-fi-western expedition comparison. Creative
+warnings only; not performance predictions.
+"""
+from __future__ import annotations
+
+import re
+from typing import Any
+
+
+def _text(value: Any) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return "\n".join(_text(v) for v in value.values())
+    if isinstance(value, list):
+        return "\n".join(_text(v) for v in value)
+    return "" if value is None else str(value)
+
+
+def _sequence_text(architecture: Any, indexes: list[int]) -> str:
+    if not isinstance(architecture, dict) or not isinstance(architecture.get("sequences"), list):
+        return ""
+    sequences = architecture["sequences"]
+    return _text([sequences[index] for index in indexes if -len(sequences) <= index < len(sequences)])
+
+
+def evaluate_relic_expedition_guardian_integrity(
+    premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
+) -> dict[str, Any]:
+    full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
+    ancient_system = bool(re.search(r"titan|ancient machine|star engine|guardian|skyforge|ancient power", full))
+    expedition_object = bool(re.search(r"seal|relic|shard|key|ruin|glyph|coordinates|forge", full))
+    coercive_pressure = bool(re.search(r"weaponize|control|harness|raider|bounty|storm|summon", full))
+    if not (ancient_system and expedition_object and coercive_pressure):
+        return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
+
+    opening = "\n".join([_text(premise), _sequence_text(architecture, [0]), _text(scenes[:2])]).lower()
+    end = "\n".join([
+        _sequence_text(architecture, [-2, -1]),
+        _text(scenes[-2:]),
+        _text({key: architecture.get(key) for key in ("ending", "ending_payoff", "resolution", "final_image") if isinstance(architecture, dict)}),
+    ]).lower() or full[-max(1, len(full) // 4):]
+    checks = {
+        "opening_starts_inside_active_expedition_not_exposition": bool(re.search(r"signal|tracks|smoke|steady|almost there|route|entrance|pursuit|hold on|move fast", opening)),
+        "relic_logic_is_procedural": bool(re.search(r"three seals|map key|coordinates|glyph|access protocol|stabilizer|mine route|sequence|calibrat", full)),
+        "crew_competence_is_complementary_and_working_class": bool(re.search(r"pilot|engineer|boss|crew|bounty|help.*cost|keep us steady|aye|craft|salvage|mechanic", full)),
+        "antagonist_instrumentalizes_the_system": bool(re.search(r"weaponize|harness.*control|control every|control the|summon.*storm|stole the|stolen|forced awake", full)),
+        "ancient_power_has_dual_use_ethics": bool(re.search(r"calm.*or summon|protect or destroy|not to control|calm the|defend|guardian|forced awake", full)),
+        "community_stakes_are_logistical_not_abstract": bool(re.search(r"settlement|villagers|evacuate|shelter|town|copper hollow|children|warning|monsoon|homes", full)),
+        "climax_prefers_communication_or_calibration_over_conquest": bool(re.search(r"not to control.*calm|pulse matches|sequence|calibrat|it's working|working|guardian craft|protect", full)),
+        "aftermath_preserves_craft_or_guardian_vocation": bool(re.search(r"guardian craft|rebuild|warning beetle|clean record|bounty money|protect|guardian|craft", end)),
+        "hybrid_material_worldbuilding_is_specific": bool(re.search(r"skiff|saloon|mine|desert|ridge|goggles|bounty|airship|western|relic|storm warning beetle", full)),
+        "ending_leaves_a_serial_horizon_without_undoing_closure": bool(re.search(r"horizon|new page|beyond|monsoon|next|journey|old friends|call me|darkness returns", end)),
+    }
+    labels = {
+        "opening_starts_inside_active_expedition_not_exposition": "the opening explains the world instead of starting inside an active expedition",
+        "relic_logic_is_procedural": "the ancient object is a vague MacGuffin rather than a procedural key/seal/coordinate system",
+        "crew_competence_is_complementary_and_working_class": "the heroes lack complementary working-adventurer competence",
+        "antagonist_instrumentalizes_the_system": "the antagonist is generic evil rather than someone trying to control or weaponize the system",
+        "ancient_power_has_dual_use_ethics": "the ancient power lacks dual-use ethics distinguishing protection/calming from forced control",
+        "community_stakes_are_logistical_not_abstract": "community stakes remain abstract instead of visible evacuation, shelter, warning, or repair logistics",
+        "climax_prefers_communication_or_calibration_over_conquest": "the climax solves the ancient system by force rather than communication, sequence, or calibration",
+        "aftermath_preserves_craft_or_guardian_vocation": "the ending discards the crew's craft/vocation instead of converting it into ongoing guardianship",
+        "hybrid_material_worldbuilding_is_specific": "the world lacks specific hybrid material culture",
+        "ending_leaves_a_serial_horizon_without_undoing_closure": "the ending either closes too flatly or uses a sequel hook that erases the earned closure",
+    }
+    warnings = [label for key, label in labels.items() if not checks[key]]
+    return {
+        "applies": True,
+        "score_0_to_1": round(sum(checks.values()) / len(checks), 3),
+        "warnings": warnings,
+        "checks": checks,
+        "craft_rule": "Relic-expedition guardian adventures work when working-class crews discover ancient dual-use systems through procedural relic logic, antagonists try to weaponize control, community stakes become logistical, the climax calms or communicates rather than conquers, and the ending preserves craft while opening a new horizon.",
+    }

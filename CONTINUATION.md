@@ -738,3 +738,11 @@ Meem AI Creations hit/medium/low comparison completed: `Rz9_zx_7r-s` sensory-net
 ## 2026-11-28 SPF microenterprise checkpoint
 
 SPF Drama `rsfOUtnzUiU` deep dive completed: 114-subscriber single-video channel, about 41k views at archive time, family exclusion + hidden CEO + street-food microenterprise. Report: `knowledge/market/spf-microenterprise-incognito-romance-deep-dive.md`. Validator added and wired: `microenterprise_incognito_romance_integrity`; full suite 674 tests before final integration commit. Important limitation: channel exposes only one video, so no true within-channel hit/medium/low comparison yet. PR9 review rounds through commit `afce9f1` fixed/triaged. Next: commit SPF evidence, handle any PR9 review findings, then continue fresh low-subscriber scan or deepen one of the unresolved semantic validators.
+
+## 2026-11-28 next fresh lead
+
+Next selected fresh breakout candidate: KJ NOVA FRAME STUDIOS `eRUwisrG5wk` — “THE LAST SKYFORGE / Sci Fi Western Adventure Film”, 86 subscribers, about 1,974 views in 1.3 days at scan time, 11m. Dedupe found no dedicated report/validator. Rationale: very low-subscriber fresh signal and short-form sci-fi-western worldbuilding contrast, useful for format-length comparison rather than saturated hidden-billionaire/creature romance.
+
+## 2026-11-28 KJ Nova relic-expedition checkpoint
+
+KJ Nova Frame hit/medium/low comparison completed. Corpus: `eRUwisrG5wk` fresh velocity lead, `3m67-a0B9MM` channel hit comparator, `hePvxjegpL0` low comparator. Report: `knowledge/market/kj-nova-scifi-western-expedition-hit-medium-low-comparison.md`. New validator wired: `relic_expedition_guardian_integrity`; suite 677 tests before checkpoint commit. Important anti-overfit result: low comparator is visually polished and morally coherent; differentiation issue is conventional princess/ancient-power epic vs specific working-adventurer sci-fi-western procedural grammar, not weak writing. PR9 microenterprise review rounds fixed/triaged through `0dad515`; newer review may arrive. Next: commit evidence, triage any new review findings, continue fresh scan or semantic-validator hardening.

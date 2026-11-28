@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:03.700" end="00:00:07.000" style="s2">Keep us steady. We&#39;re almost there.</p>
+<p begin="00:00:07.100" end="00:00:10.900" style="s2">Aye, I see the smoke, boss.</p>
+<p begin="00:00:12.400" end="00:00:15.700" style="s2">&gt;&gt; Look over there, Tick Tock.</p>
+<p begin="00:00:26.500" end="00:00:30.000" style="s2">&gt;&gt; Well, that ain&#39;t good.</p>
+<p begin="00:00:42.200" end="00:00:46.100" style="s2">&gt;&gt; Hold on, Willie.</p>
+<p begin="00:00:43.800" end="00:00:48.400" style="s2">I got you.</p>
+<p begin="00:00:46.100" end="00:00:48.400" style="s2">Safe.</p>
+<p begin="00:01:08.775" end="00:01:10.795" style="s2">[snorts]</p>
+<p begin="00:01:20.500" end="00:01:24.000" style="s2">Well, I&#39;ll be damned.</p>
+<p begin="00:01:24.600" end="00:01:29.700" style="s2">This is the old mine shaft, right</p>
+<p begin="00:01:26.800" end="00:01:29.700" style="s2">beneath the ridge.</p>
+<p begin="00:01:30.000" end="00:01:34.200" style="s2">Aye, that&#39;s where the vein runs deep.</p>
+<p begin="00:01:36.400" end="00:01:40.300" style="s2">&gt;&gt; All right, what&#39;s going on here?</p>
+<p begin="00:01:40.900" end="00:01:45.200" style="s2">&gt;&gt; Hutu stole the meteor shard.</p>
+<p begin="00:01:45.600" end="00:01:51.200" style="s2">&gt;&gt; All right, all right.</p>
+<p begin="00:01:48.300" end="00:01:51.200" style="s2">Take it easy now.</p>
+<p begin="00:01:58.300" end="00:02:02.092" style="s2">Well, I&#39;ll damned.</p>
+<p begin="00:02:10.592" end="00:02:13.692" style="s2">&gt;&gt; STOP RIGHT THERE.</p>
+<p begin="00:02:18.206" end="00:02:20.226" style="s2">&gt;&gt; [clears throat and snorts]</p>
+<p begin="00:02:38.692" end="00:02:42.192" style="s2">&gt;&gt; OVER THERE. CHECK THE SALOON.</p>
+<p begin="00:02:46.292" end="00:02:50.892" style="s2">THERE IT IS. Buried observatory beyond</p>
+<p begin="00:02:49.392" end="00:02:52.692" style="s2">the mine.</p>
+<p begin="00:02:50.892" end="00:02:55.392" style="s2">Aye, that&#39;s the route we take through</p>
+<p begin="00:02:52.692" end="00:02:55.392" style="s2">the ridge.</p>
+<p begin="00:02:58.692" end="00:03:03.592" style="s2">I can help you with that, but it&#39;ll cost</p>
+<p begin="00:03:01.292" end="00:03:03.592" style="s2">ye.</p>
+<p begin="00:03:06.292" end="00:03:10.692" style="s2">The shard calls something underground.</p>
+<p begin="00:03:15.092" end="00:03:17.592" style="s2">&gt;&gt; Hold on.</p>
+<p begin="00:03:21.092" end="00:03:24.092" style="s2">&gt;&gt; The entrance.</p>
+<p begin="00:03:36.192" end="00:03:40.492" style="s2">&gt;&gt; There we go. That should light the way.</p>
+<p begin="00:03:46.592" end="00:03:49.392" style="s2">&gt;&gt; Don&#39;t move.</p>
+<p begin="00:03:55.492" end="00:03:58.992" style="s2">Whoa.</p>
+<p begin="00:03:56.492" end="00:03:58.992" style="s2">That was close.</p>
+<p begin="00:04:03.592" end="00:04:06.494" style="s2">&gt;&gt; Hold on now.</p>
+<p begin="00:04:12.194" end="00:04:15.494" style="s2">&gt;&gt; By the gods.</p>
+<p begin="00:04:21.094" end="00:04:24.094" style="s2">&gt;&gt; Hold steady now.</p>
+<p begin="00:04:45.494" end="00:04:50.794" style="s2">&gt;&gt; This key, it belonged to my family.</p>
+<p begin="00:04:49.194" end="00:04:53.694" style="s2">We were the caretakers of the buried</p>
+<p begin="00:04:50.794" end="00:04:53.694" style="s2">star engine.</p>
+<p begin="00:05:06.994" end="00:05:09.194" style="s2">&gt;&gt; Wow.</p>
+<p begin="00:05:09.294" end="00:05:13.494" style="s2">Wow.</p>
+<p begin="00:05:10.594" end="00:05:13.494" style="s2">Look at that.</p>
+<p begin="00:05:14.394" end="00:05:19.894" style="s2">That&#39;s Copper Hollow. It&#39;s being</p>
+<p begin="00:05:16.394" end="00:05:19.894" style="s2">consumed by the storm.</p>
+<p begin="00:05:20.894" end="00:05:27.394" style="s2">&gt;&gt; Engine can calm storms</p>
+<p begin="00:05:23.494" end="00:05:27.394" style="s2">or summon them if forced awake.</p>
+<p begin="00:05:39.194" end="00:05:45.294" style="s2">&gt;&gt; It&#39;s I will harness the engine to</p>
+<p begin="00:05:41.394" end="00:05:45.294" style="s2">control every desert town.</p>
+<p begin="00:05:49.494" end="00:05:53.194" style="s2">&gt;&gt; Disarm</p>
+<p begin="00:05:50.594" end="00:05:53.194" style="s2">now.</p>
+<p begin="00:05:55.694" end="00:05:58.794" style="s2">&gt;&gt; Not while I&#39;m standing.</p>
+<p begin="00:06:05.994" end="00:06:08.895" style="s2">&gt;&gt; Damn it, Calder.</p>
+<p begin="00:06:19.095" end="00:06:21.895" style="s2">&gt;&gt; Move it now.</p>
+<p begin="00:06:28.595" end="00:06:32.195" style="s2">&gt;&gt; You shouldn&#39;t have come this far alone.</p>
+<p begin="00:06:32.395" end="00:06:36.695" style="s2">&gt;&gt; We had no choice.</p>
+<p begin="00:06:33.895" end="00:06:36.695" style="s2">&gt;&gt; Stand down now.</p>
+<p begin="00:06:53.495" end="00:06:57.239" style="s2">&gt;&gt; Finally.</p>
+<p begin="00:06:53.995" end="00:06:59.259" style="s2">&gt;&gt; Stand down, Calder.</p>
+<p begin="00:06:57.239" end="00:06:59.259" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:07:06.695" end="00:07:09.495" style="s2">&gt;&gt; Hold still.</p>
+<p begin="00:07:11.495" end="00:07:15.495" style="s2">That should do it.</p>
+<p begin="00:07:13.695" end="00:07:18.095" style="s2">&gt;&gt; STOP HIM.</p>
+<p begin="00:07:15.495" end="00:07:18.095" style="s2">STOP HIM.</p>
+<p begin="00:07:27.695" end="00:07:31.095" style="s2">&gt;&gt; KEEP MOVING. DON&#39;T LOSE HIM.</p>
+<p begin="00:07:34.195" end="00:07:37.595" style="s2">&gt;&gt; MOVE. KEEP GOING.</p>
+<p begin="00:07:46.195" end="00:07:49.695" style="s2">&gt;&gt; LOOK.</p>
+<p begin="00:07:47.395" end="00:07:51.595" style="s2">OVER THERE.</p>
+<p begin="00:07:49.695" end="00:07:54.195" style="s2">&gt;&gt; LONG NOW. GET INSIDE THE SHELTER</p>
+<p begin="00:07:51.595" end="00:07:54.195" style="s2">QUICKLY.</p>
+<p begin="00:08:16.397" end="00:08:21.097" style="s2">&gt;&gt; We made it to the top.</p>
+<p begin="00:08:18.097" end="00:08:23.897" style="s2">&gt;&gt; Surrender the key or the storm will bury</p>
+<p begin="00:08:21.097" end="00:08:23.897" style="s2">Copper Hollow.</p>
+<p begin="00:09:09.551" end="00:09:11.571" style="s2">&gt;&gt; [panting]</p>
+<p begin="00:09:12.497" end="00:09:16.597" style="s2">&gt;&gt; It&#39;s yours now. Take control.</p>
+<p begin="00:09:17.597" end="00:09:22.897" style="s2">I can feel it.</p>
+<p begin="00:09:19.397" end="00:09:22.897" style="s2">The pulse matches the shard.</p>
+<p begin="00:09:54.897" end="00:09:58.097" style="s2">Now, there it goes.</p>
+<p begin="00:10:18.298" end="00:10:20.498" style="s2">&gt;&gt; Hold on.</p>
+<p begin="00:10:39.198" end="00:10:42.298" style="s2">Hang on. I got you.</p>
+<p begin="00:11:12.698" end="00:11:15.998" style="s2">CAREFUL WITH THAT BEAM.</p>
+<p begin="00:11:25.137" end="00:11:27.157" style="s2">&gt;&gt; [sighs]</p>
+<p begin="00:11:29.298" end="00:11:33.898" style="s2">&gt;&gt; Here&#39;s your bounty money and a clean</p>
+<p begin="00:11:31.298" end="00:11:33.898" style="s2">record.</p>
+<p begin="00:11:38.398" end="00:11:45.798" style="s2">This here is a storm warning beetle</p>
+<p begin="00:11:41.098" end="00:11:45.798" style="s2">calibrated for the monsoon season.</p>
+<p begin="00:11:48.298" end="00:11:51.898" style="s2">Here&#39;s to old friends.</p>
+<p begin="00:11:51.998" end="00:11:55.298" style="s2">Aye, that it is.</p>
+<p begin="00:11:58.398" end="00:12:01.698" style="s2">There we go. She&#39;s all set.</p>
+<p begin="00:12:04.898" end="00:12:07.198" style="s2">&gt;&gt; Bye-bye.</p>
+<p begin="00:12:09.898" end="00:12:13.699" style="s2">&gt;&gt; Look over there.</p>
+<p begin="00:12:10.699" end="00:12:13.699" style="s2">&gt;&gt; right, pulling</p>
+<p begin="00:12:18.699" end="00:12:24.499" style="s2">up here.</p>
+<p begin="00:12:20.699" end="00:12:24.499" style="s2">Let&#39;s see. New page.</p>
+<p begin="00:12:33.913" end="00:12:35.933" style="s2">&gt;&gt; [music]</p>
+</div>
+</body>
+</tt>

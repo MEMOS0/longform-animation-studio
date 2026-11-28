@@ -37,3 +37,7 @@ Drama Encore episodes and the hit compilation share the same luxury-office almos
 ## SPF Drama family-split packaging lesson
 
 `data/raw/thumbnails/spf_drama/rsfOUtnzUiU.jpg` uses a torn-paper composition: wealthy judging family on the left, crying ordinary heroine on the right, with “They Never Loved Me / Until One Day.” It sells family rejection clearly but omits the film's distinctive street-food microenterprise/hidden-CEO mechanism. Treat this as a packaging hypothesis rather than CTR proof: broad emotional wounds may package discovery, while differentiated labor mechanisms sustain the story after the click.
+
+## KJ Nova Frame hybrid-western packaging lesson
+
+Archived thumbnails for `eRUwisrG5wk`, `3m67-a0B9MM`, and `hePvxjegpL0` show a distinction between specific weird-job packaging and generic epic fantasy. The hit-side images use huge yellow distressed type plus nonhuman working adventurers, western props, machines, creature scale, and readable action. The low comparator is polished but broader: princess, ancient power, giant, war. This is not CTR proof; it is a distinctiveness hypothesis supported by within-channel discovery contrast.

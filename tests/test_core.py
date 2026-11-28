@@ -6804,3 +6804,14 @@ def test_pr9_microenterprise_fourth_review_regressions():
 
     scenes=[{'action':'He confesses pretending.'},{'action':'How could you deceive me?'}]
     assert ev({'logline':base},{'ending_payoff':'They continue the business.'},scenes)['checks']['identity_reveal_creates_informed_consent_conflict'] is True
+
+
+def test_relic_expedition_guardian_integrity():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    p={'logline':'A desert pilot and engineer follow a signal to the Skyforge ruins. Raiders want to weaponize the Titan with a relic shard.'}
+    a={'sequences':[{'function':'Tracks are fresh and the crew must move fast through the desert mine route.'}], 'ending':'They rebuild the skiff into a guardian craft, calibrate a storm warning beetle, and look beyond the horizon toward a new page.'}
+    s=[{'action':'They decode glyphs and coordinates, use a map key, calibrate the stabilizer, and place three seals in sequence not to control but to calm the Titan. Villagers evacuate the settlement to shelters.'},{'action':'The antagonist wants to harness the engine and control every desert town. Keep us steady, says the pilot; the engineer says aye. The pulse matches and it is working.'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] == 1.0
+    assert ev({'logline':'A princess awakens an ancient guardian.'},{},[])['applies'] is False
