@@ -814,3 +814,6 @@ For last-of-kind creature melodrama, origin should carry human/ecological cost r
 ### Pregnancy-denial corporate-control doctrine
 
 For pregnancy/public-denial melodrama, stage the denial inside an opening institutional transaction and tie shame to investor/class/paperwork stakes. Pregnancy must affect autonomy, labor, and consent. Extraction should be procedural through signatures/share registers/presentations; verification should precede reversal. Public erasure and paper erasure should mirror each other. Endings should convert walking away into maternal autonomy, child care, and support infrastructure rather than coercive reconciliation. Evidence: `knowledge/market/epiccinema-pregnancy-denial-corporate-control-hit-medium-low-comparison.md`.
+
+### Care-debt fake-relationship serial doctrine
+Validate visible prior competence, concrete dependent-care debt, institutional relationship pressure, explicit rules, public shame reinterpreting care as purchase, procedural evidence reversal, and transformed rule objects. Treat stitched complete-series uploads as binge compilations, not standalone films. See `knowledge/market/drama-encore-care-debt-fake-engagement-serial-compilation.md`.

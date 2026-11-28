@@ -682,3 +682,8 @@ Completed hit/medium/low full-media analysis for Maximus Studio `cOasMsUf2Yo`, `
 ## 2026-11-28 Epic Cinema pregnancy-corporate checkpoint
 
 Completed hit/medium/low full-media analysis for Epic Cinema `XhOb_myamfc`, `xVpOjI50BMY`, `vjAO_JZiuS4`; wrote `knowledge/market/epiccinema-pregnancy-denial-corporate-control-hit-medium-low-comparison.md`; added `pregnancy_denial_corporate_control_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: triage new review findings if any, then continue fresh low-subscriber breakout scan.
+
+
+## 2026-11-28 Drama Encore care-debt fake engagement checkpoint
+- Added Drama Encore serial-compilation analysis/evidence for `SmlX3W4Oj9I`, `hyBOIgqce6Y`, `tJ6sB3UIgfk`; doctrine integrated into skill and thumbnail intelligence.
+- Next: triage review if any; implement compact care-debt fake-relationship validator; continue another uncovered low-subscriber breakout.

@@ -22,3 +22,6 @@ The hit thumbnail creates a clear protection triangle: princess/caregiver, infan
 ### Epic Cinema pregnancy/ownership packaging lesson
 
 Hit packaging combines pregnancy bodily vulnerability, public luxury shame, the husband turning away, and ownership reversal text in one glance. Medium uses strong village-versus-mansion class geometry; low uses polished before/after humiliation and royalty. Do not infer CTR: the low thumbnail is competent. The reusable hit mechanic is not merely “crying woman” but body + relational betrayal + institutional ownership reversal. Archive: `data/processed/epiccinema_thumbnail_reference_index.json`.
+
+### Drama Encore complete-series packaging lesson
+Drama Encore episodes and the hit compilation share the same luxury-office almost-kiss base thumbnail; the compilation adds “The Complete Series / Episodes 1–6.” Use this as evidence that completeness signaling can alter binge packaging independently of base romantic imagery, without inferring CTR causality.
