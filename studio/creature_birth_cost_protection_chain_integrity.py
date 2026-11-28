@@ -64,8 +64,8 @@ def evaluate_creature_birth_cost_protection_chain_integrity(
     if not (creature and birth_origin and protection and pursuit):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    transfer_language = bool(re.search(r"look after what|protected us both|entrust|takes? over|passes? (?:care|protection)|hands? (?:him|her|the creature)|chain of care|community shelters|(?:guardian|mother|father|caregiver|captain|princess)[^\n]{0,60}(?:entrusts?|asks?|begs?|passes?|hands?)[^\n]{0,60}(?:protect|care|look after|shelter|keep safe)", full))
-    role_count = sum(bool(re.search(pattern, full)) for pattern in (r"\bmother\b", r"\bfather\b", r"\bprincess\b", r"caregiver", r"guardian", r"protector", r"captain", r"crew", r"community|village"))
+    transfer_language = bool(re.search(r"look after what|protected us both|entrust|takes? over|passes? (?:care|protection)|hands? (?:him|her|the creature)|takes? (?:him|her|it|the creature|the dragon) in|chain of care|community shelters|(?:guardian|mother|father|caregiver|captain|princess)[^\n]{0,60}(?:entrusts?|asks?|begs?|passes?|hands?)[^\n]{0,60}(?:protect|care|look after|shelter|keep safe)", full))
+    role_count = sum(bool(re.search(pattern, full)) for pattern in (r"\bmother\b", r"\bfather\b", r"\bprincess\b", r"caregiver", r"guardian", r"protector", r"apprentice", r"captain", r"crew", r"community|village"))
     captive_ending = bool(re.search(r"chains?|cage|captive|captivity|owned|owns the|belongs to (?:the )?(?:king|merchant|hunter|captain|queen)|(?<!not )(?<!no longer )property|locked", end))
     checks = {
         "opening_establishes_active_threat_to_vulnerable_creature_or_caregiver": bool(

@@ -6401,6 +6401,8 @@ def test_twelfth_review_validator_regressions():
  # A guardian handing protection to another caregiver is a relational chain.
  chain=cev(cp,{},[{'scene_number':1,'action':'The guardian entrusts the eggs to the captain and asks her to protect them.'}])
  assert chain['checks']['protection_transfers_through_relational_chain'] is True
+ chain2=cev(cp,{},[{'scene_number':1,'action':'When the guardian can no longer shelter the dragon, an apprentice takes it in.'}])
+ assert chain2['checks']['protection_transfers_through_relational_chain'] is True
  # A residency marriage paying for a parent's surgery is dependent care.
  lp={'logline':'She enters a contract marriage for residency because her mother needs surgery.'}
  assert lev(lp,{},[])['applies'] is True
