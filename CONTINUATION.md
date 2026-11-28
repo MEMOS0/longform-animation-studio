@@ -1,3 +1,27 @@
+## Rotation checkpoint 2026-11-28 Sudo ranked-power integration
+
+Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/9
+Branch: `devin/1795869000-drama-spotlight-exit-autonomy`
+Latest pushed integration commit: `bcb861e`; tests were **682 passed** after the relic review fix round (`4cfed14`) before the evidence/report commit. A newer Devin Review may be running on `bcb861e`; handle its findings first if notified.
+
+Completed:
+- PR9 review findings on relic clause semantics fixed/triaged/end-triaged; regression tests cover unrelated destruction, negated destruction, communication victory, and abandoned listening.
+- Sudo Film Drama two-video comparison completed: `knowledge/market/sudo-film-ranked-power-hit-early-second-comparison.md`.
+- `IXz1DZqkFtI` and `4A4uUorFaHg` metadata/subtitles/full derived media evidence/contact sheets committed. `4A4` is hours old and explicitly not a failure comparator.
+- Thumbnail archive/index committed: `data/processed/sudo_film_thumbnail_reference_index.json`.
+- New validator implemented/registered: `ranked_conditional_kinship_rejection_integrity`.
+- Skill updated with ranked-power kinship/class reversal doctrine.
+- Fresh scan dedupe correction: inventory mentions are not coverage. After excluding scan/queue files, 12 uncovered low/mid-subscriber leads remain. Best candidates: `Hv8PNJrmsgA`, `7QIcyrGDcNI`, `O3rnb4bZw4Q`, `pHvqd6yGoLE`, `ULKNjwhbSzU`, `2yJJpxgOat0`, `GYTTd7QNr1Y`, `1skVt1mnsZU`, `xhG6BqDb07A`, `5QpUVWCYq0E`, `2vXJrFlA0gI`.
+
+Immediate next steps:
+1. Handle any PR9 review findings on `bcb861e` or newer before long-running analysis.
+2. Choose next uncovered candidate by novelty, not raw velocity. `GYTTd7QNr1Y` is lowest-subscriber but vague; `xhG6BqDb07A` may add rebirth villain-marriage alliance; `2yJJpxgOat0` risks creature overlap; `pHvqd6yGoLE` risks moral-test overlap.
+3. Before analysis, grep dedicated reports/validators for the exact ID and mechanism. Inventory mention is not coverage.
+4. Continue full audiovisual analysis, timestamped report, thumbnail archive/index, validator only if mechanism is distinct, skill integration, tests, commit/push.
+5. Rotate context early after the next major checkpoint.
+
+---
+
 ## Rotation checkpoint 2026-11-27 CineAI attempt
 
 Latest pushed integration commit: `808edbf`; tests 425 passed. CineAI `gw1SsVcha0Y` selected as next fresh breakout: 343 subscribers, ~224.7k views in 1.85 days, 34min hidden-identity/economic-inversion film. First `download_piped_archive.py` attempt failed with SSL EOF before media/raw files appeared; retry download or use Piped streams endpoint manually. Handle any new PR #7 review first. Then continue CineAI full audiovisual deep dive, followed by Fated/CrushLoop/Hushfall novelty comparison and task 8 dialogue scaffolds.
