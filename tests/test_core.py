@@ -6740,3 +6740,33 @@ def test_pr9_networked_apocalypse_review_regressions():
 
     routine={'logline':'Her husband says the family needs sacrifice for the wedding. She leaves work but returns to her partner and keeps her career research job.'}
     assert evc(routine,{},[])['applies'] is False
+
+
+def test_microenterprise_incognito_romance_integrity():
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as ev
+    p={'logline':'A billionaire CEO pretends to be an assistant. After a humiliated daughter is excluded by her sister and parents, they start a street food stall together.'}
+    a={'sequences':[
+        {'sequence':1,'function':'She cleans a stain while the family prepares the sister to win a billionaire because the company is struggling and needs investors. They tell her to stay home.','turn':'x','protagonist_choice':'x','emotional_shift':'x','retention_hook':'x'},
+        {'sequence':8,'function':'He reveals he is the CEO, she asks why he was pretending, rejects family love that appears because she stands beside a rich man, and his proposal remembers how she turned $300 into a business.','turn':'x','protagonist_choice':'x','emotional_shift':'x','retention_hook':'x'},
+    ]}
+    s=[
+        {'action':'Clara pushed her at the party but the family believes Clara. She says she was not blaming anyone. Clark takes the blame and is fired. With only $300 savings, a camping stove, ingredients, and her cooking skill they start a business.'},
+        {'action':'They sell exactly zero bowls, learn customers are afraid to try something new, use a sample customer, count $480 in sales, chop onions and leeks together at the stall. In the boutique the family says two unemployed people cannot purchase anything and should be thrown out.'},
+        {'action':'He says women were interested in what he owned, not who he was; he loved her because she was kind when she thought he had nothing. She wanted them to love her when she was just me. Their first bowl of noodles remains part of the proposal.'},
+    ]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9
+    assert ev({'logline':'A billionaire heir falls in love at a luxury gala.'},{},[])['applies'] is False
+
+
+def test_pr9_third_review_regressions():
+    from studio.networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity as evn
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+    p={'logline':'An outbreak begins. In the outline, a neural interface causes civilizational collapse and a child can hear network signals.'}
+    a={'ending':'Survivors replace mind control with voluntary communication and uncertain rebuilding.'}
+    out=evn(p,a,[])
+    assert out['applies'] is True
+    assert out['checks']['climax_converts_control_into_liberation_or_communication'] is True
+    premise={'logline':'Her husband says the family needs sacrifice for the wedding. She leaves her jobless fiance and chooses her medical research career.'}
+    assert evc(premise,{},[])['applies'] is True

@@ -108,6 +108,7 @@ from .care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relat
 from .fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity
 from .coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity
 from .networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity
+from .microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
 from .scale_community_integrity import evaluate_scale_community_integrity
@@ -466,6 +467,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "fatal_choice_ghost_testimony_integrity": evaluate_fatal_choice_ghost_testimony_integrity(premise, architecture, scenes),
         "coercive_sacrifice_exit_autonomy_integrity": evaluate_coercive_sacrifice_exit_autonomy_integrity(premise, architecture, scenes),
         "networked_apocalypse_child_interface_integrity": evaluate_networked_apocalypse_child_interface_integrity(premise, architecture, scenes),
+        "microenterprise_incognito_romance_integrity": evaluate_microenterprise_incognito_romance_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }

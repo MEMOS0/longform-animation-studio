@@ -43,10 +43,10 @@ def evaluate_networked_apocalypse_child_interface_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    network_apocalypse = _related_within(
-        full,
-        r"infection|apocalypse|outbreak|silent world|echoes|creatures|monsters",
-        r"network|neural|signal|communication|frequency|interface|bridge",
+    disaster_term = r"infection|apocalypse|outbreak|silent world|civilizational collapse|echoes|creatures|monsters"
+    network_term = r"network|neural|signal|communication|frequency|interface|bridge"
+    network_apocalypse = _related_within(full, disaster_term, network_term) or bool(
+        re.search(disaster_term, full) and re.search(r"neural|signal|frequency|interface|bridge", full)
     )
     child_interface = _related_within(
         full,
@@ -69,7 +69,7 @@ def evaluate_networked_apocalypse_child_interface_integrity(
         "child_difference_is_capability_not_only_infection": bool(re.search(r"not infected|can hear|hear signals|changed the treatment|unfinished neural interface|unique ability|sensitive", full)),
         "origin_and_progression_are_procedural": bool(re.search(r"research facility|station|project|credentials|recording|log|mother left|emergency signal|evidence|documented", full)),
         "antagonist_instrumentalizes_the_child_or_network": bool(re.search(r"meant to become|use[sd]? her|control the network|heart of the network|join the network|weaponiz|exploit", full)),
-        "climax_converts_control_into_liberation_or_communication": bool(re.search(r"set (?:them|everyone) free|free[sd]? everyone|liberat\w+|release[sd]? (?:them|everyone)|refus\w+ control|don't want to control|do not want to control", end)),
+        "climax_converts_control_into_liberation_or_communication": bool(re.search(r"set (?:them|everyone) free|free[sd]? everyone|liberat\w+|release[sd]? (?:them|everyone)|refus\w+ control|don't want to control|do not want to control|voluntary communication|consensual communication|communication without control", end)),
         "violence_has_persistent_cost_not_weightless_spectacle": bool(re.search(r"injur|wound|blood|stretcher|scar|dead|died|sacrific|lost|trauma|broken", full)),
         "ending_allows_rebuilding_but_acknowledges_uncertainty": bool(re.search(r"start again|rebuild|where do we go|really over|future|new community|walk\w* together", end)),
         "spectacle_setpieces_are_causally_motivated": bool(re.search(r"because|need to|only chance|way out|if .* then|must reach|station|escape route|rescue plan", full)),
