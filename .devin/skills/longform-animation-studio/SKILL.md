@@ -907,3 +907,8 @@ Preserve HerDrama Era's low performer as an anti-overfit counterexample: sophist
 ## Guardian-swarm kinship restoration doctrine
 
 Use for lost/undervalued heroines restored to powerful family/protective kin networks. Open with kin absence as a material wound plus portable identity proof and an embodied deadline. Differentiate guardian functions rather than stacking interchangeable attractive protectors. Let the protected person set revenge/mercy boundaries, show overprotection costs, and end with repeated ordinary spoiling/care rituals rather than coronation alone. If one guardian is romantic, visually and verbally separate that line from sibling kinship. Preserve Peachmora `sR8vV6xjkVo` as an anti-overfit counterexample: a low-discovery film can still have a strong high-concept opening, dense dialogue, and inventive structure.
+
+
+## Magical-child communal restoration doctrine
+
+For a vulnerable magical child entering a powerful family/organization, introduce personhood and jeopardy before utility. Make visible difference socially costly, use selective nonhuman communication, and direct magic toward concrete infrastructure such as food, water, ports, forests, illness, housing, or family business continuity. Preserve safety protocol/costs, let extraction villains target the magic source, and end with ecological-family continuity. Never reduce the child to pet, mascot, weapon, or owned asset. Preserve Lovelle `SIQAfUtHHB8` as an anti-overfit counterexample: low discovery can coexist with strong consent architecture and polished audiovisual craft.

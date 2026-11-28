@@ -1,0 +1,26 @@
+{
+  "channel": "Lovelle drama",
+  "channel_id": "UC130eJX-Psx_ZgaZqu9lolg",
+  "ctr_available": false,
+  "notes": "visual packaging observations only; no CTR/retention access",
+  "items": [
+    {
+      "video_id": "OqlYd_2SYTE",
+      "tier": "hit",
+      "path": "data/raw/thumbnails/lovelle/lovelle_drama/OqlYd_2SYTE.maxresdefault.jpg",
+      "analysis": "see knowledge/market/lovelle-magical-child-mafia-hit-medium-low-comparison.md"
+    },
+    {
+      "video_id": "-8bu-jppGrY",
+      "tier": "medium",
+      "path": "data/raw/thumbnails/lovelle/lovelle_drama/-8bu-jppGrY.maxresdefault.jpg",
+      "analysis": "see knowledge/market/lovelle-magical-child-mafia-hit-medium-low-comparison.md"
+    },
+    {
+      "video_id": "SIQAfUtHHB8",
+      "tier": "low",
+      "path": "data/raw/thumbnails/lovelle/lovelle_drama/SIQAfUtHHB8.maxresdefault.jpg",
+      "analysis": "see knowledge/market/lovelle-magical-child-mafia-hit-medium-low-comparison.md"
+    }
+  ]
+}

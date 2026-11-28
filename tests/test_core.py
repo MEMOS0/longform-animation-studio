@@ -7375,3 +7375,17 @@ def test_thumbnail_concepts_include_guardian_swarm_kinship_unit():
     concept=next(c for c in concepts if c['concept_id']=='guardian_swarm_kinship_unit')
     assert 'differentiated protective kinship swarm' in concept['core_mechanic']
     assert 'portable identity-proof' in concept['composition']
+
+
+def test_magical_child_communal_restoration_integrity_regressions():
+    from studio.magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity as ev
+    premise={'logline':'A mafia boss adopts an abandoned magical little girl whose wings, sprout, animal speech, and forest magic may end the family curse.'}
+    arch={'opening_event':'The abandoned girl is alone in the snow, called a freak because of her wings and sprout, and the boss says I will be your family.','ending_payoff':'The deer, birds, tree, and squirrels help her stop enemies who try to destroy the magic source. Fruit returns for the family hotels, the forest flowers, and the family dances together at home.'}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['child_first_appears_as_vulnerable_person_not_power_solution'] is True
+    assert out['checks']['child_has_agency_and_communicates_with_nonhuman_network'] is True
+    assert out['checks']['power_solves_concrete_communal_or_business_infrastructure_problem'] is True
+    assert out['checks']['ending_restores_ecological_family_continuity'] is True
+    weak=ev(premise,{'ending_payoff':'They weaponize the child as an owned asset and sell her magic.'},[])
+    assert weak['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is False
