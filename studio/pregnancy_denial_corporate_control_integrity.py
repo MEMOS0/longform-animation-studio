@@ -58,17 +58,17 @@ def evaluate_pregnancy_denial_corporate_control_integrity(
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
     pregnancy = bool(re.search(r"pregnant|pregnancy|baby|unborn|expecting|labor|maternity", full))
-    denial = bool(re.search(r"denies|denied|not my wife|introduc\w*[^\n]{0,40}as (?:just |only )?(?:an )?employee|calls? (?:her|his wife|wife) (?:just |only )?(?:an )?employee|(?:just|only) an employee|ashamed|disown|reject|humiliat|pretend\w* not to know|erase", full))
+    denial = bool(re.search(r"denies|denied|not my wife|introduc\w*[^\n]{0,40}(?:wife|fiancée|fiancee|partner)[^\n]{0,20}as (?:just |only )?(?:an )?employee|calls? (?:her|his wife|wife) (?:just |only )?(?:an )?employee|(?:just|only) an employee|ashamed|disown|reject|humiliat|pretend\w* not to know|erase", full))
     control = bool(re.search(r"company|shares|corporate|investor|board|executive|inheritance|business|firm|startup|control", full))
     if not (pregnancy and denial and control):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     autonomy_stakes = bool(re.search(
-        r"pregnan\w*[^\n]{0,120}(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign|removed? (?:her |his wife's |wife's )?name|without (?:asking|permission|consent))|(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign|removed? (?:her |his wife's |wife's )?name|without (?:asking|permission|consent))[^\n]{0,120}(?:pregnan\w*|maternity|unborn|baby)|maternity[^\n]{0,120}(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign|removed? (?:her |his wife's |wife's )?name|without (?:asking|permission|consent))",
+        r"pregnan\w*[^\n]{0,120}(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign|remov\w* (?:her |his wife's |wife's )?name|without (?:asking|permission|consent))|(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign|remov\w* (?:her |his wife's |wife's )?name|without (?:asking|permission|consent))[^\n]{0,120}(?:pregnan\w*|maternity|unborn|baby)|maternity[^\n]{0,120}(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign|remov\w* (?:her |his wife's |wife's )?name|without (?:asking|permission|consent))",
         full,
     ))
     public_denial = bool(re.search(r"employee|not my wife|introduced|ashamed|denies|denied|rejected|humiliated", full))
-    paper_erasure = bool(re.search(r"stepped down|resigned|removed? (?:her )?name|on paper|share register|documents?|signature|lists? (?:her|his wife|wife) as (?:an )?employee|investor (?:materials?|presentation|documents?)[^\n]{0,80}(?:employee|staff)", full))
+    paper_erasure = bool(re.search(r"stepped down|resigned|remov\w* (?:her )?name|on paper|share register|documents?|signature|lists? (?:her|his wife|wife) as (?:an employee|one)", full))
     checks = {
         "opening_stages_public_kinship_denial_as_social_transaction": bool(
             re.search(r"not my wife|employee|denies|denied|introduc\w+|ashamed|gala|client|public|event|reject", opening)
