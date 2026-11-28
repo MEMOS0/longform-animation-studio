@@ -106,6 +106,7 @@ from .creature_birth_cost_protection_chain_integrity import evaluate_creature_bi
 from .pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity
 from .care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity
 from .fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity
+from .coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
 from .scale_community_integrity import evaluate_scale_community_integrity
@@ -462,6 +463,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "pregnancy_denial_corporate_control_integrity": evaluate_pregnancy_denial_corporate_control_integrity(premise, architecture, scenes),
     "care_debt_fake_relationship_integrity": evaluate_care_debt_fake_relationship_integrity(premise, architecture, scenes),
         "fatal_choice_ghost_testimony_integrity": evaluate_fatal_choice_ghost_testimony_integrity(premise, architecture, scenes),
+        "coercive_sacrifice_exit_autonomy_integrity": evaluate_coercive_sacrifice_exit_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }

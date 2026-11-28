@@ -6630,3 +6630,33 @@ def test_fatal_choice_ghost_testimony_integrity():
  s=[{'scene_number':1,'action':'She learned skydiving, but he calls her dramatic and says just jump while rescue pilots are fully booked. She clung to evidence with fingerprints. He was unaware and avoids prison, but is fired, ashamed, and not worthy to touch her body.'}]
  assert ev(p,a,s)['applies'] is True
  assert ev({'logline':'A couple argues at a wedding.'},{},[])['applies'] is False
+
+def test_fatal_choice_ghost_testimony_review_regressions():
+ from studio.fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity as ev
+ assert ev({'logline':'A wife is abandoned in a fake-death scheme and attends a staged funeral.'},{},[])['applies'] is False
+ p={'logline':'A pregnant woman becomes a ghost after her fiance abandons her in a fatal balloon accident to save his first love.'}
+ a={'opening_sequence':'At height the parachute is broken and leaking near a cliff.','ending':'She says she no longer loves him and walks away.'}
+ passive=[{'scene_number':1,'action':'Police find fingerprints after she dies; rescue pilots are fully booked.'}]
+ out=ev(p,a,passive)
+ assert out['checks']['opening_choice_has_irreversible_physical_stakes'] is True
+ assert out['checks']['ending_refuses_reconciliation_and_restores_victim_boundary'] is True
+ assert out['checks']['victim_preserves_evidence_or_agency_while_dying'] is False
+ active=[{'scene_number':1,'action':'Before she died she clung to the parachute as evidence, preserving the fingerprints.'}]
+ assert ev(p,a,active)['checks']['victim_preserves_evidence_or_agency_while_dying'] is True
+ reconciled={'opening_sequence':'At height the parachute is broken near a cliff.','ending':'She reunites with him and refuses to leave him.'}
+ assert ev(p,reconciled,active)['checks']['ending_refuses_reconciliation_and_restores_victim_boundary'] is False
+ resurrected={'opening_sequence':'At height the parachute is broken near a cliff.','ending':'She is brought back to life.'}
+ assert ev(p,resurrected,active)['checks']['loss_remains_irreversible'] is False
+
+def test_coercive_sacrifice_exit_autonomy_integrity():
+ from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as ev
+ p={'logline':'After her fiance gets his dying first love pregnant because the family needs an heir, she cancels the mafia wedding and chooses her medical career.'}
+ a={'ending':'At her chosen wedding she finds peace, joy, and a new life; his letter cannot undo the boundary.'}
+ s=[
+ {'scene_number':1,'action':'The medical report proves the pregnancy; she severs ties, cancels the ballroom booking, empties the closet, and flies to an international medical research institute.'},
+ {'scene_number':2,'action':'He calls it a lie and a hired ploy. She asks why he never loved her properly and says sacrificing your fiance is no excuse; the problem was never the rival but his arrogance. Even after he is hurt saving her, she says it is impossible.'},
+ ]
+ out=ev(p,a,s)
+ assert out['applies'] is True
+ assert out['score_0_to_1'] >= .7
+ assert ev({'logline':'A couple plans an ordinary wedding.'},{},[])['applies'] is False

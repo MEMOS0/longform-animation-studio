@@ -19,6 +19,37 @@ def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _architecture_parts(architecture: Any, positive: re.Pattern[str], negative: re.Pattern[str] | None = None) -> str:
+    parts: list[str] = []
+
+    def walk(value: Any, key: str = "") -> None:
+        key_l = key.lower()
+        include = bool(positive.search(key_l)) and not (negative and negative.search(key_l))
+        if include:
+            parts.append(_text(value))
+        if isinstance(value, dict):
+            for child_key, child in value.items():
+                walk(child, str(child_key))
+        elif isinstance(value, list) and include:
+            for child in value:
+                parts.append(_text(child))
+
+    walk(architecture)
+    return "\n".join(parts)
+
+
+def _victim_evidence_action(text: str) -> bool:
+    victim = r"(?:she|her|victim|protagonist|heroine|wife|fiancée|fiancee|mother|woman)"
+    action = r"clung|cling|preserv\w+|hid|hide|hidden|record\w+|sent|send|saved|save|protect\w+|kept|keep|carried|carry|left behind|planted"
+    evidence = r"evidence|proof|fingerprints?|recording|message|sample|parachute|document|letter|camera|phone"
+    for sentence in re.split(r"[.\n]+", text):
+        if re.search(victim, sentence) and re.search(action, sentence) and re.search(evidence, sentence):
+            return True
+        if re.search(action, sentence) and re.search(evidence, sentence) and re.search(r"before (?:she|her|the victim|the heroine) (?:died|jumped|fell)|while dying|final act", sentence):
+            return True
+    return False
+
+
 def evaluate_fatal_choice_ghost_testimony_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
@@ -27,12 +58,19 @@ def evaluate_fatal_choice_ghost_testimony_integrity(
         re.search(r"1000 meters|height|balloon|parachute|cliff|fire|storm|surgery|hazard|life-threatening|fatal|dies|death|killed", full)
     )
     triangle_or_betrayal = bool(re.search(r"first love|ex-girlfriend|ex\b|fiancé|fiance|husband|wife|partner|lover|betray", full))
-    afterlife = bool(re.search(r"ghost|spirit|afterlife|dead narrator|posthumous|morgue|mortuary|funeral|no longer love", full))
-    if not (fatal_choice and triangle_or_betrayal and afterlife):
+    explicit_afterlife = bool(re.search(r"ghost|spirit|afterlife|dead narrator|posthumous narrator|posthumous testimony", full))
+    fake_death_only = bool(re.search(r"fake[- ]death|faked? (?:her|his|their) death|staged funeral|fake funeral|death hoax", full)) and not explicit_afterlife
+    if not (fatal_choice and triangle_or_betrayal and explicit_afterlife) or fake_death_only:
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    opening = full[: max(1, len(full) // 4)]
-    end = full[-max(1, len(full) // 4) :]
+    arch_open = _architecture_parts(architecture, re.compile(r"opening|inciting|first|act[_ -]?1|sequence[_ -]?1"))
+    arch_end = _architecture_parts(architecture, re.compile(r"ending|finale|final|resolution|epilogue|closing|last"))
+    opening = "\n".join([_text(premise), arch_open, _text(scenes[:2])]).lower()
+    end = "\n".join([arch_end, _text(scenes[-2:])]).lower() or full[-max(1, len(full) // 4):]
+
+    reversal = bool(re.search(r"secretly survived|was alive all along|reborn and prevents the death|miraculously resurrect\w*|brought back to life|comes? back to life|returned to life|revived|wakes? up alive", full))
+    refusal_positive = bool(re.search(r"no longer love|do(?:es)? not forgive|never want(?:s)? to see|never see (?:him|her|them) again|walk(?:s|ed)? away|turn(?:s|ed)? away|release[sd]?|free[sd]? (?:herself|himself|themselves)|final boundary|not going back", end))
+    reunion = bool(re.search(r"reunit\w+|gets? back together|chooses? (?:him|the betrayer)|refus\w+ to leave (?:him|her|them)|forgiv\w+ and reunites?", end))
     checks = {
         "opening_choice_has_irreversible_physical_stakes": bool(re.search(r"pregnant|child|injury|fire|height|parachute|medical|storm", opening))
         and bool(re.search(r"leak|damage|broken|sabotage|no escape|cliff|risk", opening)),
@@ -44,10 +82,8 @@ def evaluate_fatal_choice_ghost_testimony_integrity(
         "relational_extraction_has_prior_history": bool(
             re.search(r"years|nursed|cared|sacrificed|one-sided|anniversary|gratitude|abandoned him|care history", full)
         ),
-        "loss_remains_irreversible": not bool(re.search(r"secretly survived|was alive all along|reborn and prevents the death|miraculously resurrected", full)),
-        "victim_preserves_evidence_or_agency_while_dying": bool(
-            re.search(r"clung|preserv\w+|evidence|recording|message|sample|proof|fingerprints|testimony", full)
-        ),
+        "loss_remains_irreversible": not reversal,
+        "victim_preserves_evidence_or_agency_while_dying": _victim_evidence_action(full),
         "antagonist_materially_sabotages_system": bool(
             re.search(r"slashed|damaged|sabotage|stole|occupied|blocked|chose zone|fingerprints|homicide|fire", full)
         ),
@@ -57,9 +93,7 @@ def evaluate_fatal_choice_ghost_testimony_integrity(
         "betrayer_loses_access_identity_or_right_to_grieve": bool(
             re.search(r"not worthy|don't touch|fired|lost|ashamed|could no longer|resign|homeless|broken|collaps", end)
         ),
-        "ending_refuses_reconciliation_and_restores_victim_boundary": bool(
-            re.search(r"no longer love|refus\w*|do not forgive|leav\w* behind|turned away|never want to see|release|free", end)
-        ),
+        "ending_refuses_reconciliation_and_restores_victim_boundary": refusal_positive and not reunion,
     }
     labels = {
         "opening_choice_has_irreversible_physical_stakes": "the opening choice lacks bounded irreversible physical stakes",
