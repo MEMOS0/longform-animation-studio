@@ -7352,3 +7352,11 @@ def test_thumbnail_concepts_include_care_contract_family_unit():
     concept=next(c for c in concepts if c['concept_id']=='care_contract_family_unit')
     assert 'child or dependent is visibly central' in concept['composition']
     assert concept['category']=='romantic_family_betrayal'
+
+
+def test_thumbnail_concepts_include_guardian_swarm_kinship_unit():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'Wolf king lost daughter protected by alpha brothers','genre':'fantasy family drama','creature_or_child_anchor':'lost daughter'})
+    concept=next(c for c in concepts if c['concept_id']=='guardian_swarm_kinship_unit')
+    assert 'differentiated protective kinship swarm' in concept['core_mechanic']
+    assert 'portable identity-proof' in concept['composition']

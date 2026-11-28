@@ -153,6 +153,17 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify caregiver, child, powerful protector, and protection direction without reading the tagline",
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })
+        concepts.append({
+            "concept_id": "guardian_swarm_kinship_unit",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "one previously unprotected heroine becomes the visual center of a differentiated protective kinship swarm",
+            "composition": "heroine centered with three to five guardians oriented inward; give each guardian one distinct visual function or temperament through wardrobe/object/eyeline; include one portable identity-proof or supernatural cue such as heirloom, moon, crest, photograph, or bloodline mark",
+            "emotion": "relief, disbelief, protective devotion, and chosen belonging rather than generic harem desire",
+            "palette": "bright restorative colors around the heroine with one supernatural/status accent; keep guardians coordinated but not visually identical",
+            "text_direction": "short forgotten-princess/guardian-family promise; use guardian/family wording if the men are kin rather than lovers",
+            "mobile_test": "at feed size, viewer can identify one central heroine, multiple inward-facing protectors, and the supernatural or identity-proof cue",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
     contract = (premise.get("channel_contract") or "").lower()
     if contract in {"creature_economic_melodrama", "romantic_creature_sacrifice_epic"}:
         concepts.append({
