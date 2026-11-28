@@ -6517,3 +6517,19 @@ def test_sixteenth_review_validator_regressions():
  assert xev(cp,{},[{'scene_number':1,'action':'The captain protects the dragon alone.'}])['checks']['protection_transfers_through_relational_chain'] is False
  assert xev(cp,{},[{'scene_number':1,'action':'The previous guardian can never return, so an apprentice takes over.'}])['checks']['protection_transfers_through_relational_chain'] is True
  assert pev({'logline':'A husband introduces a new hire as an employee while his pregnant wife watches at the company.'},{},[])['applies'] is False
+
+def test_seventeenth_review_validator_regressions():
+ from studio.care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity as cdev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ from studio.creature_birth_cost_protection_chain_integrity import _has_successor_action
+ p={'logline':'A rival uses the board to force apart a couple in a contract engagement because his parents need surgery.'}
+ assert cdev(p,{},[])['checks']['antagonist_exploits_institutional_access_not_only_jealousy'] is True
+ assert cdev({'logline':'A contract engagement pays for both parents’ surgery and company bylaws require the CEO to be engaged.'},{},[])['applies'] is True
+ q={'logline':'A fake engagement contract required by company bylaws pays for his mother’s surgery.'}
+ sc=[{'scene_number':1,'action':'The agreement forbids kissing, expires Friday, and lets either partner walk away; both partners sign willingly.'}]
+ assert cdev(q,{},sc)['checks']['relationship_terms_rules_exit_and_consent_are_explicit'] is True
+ assert _has_successor_action('the guardian dies and the captain does not take the hatchling in') is False
+ assert _has_successor_action('the captain dies and her sister cares for the hatchling') is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'He never breaks his promise that he would stay with his son.','final_image':'They move into a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True

@@ -57,7 +57,7 @@ def evaluate_care_debt_fake_relationship_integrity(
         r"fake (?:fiancé|fiancée|fiance|fiancee|girlfriend|boyfriend|wife|husband|relationship|engagement|marriage|dating)|contract (?:engagement|marriage|relationship|dating)|engagement of convenience|marriage of convenience|pretend\w* (?:to be )?(?:a )?(?:couple|fiancé|fiancée|fiance|fiancee|girlfriend|boyfriend|wife|husband)|fake[- ]dating",
         full,
     ))
-    dependent = r"(?:\bmother\b|\bfather\b|\bparent\b|\bchild\b|\bson\b|\bdaughter\b|\bfamily\b|\bdependent\b|\bgrandmother\b|\bgrandfather\b)"
+    dependent = r"(?:\bmother\b|\bfather\b|\bparent\b|\bparents\b|\bchild\b|\bson\b|\bdaughter\b|\bfamily\b|\bdependent\b|\bgrandmother\b|\bgrandfather\b)"
     care_need = r"(?:surgery|hospital|medical|medicine|medication|treatment|operation|healthcare (?:bills?|costs?|expenses?|debt)|hospital bills?|medical bills?|care debt|dependent care)"
     care_stakes = bool(re.search(dependent + r"[^\n]{0,60}" + care_need + "|" + care_need + r"[^\n]{0,60}" + dependent, full))
     institutional_pressure = bool(re.search(
@@ -84,7 +84,7 @@ def evaluate_care_debt_fake_relationship_integrity(
             re.search(r"bylaws?|board|must (?:bring|be married|be engaged)|inheritance|succession|ceo|vote|custody|visa|public image|company requirement|family council", full)
         ),
         "relationship_terms_rules_exit_and_consent_are_explicit": bool(
-            re.search(r"rule|manual|terms?|\b\d+ days\b|exit|end date|consent|choice|boundar", full)
+            sum(bool(re.search(pattern, full)) for pattern in (r"rule|manual|terms?|forbids?|no kissing|no touching|boundar", r"\b\d+ days\b|expires?|end date|walk away|right to leave|can leave|exit", r"consent|choice|willingly|signing willingly|both partners sign")) >= 2
         ),
         "power_asymmetry_and_coercive_pressure_are_acknowledged": bool(
             re.search(r"pays? (?:for )?(?:the )?(?:hospital|medical|surgery|bills?)|covers? (?:all )?(?:medical|hospital)|buy|bought|purchase|power imbalance|control|pressure|coerc\w+|no real choice", full)
@@ -97,7 +97,7 @@ def evaluate_care_debt_fake_relationship_integrity(
         ),
         "public_exposure_reinterprets_care_as_purchase_or_shame": public_exposure and shame_reframe,
         "antagonist_exploits_institutional_access_not_only_jealousy": bool(
-            re.search(r"blackmail|sabotage|leak\w*|publicly exposes?|weaponiz\w+|succession|hostile vote|threaten\w+|steal\w*|forge\w*|frame\w*|manipulat\w+|abuses? (?:the )?(?:board|bylaws?|press|company)|uses? (?:the )?(?:board|bylaws?|press|company|contract)", full)
+            re.search(r"blackmail|sabotage|leak\w*|publicly exposes?|weaponiz\w+|succession|hostile vote|threaten\w+|steal\w*|forge\w*|frame\w*|manipulat\w+|\babuses?\b (?:the )?(?:board|bylaws?|press|company)|\buses?\b (?:the )?(?:board|bylaws?|press|company|contract)", full)
         ),
         "reversal_requires_documents_records_witnesses_or_procedure": bool(
             re.search(r"documents?|records?|video|phone|witness|security|police|evidence|accounts?|investigation|testimony|proof|verify", late)
