@@ -862,3 +862,11 @@ For meta-story revenge romances, dramatize the original tragic endpoint before t
 ## Service-dignity institutional-repair doctrine
 
 For worker/payment-humiliation dramas, center a concrete payment object (card, bill, rice credit, paycheck, tips, pawn ticket); make kindness costly before reward; give the worker procedural competence; name the exploitation mechanism; require the powerful person to labor/pay cost before trust; contest covert testing as a consent violation; expose through records/procedure; restore wages/jobs/craft/family presence independently of romance; preserve the worker's public name and voice; replay the original object with reversed agency; and permit romance only as freely chosen continuation. See `knowledge/market/nightfall-service-dignity-hit-medium-low-comparison.md` and `studio/service_dignity_institutional_repair_integrity.py`.
+
+## Compression-without-flattening doctrine
+
+When compressing a 45–120 minute dignity/romance mechanism into 15–30 minutes, preserve the causal object chain before preserving subplot width. Keep the cost of kindness concrete early, keep covert testing ethically contested, require labor/cost before intimacy, retain worker-generated evidence, compress institutional scale rather than moral causality, repeat the original object under changed house rules, and preserve independent economic agency. Compression does not require faster dialogue/cutting; it usually requires fewer parallel plots. See `knowledge/market/beyond-black-gold-compressed-service-dignity-hit-low-comparison.md`.
+
+## Reversible domestic labor under consent
+
+A domestic act exploitative under coercion can become proof of healing when repeated under explicit choice. Restore professional identity before romantic reward, frame ex regression as extraction of unpaid cook/nurse/nanny labor, make caregiving vulnerability mutual, and climax with public self-naming rather than wealth display. See `knowledge/market/hushfall-longform-caregiving-autonomy-hit-low-comparison.md`.

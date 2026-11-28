@@ -1,0 +1,44 @@
+{
+  "channel": "Hushfall Drama",
+  "measured_at": "2026-11-28",
+  "evidence_note": "Packaging observations only; no CTR/retention data. Hv8PNJrmsgA is lower-discovery relative to an exceptional hit, not a failure.",
+  "items": [
+    {
+      "video_id": "4m3u8UMUgDg",
+      "role": "hit",
+      "views": 4359589,
+      "duration_s": 2873,
+      "thumbnail": "data/raw/thumbnails/hushfall_drama/4m3u8UMUgDg.jpg",
+      "observations": [
+        "private plane plus marriage agreement plus $100,000/month packages contract/wealth/secrecy as one object tableau"
+      ]
+    },
+    {
+      "video_id": "Hv8PNJrmsgA",
+      "role": "lower_discovery_longform_comparator",
+      "views": 421102,
+      "duration_s": 3423,
+      "thumbnail": "data/raw/thumbnails/hushfall_drama/Hv8PNJrmsgA.jpg",
+      "observations": [
+        "wedding reversal is clear but hides teaching/career restoration and reversible care-labor mechanism",
+        "status-rescue copy may misrepresent consent-based care infrastructure"
+      ]
+    },
+    {
+      "video_id": "bdRJZ2669ks",
+      "role": "shortform_hit_reference",
+      "thumbnail": "data/raw/thumbnails/hushfall_drama/bdRJZ2669ks.jpg",
+      "observations": [
+        "security monitor plus basketball action packages hidden competence kinetically"
+      ]
+    },
+    {
+      "video_id": "JuqUukcOJBY",
+      "role": "shortform_low_reference",
+      "thumbnail": "data/raw/thumbnails/hushfall_drama/JuqUukcOJBY.jpg",
+      "observations": [
+        "confession premise is morally clear but static/heavy"
+      ]
+    }
+  ]
+}

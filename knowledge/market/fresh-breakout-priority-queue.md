@@ -170,3 +170,10 @@ Caution: Piped search is biased and several previous top leads were already anal
 ## ElowenTale checkpoint — self-selected athlete romance integrated
 
 `xK9NcPoHLOo` versus same-channel medium `7mnQP1GwnIw` and low `jikV6HP6BdY` completed in `knowledge/market/elowentale-self-selected-athlete-romance-hit-medium-low-comparison.md`; `self_selected_athlete_romance_integrity` is integrated. The low comparator is dense, polished, and opens with strong moral/evidence hooks, so low discovery is not weak-writing proof. Continue scanning newer low-subscriber leads outside athlete-performance romance, machine bonds, relational serials, capability-care romance, cozy survival, creature protection, and hidden-identity workplace romance.
+
+
+## 2026-11-28 update — completed/claimed
+
+- `Hv8PNJrmsgA`: Hushfall long-form caregiving-autonomy comparison completed in `knowledge/market/hushfall-longform-caregiving-autonomy-hit-low-comparison.md`.
+- `025_DDWiohg`: Beyond Black & Gold compressed service-dignity hit analyzed in `knowledge/market/beyond-black-gold-compressed-service-dignity-hit-low-comparison.md`.
+- `LERWEsVkh80`: same-channel low comparator analyzed; crucial anti-overfit counterexample, not weak-writing evidence.
