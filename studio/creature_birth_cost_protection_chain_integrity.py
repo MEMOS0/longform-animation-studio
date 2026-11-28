@@ -58,24 +58,27 @@ def evaluate_creature_birth_cost_protection_chain_integrity(
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
     creature = bool(re.search(r"dragon|creature|beast|griffin|phoenix|wolf|serpent|monster|hatchling|egg", full))
-    birth_origin = bool(re.search(r"born|birth|hatch\w*|pregnancy|pregnant|egg|forbidden pact|last of (?:his|her|their|its) kind|last dragon|extinct|vanished", full))
+    birth_origin = bool(re.search(r"born|birth|hatch\w*|pregnancy|pregnant|\begg\b|forbidden pact|last of (?:his|her|their|its) kind|last dragon|extinct|vanished", full))
     protection = bool(re.search(r"protect|save|hide|shelter|guard|look after|care for|keep safe|defend", full))
     pursuit = bool(re.search(r"hunt\w*|capture|bounty|king|merchant|poacher|slaver|collector|weapon|experiment|sell|buyer|belongs to", full))
     if not (creature and birth_origin and protection and pursuit):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
+    transfer_language = bool(re.search(r"look after what|protected us both|entrust|takes? over|passes? (?:care|protection)|hands? (?:him|her|the creature)|chain of care|community shelters", full))
+    role_count = sum(bool(re.search(pattern, full)) for pattern in (r"\bmother\b", r"\bfather\b", r"\bprincess\b", r"caregiver", r"captain", r"crew", r"community|village"))
+    captive_ending = bool(re.search(r"chains?|cage|captive|captivity|owned|owns the|belongs to (?:the )?(?:king|merchant|hunter|captain|queen)|property|locked", end))
     checks = {
         "opening_establishes_active_threat_to_vulnerable_creature_or_caregiver": bool(
             re.search(r"hunt|chase|pursu|capture|catch|kill|dead|danger|tracks|soldiers|hunters|hide|escape|protect", opening)
         ),
         "creature_origin_has_cost_rules_or_irreversible_consequence": bool(
-            re.search(r"when the child is born|will die|dies? after|forbidden pact|price|cost|sacrifice|curse|last of|vanished|extinct|forbidden", full)
+            re.search(r"when the child is born|will die|dies? after|forbidden pact|price|cost|sacrifice|curse|forbidden|irreversible", full)
         ),
         "creature_has_subjectivity_attachment_needs_not_only_plot_object": bool(
             re.search(r"afraid|frightened|misses?|hungry|feed|play|trust|choice|chooses|voice|cries|looks for|grief|attached|little one", full)
         ),
         "protection_transfers_through_relational_chain": bool(
-            re.search(r"mother|father|princess|caregiver|captain|crew|friend|community|village|look after what|protected us both|guardian|befriend", full)
+            transfer_language or role_count >= 2
         ),
         "hunters_commodify_or_institutionalize_the_creature": bool(
             re.search(r"belongs to me|fortune|gold|bounty|sell|buyer|king|merchant|collector|experiment|weapon|alive|bring me|capture", full)
@@ -99,7 +102,7 @@ def evaluate_creature_birth_cost_protection_chain_integrity(
             re.search(r"witness|testimony|proof|evidence|record|map|documents|public|reveal|truth|investigation|tracker|trail", full)
         ),
         "ending_preserves_creature_agency_and_shared_future_not_ownership": bool(
-            re.search(r"free|freedom|choose|home|habitat|sanctuary|family|protect|care|release|belongs to (?:no one|himself|herself|itself)|not for sale|not property", end)
+            re.search(r"free|freedom|choose|home|habitat|sanctuary|family|protect|care|release|belongs to (?:no one|himself|herself|itself)|not for sale|not property", end) and not captive_ending
         ),
     }
     missing = [k for k, v in checks.items() if not v]

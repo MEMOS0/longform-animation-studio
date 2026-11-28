@@ -6340,3 +6340,28 @@ def test_creature_birth_cost_protection_chain_integrity_regressions():
  # Ownership spectacle is not a creature-agency ending.
  out3=ev(premise,{},[{'scene_number':1,'action':'At the end, the king owns the dragon forever.'}])
  assert out3['checks']['ending_preserves_creature_agency_and_shared_future_not_ownership'] is False
+
+def test_creature_birth_and_care_eleventh_review_regressions():
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ # “begging” is not an egg/birth reference.
+
+ assert cev({'logline':'A girl begging a hunter protects a creature.'},{},[])['applies'] is False
+ base={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ # Rarity alone is not an origin cost.
+ assert cev(base,{},[])['checks']['creature_origin_has_cost_rules_or_irreversible_consequence'] is True
+ rare={'logline':'A princess protects the last dragon after it hatches while hunters seek a bounty.'}
+ assert cev(rare,{},[])['checks']['creature_origin_has_cost_rules_or_irreversible_consequence'] is False
+ # A single caregiver is not a protection transfer chain.
+ single={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ assert cev(single,{},[{'scene_number':1,'action':'The princess raises the dragon alone.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ # Captivity cancels agency credit.
+ out=cev(base,{},[{'scene_number':1,'action':'At the end, the king takes the dragon home in chains.'}])
+ assert out['checks']['ending_preserves_creature_agency_and_shared_future_not_ownership'] is False
+ # Breaking a vow never to leave the child with strangers is abandonment.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his vow never to leave his son with strangers.','final_image':'He builds a new home elsewhere.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # Family opposition plus adult twinship is not dependent care.
+ assert lev({'logline':'A model enters a contract marriage for a luxury visa despite family opposition from her adult twin.'},{},[])['applies'] is False
