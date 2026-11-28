@@ -5897,3 +5897,15 @@ def test_funeral_fake_death_reversal_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+
+
+def test_funeral_fake_death_reversal_precision():
+ from studio.funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity as ev
+ unrelated={'logline':'A gardener caring for a widow faces a deadline, debt, and forgiveness after a family dispute.'}
+ assert ev(unrelated,{'ending_payoff':'They repair the garden together.'},[])['applies'] is False
+ late={'logline':'A wife attends her husband funeral after a fatal accident.'}
+ a={'ending_payoff':'In the finale she learns he staged his death to escape debts, but she is forced to remarry him and remains dependent.'}
+ out=ev(late,a,[{'summary':'A quiet mourning ritual.'}])
+ assert out['applies']
+ assert out['checks']['opening_reveals_fake_death_scheme_and_material_stakes_immediately'] is False
+ assert out['checks']['ending_restores_autonomy_before_replacement_romance'] is False
