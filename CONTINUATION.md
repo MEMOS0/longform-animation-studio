@@ -651,3 +651,9 @@ Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15
 - Important anti-overfit: both low comparators have strong mechanisms. Forbidden-mark maid explicitly debates forced contract/coercion and chosen contracts; leopard nanny ends with independent cub-care center, right to say no, and child collective agency. Low discovery is not weak-writing proof.
 - Thumbnail evidence archived. Hit thumbnail is mechanism-legible: ornate couple plus tiny black dragon and text "Reborn, I Chose the Useless Black Dragon." Low thumbnails are also polished/legible, so do not infer CTR failure.
 - Full machine media analysis was running at context handoff. Next: verify machine outputs, inspect contact sheets, write hit/low report, implement chosen-contract/rebirth validator, integrate skill/thumbnail doctrine, test/commit/push, handle review findings.
+
+## 2026-11-28 Paris chosen-contract integration nearly complete
+
+- Paris hit/low subtitle, thumbnail, visual contact-sheet, doctrine, and `rebirth_chosen_contract_integrity` validator drafted. Hit machine metrics: 290 shots, median 11.5s, motion .126, brightness .262, 3,679 cues. Leopard low: 181 shots, median 10s, motion .147, brightness .294, 1,991 cues.
+- Anti-overfit is central: both low comparators contain strong consent/care/contract mechanics and polished visuals; do not treat low discovery as weak-writing proof.
+- Full tests: 628 passed before final commit. Xp1 media frames/contact sheets generated but summary still pending at context handoff. Next: finish Xp summary if needed, integrate metrics into report, commit/push, triage review findings, then continue fresh scan.

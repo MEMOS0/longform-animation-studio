@@ -6017,3 +6017,12 @@ def test_crossdress_wartime_and_expulsion_variants_count():
  assert out['applies'] is True
  assert out['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is True
  assert out['checks']['climax_uses_evidence_or_public_institutional_consequences'] is True
+
+def test_rebirth_chosen_contract_integrity():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ p={'logline':'In her last life her sister stole her Phoenix, her family betrayed her, and she was executed; reborn, she chooses the black egg instead of the assigned Phoenix contract.'}
+ a={'ending_payoff':'She chooses the dragon not because of their bond but because she wants to; titles are only titles, and she chooses her own path.'}
+ sc={'summary':'A blood contract with the apparently useless black egg activates ancient rules. The hidden Black Dragon crown prince retains agency, academy evidence and relic knowledge drive the reversal, the council demands sacrifice, care and shared danger build intimacy, and low-status students gain agency.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.6
+ assert ev({'logline':'A simple office romance.'},{},[])['applies'] is False
