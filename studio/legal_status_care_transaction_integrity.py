@@ -61,7 +61,7 @@ def evaluate_legal_status_care_transaction_integrity(
 
     legal_status = bool(re.search(r"visa|residency|immigration|legal family status|citizenship|green card|paperwork|marriage certificate|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|school enrollment|enrollment review|legal guardianship", full))
     transaction = bool(re.search(r"contract marriage|marriage of convenience|marry\w* (?:a )?stranger|fake wife|fake husband|arranged marriage|register\w* (?:a )?marriage", full))
-    dependent_care = bool(re.search(r"\b(?:child|children|son|sons|daughter|daughters)\b|single mom|single mother|school|preschool|dependent|(?:\bcare\b|care for|caregiving|custody|school|medical|hospital|dependent)[^\n]{0,30}\b(?:mother|father|parent|family)\b|\b(?:mother|father|parent|family)\b[^\n]{0,30}(?:\bcare\b|medical|hospital|healthcare|surgery|treatment|operation)|(?:custody|\bcare\b|school|preschool|dependent)[^\n]{0,30}\btwins?\b", full))
+    dependent_care = bool(re.search(r"\b(?:child|children|son|sons|daughter|daughters)\b|single mom|single mother|school|preschool|dependent|(?:\bcare\b|care for|caregiving|custody|school|medical|hospital|dependent)[^\n]{0,30}\b(?:mother|father|parent|family)\b|\b(?:mother|father|parent|family)\b[^\n]{0,30}(?:\bcare\b|medical|hospital|healthcare (?:bills?|costs?|expenses?|debt)|surgery|treatment|operation)|(?:custody|\bcare\b|school|preschool|dependent)[^\n]{0,30}\btwins?\b", full))
 
     if not (legal_status and transaction and dependent_care):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
