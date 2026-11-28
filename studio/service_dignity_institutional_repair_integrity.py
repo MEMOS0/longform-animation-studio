@@ -59,7 +59,7 @@ def evaluate_service_dignity_institutional_repair_integrity(
     proposal_targets = "her|him"
     if worker_names:
         proposal_targets += "|" + "|".join(re.escape(name) for name in sorted(set(worker_names)))
-    reward_re = rf"\breward(?:ed|s)?\b|promot\w*|rais\w+ (?:her|his)|offers? (?:her|him) (?:a )?(?:job|promotion)|makes? (?:her|him) (?:partner|manager)|gives? (?:her|him) (?:the )?(?:restaurant|job|shop)|proposes? (?:to (?:{proposal_targets})\b|marriage)|marriage proposal|accepts? (?:his|her) proposal|marri\w+"
+    reward_re = rf"\breward(?:ed|s)?\b|promot\w*|rais\w+ (?:her|his)|offers? (?:her|him) (?:a )?(?:job|promotion)|makes? (?:her|him) (?:partner|manager)|gives? (?:her|him) (?:the )?(?:restaurant|job|shop)|proposes? (?:to (?:{proposal_targets})\b(?!\s+(?:that|if|how)\b)|marriage)|marriage proposal|accepts? (?:his|her) proposal|marri\w+"
     payment_match = re.search(worker_cost_re, full)
     other_cost_before_reward = bool(re.search(r"own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full))
     scene_texts = [_text(scene).lower() for scene in scenes]
