@@ -6252,3 +6252,24 @@ def test_legal_status_and_hidden_child_fifth_review_regressions():
  # A father's demand on his own terms is not the son's autonomous choice.
  out2=hev(hp,{},[{'scene_number':1,'action':'The father ignores his son and demands reunion on his own terms.'}])
  assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
+
+def test_legal_status_and_hidden_child_sixth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Plural dependents activate the care review.
+ assert lev({'logline':'A mother enters a contract marriage for residency for her two children.'},{},[])['applies'] is True
+ # Police custody is not dependent care.
+ assert lev({'logline':'A spy enters a marriage of convenience while a suspect is in police custody.'},{},[])['applies'] is False
+ # Explicit school enrollment denial counts as opening stakes.
+ p={'logline':'A mother enters a contract marriage for residency for her child.'}
+ out=lev(p,{},[{'scene_number':1,'action':'The school enrollment office rejects her child because the paperwork is incomplete.'}])
+ assert out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is True
+ # Impersonation is not hidden kinship.
+ assert hev({'logline':'A wealthy mother discovers a boy pretending to be her son.'},{},[])['applies'] is False
+ # Refusing abandonment is protective, not separation.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The mother refuses to leave the boy with strangers.','final_image':'They build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Ordinary words between the child and agreement do not erase autonomy.
+ out2=hev(hp,{},[{'scene_number':1,'action':'The son finally agrees to reunite on his own terms.'}])
+ assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
