@@ -33,3 +33,7 @@ Drama Encore episodes and the hit compilation share the same luxury-office almos
 ## Meem AI sensory-survival packaging lesson
 
 `data/raw/thumbnails/meem_ai/montage.jpg` compares a fresh hit, medium creature-horror film, and low jungle-spectacle comparator from a 641-subscriber channel. The hit encodes relational protection (child + dog + survivor group + pursuers) inside urban disaster; the medium is legible but generic cabin-creature horror; the low comparator is polished dinosaur spectacle that reads closer to franchise pastiche. Treat this as a hypothesis, not CTR proof: relational specificity may communicate narrative necessity better than scale alone.
+
+## SPF Drama family-split packaging lesson
+
+`data/raw/thumbnails/spf_drama/rsfOUtnzUiU.jpg` uses a torn-paper composition: wealthy judging family on the left, crying ordinary heroine on the right, with “They Never Loved Me / Until One Day.” It sells family rejection clearly but omits the film's distinctive street-food microenterprise/hidden-CEO mechanism. Treat this as a packaging hypothesis rather than CTR proof: broad emotional wounds may package discovery, while differentiated labor mechanisms sustain the story after the click.
