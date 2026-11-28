@@ -1,0 +1,74 @@
+"""Cross-world reciprocal object-exchange integrity checks.
+
+Derived from Velvet Drama hit/medium/low evidence. Creative warnings, not
+performance predictions.
+"""
+from __future__ import annotations
+
+import re
+from typing import Any
+
+
+def _text(value: Any) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return "\n".join(_text(v) for v in value.values())
+    if isinstance(value, list):
+        return "\n".join(_text(v) for v in value)
+    return "" if value is None else str(value)
+
+
+def evaluate_cross_world_object_exchange_integrity(
+    premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
+) -> dict[str, Any]:
+    full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
+    portal = bool(re.search(r"portal|two worlds|another world|different worlds|ancient world|modern world|time travel|crosses? worlds|otherworldly", full))
+    ordinary_livelihood = bool(re.search(r"shop|store|market|restaurant|bakery|clinic|pharmacy|farm|business|debt|rent|livelihood", full))
+    if not (portal and ordinary_livelihood):
+        return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
+
+    first_sequences = architecture.get("sequences", [])[:2] if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) else []
+    opening = "\n".join([_text(premise), _text(first_sequences), _text(scenes[:2])]).lower()
+    ending_parts: list[str] = []
+    if isinstance(architecture, dict):
+        for key in ("ending", "ending_payoff", "resolution", "final_image", "final_act"):
+            if key in architecture:
+                ending_parts.append(_text(architecture[key]))
+        if isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+            ending_parts.append(_text(architecture["sequences"][-2:]))
+    ending_parts.append(_text(scenes[-2:]))
+    ending = "\n".join(ending_parts).lower() or full[-max(1, len(full) // 4):]
+
+    checks = {
+        "opening_establishes_material_pressure_in_both_worlds": bool(re.search(r"debt|rent|losing money|business failing|starv\w*|siege|drought|illness|shortage|no water|no food|bankrupt", opening)) and bool(re.search(r"shop|store|market|business|community|city|village|army|family", opening)),
+        "first_crossing_is_small_concrete_care_before_power": bool(re.search(r"food|water|medicine|bandage|blanket|seed|milk|bread|first aid|supplies", full)) and bool(re.search(r"before|first|initially|begins with", full)),
+        "exchange_is_bidirectional_and_materially_consequential": bool(re.search(r"coin|artifact|proof|letter|payment|debt|value|in return|gives? back|brings? back|sends? back", full)),
+        "portal_rules_emerge_through_repeated_object_experiments": bool(re.search(r"test\w* the portal|experiment|what happens if|tries? sending|sends? .*through|portal opens?|reopen|blue light|rules?", full)),
+        "identity_misreading_creates_institutional_or_social_cost": bool(re.search(r"goddess|god|saint|witch|heretic|impostor|priest|temple|law|public test|worship|trial|rumor|suspicion", full)),
+        "protagonist_corrects_false_divine_or_special_identity": bool(re.search(r"not a goddess|not divine|just call me|not a saint|not chosen|fraud|impersonat|corrects? the misunderstanding|tell\w* the truth", full)),
+        "reverse_world_crossing_creates_object_level_adaptation": bool(re.search(r"faucet|hot water|clothes|phone|elevator|traffic|modern law|supermarket|ancient clothes|learns? how|fish out of water", full)),
+        "imported_power_is_ethically_or_strategically_constrained": bool(re.search(r"can't kill|stop .*kill|not here|modern law|proportional|collateral|consequence|too much power|responsib|rules? of engagement|refuse\w* to send weapons", full)),
+        "intimacy_is_not_worship_ownership_or_permanent_utility": bool(re.search(r"not just .*guard|not only .*useful|not yours|not a goddess|choice|ask first|boundary|cannot stay forever|belong to another world", full)),
+        "ending_preserves_mutual_agency_and_world_boundary": bool(re.search(r"both carry|each carries|can cross|chosen date|choose\w* to meet|mutual|neither world|without permanent separation|watch the stars|boundary|door remains", ending)),
+    }
+    labels = {
+        "opening_establishes_material_pressure_in_both_worlds": "the portal premise lacks simultaneous material pressure in both worlds",
+        "first_crossing_is_small_concrete_care_before_power": "the first crossing escalates to power/spectacle before small concrete care",
+        "exchange_is_bidirectional_and_materially_consequential": "the exchange is one-way wish fulfillment rather than bidirectional material consequence",
+        "portal_rules_emerge_through_repeated_object_experiments": "portal rules are exposition-only instead of emerging through repeated object experiments",
+        "identity_misreading_creates_institutional_or_social_cost": "mistaken divine/special identity has no institutional or social cost",
+        "protagonist_corrects_false_divine_or_special_identity": "the protagonist benefits from false divine/special identity without correcting it",
+        "reverse_world_crossing_creates_object_level_adaptation": "the story never reverses the crossing into object-level adaptation in the other world",
+        "imported_power_is_ethically_or_strategically_constrained": "imported modern/magical power is consequence-free rather than ethically or strategically constrained",
+        "intimacy_is_not_worship_ownership_or_permanent_utility": "intimacy remains worship, ownership, or permanent utility rather than bounded chosen care",
+        "ending_preserves_mutual_agency_and_world_boundary": "the ending erases one world or agency instead of preserving mutual crossing rules and boundaries",
+    }
+    warnings = [label for key, label in labels.items() if not checks[key]]
+    return {
+        "applies": True,
+        "score_0_to_1": round(sum(checks.values()) / len(checks), 3),
+        "warnings": warnings,
+        "checks": checks,
+        "craft_rule": "Cross-world object-exchange fantasy works when both worlds begin under material pressure, the first transfer is small concrete care, exchange becomes bidirectional, portal rules emerge through object experiments, false divine identity has institutional cost and is corrected, act three reverses the crossing, imported power is ethically constrained, intimacy is bounded rather than worship/utility, and the ending preserves mutual agency across the world boundary.",
+    }

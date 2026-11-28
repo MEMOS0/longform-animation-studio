@@ -800,3 +800,7 @@ Completed `20M5XdFPr7I` hit / `msyn8ytI-d0` medium / `vWxm79RpHpE` early-low com
 
 ## 2026-11-28 review hardening checkpoint
 Latest pushed commit `c9861ca`; tests 698 passed. Kingly analysis commit `d30ec01` is pushed. Continue with fresh breakout dedupe prioritizing original/non-repackaged low-subscriber fiction; handle any new PR #9 review findings first.
+
+
+## Velvet cross-world object-exchange checkpoint (2026-11-28)
+Completed `g7V8GknPtTg` hit / `cea1U5Dopi4` serialized medium / `7oFjQGjn5sM` low comparison. Key doctrine: reciprocal cross-world object exchange beats generic portal/fish-out-of-water packaging when both worlds have material pressure, exchange is bidirectional, false divine identity has institutional cost, imported power is constrained, and ending preserves mutual agency. Medium is a serialized season compilation and cannot be compared as standalone closure. Added `cross_world_object_exchange_integrity`; tests 704 passed locally before integration commit. Next: fresh uncovered low-subscriber breakout scan, prioritizing `O3rnb4bZw4Q`, `GYTTd7QNr1Y`, `1skVt1mnsZU`, `WcRTHVDl1Cg` after dedupe.

@@ -1,0 +1,43 @@
+{
+  "channel": "Velvet Drama",
+  "created_at": "2026-11-28",
+  "evidence_tier": 2,
+  "ctr_available": false,
+  "references": [
+    {
+      "video_id": "g7V8GknPtTg",
+      "role": "hit",
+      "title": "[Full Movie] She Accidentally Pulled a 2,000-Year-Old War God Into Her Supermarket Cart \ud83d\ude02",
+      "views": 401507,
+      "likes": 4934,
+      "upload_date": "2026-11-22T03:00:16-08:00",
+      "duration_seconds": 4156,
+      "thumbnail_path": "data/raw/thumbnails/velvet_drama/g7V8GknPtTg.jpg",
+      "visual_mechanism": "armored ancient war god physically inside a modern supermarket cart; impossible-world collision is directly staged"
+    },
+    {
+      "video_id": "cea1U5Dopi4",
+      "role": "medium_serial",
+      "title": "[Full S1] Dumped by Her Fianc\u00e9 at the Party, a Military Helicopter Came for the Hidden Billionaire \ud83d\udd25",
+      "views": 74986,
+      "likes": 652,
+      "upload_date": "2026-10-28T04:00:15-07:00",
+      "duration_seconds": 4181,
+      "thumbnail_path": "data/raw/thumbnails/velvet_drama/cea1U5Dopi4.jpg",
+      "visual_mechanism": "glamorous banquet humiliation/reversal image; strong emotion but less aligned with helicopter/hidden-billionaire promise"
+    },
+    {
+      "video_id": "7oFjQGjn5sM",
+      "role": "low",
+      "title": "[Full Movie] The Broke Dancer Became The Most Lethal Guard In The Underworld",
+      "views": 688,
+      "likes": 14,
+      "upload_date": "2026-11-19T04:00:26-08:00",
+      "duration_seconds": 3362,
+      "thumbnail_path": "data/raw/thumbnails/velvet_drama/7oFjQGjn5sM.jpg",
+      "visual_mechanism": "generic attractive back-to-back romantic-danger couple; dancer/guard/underworld mechanism absent"
+    }
+  ],
+  "comparison_grid": "data/raw/thumbnails/velvet_drama/comparison_grid.jpg",
+  "caution": "thumbnail observations are visual-mechanism evidence, not CTR proof"
+}

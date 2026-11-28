@@ -7233,3 +7233,17 @@ def test_pr9_twentythird_review_marriage_demands_through_thanks_and_wife_offer()
     assert _has_coerced_romance('His price is accepting his offer to become his wife. She says yes.') is True
     assert _has_coerced_romance('In return he asks only for thanks. Later she freely accepts his proposal.') is False
     assert _has_coerced_romance('In return except her thanks. Later she freely chooses him.') is False
+
+
+def test_cross_world_object_exchange_positive_and_negative():
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as ev
+    good={
+      'logline':'A portal joins a failing modern store to another world. The owner is in debt while an ancient community is starving in a siege. Food and water are sent first; a coin comes back in return and pays the debt.',
+      'opening_event':'The store is losing money and the other world has no food. The owner experiments with the portal: what happens if supplies are sent through?'
+    }
+    arch={'sequences':['Repeated object experiments reveal the portal rules. The villagers worship her as a goddess, causing priestly law and a public test; she says she is not a goddess.','Imported weapons are constrained by modern law and collateral responsibility.','The ancient visitor learns faucet, hot water, clothes, and modern law in reverse fish-out-of-water adaptation.'], 'ending':'Both carry objects from each other, can cross the boundary, and choose a mutual date without permanent separation.'}
+    scenes=[{'summary':'She initially sends food, water, medicine, and first aid before power. Letters and artifacts give back value.'},{'summary':'She corrects the misunderstanding: not a goddess, not his possession, not just a useful guard; intimacy has choice and boundaries.'}]
+    res=ev(good,arch,scenes)
+    assert res['applies'] and res['score_0_to_1']==1.0
+    bad=ev({'logline':'A portal lets a store owner become an all-powerful goddess.'},{'sequences':['She sends unlimited weapons and is worshiped.'],'ending':'She abandons her world to be worshiped forever.'},[])
+    assert bad['applies'] and bad['score_0_to_1']<0.45 and bad['warnings']
