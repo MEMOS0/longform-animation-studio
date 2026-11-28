@@ -6454,3 +6454,28 @@ def test_fourteenth_review_validator_regressions():
  assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
  cp={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
  assert cev(cp,{},[{'scene_number':1,'action':'The princess is its only guardian.'},{'scene_number':2,'action':'Later an apprentice continues the protection.'}])['checks']['protection_transfers_through_relational_chain'] is True
+
+def test_fifteenth_review_validator_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # A husband using “her” for his pregnant spouse can still be kinship denial.
+ assert pev({'logline':'A husband introduces her as an employee while his pregnant spouse watches, using the lie to seize the company.'},{},[])['applies'] is True
+ # A pregnant new hire being introduced as an employee is not necessarily denial.
+ assert pev({'logline':'A founder introduces a pregnant new hire as an employee at the company.'},{},[])['applies'] is False
+ p={'logline':'A husband denies his pregnant wife and tries to control the company.'}
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the investor presentation lists the founder by name as staff.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is True
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the investor presentation thanks employees.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is False
+ cp={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ # A village refusing to help is not a succession.
+ assert cev(cp,{},[{'scene_number':1,'action':'The princess is its only guardian. The village refuses to help.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ assert cev(cp,{},[{'scene_number':1,'action':'The princess is its only guardian.'},{'scene_number':2,'action':'Later an apprentice continues the protection.'}])['checks']['protection_transfers_through_relational_chain'] is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise to move away and stays by his son’s side.','final_image':'The father, son, and family build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ arch2={'ending_payoff':'The father breaks his promise to stay by his son’s side.','final_image':'He builds a new home elsewhere.'}
+ assert hev(hp,arch2,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # Healthcare employment is not dependent healthcare need.
+ assert lev({'logline':'She enters a contract marriage for a luxury visa while her family opposes her healthcare career.'},{},[])['applies'] is False
+ assert lev({'logline':'She enters a contract marriage for residency because her mother’s healthcare bills are due.'},{},[])['applies'] is True
