@@ -35,8 +35,8 @@ def evaluate_scripted_fate_villain_alliance_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    meta_story = bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|original heroine|tragic heroine|scripted ending|rewriting|drama world|fate script", full))
-    villain_ally = bool(re.search(r"(?:villain|mafia|mob boss|crime lord|dangerous enemy)[\s\S]{0,140}(?:ally|allies|allying|alliance|help|protect|partner|team up)|(?:ally|allies|allying|alliance|help|protect|partner|team up)[\s\S]{0,140}(?:villain|mafia|mob boss|crime lord|dangerous enemy)", full))
+    meta_story = bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|original heroine|tragic heroine|inside a novel|in the novel|original timeline|scripted ending|rewriting|drama world|fate script", full))
+    villain_ally = bool(re.search(r"(?:villain|mafia|mob boss|crime lord|dangerous enemy)[\s\S]{0,140}(?:ally|allies|allying|alliance|help|protect|partner|team up|joins? forces|join forces)|(?:ally|allies|allying|alliance|help|protect|partner|team up|joins? forces|join forces)[\s\S]{0,140}(?:villain|mafia|mob boss|crime lord|dangerous enemy)", full))
     betrayal_reversal = bool(re.search(r"cheat\w*|mistress|affair|betray\w*|ex[- ]husband|husband", full)) and bool(re.search(r"revenge|payback|take .*down|rewrite|divorce|expose", full))
     if not (meta_story and villain_ally and betrayal_reversal):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
@@ -44,8 +44,10 @@ def evaluate_scripted_fate_villain_alliance_integrity(
     first_sequences = architecture.get("sequences", [])[:2] if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) else []
     opening = "\n".join([_text(premise), _text(first_sequences), _text(scenes[:2])]).lower()
     ending = _end_text(architecture, scenes, full)
-    explicit_ex_reunion = bool(re.search(r"reunit\w* with (?:her |his |the )?(?:ex|husband)|gets? back together with (?:her |his |the )?(?:ex|husband)|takes? (?:him|the ex|her ex) back", ending))
-    coerced_romance = bool(re.search(r"(?:yes|marry|marriage|wedding|choose|love).{0,120}(?:repay|debt|owe|payment|forced|coerced|because he helped)|(?:repay|debt|owe|payment|forced|coerced|because he helped).{0,120}(?:yes|marry|marriage|wedding|choose|love)", ending))
+    reunion_scan = re.sub(r"refus\w* to take (?:him|the ex|her ex) back", " ", ending)
+    explicit_ex_reunion = bool(re.search(r"reunit\w* with (?:her |his |the )?(?:ex|husband)|gets? back together with (?:her |his |the )?(?:ex|husband)|takes? (?:him|the ex|her ex) back", reunion_scan))
+    coercion_scan = re.sub(r"not to (?:repay|pay) [^.\n]{0,100}", " ", ending)
+    coerced_romance = bool(re.search(r"(?:yes|marry|marriage|wedding|choose|love)[^.\n]{0,120}(?:repay|debt|owe|payment|forced|coerced|because he helped)|(?:repay|debt|owe|payment|forced|coerced|because he helped)[^.\n]{0,120}(?:yes|marry|marriage|wedding|choose|love)", coercion_scan))
     checks = {
         "tragic_original_endpoint_is_dramatized_before_rewrite": bool(re.search(r"worst ending|tragic ending|dies? in prison|scapegoat|washed up|rot in|bad ending|original ending|sacrificial wife|goes down", opening or full)),
         "meta_knowledge_is_specific_not_omniscient": bool(re.search(r"land bidding|fatal weakness|secret identity|still getting married|canonical wedding|original decision|canon event|plot landmark", full)),

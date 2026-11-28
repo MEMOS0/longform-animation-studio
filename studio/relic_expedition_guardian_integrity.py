@@ -46,7 +46,7 @@ def _active_destructive_force(text: str) -> bool:
             passive_target = bool(re.search(r"titan|guardian|machine|ancient power|engine", prefix) and re.search(r"\b(?:is|was|were|are|gets?|got)\b", prefix))
             direct_target_match = bool(re.match(r"\s*(?:the\s+)?(?:titan|guardian|machine|ancient power|engine|it|him|them)\b(?!['’]s)", object_part))
             component_object = bool(re.match(r"\s*(?:the\s+)?(?:titan|guardian|machine|ancient power|engine)(?:['’]s)?\s+(?:control\s+)?(?:collar|circuit|chip|restraint|control device)", object_part))
-            fatal_component = bool(re.search(r"vital[^,\n]{0,80}(?:circuit|collar|chip)|(?:circuit|collar|chip)[^,\n]{0,80}vital|kill\w*[^,\n]{0,80}(?:guardian|titan)", clause))
+            fatal_component = bool(re.search(r"kill\w*[^,\n]{0,80}(?:guardian|titan)|(?:guardian|titan)[^,\n]{0,80}(?:dies?|dead|destroyed)|fatal\w*[^,\n]{0,40}(?:guardian|titan)", clause))
             liberating_object = bool(re.search(r"(?:titan|guardian|machine|ancient power|engine)['’]s\s+(?:collar|chain|control device|control collar|restraint)", object_part)) or component_object
             if fatal_component:
                 return True
@@ -60,7 +60,9 @@ def _active_control_seizure(text: str) -> bool:
     control_re = re.compile(r"seize\w* control|takes? control|take control|control of the (?:titan|guardian|machine)|force\w* .*control")
     clauses = [part.strip() for part in re.split(r"[.!?\n]+", text) if part.strip()]
     for clause in clauses:
-        if re.search(r"(?:hand\w*|giv\w*|return\w*|restor\w*)\s+(?:full\s+|complete\s+|back\s+)*control", clause) and re.search(r"\bback\b", clause):
+        restore_match = re.search(r"(?:hand\w*|giv\w*|return\w*|restor\w*)\s+(?:full\s+|complete\s+|back\s+)*control", clause)
+        takeover_match = re.search(r"(?:seize\w* control|takes? control|take control)", clause)
+        if restore_match and re.search(r"\bback\b", clause) and not (takeover_match and takeover_match.start() < restore_match.start()):
             continue
         for match in control_re.finditer(clause):
             prefix = clause[: match.start()]

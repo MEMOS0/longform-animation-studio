@@ -6996,3 +6996,22 @@ def test_pr9_twelfth_review_kinship_relic_semantics():
         return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
     assert climax('The crew hands full control of the machine back, then calibrates the relic.') is True
     assert climax('The crew destroys the vital guardian circuit, killing the guardian, then calibrates the relic.') is False
+
+
+def test_pr9_thirteenth_review_negation_and_scope():
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as sf
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    base={'logline':'After waking inside a novel and learning its original timeline, a betrayed wife joins forces with the mafia villain to rewrite the scripted ending.'}
+    out=sf(base,{'sequences':[{'function':'The original ending makes her a scapegoat.'}],'ending':'She refuses to take him back. She chooses love, not to repay a debt.'},[])
+    assert out['applies'] is True
+    assert out['checks']['ex_regression_is_not_rewarded_with_reunion'] is True
+    assert out['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'Noah rejects an apology and refuses to invite his father home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'Noah rejects the apology but lets his father return home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The captain takes control of the Titan and hands full control back, then the crew calibrates the relic.') is False
+    assert climax('The crew destroys the collar vital to the raiders’ plan, then frees and calms the Titan.') is True
