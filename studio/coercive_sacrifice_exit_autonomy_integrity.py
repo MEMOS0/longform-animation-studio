@@ -59,7 +59,7 @@ def evaluate_coercive_sacrifice_exit_autonomy_integrity(
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     coercive_sacrifice = _relational_coercion(full)
-    exit_action = bool(re.search(r"cancel\w* (?:the )?wedding|walk(?:s|ed)? away|\bleave\b|\bleft\b|sever(?:ed|ing)? ties|cut ties|(?:chooses|chose|choosing) (?:her|his|their) [^\n.]{0,30}career", full))
+    exit_action = bool(re.search(r"cancel\w* (?:the )?wedding|walk(?:s|ed)? away|\bleave\b|\bleaves\b|\bleft\b|sever(?:ed|ing)? ties|cut ties|(?:chooses|chose|choosing) (?:her|his|their) [^\n.]{0,30}career", full))
     vocation = bool(re.search(r"medical career|international medical|research\b|hospital|institute|lab\b|scientist|doctor|profession|school|business|career", full))
     exit_vocation = exit_action and vocation
     if not (coercive_sacrifice and exit_vocation):

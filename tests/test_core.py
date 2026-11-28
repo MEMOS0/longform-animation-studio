@@ -6683,3 +6683,34 @@ def test_pr9_review_regressions():
 
     assert _victim_evidence_action('after the victim died, the detective saved her phone as evidence.') is False
     assert _victim_evidence_action('astrid, the victim, knew the risk. astrid hid the phone as evidence.') is True
+
+
+def test_networked_apocalypse_child_interface_integrity():
+    from studio.networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity as ev
+    p={'logline':'Three years after the world went silent in an infection outbreak, scientist Adrien, who built the neural communication bridge but never approved the experiment, survives quietly with his dog. He protects Nora, a child who is not infected but can hear network signals.'}
+    a={'ending':'Nora refuses control, says she wants to free everyone, sets the networked creatures free; Atlas is carried on a stretcher, and the survivors ask whether it is really over before walking somewhere they can start again.'}
+    s=[
+        {'scene_number':1,'action':'News warnings show the collapse. At home Adrien makes breakfast for his dog Atlas in an intimate survival routine. Later he whispers because sound travels and the echoes can hear them.'},
+        {'scene_number':2,'action':'A recording from Nora\'s mother explains Project Ekko, the unfinished neural interface treatment, and why Nora can hear signals. They reach Station 17 with research credentials because it is their only chance.'},
+        {'scene_number':3,'action':'Elias says Nora was meant to become the heart of the network and use her to control it. Nora refuses control and frees everyone. The dog is wounded and carried out; the group walks together toward rebuilding.'},
+    ]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9
+    assert not out['warnings']
+
+    spectacle={'logline':'Infection creatures attack a jungle expedition network camp.'}
+    low=ev(spectacle,{},[{'action':'They run, shout let\'s go repeatedly, and escape by helicopter without learning anything.'}])
+    assert low['applies'] is False or low['score_0_to_1'] < 0.6
+
+
+def test_pr9_second_review_regressions():
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+    from studio.fatal_choice_ghost_testimony_integrity import _victim_names
+
+    premise={'logline':'Her fiance says the family needs an heir and demands sacrifice. She leaves him for a medical research career.'}
+    out=evc(premise,{},[])
+    assert out['applies'] is True
+
+    assert 'nora' not in _victim_names("nora, the victim's sister, saved evidence")
+    assert 'nora' in _victim_names('nora, the victim, saved evidence')

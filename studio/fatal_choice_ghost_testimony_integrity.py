@@ -51,8 +51,8 @@ def _victim_names(text: str) -> set[str]:
     names: set[str] = set()
     patterns = [
         roles + r" (?:named|called) ([a-z][a-z-]{2,})",
-        r"([a-z][a-z-]{2,}), the " + roles,
-        r"the " + roles + r", ([a-z][a-z-]{2,}),",
+        r"([a-z][a-z-]{2,}), the " + roles + r"(?!['’]s)",
+        r"the " + roles + r"(?!['’]s), ([a-z][a-z-]{2,}),",
     ]
     for pattern in patterns:
         names.update(match.group(1) for match in re.finditer(pattern, text))
