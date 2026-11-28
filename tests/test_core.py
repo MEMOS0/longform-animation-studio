@@ -6479,3 +6479,17 @@ def test_fifteenth_review_validator_regressions():
  # Healthcare employment is not dependent healthcare need.
  assert lev({'logline':'She enters a contract marriage for a luxury visa while her family opposes her healthcare career.'},{},[])['applies'] is False
  assert lev({'logline':'She enters a contract marriage for residency because her mother’s healthcare bills are due.'},{},[])['applies'] is True
+
+def test_care_debt_fake_relationship_integrity_regressions():
+ from studio.care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity as ev
+ p={'logline':'After years as an invisible assistant, a woman accepts a fake engagement to her CEO because her mother needs surgery and company bylaws require the heir to be engaged.'}
+ arch={'opening_event':'She has worked for years, scheduling his life and covering weekends while her mother’s surgery bill comes due.','episodes':[{'title':'Episode 1','summary':'The board invokes bylaws; he offers a 90-day contract with rules, boundaries, separate rooms, and an exit.'}], 'ending_payoff':'At the gala the contract is exposed as payment for hospital bills, but phone records and documents prove blackmail. She freely chooses him; rule four rewrites the manual and the ring becomes chosen care.'}
+ out=ev(p,arch,[])
+ assert out['applies'] is True
+ assert out['checks']['opening_establishes_invisible_competence_before_romantic_desirability'] is True
+ assert out['checks']['public_exposure_reinterprets_care_as_purchase_or_shame'] is True
+ assert out['checks']['ending_transforms_rule_objects_into_chosen_meaning'] is True
+ # Fake dating without dependent care and institutional pressure stays outside this doctrine.
+ assert ev({'logline':'Two coworkers fake date for fun.'},{},[])['applies'] is False
+ # Care debt without a fake relationship also stays outside it.
+ assert ev({'logline':'A woman works for a CEO to pay her mother’s hospital bills.'},{},[])['applies'] is False
