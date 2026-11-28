@@ -1,0 +1,98 @@
+"""Creative warnings for hidden-child, cross-class family-reunion melodrama.
+
+Transparent heuristic, not a performance predictor.
+"""
+from typing import Any
+import re
+
+
+def _text(value: Any) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return "\n".join(_text(v) for v in value.values())
+    if isinstance(value, list):
+        return "\n".join(_text(v) for v in value)
+    return "" if value is None else str(value)
+
+
+def evaluate_hidden_child_cross_class_integrity(
+    premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
+) -> dict[str, Any]:
+    premise_text = _text(premise).lower()
+    arch_text = _text(architecture).lower()
+    scene_text = _text(scenes).lower()
+    full = "\n".join([premise_text, arch_text, scene_text])
+    ending_fields = "\n".join(
+        _text(architecture.get(key, ""))
+        for key in ("ending_payoff", "ending", "resolution", "final_image", "future_image")
+    ).lower()
+    final_outline_unit = ""
+    for key in ("sequences", "acts", "episodes", "structure"):
+        value = architecture.get(key)
+        if isinstance(value, list) and value:
+            final_outline_unit += "\n" + _text(value[-1]).lower()
+        elif isinstance(value, dict) and value:
+            final_outline_unit += "\n" + _text(list(value.values())[-1]).lower()
+    final_scene = _text(scenes[-1]).lower() if scenes else ""
+    end = final_scene if scenes else (ending_fields + "\n" + final_outline_unit).strip()
+    opening_premise = "\n".join(
+        _text(source.get(key, ""))
+        for source in (premise, architecture)
+        for key in ("opening_event", "opening", "hook", "inciting_incident", "first_minute", "first_60_seconds")
+    ).lower()
+    opening = opening_premise + "\n" + arch_text[: max(1, len(arch_text) * 2 // 5)]
+    if scenes:
+        opening += "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
+    late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
+
+    hidden_child = bool(re.search(r"hidden child|secret child|secret son|secret daughter|unknown (?:son|daughter|child)|paternity|biological father|father he never knew|child he never knew|illegitimate child|love child", full))
+    family_class = bool(re.search(r"rich|wealthy|poor|class|mansion|village|servant|heir|inheritance|ceo|fianc\w+|family|mother|father", full))
+    reunion = bool(re.search(r"reunion|reunite|recognize|reveal|identity|secret|hidden|find|search|return", full))
+    if not (hidden_child and family_class and reunion):
+        return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
+
+    checks = {
+        "opening_seeds_cross_class_care_through_concrete_need": bool(
+            re.search(r"medicine|sick mother|hospital|ride home|food|meal|clothes|shelter|tuition|school fees|work|job|helping (?:her|his|their) mother|concrete need", opening)
+        ),
+        "caregiver_bonds_with_child_before_identity_reveal": bool(
+            re.search(r"before (?:learning|knowing|discovering)|without knowing|bonds? with (?:the )?child|befriends (?:the )?child|protects? (?:the )?child|cares? for (?:the )?child|sees himself in the child|mentor|kindness", full)
+        ),
+        "child_has_agency_needs_and_labor_not_only_plot_device": bool(
+            re.search(r"child (?:works|helps|asks|chooses|refuses|protects|hides|earns)|helps? (?:his|her) mother|sick mother|school|buys medicine|runs errands|voice|choice", full)
+        ),
+        "class_difference_is_materialized_in_spaces_objects_and_institutions": bool(
+            re.search(r"mansion|village|slum|servant|maid|gate|car|jeep|office|hospital bill|debt|title|inheritance|private school|company|estate|village house|rich|poor", full)
+        ),
+        "identity_secret_has_procedural_cost_and_reason": bool(
+            re.search(r"scandal|inheritance|custody|engagement|fianc\w+|arranged marriage|class shame|protect|safety|job loss|disinherit|secret because|hides? (?:the )?truth|investigat", full)
+        ),
+        "antagonist_uses_class_gatekeeping_or_family_control": bool(
+            re.search(r"bribe|forg\w+|false information|class slur|poor|gold digger|servant|custody threat|evict|arranged|family control|investigator|manipulat|kicked out|not good enough", full)
+        ),
+        "kinship_reveal_requires_evidence_not_only_resemblance": bool(
+            re.search(r"dna|birth certificate|medical record|records|documents|witness|timeline|photograph|proof|evidence|investigation", full)
+        ),
+        "recognition_is_emotional_and_material_not_only_biological": bool(
+            re.search(r"time with|presence|care|protect|responsibility|school|education|home|medicine|support|provide|shows up|keeps promise", full)
+        ),
+        "romance_reunion_preserves_child_and_parent_autonomy": bool(
+            re.search(r"consent|choice|chooses|mother decides|child decides|not property|cannot force|no forced reconciliation|right to refuse|not because of the child", full)
+        ),
+        "public_or_family_consequences_resolve_class_breach": bool(
+            re.search(r"public|family confrontation|expos\w+|legal|custody|inheritance|truth|witnesses|acceptance|consequences|fired|stripped", late)
+        ),
+        "ending_converts_wealth_into_care_infrastructure_and_shared_family": bool(
+            re.search(r"home|school|education|hospital|care|presence|family dinner|chosen family|legal adoption|shared custody|child included|ring|wedding.*(?:child|son|daughter)|(?:child|son|daughter).*wedding|future together", end)
+        ),
+        "care_objects_recur_with_transformed_meaning": bool(
+            re.search(r"medicine|clothes|phone|ring|meal|house|song|photograph|letter|toy|schoolbag|mangoes|paper bag|keepsake", full)
+        ),
+    }
+    missing = [k for k, v in checks.items() if not v]
+    score = round(sum(1 for v in checks.values() if v) / len(checks), 3)
+    warnings = []
+    if missing:
+        warnings.append("Hidden-child cross-class family melodrama risks weakening: " + ", ".join(missing[:5]))
+    return {"applies": True, "score_0_to_1": score, "warnings": warnings, "checks": checks}

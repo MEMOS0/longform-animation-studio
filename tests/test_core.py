@@ -6126,3 +6126,22 @@ def test_queer_and_rebirth_fifth_review_regressions():
  # Explicit love rather than rank counts as separation from title.
  out3=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I love you, not your title.'},[])
  assert out3['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+
+def test_hidden_child_cross_class_integrity_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ premise={'logline':'A wealthy heir bonds with a poor hidden child before learning the boy is his secret son.','opening_event':{'first_60_seconds':'The child buys medicine for his sick mother, and a grieving rich stranger gives him a ride home.'}}
+ assert ev(premise,{},[])['applies'] is True
+ # Class difference alone is not enough: the hidden-child mechanism must be explicit.
+ assert ev({'logline':'A rich heir falls in love with a poor village woman.'},{},[])['applies'] is False
+ # Resemblance-only recognition must not count as proof; DNA/records/witness evidence is needed.
+ arch={'ending_payoff':'They become a family at a wedding attended by their son.'}
+ out=ev(premise,arch,[{'scene_number':1,'action':'He notices the boy looks just like him and immediately accepts him.'}])
+ assert out['checks']['kinship_reveal_requires_evidence_not_only_resemblance'] is False
+ # Explicit evidence and child-inclusive care infrastructure satisfy their respective checks.
+ strong_arch={
+  'opening_event':'The child buys medicine for his sick mother in the opening.',
+  'ending_payoff':'DNA evidence confirms paternity; the wedding includes their son, and the family builds a home, school support, and daily care together.'
+ }
+ out2=ev(premise,strong_arch,[])
+ assert out2['checks']['kinship_reveal_requires_evidence_not_only_resemblance'] is True
+ assert out2['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True

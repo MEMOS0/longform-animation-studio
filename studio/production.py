@@ -100,6 +100,7 @@ from .supernatural_consent_rules_integrity import evaluate_supernatural_consent_
 from .crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity
 from .rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity
 from .queer_visibility_autonomy_integrity import evaluate_queer_visibility_autonomy_integrity
+from .hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
 from .scale_community_integrity import evaluate_scale_community_integrity
@@ -450,6 +451,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "crossdress_identity_survival_integrity": evaluate_crossdress_identity_survival_integrity(premise, architecture, scenes),
     "rebirth_chosen_contract_integrity": evaluate_rebirth_chosen_contract_integrity(premise, architecture, scenes),
     "queer_visibility_autonomy_integrity": evaluate_queer_visibility_autonomy_integrity(premise, architecture, scenes),
+    "hidden_child_cross_class_integrity": evaluate_hidden_child_cross_class_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }
