@@ -6930,3 +6930,29 @@ def test_pr9_tenth_review_control_object_regressions():
     assert climax('The crew destroys the Titan’s collar, then calms it.') is True
     p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
     assert rv(p,{'ending':'Noah rejects a job offer and lets his father move back in.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+
+
+def test_scripted_fate_villain_alliance_integrity():
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as ev
+    p={'logline':'After hate-watching the worst ending of a tragic heroine who dies as a scapegoat, Flora wakes inside the drama world as a sacrificial wife betrayed by her cheating husband and mistress. She rewrites the script by allying with the mafia villain.'}
+    a={'ending':'The villains are arrested and sentenced for fraud and money laundering. Edgar learns the loving Flora is dead long ago. Flora freely chooses Jericho, says she wants to spend the rest of her life with him, and accepts when he says marry me.'}
+    s=[{'action':'In the plot, OG Flora tells Edgar the land bidding secret; in the series the mafia uses Jericho\'s fatal weakness. Flora uses a medical report, press conference, lawyer, DNA test, and evidence to expose the mistress. The villain ally points a gun, says convince me, and tests trust while hiding his independent revenge and vulnerability. She is a Grammy songwriter and uses company shares, board power, bidding procedure, and family repair with her parents. Even after changing the script, they are still getting married and she wonders if the timeline is unchangeable.'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.85
+    assert ev({'logline':'A betrayed wife marries a mafia boss for revenge.'},{},[])['applies'] is False
+
+
+def test_pr9_eleventh_review_edge_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('When the captain gives the signal and takes control to win back the town, the crew calibrates the relic.') is False
+    assert climax('The crew destroys the Titan control circuit inside its collar, then frees and calms the Titan.') is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'Noah refuses to let his father return home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'Noah rejects the apology, then Noah returns home himself.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'Noah rejects his father’s offer to come home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
