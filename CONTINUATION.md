@@ -807,3 +807,22 @@ Completed `g7V8GknPtTg` hit / `cea1U5Dopi4` serialized medium / `7oFjQGjn5sM` lo
 
 ## Fated Queen public-humiliation checkpoint (2026-11-28)
 Completed `O3rnb4bZw4Q` hit / `rWLYaSQL_1E` medium / `F9XTdDXGg08` low comparison. New doctrine: public-humiliation repair requires victim-controlled disclosure, institutional evidence correction, distributed support, preserved ambition, reversed-stage agency, and explicit revocable romantic choice. Added `public_humiliation_repair_autonomy_integrity`; full suite 706 passed before review hardening. Cross-world validator hardened against eight review false positives; one scripted-fate semantic finding escalated. Latest pushed commit `4fba6fe`; review running. Next: continue fresh breakout scan after handling review wake.
+
+
+## 2026-11-28 checkpoint - Bellavere interrupted before integration
+
+Current branch `devin/1795869000-drama-spotlight-exit-autonomy`; latest pushed commit `2498b94`; full tests 706 passed. PR #9 remains open. Latest review round on `2498b94` may produce findings; handle first. Previous review `pr-review-job-41e3fa7b617e4a6a847dd87b7711a015`: 8 verdicts recorded, with three cross-world findings intentionally escalated because regex cannot encode transfer-role/exchange-coreference/experiment-intent semantics.
+
+Bellavere Storyworks media analysis is complete locally but not yet integrated/committed:
+- hit `ZGWlJkW5Rk0`, 371,719 views, 74.2m, 135 shots, median 10.0s, motion .159, brightness .341, 1808 cues/24.4 per min
+- medium `vlscTIgeL4Q`, 40,339 views, 74.0m, 135 shots, median 8.0s, motion .146, brightness .340, 1936 cues/26.2 per min
+- low `lZk283J-AV8`, 232 views, 84.3m, 153 shots, median 7.0s, motion .098, brightness .331, 2133 cues/25.3 per min
+
+Key transcript evidence already extracted:
+- hit opens with miscarriage/emergency surgery/husband abandoning her for livestream pill incident; uses repeated abandonment ledger (2017 anaphylaxis, 2019 hospital/cat, 2024 OR), legal memorandum, Hartwell succession/procedural institutional vindication; ending `I'm only 30. My life is just beginning` and new suitor joins her flight without demanding commitment.
+- medium opens secret marriage/pregnancy rejection and hidden child; heroine abandoned top flight-control career; bracelet is disposed/sea-buried; child camp theft; professional aviation vindication; ending rejects immediate relationship: `Even trapped in a swamp... My future will be bright.`
+- low opens ribbon-cutting erasure; heroine is secretly appointed group president/chair; procedural restaurant/corporate vindication, gambling debt, child support boundaries; ending `I've already given you eight years. The rest of my life belongs to me.` Low is a strong-autonomy counterexample, not weak writing.
+
+Contact sheets were visually inspected. Hit visually moves bodily hospital emergency -> public confrontations -> legal/gala/yacht institutional reversal -> calm airport departure. Medium visually anchors aviation uniform/professional objects -> child/family/documents -> flight/cockpit resolution. Low is polished corporate procedural/domestic managerial evidence; anti-overfit warning required. Thumbnails already visually inspected: hit liberation-forward ring removal (`I'M DONE BEING HIS WIFE`), medium aviation career/substitute triangle (`I'M DONE BEING HER SUBSTITUTE`), low generic luxury-regret banquet centered on begging male (`HE BEGGED TOO LATE`).
+
+Already created local `data/raw/thumbnails/bellavere_storyworks/comparison_grid.jpg`; need create `data/processed/bellavere_thumbnail_reference_index.json`, write `knowledge/market/bellavere-life-reclamation-hit-medium-low-comparison.md`, append doctrine to skill, update queue/continuation, remove `audio_16k.wav` before commit. A partial enhancement to `studio/deprioritized_spouse_power_reversal_integrity.py` was committed in `2498b94` adding acute irreversible cost and deferred new-romance checks, but craft_rule text was not updated; finish that carefully and add regression tests. Do not create a redundant new validator unless dedupe confirms need.
