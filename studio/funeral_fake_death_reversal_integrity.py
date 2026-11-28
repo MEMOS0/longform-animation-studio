@@ -34,7 +34,7 @@ def evaluate_funeral_fake_death_reversal_integrity(
     death = bool(re.search(r"\bdeath\b|\bdead\b|\bdied\b|funeral|memorial|coffin|casket|fatal accident", full))
     fake = bool(
         re.search(
-            r"fake\w*[^.\n]{0,30}death|stag\w*[^.\n]{0,30}(?:death|accident)|pretend\w*[^.\n]{0,30}(?:dead|death)|forged death certificate|hide inside a coffin|not dead|still alive",
+            r"fake\w*[^.\n]{0,30}death|stag\w*[^.\n]{0,30}(?:death|accident)|pretend\w*[^.\n]{0,30}(?:dead|death|died)|forged death certificate|hide inside a coffin|not dead|still alive",
             full,
         )
     )
