@@ -657,3 +657,9 @@ Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15
 - Paris hit/low subtitle, thumbnail, visual contact-sheet, doctrine, and `rebirth_chosen_contract_integrity` validator drafted. Hit machine metrics: 290 shots, median 11.5s, motion .126, brightness .262, 3,679 cues. Leopard low: 181 shots, median 10s, motion .147, brightness .294, 1,991 cues.
 - Anti-overfit is central: both low comparators contain strong consent/care/contract mechanics and polished visuals; do not treat low discovery as weak-writing proof.
 - Full tests: 628 passed before final commit. Xp1 media frames/contact sheets generated but summary still pending at context handoff. Next: finish Xp summary if needed, integrate metrics into report, commit/push, triage review findings, then continue fresh scan.
+
+## 2026-11-28 Drama Fox queer visibility integration in progress
+
+- Selected Drama Fox BL cluster: hit `T2CKL2NwxlY` (~616k/71m), medium `agId27tPoo8` (~161k/69m), low `EC4tlNX66Y8` (~30k/63m). Full videos/subtitles/thumbnails downloaded.
+- Subtitle evidence extracted: hidden equipment-room relationship/draft pressure; “too cowardly to claim you”; “there's always a choice”; “I didn't choose you because Ryan failed”; final “real love doesn't require anyone to hide” and championship ring partner recognition. Medium shows total-obedience/life-support coercion transformed into body choice/legal family. Low shows racing rivalry, forced kiss-or-bleed game, later direct consent, domestic plates/home ending.
+- `queer_visibility_autonomy_integrity` validator and report drafted. Machine media analysis running at checkpoint. Next: finish machine metrics/contact sheets, commit evidence, triage review, continue fresh scan.
