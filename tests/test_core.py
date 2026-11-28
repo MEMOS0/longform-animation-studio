@@ -7328,11 +7328,19 @@ def test_pr9_twentysixth_review_negation_and_replacement_regressions():
 def test_legal_status_care_contract_chosen_kinship_regressions():
     from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as ev
     premise={'logline':'A mother enters a contract marriage to keep custody of her daughter and pay for surgery.'}
-    arch={'ending_payoff':'No sex was part of the agreement. The daughter chose the family name and became his chosen daughter, not his blood. He did not kill the extortionist; police and court evidence ended it.'}
+    arch={'opening_event':'The written contract states no sex and separate rooms.','ending_payoff':'The daughter chose the family name and became his chosen daughter, not his blood. He did not kill the extortionist; police and court evidence ended it.'}
     out=ev(premise,arch,[])
     assert out['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
     assert out['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is True
     assert out['checks']['powerful_partner_learns_restraint_or_procedural_justice'] is True
+    surgery_only={'logline':'A mother enters a contract marriage to care for his children in exchange for her daughter surgery.'}
+    assert ev(surgery_only,arch,[])['applies'] is True
+    ending_only=ev(premise,{'ending_payoff':'No sex was part of the agreement.'},[])
+    assert ending_only['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    negated=ev(premise,{'opening_event':'The arrangement has no sexual boundaries and no separate rooms.'},[])
+    assert negated['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    forced=ev(premise,{'ending_payoff':'The adult forces a name change on a child who refuses to join the family.'},[])
+    assert forced['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
     weak=ev(premise,{'ending_payoff':'He bought her jewelry and everyone admired their wealth.'},[])
     assert weak['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
     assert weak['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False

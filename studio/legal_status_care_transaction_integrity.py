@@ -16,6 +16,18 @@ def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _positive_match(pattern: str, text: str, negated_window: int = 18) -> bool:
+    for match in re.finditer(pattern, text):
+        prefix = text[max(0, match.start() - negated_window) : match.start()]
+        window = text[max(0, match.start() - negated_window) : match.end() + negated_window]
+        if re.search(r"(?:no|not|never|without|lack(?:s|ed|ing)?)\s*$", prefix):
+            continue
+        if re.search(r"(?:forc(?:e|ed|es)|coerc\w+|refus\w+|against (?:the|her|his|their) will)", window):
+            continue
+        return True
+    return False
+
+
 def evaluate_legal_status_care_transaction_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
@@ -63,7 +75,9 @@ def evaluate_legal_status_care_transaction_integrity(
     transaction = bool(re.search(r"contract marriage|marriage of convenience|marry\w* (?:a )?stranger|fake wife|fake husband|arranged marriage|register\w* (?:a )?marriage", full))
     dependent_care = bool(re.search(r"\b(?:child|children|son|sons|daughter|daughters)\b|single mom|single mother|school|preschool|dependent|(?:\bcare\b|care for|caregiving|custody|school|medical|hospital|dependent)[^\n]{0,30}\b(?:mother|father|parent|family)\b|\b(?:mother|father|parent|family)\b[^\n]{0,30}(?:\bcare\b|medical|hospital|healthcare (?:bills?|costs?|expenses?|debt)|access to healthcare|healthcare access|surgery|treatment|operation)|(?:custody|\bcare\b|school|preschool|dependent)[^\n]{0,30}\btwins?\b", full))
 
-    if not (legal_status and transaction and dependent_care):
+    material_care_stakes = bool(re.search(r"surgery|medical|medicine|medication|hospital|treatment|operation|healthcare|care for (?:the |his |her )?(?:child|children|son|daughter|twins?)", full))
+
+    if not (transaction and dependent_care and (legal_status or material_care_stakes)):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     checks = {
@@ -95,11 +109,11 @@ def evaluate_legal_status_care_transaction_integrity(
         "ordinary_care_builds_love_before_wealth_resolution": bool(
             re.search(r"flower|school run|meal|cake|care|protect|help|daily|take care|brought|pick up|emotional|hospital", full)
         ),
-        "sexual_or_romantic_access_is_not_part_of_the_care_transaction": bool(
-            re.search(r"no sex|sexual boundary|separate room|separate bedroom|not (?:a )?real marriage|not.*owe.*body|platonic|no romantic obligation", full)
+        "sexual_or_romantic_access_is_not_part_of_the_care_transaction": _positive_match(
+            r"no sex(?!ual)|sexual boundary|separate room|separate bedroom|not (?:a )?real marriage|not.*owe.*body|platonic|no romantic obligation", opening
         ),
-        "dependent_or_stepchild_choice_converts_care_into_chosen_kinship": bool(
-            re.search(r"child(?:ren)? (?:choose|chose|chosen)|(?:son|daughter|child|children) .{0,50}(?:choose|chose|chosen|calls? .*mom|calls? .*dad)|legal adoption|name change|chosen (?:daughter|son|family)|not (?:his|her) blood|blood .{0,40}not", late)
+        "dependent_or_stepchild_choice_converts_care_into_chosen_kinship": _positive_match(
+            r"child(?:ren)? (?:choose|chose|chosen)|(?:son|daughter|child|children) .{0,50}(?:choose|chose|chosen|calls? .*mom|calls? .*dad)|chosen (?:daughter|son|family)|(?:voluntary|freely chosen|willing) (?:legal adoption|name change)|(?:legal adoption|name change) .{0,30}(?:chosen|voluntary|free choice)", late
         ),
         "powerful_partner_learns_restraint_or_procedural_justice": bool(
             re.search(r"does not kill|did not kill|don't kill|do not kill|listen(?:s|ing)? to (?:her|mom|the mother)|asks? .*out|asked? .*permission|police|judge|court|camera|evidence|restraint|procedural", late)
