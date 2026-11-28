@@ -38,7 +38,7 @@ def evaluate_funeral_fake_death_reversal_integrity(
             full,
         )
     )
-    betrayal = bool(re.search(r"mistress|affair|\bdebt\w*|wife|husband|spouse|widow|inheritance|fraud", full))
+    betrayal = bool(re.search(r"mistress|affair|\bdebt\w*|wife|husband|spouse|widow|inheritance|estate|assets|will\b|fraud", full))
     if not (death and fake and betrayal):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 

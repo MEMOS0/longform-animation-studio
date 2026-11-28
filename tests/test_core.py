@@ -5858,6 +5858,8 @@ def test_precognitive_child_kinship_integrity():
  out=ev(p,a,[{'summary':'A tampered DNA report says 0%, but a carved necklace, death certificate, foundation payment, witness, and security footage corroborate identity. She says I do not lie on the live stream and ruins the image event. The adults refuse to use her for PR and tell her you are my daughter, not my bodyguard.'}])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+ assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
+ assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 def test_elder_remittance_care_integrity():
  from studio.elder_remittance_care_integrity import evaluate_elder_remittance_care_integrity as ev
@@ -5867,6 +5869,8 @@ def test_elder_remittance_care_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+ assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
+ assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 
 def test_folk_ecological_reciprocity_integrity():
@@ -5877,6 +5881,8 @@ def test_folk_ecological_reciprocity_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+ assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
+ assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 
 def test_education_theft_false_poverty_integrity():
@@ -5887,6 +5893,8 @@ def test_education_theft_false_poverty_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+ assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
+ assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 
 def test_funeral_fake_death_reversal_integrity():
@@ -5897,6 +5905,8 @@ def test_funeral_fake_death_reversal_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+ assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
+ assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
 
 
 def test_funeral_fake_death_reversal_precision():
@@ -5909,3 +5919,13 @@ def test_funeral_fake_death_reversal_precision():
  assert out['applies']
  assert out['checks']['opening_reveals_fake_death_scheme_and_material_stakes_immediately'] is False
  assert out['checks']['ending_restores_autonomy_before_replacement_romance'] is False
+
+
+def test_supernatural_consent_rules_integrity():
+ from studio.supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity as ev
+ p={'logline':'A cheap young shaman protects a princess from a demon groom that takes brides under supernatural wedding rules while she is being sent west into an arranged marriage.'}
+ a={'ending_payoff':'After the demon gets three asks and silence counts as yes, she says no out loud, chooses to go east toward the sea, witnesses protect the lie, and seashells appear at the shrine every year.'}
+ sc={'summary':'The spirit thinks it is a groom, a wedding that never stopped. It cannot touch a woman it has not asked, gets three asks, and has to leave if she says no. She has never in her life said no to father or ministers and admits at least this one asked. The shaman tells her the hungry thing only makes coercion look like a choice, refuses to choose for her, and asks where she wants to go.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.7
+ assert ev({'logline':'A dragon attacks a castle.'},{},[])['applies'] is False
