@@ -7015,3 +7015,14 @@ def test_pr9_thirteenth_review_negation_and_scope():
         return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
     assert climax('The captain takes control of the Titan and hands full control back, then the crew calibrates the relic.') is False
     assert climax('The crew destroys the collar vital to the raiders’ plan, then frees and calms the Titan.') is True
+
+
+def test_service_dignity_institutional_repair_integrity():
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as ev
+    p={'logline':'A billionaire secretly uses a dead card at a restaurant. When his date laughs on camera, a waitress pays the check with her own money and is fired.'}
+    a={'ending':'At the diner he says this is not a test; if she says no he will still come Sunday. She holds the machine, the card went through, and she freely chooses him.'}
+    s=[{'action':'The owner pretends his card bounced because he wants to know what he is worth without the money. The waitress keeps a notebook, payroll stub, receipts, bank records, and ledger because numbers on paper do not argue. House share means tips never reached the server. He works as a dishwasher beside her, pays workers back with interest, tells the camera her name, and learns that if he wants to know something he must ask me first rather than deciding for her. The state subpoenas the payroll records.'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.75
+    assert ev({'logline':'A billionaire romances a model in Paris.'},{},[])['applies'] is False

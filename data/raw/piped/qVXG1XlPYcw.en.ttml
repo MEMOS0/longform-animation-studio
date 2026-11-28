@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:01.166" end="00:00:01.966" style="s2">I&#39;m sorry, sir.</p>
+<p begin="00:00:01.966" end="00:00:02.900" style="s2">It didn&#39;t go through.</p>
+<p begin="00:00:03.333" end="00:00:04.166" style="s2">Run it again.</p>
+<p begin="00:00:09.333" end="00:00:12.700" style="s2">Bad Date Diaries, episode forty-seven. Lobster,</p>
+<p begin="00:00:12.800" end="00:00:14.666" style="s2">champagne, and a card that says no.</p>
+<p begin="00:00:15.366" end="00:00:17.566" style="s2">Aw, look at the big girl&#39;s face.</p>
+<p begin="00:00:17.900" end="00:00:19.566" style="s2">She feels sorry for you!</p>
+<p begin="00:00:21.466" end="00:00:23.400" style="s2">Laugh at me. Not her.</p>
+<p begin="00:00:25.133" end="00:00:26.800" style="s2">Oh, he&#39;s all yours, sweetheart.</p>
+<p begin="00:00:31.400" end="00:00:33.100" style="s2">This machine hates me today, sir.</p>
+<p begin="00:00:33.200" end="00:00:34.333" style="s2">I&#39;ll run it inside.</p>
+<p begin="00:00:40.700" end="00:00:41.500" style="s2">Sorry, Ma.</p>
+<p begin="00:00:50.400" end="00:00:51.333" style="s2">It went through.</p>
+<p begin="00:01:01.800" end="00:01:02.900" style="s2">You&#39;re all set, sir.</p>
+<p begin="00:01:05.266" end="00:01:07.566" style="s2">That was your own money going into my drawer.</p>
+<p begin="00:01:08.733" end="00:01:09.766" style="s2">Maeve, you&#39;re fired.</p>
+<p begin="00:01:20.700" end="00:01:24.266" style="s2">Staff do not pay customers&#39; checks out of their own pockets.</p>
+<p begin="00:01:24.766" end="00:01:26.066" style="s2">This is a restaurant,</p>
+<p begin="00:01:26.266" end="00:01:27.333" style="s2">not a soup kitchen.</p>
+<p begin="00:01:28.133" end="00:01:29.266" style="s2">Four years here.</p>
+<p begin="00:01:29.533" end="00:01:30.600" style="s2">You know the rules.</p>
+<p begin="00:01:31.500" end="00:01:33.200" style="s2">It was my money, Mr. Pell.</p>
+<p begin="00:01:33.966" end="00:01:35.133" style="s2">Nobody lost a cent.</p>
+<p begin="00:01:38.100" end="00:01:42.166" style="s2">Your last check stays with me. Seven-ten, tips</p>
+<p begin="00:01:42.166" end="00:01:44.900" style="s2">included. Until I count this register.</p>
+<p begin="00:01:50.666" end="00:01:52.966" style="s2">Run this one. Give her back her money.</p>
+<p begin="00:01:55.900" end="00:01:57.366" style="s2">Your lunch is paid, sir.</p>
+<p begin="00:01:58.000" end="00:01:59.066" style="s2">If I were you,</p>
+<p begin="00:01:59.100" end="00:02:00.800" style="s2">I&#39;d take the win and go.</p>
+<p begin="00:02:03.133" end="00:02:04.300" style="s2">She didn&#39;t take anything.</p>
+<p begin="00:02:05.333" end="00:02:06.600" style="s2">She paid for my lunch.</p>
+<p begin="00:02:07.200" end="00:02:12.600" style="s2">So why is she the one getting fired?</p>
+<p begin="00:02:13.400" end="00:02:14.800" style="s2">Don&#39;t. He&#39;ll take it out on the other girls.</p>
+<p begin="00:02:15.466" end="00:02:16.900" style="s2">This isn&#39;t about the check, Mae.</p>
+<p begin="00:02:17.133" end="00:02:18.533" style="s2">It&#39;s about your little notebook.</p>
+<p begin="00:02:26.566" end="00:02:30.166" style="s2">A hundred sixty-three eighty. All there. Count it yourself.</p>
+<p begin="00:02:31.100" end="00:02:32.000" style="s2">What&#39;s your name?</p>
+<p begin="00:02:33.100" end="00:02:36.366" style="s2">Howard Pell. General manager. And you are?</p>
+<p begin="00:02:37.300" end="00:02:39.533" style="s2">Nobody. The guy with the bad card.</p>
+<p begin="00:02:40.900" end="00:02:42.000" style="s2">Then we&#39;re done here.</p>
+<p begin="00:02:42.933" end="00:02:45.200" style="s2">No, Mr. Pell. We&#39;re not.</p>
+<p begin="00:02:54.766" end="00:02:55.900" style="s2">Hey. Why&#39;d you do that?</p>
+<p begin="00:02:59.133" end="00:03:01.000" style="s2">I&#39;ve seen what that does to a man&#39;s face.</p>
+<p begin="00:03:01.866" end="00:03:03.200" style="s2">I didn&#39;t want to watch it twice.</p>
+<p begin="00:03:06.566" end="00:03:09.300" style="s2">A hundred and sixty-three bucks. And your job.</p>
+<p begin="00:03:11.566" end="00:03:12.600" style="s2">And eighty cents.</p>
+<p begin="00:03:13.400" end="00:03:14.666" style="s2">Everybody forgets the eighty cents.</p>
+<p begin="00:03:15.866" end="00:03:17.100" style="s2">The envelope said &quot;Ma.&quot;</p>
+<p begin="00:03:19.400" end="00:03:20.666" style="s2">My mom&#39;s heart pills.</p>
+<p begin="00:03:21.533" end="00:03:23.066" style="s2">She&#39;s got enough till Friday morning.</p>
+<p begin="00:03:23.966" end="00:03:25.866" style="s2">Friday&#39;s payday, plus tips,</p>
+<p begin="00:03:26.133" end="00:03:28.466" style="s2">and Mr. Toomey holds them for me till then.</p>
+<p begin="00:03:29.333" end="00:03:30.366" style="s2">It was gonna work.</p>
+<p begin="00:03:30.933" end="00:03:32.866" style="s2">Right up until Pell kept my check.</p>
+<p begin="00:03:36.000" end="00:03:37.800" style="s2">He&#39;s been trying to get rid of me for two years.</p>
+<p begin="00:03:38.766" end="00:03:43.066" style="s2">You just had bad luck. And worse taste in women.</p>
+<p begin="00:03:46.300" end="00:03:47.600" style="s2">So what do you want from me?</p>
+<p begin="00:03:50.333" end="00:03:52.200" style="s2">Want? It&#39;s Tuesday.</p>
+<p begin="00:03:52.666" end="00:03:56.300" style="s2">Somebody needed a hand. I&#39;m Nico.</p>
+<p begin="00:03:58.133" end="00:03:59.366" style="s2">Happy Tuesday, Nico.</p>
+<p begin="00:04:06.666" end="00:04:07.766" style="s2">She dropped this.</p>
+<p begin="00:04:08.533" end="00:04:10.166" style="s2">Toomey&#39;s is on her way home,</p>
+<p begin="00:04:10.166" end="00:04:12.333" style="s2">and she can&#39;t get there till Friday.</p>
+<p begin="00:04:13.133" end="00:04:14.700" style="s2">You wanna do something?</p>
+<p begin="00:04:15.300" end="00:04:16.300" style="s2">Take it to them.</p>
+<p begin="00:04:19.400" end="00:04:21.500" style="s2">Nice try. Give me your number.</p>
+<p begin="00:04:21.966" end="00:04:23.600" style="s2">If she wants to settle up for lunch,</p>
+<p begin="00:04:23.600" end="00:04:24.533" style="s2">I&#39;ll call you.</p>
+<p begin="00:04:37.466" end="00:04:38.266" style="s2">Number twelve. She</p>
+<p begin="00:04:39.100" end="00:04:40.866" style="s2">laughed, the waitress paid,</p>
+<p begin="00:04:41.133" end="00:04:42.666" style="s2">and the waitress got fired.</p>
+<p begin="00:04:43.000" end="00:04:44.066" style="s2">I was there, Sal.</p>
+<p begin="00:04:44.900" end="00:04:47.333" style="s2">Ten years you been handing out that dead card.</p>
+<p begin="00:04:48.300" end="00:04:51.000" style="s2">Ever since Lauren left your ring on the bread plate.</p>
+<p begin="00:04:52.266" end="00:04:55.466" style="s2">Eleven women. Every one of &#39;em got up and walked.</p>
+<p begin="00:04:56.400" end="00:04:58.800" style="s2">Last night you said, one more.</p>
+<p begin="00:04:59.366" end="00:05:00.333" style="s2">Twelve&#39;s enough.</p>
+<p begin="00:05:03.066" end="00:05:03.966" style="s2">Twelve&#39;s enough.</p>
+<p begin="00:05:07.400" end="00:05:08.466" style="s2">Ten years, kid.</p>
+<p begin="00:05:09.133" end="00:05:10.566" style="s2">You never once thought about what</p>
+<p begin="00:05:10.566" end="00:05:11.966" style="s2">you&#39;d do if one of &#39;em stayed.</p>
+<p begin="00:05:17.966" end="00:05:19.333" style="s2">Who owns that restaurant?</p>
+<p begin="00:05:20.400" end="00:05:21.733" style="s2">We own the dock, kid.</p>
+<p begin="00:05:21.866" end="00:05:22.700" style="s2">They just rent.</p>
+<p begin="00:05:23.900" end="00:05:25.800" style="s2">Halloran Hospitality runs the place.</p>
+<p begin="00:05:25.800" end="00:05:27.166" style="s2">Three months behind on the rent.</p>
+<p begin="00:05:28.533" end="00:05:30.766" style="s2">Grant Halloran. Sits on your board.</p>
+<p begin="00:05:33.800" end="00:05:35.166" style="s2">Get me their lease tonight.</p>
+<p begin="00:05:40.733" end="00:05:42.766" style="s2">Toomey&#39;s first. Before they close.</p>
+<p begin="00:05:43.133" end="00:05:44.000" style="s2">Toomey&#39;s first.</p>
+<p begin="00:05:59.160" end="00:06:01.040" style="s2">Mr. Toomey, it&#39;s Maeve Doherty.</p>
+<p begin="00:06:02.130" end="00:06:07.690" style="s2">Can you hold Ma&#39;s pills till Friday? I&#39;ll have it Friday. I promise. Friday&#39;s fine, Maeve.</p>
+<p begin="00:06:09.133" end="00:06:09.933" style="s2">Wish your mother a happy birthday.</p>
+<p begin="00:06:12.066" end="00:06:17.600" style="s2">I will.</p>
+<p begin="00:06:17.933" end="00:06:20.333" style="s2">Pell&#39;s telling everybody the register came up short.</p>
+<p begin="00:06:20.533" end="00:06:22.000" style="s2">He&#39;s not giving you that check.</p>
+<p begin="00:06:22.200" end="00:06:24.666" style="s2">Not Friday. Not ever.</p>
+<p begin="00:06:25.133" end="00:06:26.566" style="s2">The register wasn&#39;t short.</p>
+<p begin="00:06:26.966" end="00:06:29.000" style="s2">You know that. I know that.</p>
+<p begin="00:06:29.100" end="00:06:29.966" style="s2">Where are you?</p>
+<p begin="00:06:30.666" end="00:06:31.566" style="s2">End of the line.</p>
+<p begin="00:06:34.266" end="00:06:36.066" style="s2">It&#39;s two o&#39;clock on Ma&#39;s birthday, Inez.</p>
+<p begin="00:06:37.566" end="00:06:40.200" style="s2">I can&#39;t walk in that door and tell her I got fired.</p>
+<p begin="00:06:45.000" end="00:06:47.366" style="s2">So I&#39;m sitting here till my shift&#39;s over.</p>
+<p begin="00:06:48.066" end="00:06:50.133" style="s2">You want me to come?</p>
+<p begin="00:06:50.966" end="00:06:52.933" style="s2">No. Get back before he notices you&#39;re gone.</p>
+<p begin="00:07:19.766" end="00:07:20.533" style="s2">Two minutes, sir.</p>
+<p begin="00:07:20.533" end="00:07:21.333" style="s2">I&#39;ll be quick.</p>
+<p begin="00:07:26.100" end="00:07:28.100" style="s2">Rose Doherty. Two thirty-eight.</p>
+<p begin="00:07:31.866" end="00:07:34.566" style="s2">Sir, I can&#39;t discuss a customer&#39;s account.</p>
+<p begin="00:07:36.066" end="00:07:37.800" style="s2">Then don&#39;t. Just count.</p>
+<p begin="00:07:39.600" end="00:07:42.300" style="s2">This one, and the next eleven.</p>
+<p begin="00:07:42.900" end="00:07:43.933" style="s2">The whole year.</p>
+<p begin="00:07:55.400" end="00:07:56.800" style="s2">Twenty-eight fifty-six.</p>
+<p begin="00:07:57.133" end="00:07:58.766" style="s2">And who do I say paid it?</p>
+<p begin="00:08:00.566" end="00:08:03.533" style="s2">Nobody. Call her tomorrow morning and say it went through.</p>
+<p begin="00:08:03.533" end="00:08:04.500" style="s2">That&#39;s all you say.</p>
+<p begin="00:08:06.600" end="00:08:08.766" style="s2">The Dohertys don&#39;t like owing people.</p>
+<p begin="00:08:08.866" end="00:08:10.166" style="s2">Then she doesn&#39;t owe anybody.</p>
+<p begin="00:08:15.300" end="00:08:16.466" style="s2">Happy birthday, Ma.</p>
+<p begin="00:08:22.066" end="00:08:24.200" style="s2">Mrs. Kelly upstairs sent me this.</p>
+<p begin="00:08:24.800" end="00:08:26.466" style="s2">Two million people watched</p>
+<p begin="00:08:26.466" end="00:08:28.400" style="s2">my daughter buy a stranger&#39;s lobster.</p>
+<p begin="00:08:32.000" end="00:08:35.733" style="s2">This morning, on those steps, you promised me.</p>
+<p begin="00:08:36.066" end="00:08:38.500" style="s2">That envelope goes to the pharmacy.</p>
+<p begin="00:08:38.933" end="00:08:40.300" style="s2">Not to stray cats.</p>
+<p begin="00:08:40.900" end="00:08:42.800" style="s2">Not to strangers with nice eyes.</p>
+<p begin="00:08:43.933" end="00:08:46.366" style="s2">He looked like somebody pulled the floor out from under him,</p>
+<p begin="00:08:46.366" end="00:08:48.400" style="s2">Ma. Like Dad that night.</p>
+<p begin="00:08:52.133" end="00:08:53.666" style="s2">Eighteen years ago tonight.</p>
+<p begin="00:08:59.600" end="00:09:02.666" style="s2">And Pell&#39;s keeping my last check. Seven-ten.</p>
+<p begin="00:09:03.500" end="00:09:04.500" style="s2">Over a lunch?</p>
+<p begin="00:09:05.100" end="00:09:06.200" style="s2">Over my notebook.</p>
+<p begin="00:09:06.600" end="00:09:09.366" style="s2">He takes a &quot;house share&quot; out of our tips.</p>
+<p begin="00:09:11.933" end="00:09:13.533" style="s2">It&#39;s right there on my stub.</p>
+<p begin="00:09:13.566" end="00:09:14.933" style="s2">Says it goes upstairs.</p>
+<p begin="00:09:15.366" end="00:09:17.166" style="s2">Inez calls it stealing.</p>
+<p begin="00:09:17.500" end="00:09:19.100" style="s2">I can&#39;t prove where it goes.</p>
+<p begin="00:09:24.166" end="00:09:27.533" style="s2">Your father always said, numbers on paper don&#39;t argue.</p>
+<p begin="00:09:29.366" end="00:09:30.533" style="s2">Then I need more paper.</p>
+<p begin="00:09:32.066" end="00:09:33.133" style="s2">And my pills?</p>
+<p begin="00:09:34.900" end="00:09:36.700" style="s2">Mr. Toomey&#39;s holding them till Friday.</p>
+<p begin="00:09:37.933" end="00:09:40.366" style="s2">And the insurance appeal&#39;s still out.</p>
+<p begin="00:09:42.766" end="00:09:44.333" style="s2">Maeve? It&#39;s Toomey.</p>
+<p begin="00:09:44.666" end="00:09:45.733" style="s2">Your mother&#39;s prescription.</p>
+<p begin="00:09:46.100" end="00:09:47.000" style="s2">It went through.</p>
+<p begin="00:09:48.500" end="00:09:49.366" style="s2">It went through?</p>
+<p begin="00:09:50.666" end="00:09:52.066" style="s2">Ma! The appeal!</p>
+<p begin="00:09:52.266" end="00:09:53.066" style="s2">It went through!</p>
+<p begin="00:09:53.400" end="00:09:55.566" style="s2">About time those crooks paid for something!</p>
+<p begin="00:09:56.566" end="00:09:58.100" style="s2">Come pick them up whenever you like.</p>
+<p begin="00:10:04.800" end="00:10:06.166" style="s2">Your lobster guy took</p>
+<p begin="00:10:06.166" end="00:10:08.266" style="s2">that pharmacy slip to Toomey&#39;s last night.</p>
+<p begin="00:10:08.933" end="00:10:10.566" style="s2">And he&#39;s called me three times</p>
+<p begin="00:10:10.700" end="00:10:12.833" style="s2">asking how to pay you back for lunch.</p>
+<p begin="00:10:12.833" end="00:10:14.370" style="s2">Three times?</p>
+<p begin="00:10:15.533" end="00:10:18.100" style="s2">He sounds like a guy who&#39;d sell a kidney to do it.</p>
+<p begin="00:10:19.666" end="00:10:20.666" style="s2">Send him the address.</p>
+<p begin="00:10:21.066" end="00:10:22.366" style="s2">I&#39;ll tell him to his face.</p>
+<p begin="00:10:23.666" end="00:10:25.800" style="s2">A guy whose card just got declined</p>
+<p begin="00:10:25.800" end="00:10:27.600" style="s2">doesn&#39;t borrow money to pay me back.</p>
+<p begin="00:10:30.066" end="00:10:32.066" style="s2">Inez said you wanted me here in person.</p>
+<p begin="00:10:32.766" end="00:10:34.666" style="s2">I dropped your slip off at Toomey&#39;s.</p>
+<p begin="00:10:36.000" end="00:10:37.500" style="s2">And I came to pay you back.</p>
+<p begin="00:10:42.700" end="00:10:44.066" style="s2">So you&#39;re the lobster.</p>
+<p begin="00:10:44.666" end="00:10:45.466" style="s2">Yes, ma&#39;am.</p>
+<p begin="00:10:47.933" end="00:10:50.066" style="s2">Keep it. My dad had a rule.</p>
+<p begin="00:10:50.600" end="00:10:53.133" style="s2">A man out of work keeps his first two paychecks.</p>
+<p begin="00:10:53.366" end="00:10:54.300" style="s2">The third one,</p>
+<p begin="00:10:54.466" end="00:10:55.533" style="s2">he pays you back.</p>
+<p begin="00:10:58.366" end="00:10:59.733" style="s2">What if I don&#39;t have a job?</p>
+<p begin="00:11:00.500" end="00:11:01.466" style="s2">Then get one.</p>
+<p begin="00:11:02.133" end="00:11:04.000" style="s2">Benny saw the video and called last night.</p>
+<p begin="00:11:04.600" end="00:11:06.600" style="s2">His place, place on Dorchester Avenue needs a</p>
+<p begin="00:11:06.600" end="00:11:08.500" style="s2">morning waitress and a dishwasher.</p>
+<p begin="00:11:08.566" end="00:11:09.900" style="s2">I am the waitress.</p>
+<p begin="00:11:10.266" end="00:11:11.100" style="s2">Fifteen an hour,</p>
+<p begin="00:11:11.200" end="00:11:12.200" style="s2">breakfast included.</p>
+<p begin="00:11:12.666" end="00:11:14.533" style="s2">Starts tomorrow, five a.m.</p>
+<p begin="00:11:15.333" end="00:11:16.500" style="s2">I will take it.</p>
+<p begin="00:11:18.000" end="00:11:18.933" style="s2">Nico what?</p>
+<p begin="00:11:19.266" end="00:11:20.800" style="s2">Benny is gonna want a last name.</p>
+<p begin="00:11:24.166" end="00:11:25.066" style="s2">Just Nico.</p>
+<p begin="00:11:26.100" end="00:11:28.066" style="s2">Okay. Just Nico.</p>
+<p begin="00:11:30.333" end="00:11:31.133" style="s2">My daughter gives</p>
+<p begin="00:11:31.430" end="00:11:35.590" style="s2">till there&#39;s nothing left. If you came up these steps to take something,</p>
+<p begin="00:11:35.590" end="00:11:36.790" style="s2">turn around now.</p>
+<p begin="00:11:37.500" end="00:11:42.260" style="s2">I didn&#39;t come to take anything, ma&#39;am. The ones with nice eyes always say that.</p>
+<p begin="00:11:47.400" end="00:11:48.733" style="s2">Frank Doherty&#39;s girl.</p>
+<p begin="00:11:49.533" end="00:11:51.800" style="s2">Your father brought my mail for twenty years.</p>
+<p begin="00:11:52.366" end="00:11:53.400" style="s2">Never once late.</p>
+<p begin="00:11:54.566" end="00:11:55.900" style="s2">Then I&#39;d better not be.</p>
+<p begin="00:11:57.166" end="00:11:59.966" style="s2">Tables are yours. Sink&#39;s yours.</p>
+<p begin="00:12:02.333" end="00:12:04.200" style="s2">Worst dishwasher I ever hired.</p>
+<p begin="00:12:11.966" end="00:12:13.900" style="s2">Ferrante. Huh.</p>
+<p begin="00:12:14.333" end="00:12:15.333" style="s2">Please don&#39;t tell her.</p>
+<p begin="00:12:15.466" end="00:12:16.466" style="s2">I&#39;ll tell her myself.</p>
+<p begin="00:12:19.800" end="00:12:20.900" style="s2">I won&#39;t tell her.</p>
+<p begin="00:12:21.333" end="00:12:22.700" style="s2">But if she asks me,</p>
+<p begin="00:12:22.700" end="00:12:24.100" style="s2">I&#39;m not lying for you.</p>
+<p begin="00:12:27.200" end="00:12:29.100" style="s2">Pay&#39;s Fridays. A week behind.</p>
+<p begin="00:12:35.733" end="00:12:39.900" style="s2">Halloran&#39;s lease on Marlowe&#39;s. Bought out, the whole operation.</p>
+<p begin="00:12:40.533" end="00:12:42.100" style="s2">You own the restaurant now,</p>
+<p begin="00:12:42.100" end="00:12:43.600" style="s2">not just the dirt under it.</p>
+<p begin="00:12:53.900" end="00:12:54.800" style="s2">Halloran called.</p>
+<p begin="00:12:55.333" end="00:12:57.000" style="s2">He&#39;s not happy you bought him out.</p>
+<p begin="00:12:57.466" end="00:12:58.766" style="s2">Then he should&#39;ve paid his rent.</p>
+<p begin="00:12:59.566" end="00:13:01.133" style="s2">And kept a manager who doesn&#39;t fire</p>
+<p begin="00:13:01.133" end="00:13:02.666" style="s2">a waitress for paying a check.</p>
+<p begin="00:13:06.800" end="00:13:07.966" style="s2">Why the sink, kid?</p>
+<p begin="00:13:08.533" end="00:13:09.700" style="s2">Tell her who you are.</p>
+<p begin="00:13:10.166" end="00:13:11.900" style="s2">You could buy her mother a new heart.</p>
+<p begin="00:13:12.900" end="00:13:14.800" style="s2">She won&#39;t take a dime she didn&#39;t earn.</p>
+<p begin="00:13:15.733" end="00:13:17.266" style="s2">And for once in my life,</p>
+<p begin="00:13:17.933" end="00:13:19.900" style="s2">I want to know what I&#39;m worth without the money.</p>
+<p begin="00:13:20.866" end="00:13:23.166" style="s2">And when she finds out who you are?</p>
+<p begin="00:13:24.400" end="00:13:28.600" style="s2">I&#39;ll tell her first. You better.</p>
+<p begin="00:13:33.600" end="00:13:36.466" style="s2">Just Nico! Plates for table three! Coming!</p>
+<p begin="00:13:43.333" end="00:13:44.300" style="s2">That&#39;s the boss.</p>
+<p begin="00:13:45.366" end="00:13:47.333" style="s2">That&#39;s the boss in a lobster bib.</p>
+<p begin="00:13:52.266" end="00:13:53.266" style="s2">Put it away.</p>
+<p begin="00:13:54.366" end="00:13:55.200" style="s2">I&#39;m just saying—</p>
+<p begin="00:13:55.733" end="00:13:56.966" style="s2">A fifth of it.</p>
+<p begin="00:13:58.300" end="00:14:00.133" style="s2">Nobody sends that to anybody.</p>
+<p begin="00:14:01.400" end="00:14:03.133" style="s2">Year he rebuilt this company,</p>
+<p begin="00:14:03.166" end="00:14:04.933" style="s2">he handed us a fifth of it.</p>
+<p begin="00:14:05.566" end="00:14:06.966" style="s2">That&#39;s not ours to post.</p>
+<p begin="00:14:09.133" end="00:14:10.466" style="s2">Part two, you guys.</p>
+<p begin="00:14:10.800" end="00:14:13.200" style="s2">Who pays for a total stranger&#39;s lobster?</p>
+<p begin="00:14:13.700" end="00:14:14.900" style="s2">Somebody who&#39;s shopping.</p>
+<p begin="00:14:41.300" end="00:14:43.066" style="s2">Benny, who keeps leaving me coffee?</p>
+<p begin="00:14:44.466" end="00:14:45.566" style="s2">Don&#39;t ask me.</p>
+<p begin="00:14:57.100" end="00:14:59.000" style="s2">Thank you. Really. I&#39;m good.</p>
+<p begin="00:14:59.466" end="00:15:00.266" style="s2">Yeah.</p>
+<p begin="00:15:09.400" end="00:15:12.000" style="s2">The girls at Marlowe&#39;s still get the house share taken out.</p>
+<p begin="00:15:12.300" end="00:15:13.400" style="s2">This goes to them.</p>
+<p begin="00:15:17.066" end="00:15:19.066" style="s2">Your father would have done the same thing.</p>
+<p begin="00:15:29.366" end="00:15:32.500" style="s2">Just Nico. Ma does stew on Sundays.</p>
+<p begin="00:15:32.733" end="00:15:34.200" style="s2">She wants a better look at you.</p>
+<p begin="00:15:36.366" end="00:15:37.533" style="s2">Then she&#39;ll get one.</p>
+<p begin="00:15:42.700" end="00:15:44.200" style="s2">Nobody asked you to fix that.</p>
+<p begin="00:15:45.266" end="00:15:46.333" style="s2">Nobody had to, ma&#39;am.</p>
+<p begin="00:15:51.500" end="00:15:52.566" style="s2">Who&#39;s in the car?</p>
+<p begin="00:15:53.866" end="00:15:54.666" style="s2">A friend.</p>
+<p begin="00:15:55.200" end="00:15:57.366" style="s2">A friend who sits in the car through supper?</p>
+<p begin="00:15:58.266" end="00:15:59.533" style="s2">He likes the radio.</p>
+<p begin="00:16:05.600" end="00:16:06.966" style="s2">Those are working hands.</p>
+<p begin="00:16:07.300" end="00:16:12.166" style="s2">So why do you eat like a man who&#39;s never been hungry? Ma.</p>
+<p begin="00:16:17.933" end="00:16:19.533" style="s2">I was hungry once, ma&#39;am.</p>
+<p begin="00:16:19.766" end="00:16:20.900" style="s2">When I was nineteen.</p>
+<p begin="00:16:21.966" end="00:16:23.600" style="s2">I try not to look like it.</p>
+<p begin="00:16:26.100" end="00:16:28.100" style="s2">Nico. Eat your stew.</p>
+<p begin="00:16:45.700" end="00:16:48.900" style="s2">Mae. Pell just put up a notice. New owner.</p>
+<p begin="00:16:49.333" end="00:16:50.733" style="s2">Staff meeting Friday, noon.</p>
+<p begin="00:16:51.000" end="00:16:52.800" style="s2">Anybody who&#39;s owed wages, come.</p>
+<p begin="00:16:53.533" end="00:16:54.566" style="s2">Who&#39;s the new owner?</p>
+<p begin="00:16:54.966" end="00:16:56.766" style="s2">Doesn&#39;t say. Just &quot;management.&quot;</p>
+<p begin="00:17:04.533" end="00:17:06.000" style="s2">There&#39;s something I need to tell you.</p>
+<p begin="00:17:06.600" end="00:17:07.766" style="s2">Then I go first.</p>
+<p begin="00:17:08.666" end="00:17:11.000" style="s2">My mother has a whole theory about your tattoos.</p>
+<p begin="00:17:11.300" end="00:17:12.366" style="s2">What&#39;s the compass?</p>
+<p begin="00:17:14.800" end="00:17:15.866" style="s2">My dad&#39;s boat.</p>
+<p begin="00:17:16.600" end="00:17:18.933" style="s2">I was nineteen when the bank came for it.</p>
+<p begin="00:17:19.900" end="00:17:21.666" style="s2">I wanted to remember the way home.</p>
+<p begin="00:17:23.333" end="00:17:26.366" style="s2">And the bird?</p>
+<p begin="00:17:26.733" end="00:17:27.533" style="s2">A swallow. For my mother.</p>
+<p begin="00:17:28.900" end="00:17:38.466" style="s2">Sailors say swallows always come back. Did she? No.</p>
+<p begin="00:17:39.166" end="00:17:41.766" style="s2">My turn. That day. Why&#39;d you pay for me?</p>
+<p begin="00:17:42.266" end="00:17:43.333" style="s2">Eighteen years ago,</p>
+<p begin="00:17:43.566" end="00:17:44.933" style="s2">on Ma&#39;s birthday,</p>
+<p begin="00:17:46.066" end="00:17:49.000" style="s2">my dad saved up for two months and took us to Marlowe&#39;s.</p>
+<p begin="00:17:49.666" end="00:17:50.800" style="s2">Ma wore her good dress.</p>
+<p begin="00:17:51.766" end="00:17:53.000" style="s2">His card got declined.</p>
+<p begin="00:17:56.266" end="00:17:58.566" style="s2">The waiter said it loud enough for the whole terrace.</p>
+<p begin="00:17:59.966" end="00:18:01.766" style="s2">Four guys at the next table laughed.</p>
+<p begin="00:18:04.300" end="00:18:06.366" style="s2">He left his watch with the manager and walked</p>
+<p begin="00:18:06.466" end="00:18:08.200" style="s2">twenty blocks to borrow forty dollars.</p>
+<p begin="00:18:09.733" end="00:18:12.133" style="s2">Ma and I sat at that table and waited for him.</p>
+<p begin="00:18:12.733" end="00:18:15.700" style="s2">How old were you?</p>
+<p begin="00:18:17.800" end="00:18:19.566" style="s2">Nine. Nothing ever hurt him like that night.</p>
+<p begin="00:18:25.066" end="00:18:26.100" style="s2">The week we buried him,</p>
+<p begin="00:18:26.100" end="00:18:27.466" style="s2">I went and got a job there.</p>
+<p begin="00:18:29.366" end="00:18:30.866" style="s2">I knew it would happen again.</p>
+<p begin="00:18:31.466" end="00:18:33.600" style="s2">And this time I&#39;d be the one holding the machine.</p>
+<p begin="00:18:35.166" end="00:18:36.266" style="s2">Four years I waited.</p>
+<p begin="00:18:37.266" end="00:18:38.500" style="s2">And then there you were.</p>
+<p begin="00:18:44.400" end="00:18:45.500" style="s2">Maeve, that card—</p>
+<p begin="00:18:48.033" end="00:18:49.966" style="s2">That&#39;s mine. Tell me tomorrow.</p>
+<p begin="00:19:02.666" end="00:19:06.066" style="s2">Benny, I need my break early. Go.</p>
+<p begin="00:19:09.966" end="00:19:10.966" style="s2">Mr. Toomey,</p>
+<p begin="00:19:11.733" end="00:19:13.000" style="s2">somebody made a mistake.</p>
+<p begin="00:19:13.300" end="00:19:15.800" style="s2">The insurance says they denied the appeal.</p>
+<p begin="00:19:16.266" end="00:19:18.700" style="s2">But you told me it went through two weeks ago,</p>
+<p begin="00:19:18.700" end="00:19:20.733" style="s2">and Ma&#39;s been taking them every day.</p>
+<p begin="00:19:21.300" end="00:19:23.066" style="s2">We don&#39;t keep what isn&#39;t ours.</p>
+<p begin="00:19:29.600" end="00:19:34.966" style="s2">There&#39;s no mistake, Maeve. A man paid. Cash.</p>
+<p begin="00:19:34.966" end="00:19:38.133" style="s2">The whole year. He asked me not to say a word.</p>
+<p begin="00:19:39.066" end="00:19:41.200" style="s2">But I won&#39;t lie to Frank Doherty&#39;s daughter.</p>
+<p begin="00:19:42.600" end="00:19:43.400" style="s2">What man?</p>
+<p begin="00:19:44.766" end="00:19:47.966" style="s2">Tall. A compass on the back of his hand.</p>
+<p begin="00:19:54.266" end="00:19:57.366" style="s2">A dishwasher with a man waiting in a car.</p>
+<p begin="00:19:57.933" end="00:20:00.666" style="s2">Twenty-eight hundred and fifty-six dollars, cash.</p>
+<p begin="00:20:02.466" end="00:20:04.266" style="s2">Same day his card gets declined.</p>
+<p begin="00:20:05.100" end="00:20:08.133" style="s2">Two weeks, and he still won&#39;t tell me his last name.</p>
+<p begin="00:20:12.133" end="00:20:14.166" style="s2">I was never scared of the tattoos.</p>
+<p begin="00:20:14.466" end="00:20:16.666" style="s2">Your uncle&#39;s got a mermaid on his chest.</p>
+<p begin="00:20:18.600" end="00:20:20.533" style="s2">It&#39;s the secrets that scare me.</p>
+<p begin="00:20:21.000" end="00:20:23.600" style="s2">Ma, around here, a guy with a driver,</p>
+<p begin="00:20:23.866" end="00:20:26.566" style="s2">a pocket full of cash, and no last name—</p>
+<p begin="00:20:27.800" end="00:20:29.366" style="s2">We both know what that is.</p>
+<p begin="00:20:58.966" end="00:21:00.533" style="s2">Seven-ten. Your check.</p>
+<p begin="00:21:00.800" end="00:21:05.566" style="s2">Sign this, and it&#39;s yours. I got fired.</p>
+<p begin="00:21:06.166" end="00:21:07.500" style="s2">You want me to sign a lie.</p>
+<p begin="00:21:08.366" end="00:21:09.700" style="s2">Nobody&#39;s calling it a lie.</p>
+<p begin="00:21:13.900" end="00:21:15.700" style="s2">Somebody new owns Marlowe&#39;s,</p>
+<p begin="00:21:16.000" end="00:21:16.866" style="s2">and all of a sudden</p>
+<p begin="00:21:16.866" end="00:21:18.500" style="s2">you drive my check across town.</p>
+<p begin="00:21:20.100" end="00:21:21.766" style="s2">What are you sweating about, Mr. Pell?</p>
+<p begin="00:21:23.733" end="00:21:24.800" style="s2">Give me the notebook.</p>
+<p begin="00:21:32.133" end="00:21:33.100" style="s2">She said no.</p>
+<p begin="00:21:34.466" end="00:21:35.800" style="s2">And what are you, her muscle?</p>
+<p begin="00:21:37.466" end="00:21:38.566" style="s2">I wash dishes.</p>
+<p begin="00:21:39.666" end="00:21:43.300" style="s2">Pay those girls back what you took. Before noon tomorrow.</p>
+<p begin="00:21:47.333" end="00:21:48.633" style="s2">Everything okay, boss?</p>
+<p begin="00:21:49.000" end="00:21:51.333" style="s2">Boss? A dishwasher with a driver.</p>
+<p begin="00:21:51.566" end="00:21:52.933" style="s2">Maeve, ask him where his money comes from.</p>
+<p begin="00:21:53.766" end="00:21:56.366" style="s2">Who&#39;s he? And why&#39;s he calling you boss?</p>
+<p begin="00:21:56.800" end="00:21:58.200" style="s2">Who put a year of my mom&#39;s heart</p>
+<p begin="00:21:58.200" end="00:22:00.300" style="s2">pills on Toomey&#39;s counter, in cash?</p>
+<p begin="00:22:02.766" end="00:22:03.566" style="s2">I did.</p>
+<p begin="00:22:05.933" end="00:22:08.100" style="s2">Are you one of those guys, Nico? Yes</p>
+<p begin="00:22:11.266" end="00:22:13.133" style="s2">or no.</p>
+<p begin="00:22:15.566" end="00:22:17.100" style="s2">No. Every dollar I have is clean.</p>
+<p begin="00:22:18.966" end="00:22:20.100" style="s2">I hid my name.</p>
+<p begin="00:22:20.733" end="00:22:21.766" style="s2">That&#39;s on me.</p>
+<p begin="00:22:25.300" end="00:22:27.733" style="s2">I can&#39;t take one more thing from you that I can&#39;t check.</p>
+<p begin="00:22:28.466" end="00:22:30.333" style="s2">Then come to Marlowe&#39;s tomorrow at noon.</p>
+<p begin="00:22:30.733" end="00:22:32.466" style="s2">Every word, you can check.</p>
+<p begin="00:22:41.900" end="00:22:43.400" style="s2">I told you about my dad.</p>
+<p begin="00:22:44.266" end="00:22:45.866" style="s2">I never told anybody that.</p>
+<p begin="00:22:46.566" end="00:22:47.966" style="s2">Don&#39;t walk me to the bus.</p>
+<p begin="00:23:02.366" end="00:23:04.900" style="s2">He asked you to come somewhere everybody can see.</p>
+<p begin="00:23:05.533" end="00:23:07.000" style="s2">Liars don&#39;t invite witnesses.</p>
+<p begin="00:23:08.800" end="00:23:10.300" style="s2">And if he&#39;s lying anyway?</p>
+<p begin="00:23:10.566" end="00:23:11.933" style="s2">Then you&#39;ll have your notebook.</p>
+<p begin="00:23:12.166" end="00:23:13.866" style="s2">Go. Take it with you.</p>
+<p begin="00:23:18.600" end="00:23:22.733" style="s2">Every one of those lights pays you rent, kid. I know.</p>
+<p begin="00:23:24.566" end="00:23:26.933" style="s2">You built a trap to catch a gold digger.</p>
+<p begin="00:23:27.133" end="00:23:28.166" style="s2">Look who&#39;s in it.</p>
+<p begin="00:23:35.866" end="00:23:39.100" style="s2">She&#39;ll think it&#39;s a sponsorship letter.</p>
+<p begin="00:23:54.933" end="00:23:58.100" style="s2">Hi, guys! The new owner of Marlowe&#39;s personally invited me.</p>
+<p begin="00:23:58.200" end="00:24:00.700" style="s2">Sponsorship? Maybe! Stay tuned!</p>
+<p begin="00:24:01.133" end="00:24:02.166" style="s2">You&#39;re not staff.</p>
+<p begin="00:24:05.100" end="00:24:08.366" style="s2">The notice says anybody who&#39;s owed. She&#39;s owed.</p>
+<p begin="00:24:11.000" end="00:24:15.200" style="s2">Oh my God, you guys. The big girl from Lobster Guy&#39;s lunch!</p>
+<p begin="00:24:15.500" end="00:24:16.800" style="s2">Did he ever pay you back?</p>
+<p begin="00:24:22.066" end="00:24:24.566" style="s2">My name is Maeve. And not yet.</p>
+<p begin="00:24:29.466" end="00:24:31.700" style="s2">Lobster Guy! Nice suit.</p>
+<p begin="00:24:32.266" end="00:24:33.533" style="s2">Who&#39;d you borrow it from?</p>
+<p begin="00:24:34.700" end="00:24:37.366" style="s2">Sir, this is a private staff meeting. Mr.</p>
+<p begin="00:24:38.533" end="00:24:41.733" style="s2">Pell. This is Nico Ferrante.</p>
+<p begin="00:24:42.100" end="00:24:45.700" style="s2">He owns Marlowe&#39;s. And the dock you&#39;re standing on.</p>
+<p begin="00:24:55.666" end="00:24:58.066" style="s2">You wanted things you can check. Start here.</p>
+<p begin="00:25:02.100" end="00:25:05.400" style="s2">Marlowe&#39;s bank records. Fifty-eight thousand dollars</p>
+<p begin="00:25:05.400" end="00:25:07.433" style="s2">in tips this year that never reached a server.</p>
+<p begin="00:25:08.400" end="00:25:10.366" style="s2">You can&#39;t prove whose money that was.</p>
+<p begin="00:25:14.400" end="00:25:18.800" style="s2">March ninth. My tables left two hundred and twelve in tips.</p>
+<p begin="00:25:19.166" end="00:25:21.666" style="s2">I got paid one-eighty and twenty cents.</p>
+<p begin="00:25:22.533" end="00:25:25.066" style="s2">Two years of this. Every shift.</p>
+<p begin="00:25:26.666" end="00:25:29.333" style="s2">My father used to say, numbers on paper don&#39;t argue.</p>
+<p begin="00:25:33.900" end="00:25:37.266" style="s2">Every server gets back what was taken, with interest.</p>
+<p begin="00:25:38.000" end="00:25:39.800" style="s2">Out of your pocket, Mr. Pell.</p>
+<p begin="00:25:40.000" end="00:25:43.800" style="s2">These records go to the state&#39;s Fair Labor Division today.</p>
+<p begin="00:25:44.133" end="00:25:45.366" style="s2">Leave your keys with Inez.</p>
+<p begin="00:25:45.366" end="00:25:46.800" style="s2">The terrace, hers, is hers.</p>
+<p begin="00:25:54.600" end="00:25:55.700" style="s2">And her check.</p>
+<p begin="00:25:56.100" end="00:25:58.300" style="s2">Your pay. Your job,</p>
+<p begin="00:25:58.466" end="00:25:59.600" style="s2">if you want it back.</p>
+<p begin="00:26:00.600" end="00:26:01.733" style="s2">This isn&#39;t a gift.</p>
+<p begin="00:26:02.000" end="00:26:03.133" style="s2">It was always yours.</p>
+<p begin="00:26:10.500" end="00:26:12.866" style="s2">This card died ten years ago.</p>
+<p begin="00:26:13.600" end="00:26:15.566" style="s2">I knew that when I handed it to you.</p>
+<p begin="00:26:18.333" end="00:26:20.333" style="s2">A woman watched it get declined once</p>
+<p begin="00:26:20.333" end="00:26:22.100" style="s2">and left my ring on a bread plate.</p>
+<p begin="00:26:23.933" end="00:26:25.866" style="s2">Every woman I&#39;ve had lunch with since,</p>
+<p begin="00:26:25.933" end="00:26:27.200" style="s2">I handed her this card.</p>
+<p begin="00:26:29.533" end="00:26:30.333" style="s2">Twelve of them.</p>
+<p begin="00:26:31.200" end="00:26:32.466" style="s2">To see who&#39;d stay.</p>
+<p begin="00:26:34.200" end="00:26:35.600" style="s2">So I was number thirteen?</p>
+<p begin="00:26:36.966" end="00:26:38.166" style="s2">You were never in it.</p>
+<p begin="00:26:38.700" end="00:26:42.966" style="s2">But I paid. With my mother&#39;s medicine money.</p>
+<p begin="00:26:44.333" end="00:26:46.500" style="s2">And you sat there with a good card in your pocket.</p>
+<p begin="00:26:48.100" end="00:26:49.800" style="s2">You didn&#39;t feel a thing, Nico.</p>
+<p begin="00:26:51.866" end="00:26:53.133" style="s2">You were keeping score.</p>
+<p begin="00:26:59.000" end="00:27:02.133" style="s2">I felt it. First time in ten years.</p>
+<p begin="00:27:04.100" end="00:27:05.500" style="s2">And I still let you pay.</p>
+<p begin="00:27:06.566" end="00:27:07.733" style="s2">I&#39;m sorry, Maeve.</p>
+<p begin="00:27:07.800" end="00:27:11.100" style="s2">Nico. I knew there was something special about you.</p>
+<p begin="00:27:13.866" end="00:27:17.900" style="s2">Keep filming. My name is Nico Ferrante.</p>
+<p begin="00:27:18.466" end="00:27:20.333" style="s2">I&#39;m the man you were laughing at.</p>
+<p begin="00:27:21.500" end="00:27:22.766" style="s2">The card was dead,</p>
+<p begin="00:27:22.933" end="00:27:24.066" style="s2">and I knew it.</p>
+<p begin="00:27:25.066" end="00:27:27.400" style="s2">The waitress in your video has a name.</p>
+<p begin="00:27:28.666" end="00:27:29.766" style="s2">Maeve Doherty.</p>
+<p begin="00:27:32.100" end="00:27:34.700" style="s2">She paid my check with money she needed,</p>
+<p begin="00:27:34.700" end="00:27:36.400" style="s2">so a stranger wouldn&#39;t get embarrassed.</p>
+<p begin="00:27:38.700" end="00:27:41.333" style="s2">You want to laugh, laugh at me.</p>
+<p begin="00:27:42.066" end="00:27:43.100" style="s2">I&#39;m right here.</p>
+<p begin="00:27:47.733" end="00:27:48.800" style="s2">Why are they coming at me?</p>
+<p begin="00:27:48.800" end="00:27:49.933" style="s2">I didn&#39;t do anything.</p>
+<p begin="00:27:50.800" end="00:27:51.900" style="s2">For once, miss,</p>
+<p begin="00:27:52.166" end="00:27:54.766" style="s2">the camera&#39;s pointed at the right person.</p>
+<p begin="00:27:59.266" end="00:28:01.533" style="s2">Thank you for my pay, Mr. Ferrante.</p>
+<p begin="00:28:03.266" end="00:28:06.800" style="s2">Ten years, and you&#39;re still carrying that card.</p>
+<p begin="00:28:06.930" end="00:28:08.130" style="s2">Lauren.</p>
+<p begin="00:28:11.200" end="00:28:13.100" style="s2">Lauren. The bread plate.</p>
+<p begin="00:28:18.133" end="00:28:19.766" style="s2">Ten years you&#39;ve been sitting at her table.</p>
+<p begin="00:28:20.733" end="00:28:21.900" style="s2">I&#39;m just one more chair.</p>
+<p begin="00:28:25.933" end="00:28:27.366" style="s2">What you owe me is the truth.</p>
+<p begin="00:28:27.866" end="00:28:28.933" style="s2">Not another show.</p>
+<p begin="00:28:33.700" end="00:28:35.066" style="s2">You&#39;re not going after her?</p>
+<p begin="00:28:36.466" end="00:28:38.066" style="s2">She wants things she can check.</p>
+<p begin="00:28:38.900" end="00:28:40.400" style="s2">Not somebody chasing her.</p>
+<p begin="00:28:44.900" end="00:28:46.300" style="s2">We need to talk, Nico.</p>
+<p begin="00:28:47.133" end="00:28:48.333" style="s2">Your board sent me.</p>
+<p begin="00:28:56.766" end="00:28:59.133" style="s2">Three hours. Six million views.</p>
+<p begin="00:28:59.500" end="00:29:00.700" style="s2">You&#39;re trending, Nico.</p>
+<p begin="00:29:01.266" end="00:29:03.933" style="s2">And Kendall&#39;s lost two of her three sponsors since lunch.</p>
+<p begin="00:29:05.300" end="00:29:06.333" style="s2">Who hired you?</p>
+<p begin="00:29:07.733" end="00:29:11.466" style="s2">I run a crisis firm in New York now. Ashcroft Strategies.</p>
+<p begin="00:29:12.533" end="00:29:14.000" style="s2">Grant Halloran hired me.</p>
+<p begin="00:29:14.400" end="00:29:16.300" style="s2">He thought you might actually listen to me.</p>
+<p begin="00:29:18.800" end="00:29:20.733" style="s2">How&#39;d you know to be on those steps at noon?</p>
+<p begin="00:29:24.366" end="00:29:24.966" style="s2">Grant called me</p>
+<p begin="00:29:24.966" end="00:29:25.900" style="s2">two weeks ago.</p>
+<p begin="00:29:26.900" end="00:29:28.666" style="s2">Your lobster video blew up,</p>
+<p begin="00:29:28.866" end="00:29:29.700" style="s2">and two days later</p>
+<p begin="00:29:29.700" end="00:29:30.800" style="s2">you bought out his lease.</p>
+<p begin="00:29:31.533" end="00:29:32.133" style="s2">Pell told him</p>
+<p begin="00:29:32.133" end="00:29:34.366" style="s2">the new owner was holding a meeting on the terrace,</p>
+<p begin="00:29:34.766" end="00:29:35.566" style="s2">Friday at noon.</p>
+<p begin="00:29:36.500" end="00:29:38.533" style="s2">I came to stop you before you opened your mouth.</p>
+<p begin="00:29:39.000" end="00:29:40.333" style="s2">I was five minutes late.</p>
+<p begin="00:29:44.100" end="00:29:47.000" style="s2">Right now, the story is a man who tested twelve women.</p>
+<p begin="00:29:47.933" end="00:29:49.533" style="s2">I turn it into a love story.</p>
+<p begin="00:29:53.266" end="00:29:56.500" style="s2">The one who walked away came back. You and me.</p>
+<p begin="00:29:56.933" end="00:29:58.533" style="s2">The Harbor Lights gala,</p>
+<p begin="00:29:58.600" end="00:30:03.000" style="s2">two weeks from tomorrow. One photo. No.</p>
+<p begin="00:30:08.100" end="00:30:09.200" style="s2">I was twenty-seven.</p>
+<p begin="00:30:10.000" end="00:30:11.266" style="s2">Your card got declined,</p>
+<p begin="00:30:11.266" end="00:30:12.666" style="s2">the company was going under,</p>
+<p begin="00:30:12.866" end="00:30:13.933" style="s2">and I panicked.</p>
+<p begin="00:30:15.800" end="00:30:18.066" style="s2">I&#39;ve regretted that bread plate for ten years.</p>
+<p begin="00:30:19.733" end="00:30:21.466" style="s2">You started regretting it the year</p>
+<p begin="00:30:21.466" end="00:30:23.100" style="s2">my name showed up in the business pages.</p>
+<p begin="00:30:27.666" end="00:30:28.700" style="s2">And the waitress?</p>
+<p begin="00:30:29.666" end="00:30:31.333" style="s2">Grant wants me to find out who she is</p>
+<p begin="00:30:31.333" end="00:30:32.866" style="s2">and make her disappear from this story.</p>
+<p begin="00:30:33.733" end="00:30:34.900" style="s2">I had a different idea.</p>
+<p begin="00:30:35.933" end="00:30:36.966" style="s2">Getting you back.</p>
+<p begin="00:30:41.900" end="00:30:43.933" style="s2">I&#39;m on retainer to your board, Nico.</p>
+<p begin="00:30:44.400" end="00:30:45.666" style="s2">I&#39;m not going anywhere.</p>
+<p begin="00:30:51.133" end="00:30:53.866" style="s2">Lauren. Make the waitress the story.</p>
+<p begin="00:30:53.933" end="00:30:55.366" style="s2">I don&#39;t care what it costs.</p>
+<p begin="00:31:02.166" end="00:31:04.700" style="s2">We saw your little waitress video, Nico.</p>
+<p begin="00:31:04.966" end="00:31:05.866" style="s2">The big girl.</p>
+<p begin="00:31:05.933" end="00:31:07.900" style="s2">You always did love a charity case.</p>
+<p begin="00:31:13.900" end="00:31:15.300" style="s2">Her name is Maeve Doherty.</p>
+<p begin="00:31:16.000" end="00:31:16.933" style="s2">Use her name,</p>
+<p begin="00:31:17.066" end="00:31:18.400" style="s2">or leave her out of it.</p>
+<p begin="00:31:23.600" end="00:31:27.066" style="s2">Nico. The state&#39;s got Marlowe&#39;s books now.</p>
+<p begin="00:31:27.466" end="00:31:28.800" style="s2">Next it&#39;s my other three.</p>
+<p begin="00:31:29.000" end="00:31:30.366" style="s2">And you&#39;re the one who sent them.</p>
+<p begin="00:31:30.600" end="00:31:32.000" style="s2">I sent them Pell&#39;s books.</p>
+<p begin="00:31:33.333" end="00:31:34.866" style="s2">Partners don&#39;t do that to partners.</p>
+<p begin="00:31:36.700" end="00:31:38.700" style="s2">Partners pay the waitresses their tips.</p>
+<p begin="00:31:41.200" end="00:31:42.966" style="s2">Lauren&#39;s very good at what she does.</p>
+<p begin="00:31:43.666" end="00:31:44.766" style="s2">Let her help you.</p>
+<p begin="00:31:45.666" end="00:31:47.933" style="s2">Help me? Or help you?</p>
+<p begin="00:31:49.900" end="00:31:51.366" style="s2">I&#39;ll see you at the gala.</p>
+<p begin="00:31:59.566" end="00:32:01.533" style="s2">Worst dishwasher I ever hired.</p>
+<p begin="00:32:02.266" end="00:32:03.500" style="s2">Hasn&#39;t been late once.</p>
+<p begin="00:32:05.366" end="00:32:07.100" style="s2">You&#39;re at Marlowe&#39;s tonight too?</p>
+<p begin="00:32:08.133" end="00:32:09.466" style="s2">Inez put me on dinners. Mornings</p>
+<p begin="00:32:10.100" end="00:32:10.800" style="s2">here,</p>
+<p begin="00:32:10.800" end="00:32:11.600" style="s2">nights there.</p>
+<p begin="00:32:18.200" end="00:32:19.366" style="s2">Maeve. One minute.</p>
+<p begin="00:32:19.500" end="00:32:20.600" style="s2">I&#39;m not handing you anything.</p>
+<p begin="00:32:21.933" end="00:32:23.366" style="s2">I let you pay with your mother&#39;s medicine</p>
+<p begin="00:32:23.366" end="00:32:24.966" style="s2">money while the good card was in my pocket.</p>
+<p begin="00:32:28.300" end="00:32:29.700" style="s2">When Pell fired you,</p>
+<p begin="00:32:30.000" end="00:32:31.500" style="s2">I didn&#39;t say who I was,</p>
+<p begin="00:32:32.133" end="00:32:34.000" style="s2">because I wanted to see what you&#39;d do next.</p>
+<p begin="00:32:35.666" end="00:32:37.000" style="s2">I can&#39;t take that back.</p>
+<p begin="00:32:37.800" end="00:32:40.200" style="s2">I turned a stranger&#39;s kindness into a scorecard.</p>
+<p begin="00:32:40.933" end="00:32:42.600" style="s2">I&#39;m not asking you to forgive me.</p>
+<p begin="00:32:43.366" end="00:32:45.200" style="s2">I just need you to know I know what I did.</p>
+<p begin="00:32:50.966" end="00:32:53.200" style="s2">There&#39;s no number after &quot;sorry,&quot; Nico.</p>
+<p begin="00:32:53.800" end="00:32:55.100" style="s2">When I can check it,</p>
+<p begin="00:32:55.166" end="00:32:56.533" style="s2">I&#39;ll know if you meant it.</p>
+<p begin="00:32:59.900" end="00:33:01.566" style="s2">Mr. Toomey&#39;s holding it for you.</p>
+<p begin="00:33:01.900" end="00:33:05.133" style="s2">Twenty-five dollars. Every Friday. Till it&#39;s paid out.</p>
+<p begin="00:33:05.466" end="00:33:07.100" style="s2">You don&#39;t have to— I do.</p>
+<p begin="00:33:14.966" end="00:33:15.800" style="s2">Number three.</p>
+<p begin="00:33:27.266" end="00:33:30.033" style="s2">Out of the third one. Like your father said.</p>
+<p begin="00:33:31.100" end="00:33:33.466" style="s2">One sixty-three. And eighty cents.</p>
+<p begin="00:33:34.166" end="00:33:35.500" style="s2">Didn&#39;t forget the eighty cents.</p>
+<p begin="00:33:37.333" end="00:33:38.500" style="s2">That&#39;s a debt, paid.</p>
+<p begin="00:33:38.533" end="00:33:39.400" style="s2">That&#39;s all it means.</p>
+<p begin="00:33:46.000" end="00:33:49.566" style="s2">Every morning you sit out here, Salvatore. Cream, no sugar.</p>
+<p begin="00:33:49.866" end="00:33:50.866" style="s2">Benny told me.</p>
+<p begin="00:33:52.000" end="00:33:52.800" style="s2">Thank you, Rose.</p>
+<p begin="00:33:54.333" end="00:33:57.333" style="s2">And if you say one word about the Sox bullpen,</p>
+<p begin="00:33:57.400" end="00:33:58.700" style="s2">I&#39;m taking it back.</p>
+<p begin="00:33:59.600" end="00:34:00.966" style="s2">That bullpen was a crime.</p>
+<p begin="00:34:01.533" end="00:34:03.333" style="s2">That bullpen was a sin.</p>
+<p begin="00:34:09.900" end="00:34:11.500" style="s2">Steps are still holding, Nico.</p>
+<p begin="00:34:16.700" end="00:34:17.500" style="s2">Fifty thousand.</p>
+<p begin="00:34:18.900" end="00:34:21.933" style="s2">Sign this, and take your mother somewhere warm. Florida.</p>
+<p begin="00:34:25.133" end="00:34:26.400" style="s2">You want me to sign a lie.</p>
+<p begin="00:34:27.066" end="00:34:29.200" style="s2">That&#39;s the second time in two weeks somebody&#39;s asked.</p>
+<p begin="00:34:31.000" end="00:34:33.600" style="s2">A year of heart medicine, in cash.</p>
+<p begin="00:34:34.266" end="00:34:36.300" style="s2">He&#39;s been carrying your family since day one.</p>
+<p begin="00:34:40.466" end="00:34:41.566" style="s2">Who told you that?</p>
+<p begin="00:34:43.000" end="00:34:44.533" style="s2">He&#39;s not going to marry a waitress,</p>
+<p begin="00:34:44.533" end="00:34:47.066" style="s2">sweetheart. I know him.</p>
+<p begin="00:34:48.366" end="00:34:50.066" style="s2">He&#39;ll keep testing you until you fail.</p>
+<p begin="00:34:52.166" end="00:34:53.366" style="s2">Then you don&#39;t know him.</p>
+<p begin="00:34:54.266" end="00:34:55.866" style="s2">You knew a man with a dead card.</p>
+<p begin="00:34:56.800" end="00:34:59.200" style="s2">I know a dishwasher who&#39;s never once been late.</p>
+<p begin="00:35:04.166" end="00:35:04.966" style="s2">Keep the letter.</p>
+<p begin="00:35:05.600" end="00:35:07.333" style="s2">You&#39;ll change your mind after the gala.</p>
+<p begin="00:35:12.266" end="00:35:15.166" style="s2">Dad kept every piece of paper anybody ever handed him.</p>
+<p begin="00:35:20.666" end="00:35:21.700" style="s2">Oh, look.</p>
+<p begin="00:35:22.133" end="00:35:24.933" style="s2">The waitress from the video is serving us shrimp.</p>
+<p begin="00:35:25.600" end="00:35:26.766" style="s2">How romantic.</p>
+<p begin="00:35:30.200" end="00:35:32.366" style="s2">Wanna try your machine on this one, sweetheart?</p>
+<p begin="00:35:38.100" end="00:35:39.733" style="s2">Don&#39;t. I&#39;m working.</p>
+<p begin="00:35:48.200" end="00:35:50.466" style="s2">Good evening. On behalf of the board,</p>
+<p begin="00:35:50.700" end="00:35:51.700" style="s2">just a few words.</p>
+<p begin="00:35:52.333" end="00:35:54.533" style="s2">Ten years. A dead card.</p>
+<p begin="00:35:55.466" end="00:35:56.266" style="s2">Twelve women.</p>
+<p begin="00:35:57.100" end="00:35:58.200" style="s2">And the one who &quot;passed&quot;?</p>
+<p begin="00:35:59.100" end="00:36:00.533" style="s2">Since the day of that lunch,</p>
+<p begin="00:36:00.566" end="00:36:02.333" style="s2">he&#39;s been paying her family&#39;s bills.</p>
+<p begin="00:36:02.733" end="00:36:06.966" style="s2">A full year of her mother&#39;s heart medicine. In cash.</p>
+<p begin="00:36:07.966" end="00:36:09.133" style="s2">She lost her job,</p>
+<p begin="00:36:09.700" end="00:36:12.700" style="s2">and then she found him a new one, right beside her.</p>
+<p begin="00:36:13.800" end="00:36:14.600" style="s2">Ladies and gentlemen,</p>
+<p begin="00:36:15.266" end="00:36:16.500" style="s2">she didn&#39;t pass the test.</p>
+<p begin="00:36:17.600" end="00:36:19.100" style="s2">She read the answers first.</p>
+<p begin="00:36:28.066" end="00:36:29.866" style="s2">One of these every Friday, since</p>
+<p begin="00:36:29.866" end="00:36:31.566" style="s2">the day I found out who paid.</p>
+<p begin="00:36:32.333" end="00:36:33.133" style="s2">Twenty-eight</p>
+<p begin="00:36:34.200" end="00:36:36.333" style="s2">fifty-six, at twenty-five a week.</p>
+<p begin="00:36:36.466" end="00:36:37.900" style="s2">That&#39;s two years and change.</p>
+<p begin="00:36:39.200" end="00:36:40.466" style="s2">My father had a rule.</p>
+<p begin="00:36:41.600" end="00:36:42.600" style="s2">What you owe,</p>
+<p begin="00:36:42.600" end="00:36:43.566" style="s2">you pay back.</p>
+<p begin="00:36:43.600" end="00:36:44.500" style="s2">What isn&#39;t yours,</p>
+<p begin="00:36:44.866" end="00:36:45.800" style="s2">you don&#39;t keep.</p>
+<p begin="00:36:46.766" end="00:36:47.700" style="s2">These are mine.</p>
+<p begin="00:36:51.400" end="00:36:52.900" style="s2">The day I paid his check,</p>
+<p begin="00:36:53.966" end="00:36:55.366" style="s2">I thought he was a broke guy</p>
+<p begin="00:36:55.366" end="00:36:56.866" style="s2">getting laughed at on camera.</p>
+<p begin="00:36:57.566" end="00:36:59.300" style="s2">The day I found out who he was,</p>
+<p begin="00:37:00.366" end="00:37:01.466" style="s2">I walked away.</p>
+<p begin="00:37:06.533" end="00:37:08.333" style="s2">I don&#39;t need to pass anybody&#39;s test.</p>
+<p begin="00:37:08.766" end="00:37:09.933" style="s2">I&#39;m not here for him.</p>
+<p begin="00:37:10.333" end="00:37:11.666" style="s2">I&#39;m here because I&#39;m working. That&#39;s</p>
+<p begin="00:37:12.200" end="00:37:13.266" style="s2">my tray.</p>
+<p begin="00:37:24.133" end="00:37:25.166" style="s2">Ten years ago,</p>
+<p begin="00:37:26.166" end="00:37:28.733" style="s2">Lauren said no because of a card,</p>
+<p begin="00:37:29.566" end="00:37:31.733" style="s2">and left my ring on a bread plate.</p>
+<p begin="00:37:33.300" end="00:37:36.966" style="s2">Maeve watched a stranger get laughed at, and left</p>
+<p begin="00:37:36.966" end="00:37:39.600" style="s2">a hundred sixty-three eighty in a register drawer.</p>
+<p begin="00:37:40.400" end="00:37:41.466" style="s2">I know who stayed.</p>
+<p begin="00:37:43.133" end="00:37:44.966" style="s2">We&#39;re not getting back together, Lauren.</p>
+<p begin="00:37:53.133" end="00:37:54.100" style="s2">Thank you, Lauren.</p>
+<p begin="00:37:54.866" end="00:37:57.933" style="s2">What you all just watched is our CEO humiliating</p>
+<p begin="00:37:57.933" end="00:38:00.366" style="s2">his own board&#39;s adviser at a charity dinner.</p>
+<p begin="00:38:03.366" end="00:38:05.600" style="s2">Two weeks after he admitted,</p>
+<p begin="00:38:05.600" end="00:38:08.533" style="s2">on a livestream, to testing women with a fake card.</p>
+<p begin="00:38:11.566" end="00:38:13.200" style="s2">When I wrote the conduct clause</p>
+<p begin="00:38:13.200" end="00:38:14.666" style="s2">into this company&#39;s bylaws,</p>
+<p begin="00:38:14.866" end="00:38:16.066" style="s2">I made it very clear.</p>
+<p begin="00:38:18.066" end="00:38:20.466" style="s2">A director who brings shame on this company</p>
+<p begin="00:38:21.066" end="00:38:23.666" style="s2">can be voted out by the shareholders.</p>
+<p begin="00:38:24.566" end="00:38:28.066" style="s2">Thursday, we vote. To remove him.</p>
+<p begin="00:38:36.933" end="00:38:40.000" style="s2">Emergency resolution, under Grant&#39;s conduct clause.</p>
+<p begin="00:38:40.666" end="00:38:42.200" style="s2">You&#39;re suspended till the vote.</p>
+<p begin="00:38:42.666" end="00:38:43.800" style="s2">Your company card,</p>
+<p begin="00:38:44.066" end="00:38:46.866" style="s2">your expense account. All frozen.</p>
+<p begin="00:38:47.333" end="00:38:48.766" style="s2">&quot;To protect the company.&quot;</p>
+<p begin="00:38:52.000" end="00:38:54.566" style="s2">Ten years you never took a paycheck, kid.</p>
+<p begin="00:38:55.566" end="00:38:57.366" style="s2">Everything went on the company card.</p>
+<p begin="00:38:57.700" end="00:38:59.366" style="s2">Every dollar you made went back</p>
+<p begin="00:38:59.366" end="00:39:01.266" style="s2">into the docks and the cranes.</p>
+<p begin="00:39:02.533" end="00:39:05.366" style="s2">And you can&#39;t sell your shares</p>
+<p begin="00:39:05.366" end="00:39:07.166" style="s2">or borrow against &#39;em before a vote.</p>
+<p begin="00:39:14.000" end="00:39:17.566" style="s2">What you can spend right now is whatever Benny pays you.</p>
+<p begin="00:39:23.000" end="00:39:24.366" style="s2">You&#39;ve got forty-five.</p>
+<p begin="00:39:25.133" end="00:39:26.466" style="s2">Halloran&#39;s got thirty.</p>
+<p begin="00:39:27.466" end="00:39:28.966" style="s2">Small holders, five.</p>
+<p begin="00:39:29.000" end="00:39:30.933" style="s2">The dockworkers&#39; trust, twenty.</p>
+<p begin="00:39:32.466" end="00:39:34.000" style="s2">Halloran gets that twenty,</p>
+<p begin="00:39:34.500" end="00:39:35.400" style="s2">he&#39;s at fifty.</p>
+<p begin="00:39:36.133" end="00:39:38.766" style="s2">Then it&#39;s whoever the small holders go with.</p>
+<p begin="00:39:39.400" end="00:39:40.933" style="s2">He&#39;s been telling the trust,</p>
+<p begin="00:39:41.933" end="00:39:43.966" style="s2">sell the docks to a developer,</p>
+<p begin="00:39:44.333" end="00:39:45.733" style="s2">put up condos,</p>
+<p begin="00:39:46.366" end="00:39:47.566" style="s2">everybody gets a check.</p>
+<p begin="00:39:48.533" end="00:39:50.733" style="s2">I gave them that twenty so no bank</p>
+<p begin="00:39:50.733" end="00:39:52.766" style="s2">could ever take anybody&#39;s boat again.</p>
+<p begin="00:40:01.100" end="00:40:01.933" style="s2">Resign quietly.</p>
+<p begin="00:40:02.733" end="00:40:03.766" style="s2">Keep your shares.</p>
+<p begin="00:40:04.200" end="00:40:07.166" style="s2">The waitress&#39;s name never touches a newspaper.</p>
+<p begin="00:40:07.600" end="00:40:08.600" style="s2">You want a fight,</p>
+<p begin="00:40:08.866" end="00:40:11.666" style="s2">I&#39;ll make her the most famous gold digger in this town.</p>
+<p begin="00:40:12.266" end="00:40:13.500" style="s2">See you Thursday.</p>
+<p begin="00:40:21.140" end="00:40:23.220" style="s2">Mae, run the dock tab.</p>
+<p begin="00:40:33.400" end="00:40:34.300" style="s2">I&#39;m sorry, sir.</p>
+<p begin="00:40:34.300" end="00:40:35.333" style="s2">It didn&#39;t go through.</p>
+<p begin="00:40:38.733" end="00:40:39.533" style="s2">They froze it.</p>
+<p begin="00:40:39.533" end="00:40:40.833" style="s2">I forgot the tab was on there.</p>
+<p begin="00:40:44.133" end="00:40:45.533" style="s2">I&#39;m not going with you.</p>
+<p begin="00:40:51.200" end="00:40:52.933" style="s2">Call me when your card works again.</p>
+<p begin="00:41:03.900" end="00:41:05.700" style="s2">Sailors say swallows always come back.</p>
+<p begin="00:41:05.800" end="00:41:06.800" style="s2">Your mother didn&#39;t.</p>
+<p begin="00:41:06.800" end="00:41:10.500" style="s2">And Lauren&#39;s walked out twice. And you?</p>
+<p begin="00:41:13.066" end="00:41:14.366" style="s2">My shift goes till two.</p>
+<p begin="00:41:19.333" end="00:41:20.566" style="s2">You&#39;re not going with her.</p>
+<p begin="00:41:20.966" end="00:41:22.366" style="s2">But you&#39;re gonna sign this.</p>
+<p begin="00:41:23.466" end="00:41:25.733" style="s2">So Grant keeps my name out</p>
+<p begin="00:41:25.733" end="00:41:27.966" style="s2">of the papers. Without telling me.</p>
+<p begin="00:41:28.933" end="00:41:30.066" style="s2">Deciding for me.</p>
+<p begin="00:41:32.066" end="00:41:36.266" style="s2">Tonight. That&#39;s a test too, Nico.</p>
+<p begin="00:41:36.500" end="00:41:37.800" style="s2">Even a kind one.</p>
+<p begin="00:41:38.566" end="00:41:40.866" style="s2">You want to know something, you ask me.</p>
+<p begin="00:41:42.733" end="00:41:43.600" style="s2">Then I&#39;m asking.</p>
+<p begin="00:41:45.466" end="00:41:49.100" style="s2">Are you scared? Of them putting you in the papers?</p>
+<p begin="00:41:51.466" end="00:41:53.533" style="s2">I&#39;m scared of you deciding for me again.</p>
+<p begin="00:42:03.066" end="00:42:06.066" style="s2">Ten years you&#39;ve been asking, if the money&#39;s gone, who stays.</p>
+<p begin="00:42:06.766" end="00:42:07.733" style="s2">The money&#39;s gone.</p>
+<p begin="00:42:07.933" end="00:42:08.966" style="s2">I&#39;m still here.</p>
+<p begin="00:42:09.733" end="00:42:10.800" style="s2">This time, I hold the machine.</p>
+<p begin="00:42:14.266" end="00:42:15.366" style="s2">Breakfast&#39;s on the house.</p>
+<p begin="00:42:15.900" end="00:42:17.200" style="s2">Dishwasher discount.</p>
+<p begin="00:42:22.000" end="00:42:23.533" style="s2">Two hot dogs, two chowders. Nineteen bucks.</p>
+<p begin="00:42:25.100" end="00:42:26.766" style="s2">Cheapest dinner you ever bought a woman.</p>
+<p begin="00:42:28.900" end="00:42:30.566" style="s2">And the first one that isn&#39;t a test.</p>
+<p begin="00:42:34.900" end="00:42:36.066" style="s2">What&#39;s your favorite street?</p>
+<p begin="00:42:37.533" end="00:42:39.666" style="s2">Adams Street. Dad&#39;s route.</p>
+<p begin="00:42:39.733" end="00:42:41.100" style="s2">He let me carry the rubber bands.</p>
+<p begin="00:42:43.400" end="00:42:45.166" style="s2">Why is your braid always on the left?</p>
+<p begin="00:42:47.366" end="00:42:50.533" style="s2">Ma stood on my left every morning when she braided it.</p>
+<p begin="00:42:51.533" end="00:42:53.066" style="s2">It never learned anything else.</p>
+<p begin="00:42:57.266" end="00:42:59.566" style="s2">What did you think, the first time you saw me?</p>
+<p begin="00:43:00.866" end="00:43:03.066" style="s2">A waitress carrying my dead card across</p>
+<p begin="00:43:03.066" end="00:43:04.733" style="s2">that terrace like it was worth something.</p>
+<p begin="00:43:06.000" end="00:43:07.700" style="s2">Best thing I&#39;d seen in ten years.</p>
+<p begin="00:43:12.666" end="00:43:15.300" style="s2">Lauren knew about the year of medicine. In cash.</p>
+<p begin="00:43:16.133" end="00:43:19.166" style="s2">The only people who heard that in Benny&#39;s were Benny, Sal,</p>
+<p begin="00:43:19.366" end="00:43:20.900" style="s2">and Pell standing at the door.</p>
+<p begin="00:43:22.366" end="00:43:23.166" style="s2">Pell.</p>
+<p begin="00:43:23.600" end="00:43:25.333" style="s2">Pell drives a twenty-year-old car.</p>
+<p begin="00:43:25.933" end="00:43:27.733" style="s2">A man who steals fifty-eight thousand</p>
+<p begin="00:43:27.733" end="00:43:29.966" style="s2">dollars in tips doesn&#39;t keep driving that car. So?</p>
+<p begin="00:43:32.900" end="00:43:34.266" style="s2">So the money went up.</p>
+<p begin="00:43:42.733" end="00:43:44.366" style="s2">Every server on this pier knows</p>
+<p begin="00:43:44.366" end="00:43:45.900" style="s2">somebody who knows Maeve now.</p>
+<p begin="00:43:51.766" end="00:43:53.500" style="s2">Same line on every one.</p>
+<p begin="00:43:53.700" end="00:43:55.166" style="s2">House share, fifteen percent.</p>
+<p begin="00:43:55.366" end="00:43:56.700" style="s2">And look who prints the stub.</p>
+<p begin="00:43:59.533" end="00:44:00.800" style="s2">Halloran Hospitality.</p>
+<p begin="00:44:01.400" end="00:44:04.400" style="s2">The people taking it are the people paying us.</p>
+<p begin="00:44:07.933" end="00:44:08.766" style="s2">Marlowe&#39;s books. Pell</p>
+<p begin="00:44:09.366" end="00:44:11.900" style="s2">wired Halloran Hospitality every single week.</p>
+<p begin="00:44:11.933" end="00:44:13.400" style="s2">Doesn&#39;t say where the money came from.</p>
+<p begin="00:44:14.966" end="00:44:17.333" style="s2">March ninth. Customers left two-twelve.</p>
+<p begin="00:44:17.600" end="00:44:18.966" style="s2">I got one-eighty-twenty.</p>
+<p begin="00:44:19.300" end="00:44:21.766" style="s2">The difference is the house share on my stub.</p>
+<p begin="00:44:22.866" end="00:44:24.533" style="s2">Add up every girl&#39;s share in Pell&#39;s</p>
+<p begin="00:44:24.533" end="00:44:27.866" style="s2">payroll that week, and it&#39;s what he wired.</p>
+<p begin="00:44:29.333" end="00:44:30.300" style="s2">Marlowe&#39;s matches.</p>
+<p begin="00:44:31.066" end="00:44:31.966" style="s2">The other three,</p>
+<p begin="00:44:32.300" end="00:44:34.366" style="s2">Halloran pays them and Halloran takes it.</p>
+<p begin="00:44:38.533" end="00:44:40.966" style="s2">Four restaurants. Two years.</p>
+<p begin="00:44:41.500" end="00:44:43.333" style="s2">Four hundred and twelve thousand dollars.</p>
+<p begin="00:44:44.100" end="00:44:45.733" style="s2">The state&#39;s subpoenas came to all</p>
+<p begin="00:44:45.733" end="00:44:47.166" style="s2">four places last Wednesday.</p>
+<p begin="00:44:48.166" end="00:44:51.766" style="s2">And three days later, Grant calls for a vote.</p>
+<p begin="00:44:53.000" end="00:44:54.933" style="s2">He wants the dockworkers&#39; twenty.</p>
+<p begin="00:44:56.133" end="00:44:58.366" style="s2">Sell the docks before the state&#39;s done,</p>
+<p begin="00:44:58.900" end="00:45:00.333" style="s2">and he&#39;s gone with the money.</p>
+<p begin="00:45:04.600" end="00:45:09.066" style="s2">Fifty grand to make a waitress say one sentence.</p>
+<p begin="00:45:09.600" end="00:45:12.200" style="s2">A PR firm doesn&#39;t spend its own money like that.</p>
+<p begin="00:45:12.600" end="00:45:14.400" style="s2">The paper doesn&#39;t say whose it is.</p>
+<p begin="00:45:15.466" end="00:45:16.733" style="s2">Then we let her say it herself.</p>
+<p begin="00:45:24.066" end="00:45:25.700" style="s2">I&#39;m not here to tell you how to vote.</p>
+<p begin="00:45:26.733" end="00:45:28.166" style="s2">I&#39;m just gonna read you some numbers.</p>
+<p begin="00:45:34.000" end="00:45:35.266" style="s2">Your wives, your sisters,</p>
+<p begin="00:45:35.466" end="00:45:37.500" style="s2">your daughters wait tables on this pier.</p>
+<p begin="00:45:37.666" end="00:45:39.333" style="s2">Four hundred and twelve thousand dollars.</p>
+<p begin="00:45:40.966" end="00:45:43.600" style="s2">That&#39;s what Halloran took out of their hands in two years.</p>
+<p begin="00:45:44.700" end="00:45:46.133" style="s2">And the pier he wants to sell?</p>
+<p begin="00:45:47.733" end="00:45:48.966" style="s2">That&#39;s your paycheck.</p>
+<p begin="00:45:54.300" end="00:45:55.800" style="s2">Day that video went up,</p>
+<p begin="00:45:56.500" end="00:45:58.400" style="s2">every one of us knew the boss&#39;s face.</p>
+<p begin="00:45:59.366" end="00:46:01.266" style="s2">Guess it&#39;s time somebody said something.</p>
+<p begin="00:46:07.500" end="00:46:09.000" style="s2">This is a shareholders&#39; meeting.</p>
+<p begin="00:46:09.800" end="00:46:11.466" style="s2">She&#39;s here because I invited her.</p>
+<p begin="00:46:14.066" end="00:46:15.566" style="s2">You wanted things you can check.</p>
+<p begin="00:46:20.866" end="00:46:22.866" style="s2">Pay stubs from all four Halloran restaurants.</p>
+<p begin="00:46:23.000" end="00:46:24.333" style="s2">Same line on every one.</p>
+<p begin="00:46:24.533" end="00:46:26.166" style="s2">House share, fifteen percent. Printed</p>
+<p begin="00:46:26.666" end="00:46:28.266" style="s2">by Halloran Hospitality.</p>
+<p begin="00:46:28.466" end="00:46:30.900" style="s2">Two years, four hundred and twelve thousand dollars.</p>
+<p begin="00:46:31.900" end="00:46:35.166" style="s2">At Marlowe&#39;s, my notebook, my stubs,</p>
+<p begin="00:46:35.200" end="00:46:38.700" style="s2">and Pell&#39;s weekly wires to Halloran Hospitality all match.</p>
+<p begin="00:46:39.533" end="00:46:42.900" style="s2">The state served Halloran Hospitality last Wednesday.</p>
+<p begin="00:46:43.866" end="00:46:46.366" style="s2">Three days later, at the gala,</p>
+<p begin="00:46:47.133" end="00:46:48.533" style="s2">you called for this vote.</p>
+<p begin="00:46:57.300" end="00:47:00.566" style="s2">And this. Fifty thousand dollars to say I knew who he was.</p>
+<p begin="00:47:01.700" end="00:47:03.066" style="s2">Ask her who paid for it.</p>
+<p begin="00:47:05.966" end="00:47:07.366" style="s2">A waitress&#39;s diary.</p>
+<p begin="00:47:07.966" end="00:47:10.500" style="s2">My father used to say, numbers on paper don&#39;t argue.</p>
+<p begin="00:47:16.133" end="00:47:17.733" style="s2">That letter was Lauren&#39;s idea.</p>
+<p begin="00:47:18.200" end="00:47:20.133" style="s2">I never asked her to do anything like it.</p>
+<p begin="00:47:31.966" end="00:47:34.300" style="s2">Lauren. Make the waitress the story.</p>
+<p begin="00:47:34.533" end="00:47:36.000" style="s2">I don&#39;t care what it costs.</p>
+<p begin="00:47:40.566" end="00:47:42.200" style="s2">You throw me overboard, Grant,</p>
+<p begin="00:47:42.866" end="00:47:44.066" style="s2">we go down together.</p>
+<p begin="00:47:48.366" end="00:47:52.566" style="s2">Ten years I watched that man eat lunch alone on the pier,</p>
+<p begin="00:47:53.133" end="00:47:55.766" style="s2">with a card in his pocket he knew was dead.</p>
+<p begin="00:47:56.600" end="00:47:59.333" style="s2">That video, not one of us typed a word.</p>
+<p begin="00:47:59.600" end="00:48:01.933" style="s2">Didn&#39;t need to. We know him.</p>
+<p begin="00:48:02.666" end="00:48:03.800" style="s2">Monday morning at Benny&#39;s,</p>
+<p begin="00:48:03.800" end="00:48:07.000" style="s2">we saw who walked out. And who sat down.</p>
+<p begin="00:48:07.666" end="00:48:09.366" style="s2">The trust votes no.</p>
+<p begin="00:48:16.366" end="00:48:17.200" style="s2">One more motion.</p>
+<p begin="00:48:18.400" end="00:48:20.766" style="s2">Under Mr. Halloran&#39;s own conduct clause, Grant</p>
+<p begin="00:48:21.466" end="00:48:23.000" style="s2">Halloran leaves this board.</p>
+<p begin="00:48:23.500" end="00:48:25.733" style="s2">He can explain his books to the state himself.</p>
+<p begin="00:48:35.733" end="00:48:37.066" style="s2">I came back for you.</p>
+<p begin="00:48:38.733" end="00:48:40.500" style="s2">You came back for a card that works.</p>
+<p begin="00:48:48.600" end="00:48:50.066" style="s2">Five months it took the state.</p>
+<p begin="00:48:50.466" end="00:48:52.400" style="s2">But they paid. With interest.</p>
+<p begin="00:48:52.766" end="00:48:55.200" style="s2">Four places, and every girl gets one.</p>
+<p begin="00:48:58.366" end="00:48:59.533" style="s2">These are yours too.</p>
+<p begin="00:49:08.166" end="00:49:10.933" style="s2">I&#39;m done, Mae. My knees are done.</p>
+<p begin="00:49:11.400" end="00:49:12.566" style="s2">You take the place.</p>
+<p begin="00:49:13.100" end="00:49:14.366" style="s2">Pay me a little every month.</p>
+<p begin="00:49:14.766" end="00:49:16.166" style="s2">I can&#39;t pay you what it&#39;s worth.</p>
+<p begin="00:49:18.333" end="00:49:20.166" style="s2">Your father brought my mail</p>
+<p begin="00:49:20.166" end="00:49:22.300" style="s2">for twenty years and was never once late.</p>
+<p begin="00:49:23.700" end="00:49:25.000" style="s2">I can wait for mine.</p>
+<p begin="00:49:29.100" end="00:49:30.966" style="s2">At least let me buy some chairs. Not one. ...Spoons?</p>
+<p begin="00:49:35.600" end="00:49:36.400" style="s2">Spoons are fine.</p>
+<p begin="00:49:49.000" end="00:49:50.733" style="s2">That&#39;s your third cup, Salvatore.</p>
+<p begin="00:49:50.866" end="00:49:52.866" style="s2">Order breakfast or tell me why you&#39;re here.</p>
+<p begin="00:49:56.266" end="00:49:57.633" style="s2">I&#39;m working up to it.</p>
+<p begin="00:50:02.766" end="00:50:06.966" style="s2">Sorry, hon. It didn&#39;t go through.</p>
+<p begin="00:50:07.266" end="00:50:08.366" style="s2">No way. Bad Date Diaries?</p>
+<p begin="00:50:08.566" end="00:50:10.066" style="s2">Hey, smile for the camera!</p>
+<p begin="00:50:11.533" end="00:50:12.966" style="s2">Go ahead. My turn.</p>
+<p begin="00:50:13.733" end="00:50:15.100" style="s2">No filming in here.</p>
+<p begin="00:50:17.300" end="00:50:18.933" style="s2">This machine hates me today.</p>
+<p begin="00:50:19.133" end="00:50:20.200" style="s2">I&#39;ll run it inside.</p>
+<p begin="00:50:28.700" end="00:50:29.533" style="s2">It went through.</p>
+<p begin="00:50:33.100" end="00:50:36.566" style="s2">Why would you— After what I did to you last October?</p>
+<p begin="00:50:38.200" end="00:50:40.200" style="s2">House rule. My father&#39;s.</p>
+<p begin="00:50:40.500" end="00:50:41.300" style="s2">In this kitchen,</p>
+<p begin="00:50:41.566" end="00:50:45.600" style="s2">nobody gets laughed at over a card. I&#39;m sorry.</p>
+<p begin="00:50:47.466" end="00:50:48.300" style="s2">Eat your muffin.</p>
+<p begin="00:50:53.733" end="00:50:54.866" style="s2">This isn&#39;t a test.</p>
+<p begin="00:50:55.933" end="00:51:01.700" style="s2">You say no, I&#39;m still coming Sunday for stew. Then ask.</p>
+<p begin="00:51:02.700" end="00:51:03.866" style="s2">Maeve Doherty,</p>
+<p begin="00:51:04.166" end="00:51:05.400" style="s2">will you marry me?</p>
+<p begin="00:51:06.766" end="00:51:07.566" style="s2">...Say something.</p>
+<p begin="00:51:07.666" end="00:51:08.766" style="s2">This floor is cold.</p>
+<p begin="00:51:10.966" end="00:51:12.366" style="s2">Yes. It went through.</p>
+</div>
+</body>
+</tt>

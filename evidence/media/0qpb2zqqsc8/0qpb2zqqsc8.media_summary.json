@@ -1,0 +1,88 @@
+{
+  "video_id": "0qpb2zqqsc8",
+  "probe": {
+    "duration": 2577.066667,
+    "size": 117061992,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\0qpb2zqqsc8\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\0qpb2zqqsc8\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\0qpb2zqqsc8\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\0qpb2zqqsc8\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\0qpb2zqqsc8\\contact_sheets\\contact_004.jpg",
+    "evidence\\media\\0qpb2zqqsc8\\contact_sheets\\contact_005.jpg",
+    "evidence\\media\\0qpb2zqqsc8\\contact_sheets\\contact_006.jpg"
+  ],
+  "seconds_indexed": 2577,
+  "shot_count": 79,
+  "shot_length_mean_seconds": 32.620253164556964,
+  "shot_length_median_seconds": 12.0,
+  "shot_length_p90_seconds": 91.60000000000002,
+  "visual_motion_mean": 0.08214747567633233,
+  "visual_brightness_mean": 0.3516621221675319,
+  "dialogue_cues": 746,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 420.133,
+      "text": "The day he died,"
+    },
+    "first_power_or_identity_language": {
+      "time": 456.266,
+      "text": "his secretary for thirty years—"
+    },
+    "first_care_or_belonging_language": {
+      "time": 93.6,
+      "text": "Thank you for coming."
+    },
+    "dialogue_words_per_minute": [
+      55,
+      101,
+      90,
+      64,
+      80,
+      148,
+      121,
+      120,
+      95,
+      135,
+      93,
+      110,
+      116,
+      117,
+      101,
+      107,
+      112,
+      102,
+      118,
+      108,
+      133,
+      116,
+      107,
+      115,
+      98,
+      129,
+      111,
+      115,
+      116,
+      130,
+      96,
+      107,
+      98,
+      73,
+      119,
+      113,
+      66,
+      110,
+      114,
+      96,
+      101,
+      119,
+      67
+    ],
+    "cue_count": 746
+  }
+}

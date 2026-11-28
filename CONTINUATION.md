@@ -784,3 +784,8 @@ KJ Nova Frame hit/medium/low comparison completed. Corpus: `eRUwisrG5wk` fresh v
 ## Rotation checkpoint before fresh scan
 
 Latest pushed commit includes ThroneFlix integration and transient audio cleanup. PR #9 remains active. A newer Devin Review is running; handle it first if findings arrive. Next research candidate: Nightfall Drama `qVXG1XlPYcw` (51m, ~12.17M views/10.86d) with same-channel comparators `GJK-iy4jPVA` and `pT9NHcgjJnI`; dedupe existing microenterprise/incognito doctrines before deciding whether service-dignity/public-payment humiliation needs a new validator. Continue fresh low-subscriber breakout scan; do not treat inventory mentions as coverage.
+
+
+## 2026-11-28 Nightfall checkpoint
+
+Completed Nightfall hit/medium/aged-low comparison for `qVXG1XlPYcw`, `GJK-iy4jPVA`, `pT9NHcgjJnI`, `_NBPFI1oAJs`, plus fresh `0qpb2zqqsc8` age caveat. Added `service_dignity_institutional_repair_integrity`; tests 691 passed. PR #9 active; new Devin Review may be running. Next: triage any new findings, then continue fresh low-subscriber breakout scan. Do not treat same-day low raw views as failure.

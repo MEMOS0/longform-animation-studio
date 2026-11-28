@@ -112,6 +112,7 @@ from .microenterprise_incognito_romance_integrity import evaluate_microenterpris
 from .relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity
 from .ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity
 from .scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity
+from .service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
 from .scale_community_integrity import evaluate_scale_community_integrity
@@ -474,6 +475,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "relic_expedition_guardian_integrity": evaluate_relic_expedition_guardian_integrity(premise, architecture, scenes),
         "ranked_conditional_kinship_rejection_integrity": evaluate_ranked_conditional_kinship_rejection_integrity(premise, architecture, scenes),
         "scripted_fate_villain_alliance_integrity": evaluate_scripted_fate_villain_alliance_integrity(premise, architecture, scenes),
+        "service_dignity_institutional_repair_integrity": evaluate_service_dignity_institutional_repair_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }
