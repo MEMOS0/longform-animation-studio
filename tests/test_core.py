@@ -6086,3 +6086,18 @@ def test_rebirth_chosen_contract_third_review_regressions():
  # Explicit agreed magical blood bond does count.
  pact={'logline':'Reborn, she agrees to a blood bond with a dragon and both become bound.'}
  assert ev(pact,{},[])['applies'] is True
+
+def test_rebirth_chosen_contract_fourth_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ # Magical blood bond sealed through vows counts as a contract.
+ p={'logline':'Reborn, she seals a magical blood bond with a dragon by exchanging vows.'}
+ assert ev(p,{},[])['applies'] is True
+ # Lethal refusal consequence counts as opening stakes.
+ a={'opening_event':{'first_60_seconds':'The binding ritual will kill her if the dragon refuses.'}}
+ assert ev({'logline':'Reborn, she forms a dragon contract.'},a,[])['checks']['opening_states_prior_betrayal_or_contract_stakes'] is True
+ # Wanting the throne is not autonomy from political power, even if phrased as not wanting the title.
+ out=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I want your throne, not your title.'},[])
+ assert out['checks']['ending_separates_title_power_or_bond_from_choice'] is False
+ # Choosing the person rather than the crown still counts.
+ out2=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I choose you, not your crown.'},[])
+ assert out2['checks']['ending_separates_title_power_or_bond_from_choice'] is True
