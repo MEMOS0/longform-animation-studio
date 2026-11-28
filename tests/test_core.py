@@ -6007,3 +6007,13 @@ def test_crossdress_awkward_greeting_does_not_count_as_war_stakes():
  a={'sequences':[{'summary':'She enters the dorm.'},{'summary':'Truth is honored and identity redefined.'}], 'ending_payoff':'Truth is honored and identity redefined.'}
  sc={'summary':'An awkward greeting begins the roommate proximity, but no consequence is stated.'}
  assert ev(p,a,[sc])['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is False
+
+
+def test_crossdress_wartime_and_expulsion_variants_count():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy joins the army in wartime.'}
+ a={'sequences':[{'summary':'Wartime discovery means death.'},{'summary':'The school ordering their expulsion becomes public evidence, truth is repaired, and identity is redefined.'}], 'ending_payoff':'Truth is repaired and identity redefined.'}
+ out=ev(p,a,[{'summary':'Wartime discovery means death; evidence and expulsion consequences end in public repair.'}])
+ assert out['applies'] is True
+ assert out['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is True
+ assert out['checks']['climax_uses_evidence_or_public_institutional_consequences'] is True

@@ -97,16 +97,16 @@ def evaluate_crossdress_identity_survival_integrity(
             re.search(r"side characters|throwaway|cheap|hunter|tribe|peasant|wild girl|main girl|plot|novel|crown|throne|empress", full)
         ),
         "economic_or_institutional_stakes_survive_after_romance": bool(
-            re.search(r"tribe|food|meat|truffle|estate|throne|royal bloodline|academy|expelled|parents kick us out|reputation|army|war", late + "\n" + end)
+            re.search(r"tribe|food|meat|truffle|estate|throne|royal bloodline|academy|expelled|expulsion|parents kick us out|reputation|army|war", late + "\n" + end)
         ),
         "climax_uses_evidence_or_public_institutional_consequences": bool(
-            re.search(r"evidence|proof|coronation|throne|prison|rebellion|public|exam|expelled|expose", late + "\n" + end)
+            re.search(r"evidence|proof|coronation|throne|prison|rebellion|public|exam|expelled|expulsion|expose", late + "\n" + end)
         ),
         "ending_redefines_role_or_identity_beyond_binary_restoration": bool(
             re.search(r"empress|prince consort|love doesn't care about gender|step down|worthy|open|good friends|identity|truth|freedom|home", end)
         ),
         "comedy_does_not_erase_danger_or_consent": bool(
-            re.search(r"hungry|dead meat|ungrateful|evidence|prison|expelled|reputation|punishment|danger|afraid|consent|don't want", full)
+            re.search(r"hungry|dead meat|ungrateful|evidence|prison|expelled|expulsion|reputation|punishment|danger|afraid|consent|don't want", full)
         ),
     }
     missing = [k for k, v in checks.items() if not v]
