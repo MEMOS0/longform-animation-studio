@@ -30,17 +30,23 @@ def _active_destructive_force(text: str) -> bool:
     target_present = bool(re.search(r"titan|guardian|machine|ancient power|engine", text))
     clauses = [part.strip() for part in re.split(r"[.!?\n]+|\bbut\b|\band then\b|\bthen\b", text) if part.strip()]
     for clause in clauses:
-        action = re.search(r"\b(?:destroy\w*|kill\w*|defeat\w*)\b", clause)
+        action = re.search(r"\b(?:destroy\w*|kill\w*)\b|\bdefeat\w*\b", clause)
         if not action:
             continue
         prefix = clause[: action.start()]
-        if re.search(r"instead of|rather than|refus\w* to|choos\w* not to|not to|avoid\w*|prevent\w*", prefix):
+        if re.search(r"instead of|rather than|refus\w* to|choos\w* not to|not to|avoid\w*|prevent\w*|isn.?t|is not|aren.?t|are not|never", prefix):
+            continue
+        if re.search(r"through communication|by communication|through calming|by calming|through listening|by listening", clause):
             continue
         if re.search(r"threaten\w*|vow\w*|promis\w*|plan\w*|intend\w*|try(?:ing)? to|attempt\w*", prefix):
             continue
         if re.search(r"\b(?:will|would|could|might|may)\b", prefix):
             continue
-        if target_present or re.search(r"titan|guardian|machine|ancient power|engine|\bit\b|him|them", clause):
+        remainder = clause[action.end():]
+        object_part = re.split(r"\band\b|\bbut\b|\bthen\b|,", remainder, maxsplit=1)[0]
+        target_in_object = bool(re.search(r"titan|guardian|machine|ancient power|engine|\bit\b|him|them", object_part))
+        passive_target = bool(re.search(r"titan|guardian|machine|ancient power|engine", prefix) and re.search(r"\b(?:is|was|were|are|gets?|got)\b", prefix))
+        if target_in_object or passive_target:
             return True
     return False
 
@@ -67,7 +73,9 @@ def evaluate_relic_expedition_guardian_integrity(
     if not end.strip():
         end = full[-max(1, len(full) // 4):]
     climax_force = _active_destructive_force(end)
-    climax_restraint = bool(re.search(r"not to control.*calm|calm the|pulse matches|guardian craft|protect|listen|communicat", end))
+    restraint_text = re.sub(r"(?:stop\w*|cease\w*|abandon\w*|no longer)\s+(?:listening|communication|communicating|calming)[^.\n]*", " ", end)
+    climax_control = bool(re.search(r"seize\w* control|takes? control|take control|control of the (?:titan|guardian|machine)|force\w* .*control", end))
+    climax_restraint = bool(re.search(r"not to control.*calm|calm\w* the|pulse matches|guardian craft|protect|listen|communicat", restraint_text))
     climax_technical = bool(re.search(r"sequence|calibrat|it's working|working", end))
     checks = {
         "opening_starts_inside_active_expedition_not_exposition": bool(re.search(r"signal|tracks|smoke|steady|almost there|route|entrance|pursuit|hold on|move fast", opening)),
@@ -76,7 +84,7 @@ def evaluate_relic_expedition_guardian_integrity(
         "antagonist_instrumentalizes_the_system": bool(re.search(r"weaponize|harness.*control|control every|control the|summon.*storm|stole the|stolen|forced awake", full)),
         "ancient_power_has_dual_use_ethics": bool(re.search(r"calm.*or summon|protect or destroy|not to control|calm the|defend|guardian|forced awake", full)),
         "community_stakes_are_logistical_not_abstract": bool(re.search(r"settlement|villagers|evacuate|shelter|town|copper hollow|children|warning|monsoon|homes", full)),
-        "climax_prefers_communication_or_calibration_over_conquest": (climax_restraint or climax_technical) and not climax_force,
+        "climax_prefers_communication_or_calibration_over_conquest": (climax_restraint or climax_technical) and not climax_force and not climax_control,
         "aftermath_preserves_craft_or_guardian_vocation": bool(re.search(r"guardian craft|rebuild|warning beetle|clean record|bounty money|protect|guardian|craft", end)),
         "hybrid_material_worldbuilding_is_specific": bool(re.search(r"skiff|saloon|mine|desert|ridge|goggles|bounty|airship|western|relic|storm warning beetle", full)),
         "ending_leaves_a_serial_horizon_without_undoing_closure": bool(re.search(r"horizon|new page|beyond|monsoon|next|journey|old friends|call me|darkness returns", end)),

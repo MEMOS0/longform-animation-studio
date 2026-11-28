@@ -6862,3 +6862,26 @@ def test_pr9_relic_sixth_review_regressions():
     assert climax('They calibrate the key and destroy the ancient mechanical guardian.') is False
     assert climax('They listen to the Titan and the conflict ends peacefully.') is True
     assert climax('They calibrate the seals instead of destroying the Titan.') is True
+
+
+def test_ranked_conditional_kinship_rejection_integrity():
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as ev
+    p={'logline':'A shaman says Noah will be an ordinary powerless kid, so his father treats him like dirt for 18 years while his mother pays the bills and mortgage. After Noah tests S-class at the ability bureau, the father who left his mother to die claims him.'}
+    a={'ending':'Noah says he is done carrying the filthy name, refuses to share his power or success, and honors everything Mom gave up as the Ven family defense legion protects humanity.'}
+    s=[{'action':'At the awakening ceremony the crystal and bureau records prove Noah is S-class while the favored son is only B-class. Testimony exposes fraud and misconduct. The father asks to become steward and start over using his son.'},{'action':'Military privileges and assets are revoked, accounts frozen, and the false claimant is sent to prison. Noah rejects reconciliation; where was his father when he rotted in the attic?'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9
+    assert ev({'logline':'A hero awakens S-rank power and fights monsters.'},{},[])['applies'] is False
+
+
+def test_pr9_relic_seventh_review_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew destroys raider weapons and calms the Titan.') is True
+    assert climax('The Titan is not destroyed. The crew calms it by calibrating its seals.') is True
+    assert climax('The crew defeats the Titan through communication.') is True
+    assert climax('The crew stops listening and seizes control of the Titan.') is False
