@@ -35,7 +35,7 @@ def _has_coerced_romance(ending: str) -> bool:
     sentences = [part.strip() for part in re.split(r"[.!?\n]+", ending) if part.strip()]
     scrubbed: list[str] = []
     for sentence in sentences:
-        scrubbed_sentence = re.sub(r"not to (?:repay|pay)(?: back)?(?: (?:a|the|her|his|their) debt)?|not because (?:she|he|they|of)[^.,;!?\n]{0,80}(?:debt|owe|owed|repay|payment)", " ", sentence)
+        scrubbed_sentence = re.sub(r"not to (?:repay|pay)(?: back)?(?:\s+what(?:ever)? (?:she|he|they) owe\w* (?:him|her|them)|\s+(?:a|the|her|his|their) debt)?|not because (?:she|he|they|of)[^.,;!?\n]{0,80}(?:debt|owe|owed|repay|payment)|owes? (?:him|her|them) nothing|no debt", " ", sentence)
         scrubbed.append(scrubbed_sentence)
         if re.search(r"(?:yes|marry|marriage|wedding|choose|love)[^.;!?\n]{0,120}(?:repay|debt|owe|payment|forced|coerced|because he helped)|(?:repay|debt|owe|payment|forced|coerced|because he helped)[^.;!?\n]{0,120}(?:yes|marry|marriage|wedding|choose|love)", scrubbed_sentence):
             return True
@@ -54,7 +54,7 @@ def evaluate_scripted_fate_villain_alliance_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    meta_story = bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|original heroine|tragic heroine|wak\w* (?:up )?(?:inside|in) (?:a |the )?novel|transported into (?:a |the )?(?:novel|story|script)|transmigrat\w* into (?:a |the )?(?:novel|story|script)|trapped in (?:a |the )?(?:novel|story|script)|enters? (?:a |the )?(?:novel|story|script)|scripted ending|rewriting|drama world|fate script", full))
+    meta_story = bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|original heroine|tragic heroine|wak\w* (?:up )?(?:inside|in) (?:a |the )?novel|finds? (?:herself|himself|themselves) inside (?:a |the )?novel|transported into (?:a |the )?(?:novel|story|script)|transmigrat\w* into (?:a |the )?(?:novel|story|script)|trapped in (?:a |the )?(?:novel|story|script)|enters? (?:a |the )?(?:novel|story|script)|scripted ending|rewriting|drama world|fate script", full))
     villain_ally = bool(re.search(r"(?:villain|mafia|mob boss|crime lord|dangerous enemy)[\s\S]{0,140}(?:ally|allies|allying|alliance|help|protect|partner|team up|joins? forces|join forces)|(?:ally|allies|allying|alliance|help|protect|partner|team up|joins? forces|join forces)[\s\S]{0,140}(?:villain|mafia|mob boss|crime lord|dangerous enemy)", full))
     betrayal_reversal = bool(re.search(r"cheat\w*|mistress|affair|betray\w*|ex[- ]husband|husband", full)) and bool(re.search(r"revenge|payback|take .*down|rewrite|divorce|expose", full))
     if not (meta_story and villain_ally and betrayal_reversal):
