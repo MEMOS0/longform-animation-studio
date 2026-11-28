@@ -1,0 +1,69 @@
+{
+  "archive": "bellavere_storyworks",
+  "created_at": "2026-11-28",
+  "ctr_available": false,
+  "comparison_grid": "data/raw/thumbnails/bellavere_storyworks/comparison_grid.jpg",
+  "caveat": "Visual observations are packaging-mechanism evidence, not CTR or retention proof. vlscTIgeL4Q was only about one day old at collection.",
+  "items": [
+    {
+      "video_id": "ZGWlJkW5Rk0",
+      "role": "hit",
+      "title": "[FULL] I Took Back My Life After My Husband Chose Her",
+      "views_at_collection": 371719,
+      "upload_date": "2026-11-25",
+      "duration_seconds": 4451,
+      "channel": "Bellavere Storyworks",
+      "channel_subscribers_at_collection": 3750,
+      "thumbnail_path": "data/raw/thumbnails/bellavere_storyworks/ZGWlJkW5Rk0.jpg",
+      "visual_mechanics": {
+        "dominant_palette": "warm sunset gold against cool blue yacht/sky",
+        "composition": "female protagonist foregrounded in white, husband reaching from background, rival behind him",
+        "object": "ring held up or removed as decisive ritual",
+        "emotion": "calm self-possession versus urgent male reaction",
+        "mobile_readability": "large high-contrast text and simple triangle hierarchy",
+        "text": "I'M DONE BEING HIS WIFE"
+      },
+      "interpretation": "Packages liberation as protagonist-controlled object action rather than male repentance. Aligns with film's final life-reclamation mechanism."
+    },
+    {
+      "video_id": "vlscTIgeL4Q",
+      "role": "fresh_medium",
+      "title": "[FULL] He Treated His Wife Like a Substitute for His First Love Until She Left",
+      "views_at_collection": 40339,
+      "upload_date": "2026-11-26",
+      "duration_seconds": 4438,
+      "channel": "Bellavere Storyworks",
+      "channel_subscribers_at_collection": 3750,
+      "thumbnail_path": "data/raw/thumbnails/bellavere_storyworks/vlscTIgeL4Q.jpg",
+      "visual_mechanics": {
+        "dominant_palette": "aviation blues, white uniform/flight suit, warm skin and cockpit light",
+        "composition": "career-coded female pilot foreground, husband and first love creating triangle",
+        "object": "flight helmet, airplane, aerospace signage",
+        "emotion": "professional resolve with romantic disruption behind",
+        "mobile_readability": "strong object specificity but denser than hit due multiple figures",
+        "text": "I'M DONE BEING HER SUBSTITUTE"
+      },
+      "interpretation": "Career-object specificity differentiates the package, though the exact substitute language is a late-story payoff rather than constant transcript wording. Early discovery only."
+    },
+    {
+      "video_id": "lZk283J-AV8",
+      "role": "low",
+      "title": "[FULL] My Husband Begged Me to Stay After Discovering I Was a Billionaire",
+      "views_at_collection": 232,
+      "upload_date": "2026-11-22",
+      "duration_seconds": 5060,
+      "channel": "Bellavere Storyworks",
+      "channel_subscribers_at_collection": 3750,
+      "thumbnail_path": "data/raw/thumbnails/bellavere_storyworks/lZk283J-AV8.jpg",
+      "visual_mechanics": {
+        "dominant_palette": "formal banquet gold, chandelier warmth, black-tie clothing",
+        "composition": "husband leans into/touches wife's shoulder while she looks away; rival behind",
+        "object": "roses, formalwear, banquet hall rather than corporate/procedural evidence",
+        "emotion": "male pleading/access versus female aversion",
+        "mobile_readability": "legible triangle but comparatively generic luxury-regret hierarchy",
+        "text": "HE BEGGED TOO LATE"
+      },
+      "interpretation": "Centers male regret and physical access more than Odette's corporate appointment, governance competence, child responsibility, or forward life. This is a differentiation hypothesis, not a proven CTR explanation."
+    }
+  ]
+}

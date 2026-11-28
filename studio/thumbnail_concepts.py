@@ -131,6 +131,17 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "viewer can identify who is hurt, who has power, and what relationship tension matters",
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })
+        concepts.append({
+            "concept_id": "decisive_object_departure",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "the protagonist performs one irreversible object ritual while the person who lost access reacts too late",
+            "composition": "protagonist faces forward/outward and controls a story-specific object such as a ring, bracelet, key, letter, uniform item, document, or professional tool; the late regretting partner remains physically behind or reaching across a boundary",
+            "emotion": "calm self-possession and forward life rather than reactive victimhood",
+            "palette": "clean warm/cool separation with the decisive object lit as the focal accent; avoid generic luxury clutter",
+            "text_direction": "short agency-first phrase such as a boundary statement; title carries the betrayal context",
+            "mobile_test": "at feed size, viewer can identify the protagonist's controlled object action and who is too late without reading small text",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
     contract = (premise.get("channel_contract") or "").lower()
     if contract in {"creature_economic_melodrama", "romantic_creature_sacrifice_epic"}:
         concepts.append({
