@@ -7245,5 +7245,29 @@ def test_cross_world_object_exchange_positive_and_negative():
     scenes=[{'summary':'She initially sends food, water, medicine, and first aid before power. Letters and artifacts give back value.'},{'summary':'She corrects the misunderstanding: not a goddess, not his possession, not just a useful guard; intimacy has choice and boundaries.'}]
     res=ev(good,arch,scenes)
     assert res['applies'] and res['score_0_to_1']==1.0
-    bad=ev({'logline':'A portal lets a store owner become an all-powerful goddess.'},{'sequences':['She sends unlimited weapons and is worshiped.'],'ending':'She abandons her world to be worshiped forever.'},[])
+    bad=ev({'logline':'A magical portal to another world lets a store owner become an all-powerful goddess.'},{'sequences':['She sends unlimited weapons and is worshiped.'],'ending':'She abandons her world to be worshiped forever.'},[])
     assert bad['applies'] and bad['score_0_to_1']<0.45 and bad['warnings']
+
+
+def test_public_humiliation_repair_autonomy_positive_and_negative():
+    from studio.public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity as ev
+    prem={'logline':'After a school homecoming prank humiliates her with a filmed video and private letter, a crush romance becomes repair. Her mother has cancer and college financial aid is at stake.'}
+    arch={'sequences':['Teachers verify facts, disciplinary action corrects the record, and she decides how much to share.','The protector has nightmares, seeks therapy, corrects his record, and learns she will not be his only support.'], 'ending':'At prom she speaks on the same stage, says college and dance are her choices, and accepts the token only because wear it if you want; both are my choice.'}
+    scenes=[{'summary':'She tells people herself, controls the evidence, refuses demanded forgiveness, and care uses boundaries: leave the door unlocked if you want, take your time, you do not have to.'}]
+    good=ev(prem,arch,scenes);assert good['applies'] and good['score_0_to_1']==1.0
+    bad=ev({'logline':'A school video humiliates a girl before a bad boy saves her.'},{'sequences':['He beats everyone up and declares she belongs to him.'],'ending':'She forgets college and becomes his possession.'},[])
+    assert bad['applies'] and bad['score_0_to_1']<0.35 and bad['warnings']
+
+
+def test_pr9_twentyfourth_cross_world_false_positive_regressions():
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as ev
+    assert not ev({'logline':'An eviction story about paying rent through an online portal.'},{},{})['applies']
+    one_way={'logline':'A magical portal to another world connects a shopkeeper in debt to a prosperous ancient village. The first shipment is weapons; food arrives later. She sends supplies once and narration explains the portal. A priest accuses her of impersonation.'}
+    r=ev(one_way,{'sequences':['She sends bread once.'],'ending':'Only he can cross; she stays behind forever.'},[])
+    assert r['applies']
+    assert not r['checks']['opening_establishes_material_pressure_in_both_worlds']
+    assert not r['checks']['first_crossing_is_small_concrete_care_before_power']
+    assert not r['checks']['exchange_is_bidirectional_and_materially_consequential']
+    assert not r['checks']['portal_rules_emerge_through_repeated_object_experiments']
+    assert not r['checks']['protagonist_corrects_false_divine_or_special_identity']
+    assert not r['checks']['ending_preserves_mutual_agency_and_world_boundary']

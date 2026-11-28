@@ -23,7 +23,7 @@ def evaluate_cross_world_object_exchange_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    portal = bool(re.search(r"portal|two worlds|another world|different worlds|ancient world|modern world|time travel|crosses? worlds|otherworldly", full))
+    portal = bool(re.search(r"(?:magical|mysterious|ancient|glowing|blue-light|time) portal|portal (?:to|into|between)|two worlds|another world|different worlds|ancient world|modern world|time travel|crosses? worlds|otherworldly", full))
     ordinary_livelihood = bool(re.search(r"shop|store|market|restaurant|bakery|clinic|pharmacy|farm|business|debt|rent|livelihood", full))
     if not (portal and ordinary_livelihood):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
@@ -41,16 +41,16 @@ def evaluate_cross_world_object_exchange_integrity(
     ending = "\n".join(ending_parts).lower() or full[-max(1, len(full) // 4):]
 
     checks = {
-        "opening_establishes_material_pressure_in_both_worlds": bool(re.search(r"debt|rent|losing money|business failing|starv\w*|siege|drought|illness|shortage|no water|no food|bankrupt", opening)) and bool(re.search(r"shop|store|market|business|community|city|village|army|family", opening)),
-        "first_crossing_is_small_concrete_care_before_power": bool(re.search(r"food|water|medicine|bandage|blanket|seed|milk|bread|first aid|supplies", full)) and bool(re.search(r"before|first|initially|begins with", full)),
-        "exchange_is_bidirectional_and_materially_consequential": bool(re.search(r"coin|artifact|proof|letter|payment|debt|value|in return|gives? back|brings? back|sends? back", full)),
-        "portal_rules_emerge_through_repeated_object_experiments": bool(re.search(r"test\w* the portal|experiment|what happens if|tries? sending|sends? .*through|portal opens?|reopen|blue light|rules?", full)),
+        "opening_establishes_material_pressure_in_both_worlds": bool(re.search(r"(?:shop|store|market|business|modern)[^.;\n]{0,100}(?:debt|rent|losing money|business failing|bankrupt)|(?:debt|rent|losing money|business failing|bankrupt)[^.;\n]{0,100}(?:shop|store|market|business|modern)", opening)) and bool(re.search(r"(?:ancient|village|army|siege|city|community|other world|another world)[^.;\n]{0,120}(?:starv\w*|siege|drought|illness|shortage|no water|no food)|(?:starv\w*|siege|drought|illness|shortage|no water|no food)[^.;\n]{0,120}(?:ancient|village|army|city|community|other world|another world)", opening)),
+        "first_crossing_is_small_concrete_care_before_power": bool(re.search(r"(?:first|initially|begins with|before power)[^.;\n]{0,120}(?:food|water|medicine|bandage|blanket|seed|milk|bread|first aid|supplies)|(?:food|water|medicine|bandage|blanket|seed|milk|bread|first aid|supplies)[^.;\n]{0,120}(?:first|before power)", full)),
+        "exchange_is_bidirectional_and_materially_consequential": bool(re.search(r"(?:sends?|gives?|brings?)[^.;\n]{0,100}(?:food|water|medicine|supplies|object)[^.;\n]{0,160}(?:in return|gives? back|brings? back|sends? back|coin|artifact|proof|payment)|(?:coin|artifact|proof|payment)[^.;\n]{0,100}(?:in return|comes? back|gives? back|pays? .*debt)", full)),
+        "portal_rules_emerge_through_repeated_object_experiments": bool(re.search(r"repeated|again and again|several experiments|multiple tests|test\w* the portal|experiment\w*[^.;\n]{0,100}(?:again|repeated|several|multiple)|what happens if[^.;\n]{0,120}(?:then|next|again)|tries? sending[^.;\n]{0,120}(?:again|another|more)", full)),
         "identity_misreading_creates_institutional_or_social_cost": bool(re.search(r"goddess|god|saint|witch|heretic|impostor|priest|temple|law|public test|worship|trial|rumor|suspicion", full)),
-        "protagonist_corrects_false_divine_or_special_identity": bool(re.search(r"not a goddess|not divine|just call me|not a saint|not chosen|fraud|impersonat|corrects? the misunderstanding|tell\w* the truth", full)),
+        "protagonist_corrects_false_divine_or_special_identity": bool(re.search(r"i am not a goddess|i'm not a goddess|not a goddess|not divine|just call me|not a saint|not chosen|corrects? the misunderstanding|tells? the truth|admits? she is mortal", full)),
         "reverse_world_crossing_creates_object_level_adaptation": bool(re.search(r"faucet|hot water|clothes|phone|elevator|traffic|modern law|supermarket|ancient clothes|learns? how|fish out of water", full)),
         "imported_power_is_ethically_or_strategically_constrained": bool(re.search(r"can't kill|stop .*kill|not here|modern law|proportional|collateral|consequence|too much power|responsib|rules? of engagement|refuse\w* to send weapons", full)),
         "intimacy_is_not_worship_ownership_or_permanent_utility": bool(re.search(r"not just .*guard|not only .*useful|not yours|not a goddess|choice|ask first|boundary|cannot stay forever|belong to another world", full)),
-        "ending_preserves_mutual_agency_and_world_boundary": bool(re.search(r"both carry|each carries|can cross|chosen date|choose\w* to meet|mutual|neither world|without permanent separation|watch the stars|boundary|door remains", ending)),
+        "ending_preserves_mutual_agency_and_world_boundary": bool(re.search(r"both carry|each carries|both can cross|they can cross|chosen date|choose\w* to meet|mutual|neither world|without permanent separation|watch the stars|boundary|door remains", ending)),
     }
     labels = {
         "opening_establishes_material_pressure_in_both_worlds": "the portal premise lacks simultaneous material pressure in both worlds",
