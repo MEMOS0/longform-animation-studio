@@ -22,24 +22,41 @@ def _text(value: Any) -> str:
 def _ending_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], full: str) -> str:
     keys = ("ending_payoff", "ending", "resolution", "final_image", "future_image", "epilogue")
     end = "\n".join(_text(architecture.get(key, "")) for key in keys) + "\n" + _text(scenes[-2:])
-    end = end.lower()
+    end = (end + "\n" + _sequence_slice(architecture, [-2, -1])).lower()
     return end or full[-max(1, len(full) // 4):]
+
+
+def _related_within(text: str, left: str, right: str, window: int = 160) -> bool:
+    left_re = re.compile(left)
+    right_re = re.compile(right)
+    return any(right_re.search(text[max(0, match.start() - window): match.end() + window]) for match in left_re.finditer(text))
+
+
+def _sequence_slice(architecture: Any, indexes: list[int]) -> str:
+    if not isinstance(architecture, dict) or not isinstance(architecture.get("sequences"), list):
+        return ""
+    sequences = architecture["sequences"]
+    return _text([sequences[index] for index in indexes if sequences and -len(sequences) <= index < len(sequences)])
 
 
 def evaluate_networked_apocalypse_child_interface_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    network_apocalypse = bool(re.search(r"infection|apocalypse|outbreak|collapse|silent world|echoes|creatures|monsters", full)) and bool(
-        re.search(r"network|neural|signal|communication|frequency|interface|bridge", full)
+    network_apocalypse = _related_within(
+        full,
+        r"infection|apocalypse|outbreak|silent world|echoes|creatures|monsters",
+        r"network|neural|signal|communication|frequency|interface|bridge",
     )
-    child_interface = bool(re.search(r"child|daughter|girl|boy|orphan", full)) and bool(
-        re.search(r"hear|signal|interface|connect|network|frequency|treatment", full)
+    child_interface = _related_within(
+        full,
+        r"child|daughter|girl|boy|orphan",
+        r"hear|signal|interface|connect|network|frequency|treatment",
     )
     if not (network_apocalypse and child_interface):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    opening = "\n".join([_text(premise), _text(scenes[:2])]).lower()
+    opening = "\n".join([_text(premise), _sequence_slice(architecture, [0]), _text(scenes[:2])]).lower()
     end = _ending_text(architecture, scenes, full)
     checks = {
         "opening_juxtaposes_mass_collapse_with_intimate_survival_routine": bool(re.search(r"years ago|world went silent|outbreak|infection|collapse|news|warning", opening))
@@ -52,7 +69,7 @@ def evaluate_networked_apocalypse_child_interface_integrity(
         "child_difference_is_capability_not_only_infection": bool(re.search(r"not infected|can hear|hear signals|changed the treatment|unfinished neural interface|unique ability|sensitive", full)),
         "origin_and_progression_are_procedural": bool(re.search(r"research facility|station|project|credentials|recording|log|mother left|emergency signal|evidence|documented", full)),
         "antagonist_instrumentalizes_the_child_or_network": bool(re.search(r"meant to become|use[sd]? her|control the network|heart of the network|join the network|weaponiz|exploit", full)),
-        "climax_converts_control_into_liberation_or_communication": bool(re.search(r"set them free|free everyone|liberat|release|refus\w+ control|don't want to control|end their suffering|communicate", end)),
+        "climax_converts_control_into_liberation_or_communication": bool(re.search(r"set (?:them|everyone) free|free[sd]? everyone|liberat\w+|release[sd]? (?:them|everyone)|refus\w+ control|don't want to control|do not want to control", end)),
         "violence_has_persistent_cost_not_weightless_spectacle": bool(re.search(r"injur|wound|blood|stretcher|scar|dead|died|sacrific|lost|trauma|broken", full)),
         "ending_allows_rebuilding_but_acknowledges_uncertainty": bool(re.search(r"start again|rebuild|where do we go|really over|future|new community|walk\w* together", end)),
         "spectacle_setpieces_are_causally_motivated": bool(re.search(r"because|need to|only chance|way out|if .* then|must reach|station|escape route|rescue plan", full)),

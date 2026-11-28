@@ -6714,3 +6714,29 @@ def test_pr9_second_review_regressions():
 
     assert 'nora' not in _victim_names("nora, the victim's sister, saved evidence")
     assert 'nora' in _victim_names('nora, the victim, saved evidence')
+
+
+def test_pr9_networked_apocalypse_review_regressions():
+    from studio.networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity as evn
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+
+    unrelated={'logline':'A care network collapse exposes a scheme involving a child.'}
+    assert evn(unrelated,{},[])['applies'] is False
+
+    arch={'sequences':[
+        {'sequence':1,'function':'news of infection outbreak; scientist makes breakfast for his dog in a silent world','turn':'they can hear sound','protagonist_choice':'hide','emotional_shift':'fear','retention_hook':'x'},
+        {'sequence':7,'function':'climax child refuses control and sets everyone free','turn':'network liberation','protagonist_choice':'free them','emotional_shift':'relief','retention_hook':'x'},
+        {'sequence':8,'function':'ending where do we go now start again','turn':'uncertain rebuilding','protagonist_choice':'walk together','emotional_shift':'hope','retention_hook':'x'},
+    ]}
+    premise={'logline':'In a neural network infection apocalypse, a scientist who caused the experiment protects a child who can hear signals.'}
+    out=evn(premise,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['opening_juxtaposes_mass_collapse_with_intimate_survival_routine'] is True
+    assert out['checks']['climax_converts_control_into_liberation_or_communication'] is True
+
+    villain_end={'ending':'The villain says joining the network can end their suffering, then the network enslaves everyone.'}
+    out=evn(premise,villain_end,[])
+    assert out['checks']['climax_converts_control_into_liberation_or_communication'] is False
+
+    routine={'logline':'Her husband says the family needs sacrifice for the wedding. She leaves work but returns to her partner and keeps her career research job.'}
+    assert evc(routine,{},[])['applies'] is False
