@@ -7323,3 +7323,24 @@ def test_pr9_twentysixth_review_negation_and_replacement_regressions():
     assert kinship['checks']['deprioritization_includes_acute_bodily_or_irreversible_cost'] is False
     replacement=spouse({'logline':'A wife whose husband chose his mistress during her hospital crisis walks away.'},{'ending_payoff':'She rejects one suitor but takes another new partner immediately. His regret is too late.'},[])
     assert replacement['checks']['new_romance_does_not_replace_self_reclamation'] is False
+
+
+def test_legal_status_care_contract_chosen_kinship_regressions():
+    from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as ev
+    premise={'logline':'A mother enters a contract marriage to keep custody of her daughter and pay for surgery.'}
+    arch={'ending_payoff':'No sex was part of the agreement. The daughter chose the family name and became his chosen daughter, not his blood. He did not kill the extortionist; police and court evidence ended it.'}
+    out=ev(premise,arch,[])
+    assert out['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
+    assert out['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is True
+    assert out['checks']['powerful_partner_learns_restraint_or_procedural_justice'] is True
+    weak=ev(premise,{'ending_payoff':'He bought her jewelry and everyone admired their wealth.'},[])
+    assert weak['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    assert weak['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+
+
+def test_thumbnail_concepts_include_care_contract_family_unit():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'Contract mother protects her daughter','genre':'family drama','betrayal':'gambling husband','creature_or_child_anchor':'sick daughter'})
+    concept=next(c for c in concepts if c['concept_id']=='care_contract_family_unit')
+    assert 'child or dependent is visibly central' in concept['composition']
+    assert concept['category']=='romantic_family_betrayal'

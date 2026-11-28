@@ -142,6 +142,17 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify the protagonist's controlled object action and who is too late without reading small text",
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })
+        concepts.append({
+            "concept_id": "care_contract_family_unit",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "a dangerous or powerful adult, caregiver, and child form one protective family unit before romance is read as couple glamour",
+            "composition": "child or dependent is visibly central rather than decorative; caregiver's body or arms create the protective axis; powerful partner stands behind/beside as restrained support; contract, medical object, school object, or home object can appear as one readable story cue",
+            "emotion": "maternal/paternal resolve, fragile trust, and restrained protection rather than sexual possession",
+            "palette": "warm domestic skin tones and one luxury/status accent separated from darker threat space; avoid reducing the child to a small unreadable accessory",
+            "text_direction": "short protection or chosen-family promise; title carries the bargain/mafia/contract context",
+            "mobile_test": "at feed size, viewer can identify caregiver, child, powerful protector, and protection direction without reading the tagline",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
     contract = (premise.get("channel_contract") or "").lower()
     if contract in {"creature_economic_melodrama", "romantic_creature_sacrifice_epic"}:
         concepts.append({

@@ -1,0 +1,88 @@
+{
+  "video_id": "U4Bfiv6s_w0",
+  "probe": {
+    "duration": 2523.358912,
+    "size": 108762100,
+    "width": 202,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\U4Bfiv6s_w0\\contact_sheets\\contact_000.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\U4Bfiv6s_w0\\contact_sheets\\contact_001.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\U4Bfiv6s_w0\\contact_sheets\\contact_002.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\U4Bfiv6s_w0\\contact_sheets\\contact_003.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\U4Bfiv6s_w0\\contact_sheets\\contact_004.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\U4Bfiv6s_w0\\contact_sheets\\contact_005.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\U4Bfiv6s_w0\\contact_sheets\\contact_006.jpg"
+  ],
+  "seconds_indexed": 2523,
+  "shot_count": 77,
+  "shot_length_mean_seconds": 32.76623376623377,
+  "shot_length_median_seconds": 14.0,
+  "shot_length_p90_seconds": 84.60000000000002,
+  "visual_motion_mean": 0.12145790502298336,
+  "visual_brightness_mean": 0.25003383283990976,
+  "dialogue_cues": 1023,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 276.694,
+      "text": "Exactly. And if I can abandon my own"
+    },
+    "first_power_or_identity_language": {
+      "time": 129.492,
+      "text": "And now the Capos are talking."
+    },
+    "first_care_or_belonging_language": {
+      "time": 1.2,
+      "text": "You live here. You care for Luca and"
+    },
+    "dialogue_words_per_minute": [
+      185,
+      130,
+      174,
+      149,
+      172,
+      165,
+      86,
+      198,
+      137,
+      96,
+      89,
+      107,
+      118,
+      86,
+      110,
+      112,
+      162,
+      106,
+      79,
+      119,
+      69,
+      106,
+      99,
+      110,
+      109,
+      93,
+      94,
+      112,
+      132,
+      116,
+      71,
+      124,
+      99,
+      80,
+      90,
+      79,
+      93,
+      114,
+      126,
+      90,
+      83,
+      83,
+      3
+    ],
+    "cue_count": 1023
+  }
+}

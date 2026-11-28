@@ -836,3 +836,8 @@ Bellavere Storyworks comparison is now integrated. Dedicated report: `knowledge/
 ## AI Drama Tales checkpoint (2026-11-28)
 
 Completed `knowledge/market/ai-drama-tales-mentorship-intimacy-contract-hit-low-comparison.md` and `data/processed/ai_drama_tales_thumbnail_reference_index.json`. Hit `GYTTd7QNr1Y` has no platform subtitles; repo now includes machine-assisted faster-whisper transcript at `data/raw/piped/GYTTd7QNr1Y.en.ttml`. Media evidence under `evidence/media/GYTTd7QNr1Y/` and `evidence/media/LnC8oYdSf54/`. Key doctrine: behavioral-mentorship competence cascade; intimacy-recovery consent clauses are insufficient if heroine remains the male cure object. No new validator was added because existing competence-cascade and coerced-rechoice validators cover the reusable checks. Next: continue fresh low-subscriber breakout scanning; handle PR #9 review findings immediately if present. Full tests not rerun after this checkpoint because no production code changed.
+
+
+## HerDrama Era checkpoint (2026-11-29)
+
+Completed `knowledge/market/herdrama-care-contract-family-rewrite-hit-medium-low-comparison.md` with hit `U4Bfiv6s_w0`, medium `bOXKEXBgVX4`, low `EDS_SpNPGT0`; media evidence under `evidence/media/<id>/`; thumbnails/index/grid archived. Full tests verified 710 passed after this integration. Integrated bounded care-contract chosen-kinship doctrine into skill, expanded `legal_status_care_transaction_integrity` with no-access/child-choice/restraint checks, and added `care_contract_family_unit` thumbnail concept. Next: run full tests, commit/push, handle any PR #9 review findings, then continue fresh low-subscriber breakout scanning. Important low counterexample: meta-fiction child-villain rewrite film is high-craft despite low discovery.

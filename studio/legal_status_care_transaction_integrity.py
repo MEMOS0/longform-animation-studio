@@ -95,6 +95,15 @@ def evaluate_legal_status_care_transaction_integrity(
         "ordinary_care_builds_love_before_wealth_resolution": bool(
             re.search(r"flower|school run|meal|cake|care|protect|help|daily|take care|brought|pick up|emotional|hospital", full)
         ),
+        "sexual_or_romantic_access_is_not_part_of_the_care_transaction": bool(
+            re.search(r"no sex|sexual boundary|separate room|separate bedroom|not (?:a )?real marriage|not.*owe.*body|platonic|no romantic obligation", full)
+        ),
+        "dependent_or_stepchild_choice_converts_care_into_chosen_kinship": bool(
+            re.search(r"child(?:ren)? (?:choose|chose|chosen)|(?:son|daughter|child|children) .{0,50}(?:choose|chose|chosen|calls? .*mom|calls? .*dad)|legal adoption|name change|chosen (?:daughter|son|family)|not (?:his|her) blood|blood .{0,40}not", late)
+        ),
+        "powerful_partner_learns_restraint_or_procedural_justice": bool(
+            re.search(r"does not kill|did not kill|don't kill|do not kill|listen(?:s|ing)? to (?:her|mom|the mother)|asks? .*out|asked? .*permission|police|judge|court|camera|evidence|restraint|procedural", late)
+        ),
         "repair_requires_truth_and_agency_not_only_apology_or_money": bool(
             re.search(r"truth|believe me|finish one sentence|consent|choice|choose|on (?:her|his|their) own terms|not because|fraud|maneuvered|sorry|forgive", late)
         ),
