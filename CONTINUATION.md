@@ -643,3 +643,11 @@ Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15
 - Full tests now `623 passed`, resolving the prior count anomaly (new regression tests are collected).
 - Next uncovered fresh breakout selected: Paris AI Drama hit `hkswU7fj9zE` (~234k in 1.7d, 2h40m) rebirth/phoenix/black-egg/ancient black dragon. Channel comparator candidates: `Xp1yjZhnU1w` (~1.4k, forbidden mark/pact fantasy) and `-XHKhzR5gWw` (~387, leopard-clan nanny/cubs mind-hearing). Downloads started into external media queue; raw channel metadata saved.
 - Next after rotation: verify downloads, analyze full media and subtitles, compare hit/low within Paris, extract mate-choice/rebirth/creature-value doctrine without overfitting discovery to writing quality.
+
+## 2026-11-28 Paris chosen-contract analysis in progress
+
+- Paris AI Drama hit `hkswU7fj9zE` (~239.8k, 2h40m) plus low comparators `Xp1yjZhnU1w` (~1.4k, 1h58m) and `-XHKhzR5gWw` (~392, 1h40m) fully downloaded with English TTML subtitle evidence and maxres thumbnails.
+- Early subtitle evidence: hit opens with stolen Phoenix/family betrayal/execution/rebirth at 00:00-00:12; black-egg blood contract chosen at 00:03:32; hidden Black Dragon crown prince identified at 00:26:35; institutional sacrifice choice at 02:15:24; ending explicitly separates titles/bond from choice: "not because of our bond, but because I want to" and "This life, I choose my own path" at 02:39-02:40.
+- Important anti-overfit: both low comparators have strong mechanisms. Forbidden-mark maid explicitly debates forced contract/coercion and chosen contracts; leopard nanny ends with independent cub-care center, right to say no, and child collective agency. Low discovery is not weak-writing proof.
+- Thumbnail evidence archived. Hit thumbnail is mechanism-legible: ornate couple plus tiny black dragon and text "Reborn, I Chose the Useless Black Dragon." Low thumbnails are also polished/legible, so do not infer CTR failure.
+- Full machine media analysis was running at context handoff. Next: verify machine outputs, inspect contact sheets, write hit/low report, implement chosen-contract/rebirth validator, integrate skill/thumbnail doctrine, test/commit/push, handle review findings.
