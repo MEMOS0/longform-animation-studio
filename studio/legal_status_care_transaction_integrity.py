@@ -47,14 +47,21 @@ def evaluate_legal_status_care_transaction_integrity(
         for source in (premise, architecture)
         for key in ("opening_event", "opening", "hook", "inciting_incident", "first_minute", "first_60_seconds")
     ).lower()
-    opening = opening_premise + "\n" + arch_text[: max(1, len(arch_text) * 2 // 5)]
+    opening_outline = ""
+    for key in ("sequences", "acts", "episodes", "structure"):
+        value = architecture.get(key)
+        if isinstance(value, list) and value:
+            opening_outline += "\n" + _text(value[0]).lower()
+        elif isinstance(value, dict) and value:
+            opening_outline += "\n" + _text(list(value.values())[0]).lower()
+    opening = opening_premise + "\n" + opening_outline
     if scenes:
         opening += "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
-    legal_status = bool(re.search(r"visa|residency|immigration|legal family status|citizenship|green card|paperwork|marriage certificate", full))
+    legal_status = bool(re.search(r"visa|residency|immigration|legal family status|citizenship|green card|paperwork|marriage certificate|custody|school enrollment|enrollment review|legal guardianship", full))
     transaction = bool(re.search(r"contract marriage|marriage of convenience|marry\w* (?:a )?stranger|fake wife|fake husband|arranged marriage|register\w* (?:a )?marriage", full))
-    dependent_care = bool(re.search(r"child|son|daughter|single mom|single mother|school|preschool|custody|dependent|mother|family", full))
+    dependent_care = bool(re.search(r"\b(?:child|son|daughter|mother|family)\b|single mom|single mother|school|preschool|custody|dependent", full))
     if not (legal_status and transaction and dependent_care):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
@@ -63,13 +70,14 @@ def evaluate_legal_status_care_transaction_integrity(
             re.search(r"visa|residency|paperwork|deadline|enrollment review|school place|public preschool|custody|application|file|register|without legal", opening)
         ),
         "transaction_is_dependent_care_not_lifestyle_upgrade": bool(
-            re.search(r"school|preschool|medicine|hospital|surgery|custody|child|son|daughter|mother|family residency|legal family", full)
+            re.search(r"school|preschool|medicine|hospital|surgery|custody|\b(?:child|son|daughter|mother)\b|family residency|legal family", full)
         ),
         "contract_terms_consent_and_exit_are_explicit": bool(
             re.search(r"one year|contract states|agreement|terms|separate after|exit|divorce|consent|willing|sign any agreement|choose|choice", full)
         ),
         "wrong_person_or_identity_error_is_procedural_not_vague_fate": bool(
-            re.search(r"wrong certificate|wrong man|wrong person|city hall|paperwork|registry|mistaken|mix.?up|clerical|booked|appointment", full)
+            not re.search(r"wrong certificate|wrong man|wrong person|mistaken|mix.?up", full)
+            or re.search(r"wrong certificate|wrong man|wrong person|city hall|paperwork|registry|mistaken|mix.?up|clerical|booked|appointment", full)
         ),
         "hidden_status_deception_has_information_cost": bool(
             re.search(r"secret billionaire|hidden identity|small brewery|lied|lie|fraud|don't know the man|hid my identity|afraid of losing|maneuvered", full)

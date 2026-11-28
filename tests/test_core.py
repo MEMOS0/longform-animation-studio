@@ -6226,3 +6226,29 @@ def test_hidden_child_cross_class_fourth_review_regressions():
  # A child can set reunion terms without hiding coercion behind the father's terms.
  out=ev(p,{},[{'scene_number':1,'action':'The son agrees to reunite on his own terms.'}])
  assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
+
+def test_legal_status_and_hidden_child_fifth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Custody and school enrollment are legal-status stakes even without immigration vocabulary.
+ assert lev({'logline':'A mother enters a contract marriage to retain custody of her child.'},{},[])['applies'] is True
+ assert lev({'logline':'A mother enters a contract marriage for her son’s school enrollment.'},{},[])['applies'] is True
+ # “son” inside “person” is not dependent care.
+ assert lev({'logline':'A model enters a contract marriage with the wrong person for a visa.'},{},[])['applies'] is False
+ # Small-talk scenes do not inherit institutional stakes from an outline's dramatic question.
+ p={'logline':'A mother enters a contract marriage for residency so her son can attend school.'}
+ arch={'central_dramatic_question':'Will residency paperwork save the family?'}
+ out=lev(p,arch,[{'scene_number':1,'action':'They discuss the weather over coffee.'}])
+ assert out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is False
+ # Deliberate intended-person marriages do not need a wrong-person mechanism.
+ out=lev(p,{},[])
+ assert out['checks']['wrong_person_or_identity_error_is_procedural_not_vague_fate'] is True
+ # “discovers the boy to be his son” is an explicit paternity reveal.
+ assert hev({'logline':'A wealthy father discovers the boy to be his son.'},{},[])['applies'] is True
+ # Leaving the boy with strangers is abandonment, not shared care.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch2={'ending_payoff':'The mother leaves the boy with strangers.','final_image':'She starts a new family home.'}
+ assert hev(hp,arch2,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # A father's demand on his own terms is not the son's autonomous choice.
+ out2=hev(hp,{},[{'scene_number':1,'action':'The father ignores his son and demands reunion on his own terms.'}])
+ assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
