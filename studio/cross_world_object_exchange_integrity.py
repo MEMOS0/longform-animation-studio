@@ -23,7 +23,7 @@ def evaluate_cross_world_object_exchange_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    portal = bool(re.search(r"(?:magical|mysterious|ancient|glowing|blue-light|time) portal|portal (?:to|into|between|opens?)|two worlds|another world|different worlds|ancient world|modern world|time travel|crosses? worlds|otherworldly", full)) or bool(re.search(r"\bportal\b", full) and re.search(r"medieval|ancient|kingdom|another world|other world|otherworldly", full))
+    portal = bool(re.search(r"(?:magical|mysterious|ancient|glowing|blue-light|time) portal|portal (?:to|into|between|opens?)|two worlds|another world|different worlds|ancient world|modern world|time travel|crosses? worlds|otherworldly", full)) or bool(re.search(r"\bportal\b", full) and (re.search(r"medieval|ancient|kingdom|another world|other world|otherworldly", full) or re.search(r"(?:steps?|walks?|goes?|passes?|travels?|crosses?)[^.\n]{0,60}(?:through|across)[^.\n]{0,60}portal|(?:through|across)[^.\n]{0,60}portal[^.\n]{0,100}(?:village|market|town|kingdom)|trades?[^.\n]{0,100}portal", full)))
     ordinary_livelihood = bool(re.search(r"shop|store|market|restaurant|bakery|clinic|pharmacy|farm|business|debt|rent|livelihood", full))
     if not (portal and ordinary_livelihood):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}

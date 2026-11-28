@@ -7271,3 +7271,33 @@ def test_pr9_twentyfourth_cross_world_false_positive_regressions():
     assert not r['checks']['portal_rules_emerge_through_repeated_object_experiments']
     assert not r['checks']['protagonist_corrects_false_divine_or_special_identity']
     assert not r['checks']['ending_preserves_mutual_agency_and_world_boundary']
+
+
+def test_pr9_twentyfifth_review_semantic_scope_regressions():
+    from studio.public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity as public
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as cross
+    from studio.deprioritized_spouse_power_reversal_integrity import evaluate_deprioritized_spouse_power_reversal_integrity as spouse
+
+    no_romance={'logline':'A humiliated student records incident dates for a hearing after a public prank video.'}
+    assert public(no_romance,{},[])['applies'] is False
+    dating={'logline':'After a public prank video humiliates her at school, she dates the class president.'}
+    assert public(dating,{},[])['applies'] is True
+
+    ending={'ending_payoff':'She wins the scholarship and returns to the same stage to speak.'}
+    scenes=[{'scene_brief':'ordinary filler '*40}]
+    r=public(dating,ending,scenes)
+    assert r['checks']['protagonist_ambition_survives_independent_of_romance'] is True
+    assert r['checks']['public_reversal_replays_original_stage_with_reversed_agency'] is True
+
+    isolated=public(dating,{'ending_payoff':'She has no friends left and relies entirely on her partner. He is her only source of support.'},[])
+    assert isolated['checks']['dependency_is_distributed_not_romantic_monopoly'] is False
+
+    bakery={'logline':'A bakery owner in rent crisis steps through a portal and finds a village that is starving.'}
+    assert cross(bakery,{},[])['applies'] is True
+    web={'logline':'A village bakery cannot make rent, so the owner opens an online ordering portal.'}
+    assert cross(web,{},[])['applies'] is False
+
+    injury=spouse({'logline':'A wife whose husband ignored her bleeding blisters while choosing his mistress walks away.'},{'ending_payoff':'His regret is too late. She has authority and self-rule.'},[])
+    assert injury['checks']['deprioritization_includes_acute_bodily_or_irreversible_cost'] is True
+    refusal=spouse({'logline':'A wife whose husband chose his mistress during her hospital crisis walks away.'},{'ending_payoff':'His regret is too late. She is not ready for a new relationship and keeps independent authority.'},[])
+    assert refusal['checks']['new_romance_does_not_replace_self_reclamation'] is True

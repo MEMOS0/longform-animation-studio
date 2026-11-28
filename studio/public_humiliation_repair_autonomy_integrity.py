@@ -25,7 +25,7 @@ def evaluate_public_humiliation_repair_autonomy_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     humiliation = bool(re.search(r"humiliat\w*|mock\w*|viral|publicly shamed|laughed at|prank|video of|private letter|shared .*letter", full))
     public_school = bool(re.search(r"school|homecoming|\bprom\b|showcase|teacher|student|college|dance", full))
-    romance = bool(re.search(r"crush|boyfriend|girlfriend|love|romance|\bdat(?:e|es|ing)\b|kiss|bad boy|protector", full))
+    romance = bool(re.search(r"crush|boyfriend|girlfriend|love|romance|\bdating\b|\bdates?\s+(?:the|him|her|a|an)|(?:first|real|romantic) date\b|kiss|bad boy|protector", full))
     if not (humiliation and public_school and romance):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
@@ -40,7 +40,10 @@ def evaluate_public_humiliation_repair_autonomy_integrity(
             ending_parts.append(_text(architecture["sequences"][-2:]))
     ending_parts.append(_text(scenes[-2:]))
     ending = "\n".join(ending_parts).lower() or full[-max(1, len(full) // 4):]
-    late_story = full[max(0, len(full) // 2):]
+    late_story = ending + "\n" + full[max(0, len(full) // 2):]
+    distributed_support = bool(re.search(r"won't be the only person|other support|care team|teacher|\bfriends?\b|family|someone else|not the only ones", full))
+    explicit_isolation = bool(re.search(r"no friends|without friends|lost (?:all )?(?:of )?(?:her|his|their) friends|entirely on (?:her|his|their) partner|only source of support", full))
+    independent_support = bool(re.search(r"teacher|family|care team|someone else|other support|not the only ones", full))
 
     checks = {
         "opening_humiliation_has_concrete_public_mechanism": bool(re.search(r"homecoming|prom|stage|screen|video|letter|filming|music|dance|microphone|posted|shared", opening)),
@@ -49,7 +52,7 @@ def evaluate_public_humiliation_repair_autonomy_integrity(
         "victim_controls_disclosure_and_evidence": bool(re.search(r"decide how much to share|(?:video|letter|evidence|records?|materials?)[\s\S]{0,180}(?:your call|you can decide|it's yours)|(?:your call|you can decide|it's yours)[\s\S]{0,180}(?:video|letter|evidence|records?|materials?)|tell people .*(?:myself|herself)|tells? people .*herself|don't include|ask .* permission", full)),
         "apology_does_not_demand_forgiveness_as_payment": bool(re.search(r"don't get to demand .* forgiveness|refus\w* demanded forgiveness|not owed|earn back trust|apolog\w+ without|no forgiveness required", full)),
         "protector_has_independent_trauma_and_accountability": bool(re.search(r"nightmares|therapy|counsel\w*|someone to talk to|correct .* record|my mistake|temper|leadership camp|trauma", full)),
-        "dependency_is_distributed_not_romantic_monopoly": bool(re.search(r"won't be the only person|other support|care team|teacher|\bfriends?\b|family|someone else|not the only ones", full)),
+        "dependency_is_distributed_not_romantic_monopoly": distributed_support and (not explicit_isolation or independent_support),
         "protagonist_ambition_survives_independent_of_romance": bool(re.search(r"college|financial aid|graduation|career|lab|scholarship|dance|stage|showcase", late_story)),
         "public_reversal_replays_original_stage_with_reversed_agency": bool(re.search(r"prom queen|homecoming|stage|showcase|speak|walked on stage|asked you up|front row|same stage", late_story)),
         "intimacy_is_explicit_choice_not_ownership": bool(re.search(r"my choice|wear it if you want|put it away if you don't|both are my choice|not yours|you can want|own choice", ending)),
