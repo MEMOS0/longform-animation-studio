@@ -7348,6 +7348,14 @@ def test_legal_status_care_contract_chosen_kinship_regressions():
     assert medical_out['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is True
     enforced=ev(surgery_only,{'opening_event':'He enforces a no sex rule from the first contract scene.','ending_payoff':'The hospital completes surgery.'},[])
     assert enforced['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
+    pressured_name=ev(premise,{'ending_payoff':'The voluntary name change happens even though the daughter refuses it.'},[])
+    assert pressured_name['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+    pressured_dad=ev(premise,{'ending_payoff':'The daughter calls him Dad under forceful pressure.'},[])
+    assert pressured_dad['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+    someday=ev(surgery_only,{'opening_event':'The daughter needs surgery someday.','ending_payoff':'The hospital completes surgery.'},[])
+    assert someday['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is False
+    unresolved=ev(surgery_only,{'opening_event':'The surgery deposit is due in 48 hours.','ending_payoff':'The child still needs surgery and the family cannot pay.'},[])
+    assert unresolved['checks']['legal_or_school_or_custody_resolution_is_visible'] is False
     weak=ev(premise,{'ending_payoff':'He bought her jewelry and everyone admired their wealth.'},[])
     assert weak['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
     assert weak['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
