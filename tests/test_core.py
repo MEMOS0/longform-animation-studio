@@ -5921,3 +5921,22 @@ def test_supernatural_consent_rules_integrity():
  out=ev(p,a,[sc])
  assert out['applies'] and out['score_0_to_1']>.7
  assert ev({'logline':'A dragon attacks a castle.'},{},[])['applies'] is False
+
+
+def test_supernatural_consent_rules_precision():
+ from studio.supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity as ev
+ unrelated={'logline':'The platform demonstrates forced humiliation at a banquet.'}
+ assert ev(unrelated,{'bride_schema':'technical field'},[])['applies'] is False
+ p={'logline':'A demon groom takes brides through wedding rules and forced consent.'}
+ a={'opening':'A village appears at the start.','future_image':'A vague image with no agency.'}
+ sc={'summary':'The demon gets three asks, silence counts as yes, and the princess says she has never in her life said no because father and ministers arranged her marriage.'}
+ out=ev(p,a,[sc])
+ assert out['applies']
+ assert out['checks']['rescue_creates_capacity_for_self_direction'] is False
+ assert out['checks']['community_or_witnesses_protect_the_choice_afterward'] is False
+ assert out['checks']['ending_preserves_memory_or_continuing_agency'] is False
+ a2={'ending_payoff':'She says no out loud, chooses freedom, witnesses protect her choice, and seashells at the shrine preserve memory.'}
+ out2=ev(p,a2,[sc])
+ assert out2['checks']['rescue_creates_capacity_for_self_direction']
+ assert out2['checks']['community_or_witnesses_protect_the_choice_afterward']
+ assert out2['checks']['ending_preserves_memory_or_continuing_agency']
