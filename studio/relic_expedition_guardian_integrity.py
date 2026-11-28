@@ -48,7 +48,8 @@ def _active_destructive_force(text: str) -> bool:
             component_object = bool(re.match(r"\s*(?:the\s+)?(?:titan|guardian|machine|ancient power|engine)(?:['’]s)?\s+(?:control\s+)?(?:collar|circuit|chip|restraint|control device)", object_part))
             direct_fatal = bool(re.search(r"(?:kill\w*|destroy\w*)\s+(?:the\s+)?(?:titan|guardian)\b(?!['’]s|\s+(?:control\s+)?(?:collar|circuit|chip|restraint|control device))|(?:titan|guardian)\s+(?:dies|is dead|was destroyed|falls dead)", clause))
             vital_component_destruction = bool(re.search(r"(?:destroy\w*|rip\w*|burn\w*|crush\w*)[^,.;\n]{0,60}(?:circuit|collar|chip)[^,.;\n]{0,80}vital to (?:the\s+)?(?:titan|guardian)(?:['’]s)?\s+survival|vital to (?:the\s+)?(?:titan|guardian)(?:['’]s)?\s+survival[^,.;\n]{0,80}(?:circuit|collar|chip)[^,.;\n]{0,60}(?:destroy\w*|ripped|burned|crushed)", clause))
-            fatal_component = direct_fatal or vital_component_destruction
+            causative_component_death = bool(re.search(r"(?:destroy\w*|rip\w*|burn\w*|crush\w*)[^,.;\n]{0,70}(?:circuit|collar|chip)[^.;\n]{0,90}(?:leav\w*|caus\w*|mak\w*)[^,.;\n]{0,45}(?:it|titan|guardian)[^,.;\n]{0,25}(?:dead|dies|lifeless)|(?:it|titan|guardian)[^,.;\n]{0,25}(?:dead|dies|lifeless)[^.;\n]{0,90}(?:circuit|collar|chip)[^,.;\n]{0,70}(?:destroy\w*|ripped|burned|crushed)", clause))
+            fatal_component = direct_fatal or vital_component_destruction or causative_component_death
             liberating_object = bool(re.search(r"(?:titan|guardian|machine|ancient power|engine)['’]s\s+(?:collar|chain|control device|control collar|restraint)", object_part)) or component_object
             if fatal_component:
                 return True
