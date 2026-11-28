@@ -6026,3 +6026,25 @@ def test_rebirth_chosen_contract_integrity():
  out=ev(p,a,[sc])
  assert out['applies'] and out['score_0_to_1']>.6
  assert ev({'logline':'A simple office romance.'},{},[])['applies'] is False
+
+def test_rebirth_chosen_contract_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ # Creature rescue with bonding but no explicit contract/pact/mate is out of scope.
+ rescue={'logline':'A keeper rescues a dragon child and chooses to protect it.'}
+ assert ev(rescue,{},[])['applies'] is False
+ # Rebirth in a logline alone does not prove the opening dramatizes it.
+ p={'logline':'Reborn after betrayal, she chooses a dragon contract.'}
+ a={'opening_event':{'first_60_seconds':'She quietly eats breakfast.'},'ending_payoff':'Because I want to, I choose you and choose my own path.'}
+ out=ev(p,a,[])
+ assert out['checks']['opening_states_prior_betrayal_or_contract_stakes'] is False
+ # An early scene cannot hide the outline ending.
+ a2={'sequences':[{'summary':'Opening contract ritual.'},{'summary':'Ending: because I want to, I choose you; titles are only titles.'}]}
+ out2=ev(p,a2,[{'summary':'Opening contract ritual.'},{'summary':'A middle training scene.'}])
+ assert out2['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+ # Naming a dragon is not agency evidence.
+ p2={'logline':'Reborn, she forms a dragon contract and chooses to keep an obedient dragon.'}
+ out3=ev(p2,{'ending_payoff':'The dragon obeys.'},[])
+ assert out3['checks']['creature_or_child_retains_agency_not_owned_as_prize'] is False
+ # A forced marriage refusal does not count as freely chosen consent.
+ out4=ev(p2,{'ending_payoff':'I do not want to marry you, but the bond forces the marriage.'},[])
+ assert out4['checks']['ending_separates_title_power_or_bond_from_choice'] is False

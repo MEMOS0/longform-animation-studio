@@ -39,14 +39,17 @@ def evaluate_rebirth_chosen_contract_integrity(
             final_outline_unit += "\n" + _text(list(value.values())[-1]).lower()
     final_scene = _text(scenes[-1]).lower() if scenes else ""
     outline_end = ending_fields + "\n" + final_outline_unit
-    partial = bool(scenes) and expected_units and len(scenes) < expected_units
-    end = outline_end if (not scenes or partial) else final_scene
-    opening = premise_text + "\n" + arch_text[: max(1, len(arch_text) * 2 // 5)]
+    end = (outline_end + "\n" + final_scene).strip() if outline_end else final_scene
+    opening_premise = "\n".join(
+        _text(premise.get(key, ""))
+        for key in ("opening_event", "opening", "hook", "inciting_incident", "first_minute", "first_60_seconds")
+    ).lower()
+    opening = opening_premise + "\n" + arch_text[: max(1, len(arch_text) * 2 // 5)]
     if scenes:
         opening += "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
-    contract = bool(re.search(r"contract|pact|bond|mate|phoenix|dragon|cub|creature|guardian|egg", full))
+    contract = bool(re.search(r"contract|pact|mate", full))
     autonomy = bool(re.search(r"reborn|rebirth|last life|choose|choice|consent|coercion|forced contract|right to say no|control my fate", full))
     creature = bool(re.search(r"phoenix|dragon|egg|cub|leopard|beast|creature|guardian|demon|spirit", full))
     if not (contract and autonomy and creature):
@@ -69,7 +72,7 @@ def evaluate_rebirth_chosen_contract_integrity(
             re.search(r"family betrayed|council|royal council|academy|executed|crime|evidence|forbidden spell|sacrifice|stripped of all titles|guards|king|queen|contract system", full)
         ),
         "creature_or_child_retains_agency_not_owned_as_prize": bool(
-            re.search(r"choose it themselves|not because of our bond|right to say no|think and choose for themselves|creature|cubs?|dragon|phoenix|consent|autonomy", full)
+            re.search(r"choose it themselves|not because of our bond|right to say no|think and choose for themselves|consent|autonomy|refuse|cannot force|no longer property|not property", full)
         ),
         "competence_or_evidence_drives_reversal": bool(
             re.search(r"evidence|proof|thesis|logged [0-9]+ hours|academy relic|forensic|records|investigat\w+|ancient contract|power level|competence|relic", full)
@@ -81,7 +84,7 @@ def evaluate_rebirth_chosen_contract_integrity(
             re.search(r"sacrifice|council|system|forced|forbidden arts|collapses|public|evidence|six clans|working together|saved the world", late)
         ),
         "ending_separates_title_power_or_bond_from_choice": bool(
-            re.search(r"not because of our bond|want to|choose my own path|if i were only|only titles|right to say no|independent|stay on as caretaker|always have the right", end)
+            re.search(r"not because of our bond|because i want to|choose my own path|i choose you|if i were only|only titles|right to say no|independent|stay on as caretaker|always have the right", end)
         ),
         "low_status_or_young_characters_gain_collective_agency": bool(
             re.search(r"zero mana maid|lowest nanny|cubs? from all|children|think and choose for themselves|side characters|students|clans working together|caretaker", full)
