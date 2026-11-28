@@ -841,3 +841,8 @@ Completed `knowledge/market/ai-drama-tales-mentorship-intimacy-contract-hit-low-
 ## HerDrama Era checkpoint (2026-11-29)
 
 Completed `knowledge/market/herdrama-care-contract-family-rewrite-hit-medium-low-comparison.md` with hit `U4Bfiv6s_w0`, medium `bOXKEXBgVX4`, low `EDS_SpNPGT0`; media evidence under `evidence/media/<id>/`; thumbnails/index/grid archived. Full tests verified 710 passed after this integration. Integrated bounded care-contract chosen-kinship doctrine into skill, expanded `legal_status_care_transaction_integrity` with no-access/child-choice/restraint checks, and added `care_contract_family_unit` thumbnail concept. Next: run full tests, commit/push, handle any PR #9 review findings, then continue fresh low-subscriber breakout scanning. Important low counterexample: meta-fiction child-villain rewrite film is high-craft despite low discovery.
+
+
+## Peachmora checkpoint 2026-11-28
+
+Peachmora hit/medium/low media and thumbnail evidence downloaded and machine-analyzed. Report/doctrine integration is in progress. Do not treat low `sR8vV6xjkVo` as weak writing; it is a high-craft demon-transmigration counterexample. Latest review fix commit `521dbb9`; tests 710 passed before Peachmora integration.
