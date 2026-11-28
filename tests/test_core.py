@@ -6309,3 +6309,18 @@ def test_legal_status_and_hidden_child_ninth_review_regressions():
  # Breaking a vow not to leave is abandonment even though the vow itself is protective wording.
  arch={'ending_payoff':'The father breaks his vow never to leave his son behind.','final_image':'He builds a home while the boy remains in foster care.'}
  assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_legal_status_and_hidden_child_tenth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Custody of twins counts as dependent care.
+ assert lev({'logline':'A widower enters a contract marriage to keep custody of his twins.'},{},[])['applies'] is True
+ # Adult twinship alone is not dependent care.
+ assert lev({'logline':'An adult twin enters a contract marriage for residency.'},{},[])['applies'] is False
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # Breaking a promise to leave town can be protective staying, not abandonment.
+ arch={'ending_payoff':'The father breaks his promise to leave town and stays with his son.','final_image':'They build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Breaking a vow not to leave the child behind remains abandonment.
+ arch2={'ending_payoff':'The father breaks his vow never to leave his son behind.','final_image':'He builds a home while the boy remains in foster care.'}
+ assert hev(hp,arch2,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False

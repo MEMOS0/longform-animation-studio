@@ -61,7 +61,8 @@ def evaluate_legal_status_care_transaction_integrity(
 
     legal_status = bool(re.search(r"visa|residency|immigration|legal family status|citizenship|green card|paperwork|marriage certificate|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|school enrollment|enrollment review|legal guardianship", full))
     transaction = bool(re.search(r"contract marriage|marriage of convenience|marry\w* (?:a )?stranger|fake wife|fake husband|arranged marriage|register\w* (?:a )?marriage", full))
-    dependent_care = bool(re.search(r"\b(?:child|children|son|sons|daughter|daughters|twin|twins|mother|family)\b|single mom|single mother|school|preschool|dependent", full))
+    dependent_care = bool(re.search(r"\b(?:child|children|son|sons|daughter|daughters|mother|family)\b|single mom|single mother|school|preschool|dependent|(?:custody|care|school|preschool|dependent)[^\n]{0,30}\btwins?\b", full))
+
     if not (legal_status and transaction and dependent_care):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
@@ -70,7 +71,7 @@ def evaluate_legal_status_care_transaction_integrity(
             re.search(r"visa|residency|paperwork|deadline|school enrollment|enrollment review|school place|public preschool|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|application|file|register|without legal", opening)
         ),
         "transaction_is_dependent_care_not_lifestyle_upgrade": bool(
-            re.search(r"school|preschool|medicine|hospital|surgery|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|\b(?:child|children|son|sons|daughter|daughters|mother)\b|family residency|legal family", full)
+            re.search(r"school|preschool|medicine|hospital|surgery|child custody|legal custody|custody (?:of|battle|case|hearing)|(?:keep|retain|lose|win|fight for|battle for) custody|\b(?:child|children|son|sons|daughter|daughters|twin|twins|mother)\b|family residency|legal family", full)
         ),
         "contract_terms_consent_and_exit_are_explicit": bool(
             re.search(r"one year|contract states|agreement|terms|separate after|exit|divorce|consent|willing|sign any agreement|choose|choice", full)
@@ -83,7 +84,7 @@ def evaluate_legal_status_care_transaction_integrity(
             re.search(r"secret billionaire|hidden identity|small brewery|lied|lie|fraud|don't know the man|hid my identity|afraid of losing|maneuvered", full)
         ),
         "child_or_dependent_needs_remain_active_after_marriage": bool(
-            re.search(r"school|preschool|take him to school|custody|child|son|daughter|mother|care|pick up|drop off", late)
+            re.search(r"school|preschool|take him to school|custody|child|children|son|sons|daughter|daughters|twin|twins|mother|care|pick up|drop off", late)
         ),
         "antagonists_exploit_institutional_vulnerability": bool(
             re.search(r"judge|court|custody|visa|residency|school|testing agency|report|blackmail|threat|sue|paperwork|public information", full)
@@ -101,7 +102,7 @@ def evaluate_legal_status_care_transaction_integrity(
             re.search(r"residency|school papers|custody|court|certificate|paperwork|legal|title|proper title|enrolled", late)
         ),
         "ending_converts_transaction_into_chosen_shared_family_burden": bool(
-            re.search(r"(?:child|son|daughter|family|mommy|daddy).{0,80}(?:together|cake|home|school|family|chosen|shared)|(?:together|cake|home|school|family|chosen|shared).{0,80}(?:child|son|daughter|family|mommy|daddy)|carried by two people|stay together", end_flat)
+            re.search(r"(?:child|children|son|sons|daughter|daughters|twin|twins|family|mommy|daddy).{0,80}(?:together|cake|home|school|family|chosen|shared)|(?:together|cake|home|school|family|chosen|shared).{0,80}(?:child|children|son|sons|daughter|daughters|twin|twins|family|mommy|daddy)|carried by two people|stay together", end_flat)
         ),
     }
     missing = [k for k, v in checks.items() if not v]
