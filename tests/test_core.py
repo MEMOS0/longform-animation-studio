@@ -6069,3 +6069,20 @@ def test_rebirth_chosen_contract_second_review_regressions():
  # Choosing someone because of rank does not prove independence from title/power.
  out=ev(p,{'ending_payoff':'I choose you because you are the king.'},[])
  assert out['checks']['ending_separates_title_power_or_bond_from_choice'] is False
+
+
+def test_rebirth_chosen_contract_third_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ p={'logline':'Reborn, she forms a dragon contract.'}
+ # Ritual label alone is not a consequence.
+ out=ev(p,{'opening_event':{'first_60_seconds':'A binding ritual begins.'}},[])
+ assert out['checks']['opening_states_prior_betrayal_or_contract_stakes'] is False
+ # Explicit rejection of crown/rank counts as autonomy.
+ out2=ev(p,{'ending_payoff':'I choose you, not your crown.'},[])
+ assert out2['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+ # Family kinship blood bond alone does not count as a magical contract.
+ kin={'logline':'A dragon chooses between relatives because of their blood bond.'}
+ assert ev(kin,{},[])['applies'] is False
+ # Explicit agreed magical blood bond does count.
+ pact={'logline':'Reborn, she agrees to a blood bond with a dragon and both become bound.'}
+ assert ev(pact,{},[])['applies'] is True
