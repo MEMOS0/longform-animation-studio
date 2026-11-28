@@ -35,7 +35,7 @@ def _has_coerced_romance(ending: str) -> bool:
     sentences = [part.strip() for part in re.split(r"[.!?\n]+", ending) if part.strip()]
     scrubbed: list[str] = []
     for sentence in sentences:
-        scrubbed_sentence = re.sub(r"not to (?:repay|pay)(?: back)?(?:\s+what(?:ever)? (?:she|he|they) owe\w* (?:him|her|them)|\s+(?:a|the|her|his|their) debt)?|not because (?:she|he|they|of)[^.,;!?\n]{0,80}(?:debt|owe|owed|repay|payment)|owes? (?:him|her|them) nothing|(?:there is |with )?no debt\b(?![^.;!?\n]{0,50}(?:relief|forgiv\w*|eras\w*|clear\w*|cancel\w*|waiv\w*|write.?off|if|unless|until|provided|so long as))", " ", sentence)
+        scrubbed_sentence = re.sub(r"not to (?:repay|pay)(?: back)?(?:\s+what(?:ever)? (?:she|he|they) owe\w* (?:him|her|them)|\s+(?:a|the|her|his|their) debt)?|not because (?:she|he|they|of)[^.,;!?\n]{0,80}(?:debt|owe|owed|repay|payment)|owes? (?:him|her|them) nothing|(?:there is |with )?no debt\b(?![^.;!?\n]{0,50}(?:relief|forgiv\w*|eras\w*|clear\w*|cancel\w*|waiv\w*|write.?off|\bif\b|\bunless\b|\buntil\b|\bprovided\b|so long as))", " ", sentence)
         scrubbed.append(scrubbed_sentence)
         if re.search(r"(?:yes|marry|marriage|wedding|choose|love)[^.;!?\n]{0,120}(?:repay|debt|owe|payment|forced|coerced|because he helped)|(?:repay|debt|owe|payment|forced|coerced|because he helped)[^.;!?\n]{0,120}(?:yes|marry|marriage|wedding|choose|love)", scrubbed_sentence):
             return True
