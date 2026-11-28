@@ -58,11 +58,17 @@ def evaluate_pregnancy_denial_corporate_control_integrity(
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
     pregnancy = bool(re.search(r"pregnant|pregnancy|baby|unborn|expecting|labor|maternity", full))
-    denial = bool(re.search(r"denies|denied|not my wife|employee|ashamed|disown|reject|humiliat|pretend\w* not to know|erase", full))
+    denial = bool(re.search(r"denies|denied|not my wife|(?:just|only) an employee|ashamed|disown|reject|humiliat|pretend\w* not to know|erase", full))
     control = bool(re.search(r"company|shares|corporate|investor|board|executive|inheritance|business|firm|startup|control", full))
     if not (pregnancy and denial and control):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
+    autonomy_stakes = bool(re.search(
+        r"pregnan\w*[^\n]{0,120}(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign)|(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign)[^\n]{0,120}(?:pregnan\w*|maternity|unborn|baby)|maternity[^\n]{0,120}(?:work|job|career|choice|consent|decision|autonomy|body|labor|sign)",
+        full,
+    ))
+    public_denial = bool(re.search(r"employee|not my wife|introduced|ashamed|denies|denied|rejected|humiliated", full))
+    paper_erasure = bool(re.search(r"stepped down|resigned|removed? (?:her )?name|on paper|share register|documents?|signature", full))
     checks = {
         "opening_stages_public_kinship_denial_as_social_transaction": bool(
             re.search(r"not my wife|employee|denies|denied|introduc\w+|ashamed|gala|client|public|event|reject", opening)
@@ -70,9 +76,7 @@ def evaluate_pregnancy_denial_corporate_control_integrity(
         "shame_is_tied_to_institutional_image_not_only_romance": bool(
             re.search(r"investor|client|board|company event|image|gala|funding|presentation|inheritance|press|public", full)
         ),
-        "pregnancy_affects_autonomy_work_or_consent_not_only_appearance": bool(
-            re.search(r"pregnant|pregnancy|maternity|baby|labor|body|removed? (?:her )?name|without asking|consent|decision|control|sign", full)
-        ),
+        "pregnancy_affects_autonomy_work_or_consent_not_only_appearance": autonomy_stakes,
         "victim_competence_and_contribution_are_established": bool(
             re.search(r"worked on|campaign|founder|founding|creative strategy|built|savings|client|lead|manage|six months|contribution", full)
         ),
@@ -82,9 +86,7 @@ def evaluate_pregnancy_denial_corporate_control_integrity(
         "victim_verifies_truth_before_counterattack": bool(
             re.search(r"lawyer|barrister|original documents|share register|checked|records|verify|evidence|investigate|questions", full)
         ),
-        "public_denial_and_paper_erasure_mirror_each_other": bool(
-            re.search(r"employee|not my wife|stepped down|resigned|removed? (?:her )?name|on paper|presentation|introduced", full)
-        ),
+        "public_denial_and_paper_erasure_mirror_each_other": public_denial and paper_erasure,
         "reversal_has_material_legal_or_reputational_consequences": bool(
             re.search(r"controlling shares|executive position|fired|removed|lost|court|legal|exposed|truth|funding|company|strike|void", late)
         ),
