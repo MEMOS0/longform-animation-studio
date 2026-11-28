@@ -18,10 +18,18 @@ def _text(value: Any) -> str:
 
 def _has_successor_action(text: str) -> bool:
     roles = r"apprentice|captain|crew|community|village|mother|father"
-    actions = r"takes? over|takes? [^\n.]{0,30} in|protects?|cares? for|shelters?|continues? (?:the )?(?:protection|care|work)|joins? (?:the )?(?:protection|care)"
-    negations = r"refus\w*|won't|will not|does not|did not|denies|denied|never"
+    all_care_roles = r"apprentice|captain|crew|community|village|mother|father|princess|guardian|protector|caregiver"
+    if len(set(re.findall(all_care_roles, text))) < 2:
+        return False
+    takeover = r"takes? over|takes? [^\n.]{0,30} in"
+    care_actions = r"protects?|cares? for|shelters?|continues? (?:the )?(?:protection|care|work)|joins? (?:the )?(?:protection|care)"
+    negations = r"refus\w*|won't|will not|does not|did not|denies|denied"
     for sentence in re.split(r"[.\n]+", text):
-        if re.search(roles, sentence) and re.search(actions, sentence) and not re.search(negations, sentence):
+        if not re.search(roles, sentence):
+            continue
+        if re.search(takeover, sentence):
+            return True
+        if re.search(care_actions, sentence) and not re.search(negations, sentence):
             return True
     return False
 

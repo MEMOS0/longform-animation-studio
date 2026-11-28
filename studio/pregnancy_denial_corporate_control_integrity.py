@@ -68,7 +68,7 @@ def evaluate_pregnancy_denial_corporate_control_integrity(
         full,
     ))
     public_denial = bool(re.search(r"employee|not my wife|introduced|ashamed|denies|denied|rejected|humiliated", full))
-    paper_erasure = bool(re.search(r"stepped down|resigned|remov\w* (?:her )?name|on paper|share register|documents?|signature|(?:lists?|labels?|records?|describes?)(?:\s+[\w'’.-]+){0,4}\s+as (?:staff|an employee|one)", full))
+    paper_erasure = bool(re.search(r"stepped down|resigned|remov\w* (?:her )?name|on paper|share register|documents?|signature|(?:lists?|labels?|records?|describes?)\s+(?:her|his wife|wife|the founder|founder)(?:\s+by name)?\s+as (?:staff|an employee|one)", full))
     checks = {
         "opening_stages_public_kinship_denial_as_social_transaction": bool(
             re.search(r"not my wife|employee|denies|denied|introduc\w+|ashamed|gala|client|public|event|reject", opening)

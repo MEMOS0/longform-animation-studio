@@ -57,7 +57,7 @@ def evaluate_care_debt_fake_relationship_integrity(
         r"fake (?:fiancé|fiancée|fiance|fiancee|girlfriend|boyfriend|wife|husband|relationship|engagement|marriage|dating)|contract (?:engagement|marriage|relationship|dating)|engagement of convenience|marriage of convenience|pretend\w* (?:to be )?(?:a )?(?:couple|fiancé|fiancée|fiance|fiancee|girlfriend|boyfriend|wife|husband)|fake[- ]dating",
         full,
     ))
-    dependent = r"(?:mother|father|parent|child|son|daughter|family|dependent|grandmother|grandfather)"
+    dependent = r"(?:\bmother\b|\bfather\b|\bparent\b|\bchild\b|\bson\b|\bdaughter\b|\bfamily\b|\bdependent\b|\bgrandmother\b|\bgrandfather\b)"
     care_need = r"(?:surgery|hospital|medical|medicine|medication|treatment|operation|healthcare (?:bills?|costs?|expenses?|debt)|hospital bills?|medical bills?|care debt|dependent care)"
     care_stakes = bool(re.search(dependent + r"[^\n]{0,60}" + care_need + "|" + care_need + r"[^\n]{0,60}" + dependent, full))
     institutional_pressure = bool(re.search(
@@ -67,7 +67,7 @@ def evaluate_care_debt_fake_relationship_integrity(
     if not (relationship_transaction and care_stakes and institutional_pressure):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    public_exposure = bool(re.search(r"gala|public|crowd|board|press|party|stage|microphone|announcement", full))
+    public_exposure = bool(re.search(r"gala|public(?:ly)?|crowd|press|party|stage|microphone|announcement|before guests|in front of", full))
     shame_reframe = bool(re.search(r"contract|hospital bills?|medical bills?|paid|buy|bought|purchase|for money|transaction", full))
     rule_object = r"rule|manual|contract|ring|pillow wall|one bed|hospital bill|agreement"
     transformation = r"break|rewrite|write|never planned|no longer|transform|callback|fall for|choose|chosen|real"
@@ -84,7 +84,7 @@ def evaluate_care_debt_fake_relationship_integrity(
             re.search(r"bylaws?|board|must (?:bring|be married|be engaged)|inheritance|succession|ceo|vote|custody|visa|public image|company requirement|family council", full)
         ),
         "relationship_terms_rules_exit_and_consent_are_explicit": bool(
-            re.search(r"rule|manual|contract|agreement|terms?|\b\d+ days\b|exit|end date|consent|choice|boundar", full)
+            re.search(r"rule|manual|terms?|\b\d+ days\b|exit|end date|consent|choice|boundar", full)
         ),
         "power_asymmetry_and_coercive_pressure_are_acknowledged": bool(
             re.search(r"pays? (?:for )?(?:the )?(?:hospital|medical|surgery|bills?)|covers? (?:all )?(?:medical|hospital)|buy|bought|purchase|power imbalance|control|pressure|coerc\w+|no real choice", full)
@@ -97,7 +97,7 @@ def evaluate_care_debt_fake_relationship_integrity(
         ),
         "public_exposure_reinterprets_care_as_purchase_or_shame": public_exposure and shame_reframe,
         "antagonist_exploits_institutional_access_not_only_jealousy": bool(
-            re.search(r"blackmail|board|bylaws?|leak|public|contract|succession|vote|job|threat|documents?|office|safe|company|press", full)
+            re.search(r"blackmail|sabotage|leak\w*|publicly exposes?|weaponiz\w+|succession|hostile vote|threaten\w+|steal\w*|forge\w*|frame\w*|manipulat\w+|abuses? (?:the )?(?:board|bylaws?|press|company)|uses? (?:the )?(?:board|bylaws?|press|company|contract)", full)
         ),
         "reversal_requires_documents_records_witnesses_or_procedure": bool(
             re.search(r"documents?|records?|video|phone|witness|security|police|evidence|accounts?|investigation|testimony|proof|verify", late)

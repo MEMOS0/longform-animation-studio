@@ -6493,3 +6493,27 @@ def test_care_debt_fake_relationship_integrity_regressions():
  assert ev({'logline':'Two coworkers fake date for fun.'},{},[])['applies'] is False
  # Care debt without a fake relationship also stays outside it.
  assert ev({'logline':'A woman works for a CEO to pay her mother’s hospital bills.'},{},[])['applies'] is False
+
+def test_sixteenth_review_validator_regressions():
+ from studio.care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity as cdev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as xev
+ bare={'logline':'A CEO requires a contract engagement because company bylaws demand it; his mother needs surgery.'}
+ out=cdev(bare,{},[])
+ assert out['checks']['public_exposure_reinterprets_care_as_purchase_or_shame'] is False
+ assert out['checks']['relationship_terms_rules_exit_and_consent_are_explicit'] is False
+ assert out['checks']['antagonist_exploits_institutional_access_not_only_jealousy'] is False
+ assert cdev({'logline':'A CEO’s bride signs in person at a hospital for a publicity marriage.'},{},[])['applies'] is False
+ assert lev({'logline':'She enters a contract marriage for residency to secure her parent’s access to healthcare.'},{},[])['applies'] is True
+ p={'logline':'A husband denies his pregnant wife and tries to control the company.'}
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the deck lists other managers as staff.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is False
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the investor presentation lists the founder by name as staff.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise that he would stay by his son.','final_image':'He builds a new family home elsewhere while the boy stays in foster care.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ cp={'logline':'A captain protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ assert xev(cp,{},[{'scene_number':1,'action':'The captain protects the dragon alone.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ assert xev(cp,{},[{'scene_number':1,'action':'The previous guardian can never return, so an apprentice takes over.'}])['checks']['protection_transfers_through_relational_chain'] is True
+ assert pev({'logline':'A husband introduces a new hire as an employee while his pregnant wife watches at the company.'},{},[])['applies'] is False
