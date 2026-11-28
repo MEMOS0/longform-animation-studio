@@ -7225,3 +7225,11 @@ def test_pr9_twentysecond_review_harmless_favors_and_settled_debts():
     assert _has_coerced_romance('The debt is settled and he asks only for thanks in return. She freely accepts his proposal.') is False
     assert _has_coerced_romance('He expects nothing in return except her acceptance of his proposal. She says yes.') is True
     assert _has_coerced_romance('The debt is settled in return for marriage. She says yes.') is True
+
+
+def test_pr9_twentythird_review_marriage_demands_through_thanks_and_wife_offer():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    assert _has_coerced_romance('In return he demands her thanks and marriage. She says yes.') is True
+    assert _has_coerced_romance('His price is accepting his offer to become his wife. She says yes.') is True
+    assert _has_coerced_romance('In return he asks only for thanks. Later she freely accepts his proposal.') is False
+    assert _has_coerced_romance('In return except her thanks. Later she freely chooses him.') is False
