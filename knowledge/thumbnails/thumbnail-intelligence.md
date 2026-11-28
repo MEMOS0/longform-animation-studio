@@ -176,6 +176,11 @@ Evidence source: `knowledge/market/drama-aura-whispering-relics-object-testimony
 
 This thumbnail sells mechanism directly: protagonist centered with open hands while clocks, jewelry, papers, pearls, books, and relics orbit in golden magical trails. It avoids reducing the premise to romance/wealth and instead promises object memory. Useful original-design principle: when the hook is perception/authorship, let multiple meaningful objects create orbital visual rhythm around the protagonist rather than using a generic couple embrace.
 
+## Public-farce contract-romance thumbnail addendum (2026-11-27)
+
+Evidence source: `knowledge/market/seven-clover-nora-contract-marriage-consent-repair-deep-dive.md` and `data/raw/thumbnails/seven_clover/NDZc_6T4h6E.maxresdefault.webp`.
+
+The Seven Clover thumbnail sells opening social disruption rather than the later corporate identity plot: visible false pregnancy/props, food, comic facial transgression, class-crossing costume, and shocked watchers. Original-design principle: when a serious procedural romance begins as farce, a thumbnail can foreground the public deception spectacle while preserving emotional stakes through one vulnerable or economically coded detail. Do not treat title/thumbnail mismatch as automatic failure; evaluate whether the image accurately sells the first engine even if later acts pivot.
 ## Hidden-competence split-self crowd thumbnail addendum (2026-11-27)
 
 Evidence source: `knowledge/market/jasmine-drama-reborn-assassin-competence-cascade-deep-dive.md` and `data/raw/thumbnails/jasmine_drama/AaLngUHEqVY.maxresdefault.jpg`.

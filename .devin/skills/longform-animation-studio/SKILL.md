@@ -505,6 +505,11 @@ Before greenlighting magical appraisal/object-memory fantasy, read `knowledge/ma
 
 Use the `object_testimony_integrity` project-evaluation gate as a warning system, not a hit predictor. Do not copy Nia, the relic plot, object inventory, or thumbnail composition; extract the mechanism and build original stories.
 
+## 2026-11-27 contract-marriage consent-repair update
+
+Before greenlighting contract/fake-marriage romance, read `knowledge/market/seven-clover-nora-contract-marriage-consent-repair-deep-dive.md`. The portable mechanism is not fake pregnancy or billionaire wish fulfillment; it is explicit transactional boundaries, victim-owned revenge, procedural identity proof, family/board pressure being rejected as a consent substitute, and non-retaliation after romantic rejection.
+
+Use the hardened `coerced_rechoice_integrity` gate as a warning system. Do not copy Nora, Elliot, the wedding-crash plot, or the thumbnail; extract the consent-repair mechanism for original stories.
 ## 2026-11-27 hidden-mastery competence-cascade doctrine update
 
 Before greenlighting reborn/hidden-assassin, secret-prodigy, bullied-expert, or long-form hidden-mastery revenge stories, read `knowledge/market/jasmine-drama-reborn-assassin-competence-cascade-deep-dive.md`. The portable mechanism is not “secretly strong person slaps bullies.” It is intimate public violation + family/economic care anchor + early kinetic proof + distinct competence domains + institutional arena rotation + ethical loyalty testing + provenance/procedural accountability + ally support without ownership + identity/family/justice closure before any sequel mission hook.
