@@ -7217,3 +7217,11 @@ def test_pr9_twentyfirst_review_exception_and_premise_opening_scope():
     p={'logline':'A child with visions seeks her real dad.','opening_event':'She sees three, two, one before an explosion and tries to stop it.'}
     a={'sequences':[{'function':'She arrives looking for family.'},{'function':'Kinship is questioned.'},{'function':'Police use footage in the resolution.'}], 'ending':'She becomes a normal six-year-old with family.'}
     assert ev(p,a,[])['checks']['precognition_opens_with_concrete_countdown_and_preventable_harm'] is True
+
+
+def test_pr9_twentysecond_review_harmless_favors_and_settled_debts():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    assert _has_coerced_romance('He expects nothing in return except her acceptance of his apology. Later she freely accepts his proposal.') is False
+    assert _has_coerced_romance('The debt is settled and he asks only for thanks in return. She freely accepts his proposal.') is False
+    assert _has_coerced_romance('He expects nothing in return except her acceptance of his proposal. She says yes.') is True
+    assert _has_coerced_romance('The debt is settled in return for marriage. She says yes.') is True
