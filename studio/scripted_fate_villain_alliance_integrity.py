@@ -35,28 +35,31 @@ def evaluate_scripted_fate_villain_alliance_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    meta_story = bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|original heroine|tragic heroine|timeline|scripted ending|rewriting|drama world|fate script", full))
-    villain_ally = bool(re.search(r"villain|mafia|mob boss|crime lord|dangerous enemy", full))
+    meta_story = bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|original heroine|tragic heroine|scripted ending|rewriting|drama world|fate script", full))
+    villain_ally = bool(re.search(r"(?:villain|mafia|mob boss|crime lord|dangerous enemy)[\s\S]{0,140}(?:ally|allies|allying|alliance|help|protect|partner|team up)|(?:ally|allies|allying|alliance|help|protect|partner|team up)[\s\S]{0,140}(?:villain|mafia|mob boss|crime lord|dangerous enemy)", full))
     betrayal_reversal = bool(re.search(r"cheat\w*|mistress|affair|betray\w*|ex[- ]husband|husband", full)) and bool(re.search(r"revenge|payback|take .*down|rewrite|divorce|expose", full))
     if not (meta_story and villain_ally and betrayal_reversal):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    opening = "\n".join([_text(premise), _text(scenes[:2])]).lower()
+    first_sequences = architecture.get("sequences", [])[:2] if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) else []
+    opening = "\n".join([_text(premise), _text(first_sequences), _text(scenes[:2])]).lower()
     ending = _end_text(architecture, scenes, full)
+    explicit_ex_reunion = bool(re.search(r"reunit\w* with (?:her |his |the )?(?:ex|husband)|gets? back together with (?:her |his |the )?(?:ex|husband)|takes? (?:him|the ex|her ex) back", ending))
+    coerced_romance = bool(re.search(r"(?:yes|marry|marriage|wedding|choose|love).{0,120}(?:repay|debt|owe|payment|forced|coerced|because he helped)|(?:repay|debt|owe|payment|forced|coerced|because he helped).{0,120}(?:yes|marry|marriage|wedding|choose|love)", ending))
     checks = {
         "tragic_original_endpoint_is_dramatized_before_rewrite": bool(re.search(r"worst ending|tragic ending|dies? in prison|scapegoat|washed up|rot in|bad ending|original ending|sacrificial wife|goes down", opening or full)),
-        "meta_knowledge_is_specific_not_omniscient": bool(re.search(r"in the plot|in the script|in the series|og [a-z]+|land bidding|fatal weakness|secret identity|still getting married|timeline|canon|original heroine", full)),
+        "meta_knowledge_is_specific_not_omniscient": bool(re.search(r"land bidding|fatal weakness|secret identity|still getting married|canonical wedding|original decision|canon event|plot landmark", full)),
         "initial_betrayal_is_reputational_and_material": bool(re.search(r"mistress|affair|cheat\w*|pregnant|miscarriage|media|press|stock|company shares|reputation|scandal|online", full)),
         "protagonist_counterperforms_with_evidence": bool(re.search(r"medical report|proof|evidence|press conference|lawyer|attorney|records?|dna test|video|live stream|receipts", full)),
-        "villain_alliance_begins_transactional_and_distrustful": bool(re.search(r"ally|trust|debt|convince me|if you lie|gun|threat|deal|transaction|help you secure|using me", full)),
-        "villain_has_independent_vendetta_and_vulnerability": bool(re.search(r"revenge|vengeance|enemy|family.*kicked out|fatal weakness|protect|bullet|mother|father|uncle|bastard|backstory", full)),
+        "villain_alliance_begins_transactional_and_distrustful": bool(re.search(r"debt|convince me|if you lie|gun|threat|deal|transaction|help you secure|using me|test(?:s|ed)? (?:her|his|their) claim|prove (?:it|yourself)", full)),
+        "villain_has_independent_vendetta_and_vulnerability": bool(re.search(r"(?:villain|mafia|mob boss|crime lord)[\s\S]{0,180}(?:his revenge|villain.?s revenge|mafia.?s revenge|vengeance|enemy|family.*kicked out|fatal weakness|protect|bullet|bastard|backstory)|(?:his revenge|villain.?s revenge|mafia.?s revenge|vengeance|enemy|family.*kicked out|fatal weakness|protect|bullet|bastard|backstory)[\s\S]{0,180}(?:villain|mafia|mob boss|crime lord)", full)),
         "heroine_competence_extends_beyond_romantic_seduction": bool(re.search(r"grammy|songwriting|music|business|company|design|strategy|legal|lawyer|violin|career|competence|stock|bid", full)),
-        "family_repair_is_independent_of_romance": bool(re.search(r"parents|mom|dad|father|mother|family love|best parents|love them for her", full)),
+        "family_repair_is_independent_of_romance": bool(re.search(r"family love|best parents|love them for her|apolog\w* to (?:her |his |their )?(?:parents|mom|dad|mother|father)|protect (?:her |his |their )?(?:parents|mom|dad|mother|father)|repair\w* (?:with )?(?:her |his |their )?family|parents accept|support (?:her |his |their )?parents", full)),
         "institutional_power_struggle_is_procedural": bool(re.search(r"bidding|shares|board|dna|lawyer|court|police|arrest|company|stock|proposal|inheritance", full)),
-        "canon_fate_reasserts_pressure_after_deviation": bool(re.search(r"timeline unchangeable|still getting married|changed the script|script.*changed|destined|canon|fate.*unchanged|same ending", full)),
+        "canon_fate_reasserts_pressure_after_deviation": bool(re.search(r"timeline unchangeable|still getting married|destined|fate.*unchanged|same ending|fate (?:interferes|pushes back|reasserts)", full)),
         "ending_converts_reversal_into_legal_or_financial_consequences": bool(re.search(r"arrest|sentenced|prison|fraud|money laundering|financial crime|bankrupt|assets|court|judge|shares", ending)),
-        "ex_regression_is_not_rewarded_with_reunion": bool(re.search(r"killed that version|that .* is dead|dead long ago|you killed her|not falling|never forgive|good ex.*ghost|don.?t deserve|refuse", ending or full)),
-        "romance_is_chosen_after_autonomy_not_payment_for_revenge": bool(re.search(r"i want to spend|marry me|yes\b|love you|choose|free|freedom|not because|rest of my life", ending)),
+        "ex_regression_is_not_rewarded_with_reunion": bool(re.search(r"killed that version|that .* is dead|dead long ago|you killed her|not falling|never forgive|good ex.*ghost|don.?t deserve|refuse", ending or full)) and not explicit_ex_reunion,
+        "romance_is_chosen_after_autonomy_not_payment_for_revenge": bool(re.search(r"i want to spend|marry me|yes\b|love you|choose|free|freedom|not because|rest of my life", ending)) and not coerced_romance,
     }
     labels = {
         "tragic_original_endpoint_is_dramatized_before_rewrite": "the rewrite premise lacks a concrete original tragic endpoint to overturn",

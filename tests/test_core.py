@@ -6956,3 +6956,43 @@ def test_pr9_eleventh_review_edge_regressions():
     assert rv(p,{'ending':'Noah refuses to let his father return home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
     assert rv(p,{'ending':'Noah rejects the apology, then Noah returns home himself.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
     assert rv(p,{'ending':'Noah rejects his father’s offer to come home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+
+
+def test_pr9_scripted_fate_review_semantics():
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as ev
+    base={'logline':'After waking in the script as a betrayed wife whose husband has a mistress, she allies with the mafia villain to rewrite the scripted ending.'}
+    arch={'sequences':[{'function':'The original ending shows the tragic heroine as a washed-up scapegoat in prison.'}], 'ending':'The villain is arrested and sentenced for fraud. She freely chooses love.'}
+    out=ev(base,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['tragic_original_endpoint_is_dramatized_before_rewrite'] is True
+    assert ev({'logline':'A divorce lawyer reconstructs the affair timeline while her mafia husband remains the antagonist.'},{},[])['applies'] is False
+    negative=dict(base)
+    negative['logline'] += ' The land bidding and fatal weakness are canon events. She uses a medical report, DNA test, lawyer, press conference, board vote, evidence, design strategy, and company shares. The mafia villain points a gun, says convince me, and tests her claim; his revenge and fatal weakness drive him. She apologizes to her parents. Even after deviation they are still getting married because the timeline is unchangeable.'
+    end='She refuses money but reunites with her ex husband. She says yes to marry the villain to repay his help.'
+    out=ev(negative,{'sequences':arch['sequences'],'ending':end},[])
+    assert out['checks']['ex_regression_is_not_rewarded_with_reunion'] is False
+    assert out['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is False
+    unopposed=dict(base)
+    unopposed['logline'] += ' The land bidding and fatal weakness are canon events. She uses a medical report, DNA test, lawyer, press conference, board vote, evidence, design strategy, and company shares. The mafia villain points a gun, says convince me, and tests her claim; his revenge and fatal weakness drive him. She apologizes to her parents.'
+    out=ev(unopposed,{'sequences':arch['sequences'],'ending':'She changes the script and nothing interferes again. She freely chooses love.'},[])
+    assert out['checks']['canon_fate_reasserts_pressure_after_deviation'] is False
+    instant={'logline':'After waking in the script as a betrayed wife, she trusts the mafia villain immediately and he helps for free. Her father disowns her and stays estranged. She takes revenge.'}
+    out=ev(instant,{'sequences':arch['sequences'],'ending':'They marry.'},[])
+    assert out['checks']['villain_alliance_begins_transactional_and_distrustful'] is False
+    assert out['checks']['family_repair_is_independent_of_romance'] is False
+    assert out['checks']['meta_knowledge_is_specific_not_omniscient'] is False
+    assert out['checks']['villain_has_independent_vendetta_and_vulnerability'] is False
+
+
+def test_pr9_twelfth_review_kinship_relic_semantics():
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'Noah rejects the apology but invites his father to move back in.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+    assert rv(p,{'ending':'Noah refuses to let his father return home, later forgives him, and invites his father to return home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew hands full control of the machine back, then calibrates the relic.') is True
+    assert climax('The crew destroys the vital guardian circuit, killing the guardian, then calibrates the relic.') is False
