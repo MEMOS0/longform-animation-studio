@@ -35,8 +35,10 @@ def _has_coerced_romance(ending: str) -> bool:
     sentences = [part.strip() for part in re.split(r"[.!?\n]+", ending) if part.strip()]
     scrubbed: list[str] = []
     for sentence in sentences:
-        scrubbed_sentence = re.sub(r"not to (?:repay|pay)(?: back)?(?:\s+what(?:ever)? (?:she|he|they) owe\w* (?:him|her|them)|\s+(?:a|the|her|his|their) debt)?|not because (?:she|he|they|of)[^.,;!?\n]{0,80}(?:debt|owe|owed|repay|payment)|owes? (?:him|her|them) nothing|expects? nothing in return|(?:there is |with )?no debt\b(?![^.;!?\n]{0,50}(?:relief|forgiv\w*|eras\w*|clear\w*|cancel\w*|waiv\w*|write.?off|\bif\b|\bunless\b|\buntil\b|\bprovided\b|so long as|in return|in exchange))", " ", sentence)
+        scrubbed_sentence = re.sub(r"not to (?:repay|pay)(?: back)?(?:\s+what(?:ever)? (?:she|he|they) owe\w* (?:him|her|them)|\s+(?:a|the|her|his|their) debt)?|not because (?:she|he|they|of)[^.,;!?\n]{0,80}(?:debt|owe|owed|repay|payment)|owes? (?:him|her|them) nothing|expects? nothing in return(?!\s+(?:except|but|if|unless))|(?:there is |with )?no debt\b(?![^.;!?\n]{0,50}(?:relief|forgiv\w*|eras\w*|clear\w*|cancel\w*|waiv\w*|write.?off|\bif\b|\bunless\b|\buntil\b|\bprovided\b|so long as|in return|in exchange))", " ", sentence)
         scrubbed.append(scrubbed_sentence)
+        if re.search(r"(?:in return|in exchange)[^.;!?\n]{0,80}except[^.;!?\n]{0,80}(?:acceptance|accept\w*|says? yes|yes|marry|marriage|proposal|wedding)", scrubbed_sentence):
+            return True
         if re.search(r"(?:yes|marry|marriage|wedding|choose|love)[^.;!?\n]{0,120}(?:repay|debt|owe|payment|forced|coerced|because he helped)|(?:repay|debt|owe|payment|forced|coerced|because he helped)[^.;!?\n]{0,120}(?:yes|marry|marriage|wedding|choose|love)", scrubbed_sentence):
             return True
         if re.search(r"(?:debt|owe|repay|payment)[^.;!?\n]{0,100}(?:if|unless|until|provided|so long as|in return|in exchange)[^.;!?\n]{0,100}(?:marry|marriage|proposal|wedding)|(?:marry|marriage|proposal|wedding)[^.;!?\n]{0,100}(?:erase|settle|clear|pay off|repay)[^.;!?\n]{0,80}(?:debt|owe|payment)", scrubbed_sentence):
