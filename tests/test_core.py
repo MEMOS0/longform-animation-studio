@@ -6815,3 +6815,22 @@ def test_relic_expedition_guardian_integrity():
     assert out['applies'] is True
     assert out['score_0_to_1'] == 1.0
     assert ev({'logline':'A princess awakens an ancient guardian.'},{},[])['applies'] is False
+
+
+def test_pr9_relic_and_shop_review_regressions():
+    import json
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as evr
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as evm
+    storm=json.load(open('examples/stormglass_project/premise.json',encoding='utf8'))
+    assert evr(storm,{},[])['applies'] is False
+
+    conquest={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    arch={'sequences':[{'function':'The opening recounts the kingdom history in a quiet archive.'}], 'ending':'They defeat the Titan by force.'}
+    scenes=[{'action':'They calibrate the relic midstory.'}]
+    out=evr(conquest,arch,scenes)
+    assert out['applies'] is True
+    assert out['checks']['opening_starts_inside_active_expedition_not_exposition'] is False
+    assert out['checks']['climax_prefers_communication_or_calibration_over_conquest'] is False
+
+    base={'logline':'A billionaire CEO pretending to be poor helps a humiliated daughter start a food stall after family exclusion. Samples improve sales. They work together cooking.'}
+    assert evm(base,{'ending_payoff':'She keeps her tailoring shop open.'},[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is True

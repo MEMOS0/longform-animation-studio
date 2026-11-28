@@ -30,18 +30,21 @@ def evaluate_relic_expedition_guardian_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    ancient_system = bool(re.search(r"titan|ancient machine|star engine|guardian|skyforge|ancient power", full))
-    expedition_object = bool(re.search(r"seal|relic|shard|key|ruin|glyph|coordinates|forge", full))
-    coercive_pressure = bool(re.search(r"weaponize|control|harness|raider|bounty|storm|summon", full))
+    ancient_system = bool(re.search(r"titan|ancient machine|star engine|skyforge|ancient power|buried .*engine", full))
+    expedition_object = bool(re.search(r"seal|relic|shard|ruin|glyph|coordinates|forge|map key|access protocol", full))
+    coercive_pressure = bool(re.search(r"weaponize|control|harness|raider|bounty|summon", full))
     if not (ancient_system and expedition_object and coercive_pressure):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    opening = "\n".join([_text(premise), _sequence_text(architecture, [0]), _text(scenes[:2])]).lower()
+    opening = "\n".join([_sequence_text(architecture, [0]), _text(scenes[:2])]).lower()
     end = "\n".join([
         _sequence_text(architecture, [-2, -1]),
         _text(scenes[-2:]),
         _text({key: architecture.get(key) for key in ("ending", "ending_payoff", "resolution", "final_image") if isinstance(architecture, dict)}),
     ]).lower() or full[-max(1, len(full) // 4):]
+    climax_force = bool(re.search(r"defeat\w* (?:the )?(?:titan|guardian|machine)[^.\n]*force|destroy\w* (?:the )?(?:titan|guardian|machine)|kill\w* (?:the )?(?:titan|guardian|machine)", end))
+    climax_restraint = bool(re.search(r"not to control.*calm|calm the|pulse matches|guardian craft|protect|listen|communicat", end))
+    climax_technical = bool(re.search(r"sequence|calibrat|it's working|working", end))
     checks = {
         "opening_starts_inside_active_expedition_not_exposition": bool(re.search(r"signal|tracks|smoke|steady|almost there|route|entrance|pursuit|hold on|move fast", opening)),
         "relic_logic_is_procedural": bool(re.search(r"three seals|map key|coordinates|glyph|access protocol|stabilizer|mine route|sequence|calibrat", full)),
@@ -49,7 +52,7 @@ def evaluate_relic_expedition_guardian_integrity(
         "antagonist_instrumentalizes_the_system": bool(re.search(r"weaponize|harness.*control|control every|control the|summon.*storm|stole the|stolen|forced awake", full)),
         "ancient_power_has_dual_use_ethics": bool(re.search(r"calm.*or summon|protect or destroy|not to control|calm the|defend|guardian|forced awake", full)),
         "community_stakes_are_logistical_not_abstract": bool(re.search(r"settlement|villagers|evacuate|shelter|town|copper hollow|children|warning|monsoon|homes", full)),
-        "climax_prefers_communication_or_calibration_over_conquest": bool(re.search(r"not to control.*calm|pulse matches|sequence|calibrat|it's working|working|guardian craft|protect", full)),
+        "climax_prefers_communication_or_calibration_over_conquest": climax_restraint or (climax_technical and not climax_force),
         "aftermath_preserves_craft_or_guardian_vocation": bool(re.search(r"guardian craft|rebuild|warning beetle|clean record|bounty money|protect|guardian|craft", end)),
         "hybrid_material_worldbuilding_is_specific": bool(re.search(r"skiff|saloon|mine|desert|ridge|goggles|bounty|airship|western|relic|storm warning beetle", full)),
         "ending_leaves_a_serial_horizon_without_undoing_closure": bool(re.search(r"horizon|new page|beyond|monsoon|next|journey|old friends|call me|darkness returns", end)),

@@ -46,7 +46,7 @@ def evaluate_microenterprise_incognito_romance_integrity(
     ]).lower() or full[-max(1, len(full) // 4):]
     enterprise_closure = bool(re.search(r"close[sd]? the stall|shutter\w* (?:the )?(?:stall|business)|abandon\w* (?:the )?(?:stall|business)|gave up (?:the )?(?:stall|business)", end))
     enterprise_upgrade = bool(re.search(r"reopen\w*|restaurant|expand\w*|new location|franchise|owned by|she owns|he owns|they own", end))
-    enterprise_continues = bool(re.search(r"turn\w* .* into|sold|stubborn|career|built|our first|continue|expand|reopen|preserve|still run|ownership|noodles|keep\w* (?:the )?(?:stall|business|shop)", end))
+    enterprise_continues = bool(re.search(r"turn\w* .* into|sold|stubborn|career|built|our first|continue|expand|reopen|preserve|still run|ownership|noodles|keep\w*[^.\n]{0,30}(?:stall|business|shop)", end))
     checks = {
         "opening_exclusion_is_material_labor_not_generic_rudeness": bool(re.search(r"clean|housekeeper|scrub|stain|serve|servant|staying home|not allowed|work", opening)),
         "family_favoritism_is_tied_to_economic_rescue_or_marriage_market": bool(re.search(r"company.*struggling|investor|marry|wife|husband|party|choose|heir|rich|billionaire|connection", opening)),
