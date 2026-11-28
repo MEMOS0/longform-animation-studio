@@ -86,7 +86,7 @@ Its thumbnail is visually strong: smiling heroine surrounded by many crowned leo
 
 ## Machine visual/audio metrics
 
-Full-runtime machine indexing completed for the hit and leopard comparator: hit `hkswU7fj9zE` has 290 detected shots, median shot length 11.5s, mean motion .126, mean brightness .262, and 3,679 subtitle cues; leopard comparator `-XHKhzR5gWw` has 181 shots, median 10.0s, motion .147, brightness .294, and 1,991 cues. These are machine-derived evidence metrics, not quality judgments.
+Full-runtime machine indexing completed for all three films: hit `hkswU7fj9zE` has 290 detected shots, median shot length 11.5s, mean motion .126, mean brightness .262, and 3,679 subtitle cues; forbidden-mark comparator `Xp1yjZhnU1w` has 215 shots, median 13.0s, motion .141, brightness .336, and 2,891 cues; leopard comparator `-XHKhzR5gWw` has 181 shots, median 10.0s, motion .147, brightness .294, and 1,991 cues. These are machine-derived evidence metrics, not quality judgments.
 
 ## Sampled visual evidence
 
@@ -94,6 +94,7 @@ The contact sheets are sampled full-runtime visual inspection, not continuous fr
 
 - Hit opening sheet `contact_000` (00:00-06:20) visually confirms the compressed setup: the ceremonial circular contract arena, sisterly confrontation, family pressure, the black egg in the heroine's hands, academy/incubator objects, and intimate close-ups of the cost of the choice. The film does not rely only on narration; the ritual, object, and family power relations are visible.
 - Hit ending sheet `contact_023` (153:20-159:40) visually confirms the institutional climax and consent resolution: circular magical contract diagrams, massed response/coronation imagery, the Phoenix, a written academy/council document, the relic discussion, and close two-person choice dialogue. The final sheet (`contact_024`, 160:00) ends on the broken black egg/dragon-shell object, returning the closing image to the original mispriced creature-object.
+- Forbidden-mark maid opening sheet `contact_000` (00:00-06:20) shows the glowing forbidden mark, chained/collared senior, spirit-beast contract arena, academy crowd, and direct master/pact dialogue. Ending sheet `contact_017` (113:20-118:20) moves from resurrection/dark calamity spectacle to public recognition and a warm three-person companionship image. This is polished visual execution despite low discovery.
 - Leopard nanny sheet `contact_001` (06:40-13:00) shows polished creature production design: black leopard royalty, dragon-like aristocrat, nursery/care objects, animal reaction shots, and close caretaker interaction. Sheet `contact_014` (93:20-99:40) shows the public/institutional ending, gathered clans, leopard royalty, cub-care imagery, and the heroine smiling among the cubs. The low video is visually polished, reinforcing the anti-overfit warning.
 
 ## Semantic progression across runtime
