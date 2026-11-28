@@ -1,0 +1,70 @@
+{
+  "video_id": "1olqdVhhRWk",
+  "probe": {
+    "duration": 1621.101134,
+    "size": 76987370,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\1olqdVhhRWk\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\1olqdVhhRWk\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\1olqdVhhRWk\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\1olqdVhhRWk\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\1olqdVhhRWk\\contact_sheets\\contact_004.jpg"
+  ],
+  "seconds_indexed": 1621,
+  "shot_count": 50,
+  "shot_length_mean_seconds": 32.42,
+  "shot_length_median_seconds": 16.5,
+  "shot_length_p90_seconds": 80.60000000000002,
+  "visual_motion_mean": 0.07481436296259147,
+  "visual_brightness_mean": 0.2325157556202513,
+  "dialogue_cues": 238,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 788.32,
+      "text": "That's a poor answer."
+    },
+    "first_power_or_identity_language": {
+      "time": 199.2,
+      "text": "Nine people, Elder. I'm not asking it a"
+    },
+    "first_care_or_belonging_language": {
+      "time": 469.599,
+      "text": "you're scared, doesn't matter if you're"
+    },
+    "dialogue_words_per_minute": [
+      16,
+      20,
+      73,
+      60,
+      25,
+      16,
+      80,
+      108,
+      7,
+      16,
+      5,
+      26,
+      108,
+      81,
+      54,
+      34,
+      6,
+      11,
+      17,
+      60,
+      4,
+      9,
+      15,
+      21,
+      67,
+      63,
+      44
+    ],
+    "cue_count": 238
+  }
+}

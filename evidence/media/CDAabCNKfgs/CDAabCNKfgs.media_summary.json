@@ -1,0 +1,92 @@
+{
+  "video_id": "CDAabCNKfgs",
+  "probe": {
+    "duration": 2771.905306,
+    "size": 135249011,
+    "width": 202,
+    "height": 360,
+    "fps": "25/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\CDAabCNKfgs\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\CDAabCNKfgs\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\CDAabCNKfgs\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\CDAabCNKfgs\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\CDAabCNKfgs\\contact_sheets\\contact_004.jpg",
+    "evidence\\media\\CDAabCNKfgs\\contact_sheets\\contact_005.jpg",
+    "evidence\\media\\CDAabCNKfgs\\contact_sheets\\contact_006.jpg"
+  ],
+  "seconds_indexed": 2772,
+  "shot_count": 85,
+  "shot_length_mean_seconds": 32.61176470588235,
+  "shot_length_median_seconds": 12.0,
+  "shot_length_p90_seconds": 82.00000000000004,
+  "visual_motion_mean": 0.13859815501794756,
+  "visual_brightness_mean": 0.3186666194677439,
+  "dialogue_cues": 1140,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 96.1,
+      "text": "dies on the road. Who'll care? Her"
+    },
+    "first_power_or_identity_language": {
+      "time": 52.1,
+      "text": "I've chased Prince Charlie for five"
+    },
+    "first_care_or_belonging_language": {
+      "time": 96.1,
+      "text": "dies on the road. Who'll care? Her"
+    },
+    "dialogue_words_per_minute": [
+      122,
+      173,
+      93,
+      149,
+      145,
+      146,
+      166,
+      137,
+      114,
+      96,
+      79,
+      162,
+      160,
+      172,
+      163,
+      130,
+      148,
+      146,
+      119,
+      118,
+      90,
+      139,
+      102,
+      81,
+      139,
+      147,
+      179,
+      187,
+      101,
+      152,
+      167,
+      132,
+      163,
+      116,
+      93,
+      124,
+      157,
+      107,
+      133,
+      109,
+      126,
+      151,
+      89,
+      142,
+      118,
+      117,
+      28
+    ],
+    "cue_count": 1140
+  }
+}

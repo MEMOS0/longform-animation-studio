@@ -95,6 +95,17 @@ from .precognitive_child_kinship_integrity import evaluate_precognitive_child_ki
 from .elder_remittance_care_integrity import evaluate_elder_remittance_care_integrity
 from .folk_ecological_reciprocity_integrity import evaluate_folk_ecological_reciprocity_integrity
 from .education_theft_false_poverty_integrity import evaluate_education_theft_false_poverty_integrity
+from .funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity
+from .supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity
+from .crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity
+from .rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity
+from .queer_visibility_autonomy_integrity import evaluate_queer_visibility_autonomy_integrity
+from .hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity
+from .legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity
+from .creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity
+from .pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity
+from .care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity
+from .fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
 from .scale_community_integrity import evaluate_scale_community_integrity
@@ -440,6 +451,17 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "elder_remittance_care_integrity": evaluate_elder_remittance_care_integrity(premise, architecture, scenes),
     "folk_ecological_reciprocity_integrity": evaluate_folk_ecological_reciprocity_integrity(premise, architecture, scenes),
     "education_theft_false_poverty_integrity": evaluate_education_theft_false_poverty_integrity(premise, architecture, scenes),
+    "funeral_fake_death_reversal_integrity": evaluate_funeral_fake_death_reversal_integrity(premise, architecture, scenes),
+    "supernatural_consent_rules_integrity": evaluate_supernatural_consent_rules_integrity(premise, architecture, scenes),
+    "crossdress_identity_survival_integrity": evaluate_crossdress_identity_survival_integrity(premise, architecture, scenes),
+    "rebirth_chosen_contract_integrity": evaluate_rebirth_chosen_contract_integrity(premise, architecture, scenes),
+    "queer_visibility_autonomy_integrity": evaluate_queer_visibility_autonomy_integrity(premise, architecture, scenes),
+    "hidden_child_cross_class_integrity": evaluate_hidden_child_cross_class_integrity(premise, architecture, scenes),
+    "legal_status_care_transaction_integrity": evaluate_legal_status_care_transaction_integrity(premise, architecture, scenes),
+    "creature_birth_cost_protection_chain_integrity": evaluate_creature_birth_cost_protection_chain_integrity(premise, architecture, scenes),
+    "pregnancy_denial_corporate_control_integrity": evaluate_pregnancy_denial_corporate_control_integrity(premise, architecture, scenes),
+    "care_debt_fake_relationship_integrity": evaluate_care_debt_fake_relationship_integrity(premise, architecture, scenes),
+        "fatal_choice_ghost_testimony_integrity": evaluate_fatal_choice_ghost_testimony_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }

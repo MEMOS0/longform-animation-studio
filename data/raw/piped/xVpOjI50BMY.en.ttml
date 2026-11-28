@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:01.520" end="00:00:08.200" style="s2">Over my dead body.</p>
+<p begin="00:00:04.440" end="00:00:10.480" style="s2">My son will not marry that girl.</p>
+<p begin="00:00:08.200" end="00:00:10.640" style="s2">Have you completely lost your mind?</p>
+<p begin="00:00:10.480" end="00:00:12.880" style="s2">&gt;&gt; [music]</p>
+<p begin="00:00:10.640" end="00:00:14.360" style="s2">&gt;&gt; This is the woman you want to marry?</p>
+<p begin="00:00:12.880" end="00:00:16.040" style="s2">&gt;&gt; Mother,</p>
+<p begin="00:00:14.360" end="00:00:18.200" style="s2">that&#39;s enough.</p>
+<p begin="00:00:16.040" end="00:00:20.880" style="s2">&gt;&gt; No, it is not enough.</p>
+<p begin="00:00:18.200" end="00:00:23.320" style="s2">She has no education, no class. [music]</p>
+<p begin="00:00:20.880" end="00:00:25.080" style="s2">She can barely express herself properly.</p>
+<p begin="00:00:23.320" end="00:00:26.640" style="s2">Look at Zara.</p>
+<p begin="00:00:25.080" end="00:00:28.160" style="s2">Educated,</p>
+<p begin="00:00:26.640" end="00:00:30.840" style="s2">elegant, [music]</p>
+<p begin="00:00:28.160" end="00:00:33.400" style="s2">a woman who understands your world.</p>
+<p begin="00:00:30.840" end="00:00:35.120" style="s2">&gt;&gt; I don&#39;t need to look at Zara.</p>
+<p begin="00:00:33.400" end="00:00:36.520" style="s2">I know the woman I want. [music]</p>
+<p begin="00:00:35.120" end="00:00:39.080" style="s2">&gt;&gt; Kamsi, you.</p>
+<p begin="00:00:36.520" end="00:00:41.160" style="s2">&gt;&gt; Then let me make this very simple.</p>
+<p begin="00:00:39.080" end="00:00:43.120" style="s2">Marry [music] her</p>
+<p begin="00:00:41.160" end="00:00:45.850" style="s2">and you lose everything.</p>
+<p begin="00:00:43.120" end="00:00:46.200" style="s2">Everything your father left you.</p>
+<p begin="00:00:45.850" end="00:00:48.480" style="s2">&gt;&gt; [music]</p>
+<p begin="00:00:46.200" end="00:00:51.120" style="s2">&gt;&gt; Choose that girl and you walk out of</p>
+<p begin="00:00:48.480" end="00:00:53.640" style="s2">this family with nothing.</p>
+<p begin="00:00:51.120" end="00:00:55.200" style="s2">Your position in Douglas Holdings,</p>
+<p begin="00:00:53.640" end="00:00:56.360" style="s2">your shares,</p>
+<p begin="00:00:55.200" end="00:00:58.600" style="s2">the estate, [music]</p>
+<p begin="00:00:56.360" end="00:01:01.000" style="s2">the family trust, you will lose all of</p>
+<p begin="00:00:58.600" end="00:01:01.000" style="s2">it.</p>
+<p begin="00:01:01.680" end="00:01:06.640" style="s2">&gt;&gt; Kamsi, no.</p>
+<p begin="00:01:03.560" end="00:01:08.280" style="s2">Please, don&#39;t do this because of me.</p>
+<p begin="00:01:06.640" end="00:01:10.085" style="s2">&gt;&gt; At least she understands what she&#39;s</p>
+<p begin="00:01:08.280" end="00:01:12.105" style="s2">costing you.</p>
+<p begin="00:01:10.085" end="00:01:12.105" style="s2">&gt;&gt; [music]</p>
+<p begin="00:01:14.670" end="00:01:16.690" style="s2">[music]</p>
+<p begin="00:01:19.280" end="00:01:21.930" style="s2">&gt;&gt; Then keep everything. [music]</p>
+<p begin="00:01:22.400" end="00:01:26.400" style="s2">&gt;&gt; No.</p>
+<p begin="00:01:24.360" end="00:01:28.560" style="s2">I can&#39;t let you do [music] this.</p>
+<p begin="00:01:26.400" end="00:01:31.000" style="s2">I won&#39;t marry you.</p>
+<p begin="00:01:28.560" end="00:01:32.040" style="s2">&gt;&gt; Mara, what do you mean?</p>
+<p begin="00:01:31.000" end="00:01:34.280" style="s2">You just said you would [music] marry</p>
+<p begin="00:01:32.040" end="00:01:36.680" style="s2">me.</p>
+<p begin="00:01:34.280" end="00:01:37.596" style="s2">&gt;&gt; Today you can give up everything for me,</p>
+<p begin="00:01:36.680" end="00:01:37.600" style="s2">but one day,</p>
+<p begin="00:01:37.596" end="00:01:40.080" style="s2">&gt;&gt; [music]</p>
+<p begin="00:01:37.600" end="00:01:42.800" style="s2">&gt;&gt; when life gets hard, you may look at me</p>
+<p begin="00:01:40.080" end="00:01:44.600" style="s2">and remember what you lost.</p>
+<p begin="00:01:42.800" end="00:01:46.160" style="s2">I love you,</p>
+<p begin="00:01:44.600" end="00:01:49.160" style="s2">but I won&#39;t become the woman everybody</p>
+<p begin="00:01:46.160" end="00:01:50.041" style="s2">says destroyed your life.</p>
+<p begin="00:01:49.160" end="00:01:50.840" style="s2">&gt;&gt; Mara, wait.</p>
+<p begin="00:01:50.041" end="00:01:52.800" style="s2">&gt;&gt; [music]</p>
+<p begin="00:01:50.840" end="00:01:55.520" style="s2">&gt;&gt; I don&#39;t care about any of it.</p>
+<p begin="00:01:52.800" end="00:01:57.246" style="s2">I choose you.</p>
+<p begin="00:01:55.520" end="00:01:57.680" style="s2">&gt;&gt; I know.</p>
+<p begin="00:01:57.246" end="00:02:01.372" style="s2">&gt;&gt; [music]</p>
+<p begin="00:01:57.680" end="00:02:01.372" style="s2">&gt;&gt; And that is why I have to go.</p>
+<p begin="00:02:07.071" end="00:02:09.091" style="s2">&gt;&gt; [music]</p>
+<p begin="00:02:14.276" end="00:02:16.296" style="s2">[music]</p>
+<p begin="00:02:23.812" end="00:02:28.372" style="s2">&gt;&gt; Most landowners have signed. Only a few</p>
+<p begin="00:02:26.132" end="00:02:29.732" style="s2">difficult villagers are still resisting.</p>
+<p begin="00:02:28.372" end="00:02:31.252" style="s2">&gt;&gt; Whenever you people call somebody</p>
+<p begin="00:02:29.732" end="00:02:33.572" style="s2">difficult, I wonder what you did to</p>
+<p begin="00:02:31.252" end="00:02:33.572" style="s2">them.</p>
+<p begin="00:02:34.372" end="00:02:38.172" style="s2">No, don&#39;t put that thing there. Who gave</p>
+<p begin="00:02:36.372" end="00:02:40.012" style="s2">you permission?</p>
+<p begin="00:02:38.172" end="00:02:42.412" style="s2">&gt;&gt; That&#39;s one of them.</p>
+<p begin="00:02:40.012" end="00:02:43.532" style="s2">Madam, please stop obstructing official</p>
+<p begin="00:02:42.412" end="00:02:44.972" style="s2">work.</p>
+<p begin="00:02:43.532" end="00:02:46.612" style="s2">&gt;&gt; Which official?</p>
+<p begin="00:02:44.972" end="00:02:48.252" style="s2">Did the land tell you it has changed</p>
+<p begin="00:02:46.612" end="00:02:50.092" style="s2">owner?</p>
+<p begin="00:02:48.252" end="00:02:51.692" style="s2">&gt;&gt; We&#39;re from Douglas Holdings. We&#39;re here</p>
+<p begin="00:02:50.092" end="00:02:53.812" style="s2">for the agricultural project.</p>
+<p begin="00:02:51.692" end="00:02:56.172" style="s2">&gt;&gt; I know. Your big motor has already</p>
+<p begin="00:02:53.812" end="00:02:57.812" style="s2">announced it.</p>
+<p begin="00:02:56.172" end="00:02:58.732" style="s2">These are my father&#39;s papers. We never</p>
+<p begin="00:02:57.812" end="00:03:00.132" style="s2">compensation.</p>
+<p begin="00:02:58.732" end="00:03:04.092" style="s2">&gt;&gt; Those papers are outdated.</p>
+<p begin="00:03:00.132" end="00:03:04.092" style="s2">&gt;&gt; Old paper does not mean old truth, Oga.</p>
+<p begin="00:03:08.642" end="00:03:10.662" style="s2">&gt;&gt; [music]</p>
+<p begin="00:03:13.227" end="00:03:15.247" style="s2">[music]</p>
+<p begin="00:03:20.052" end="00:03:23.172" style="s2">&gt;&gt; Are you saying this family was never</p>
+<p begin="00:03:21.492" end="00:03:25.972" style="s2">compensated? [music]</p>
+<p begin="00:03:23.172" end="00:03:28.052" style="s2">&gt;&gt; Sir, those records are old. These lands</p>
+<p begin="00:03:25.972" end="00:03:31.372" style="s2">were cleared for acquisition.</p>
+<p begin="00:03:28.052" end="00:03:33.452" style="s2">Stop work on this section immediately.</p>
+<p begin="00:03:31.372" end="00:03:36.092" style="s2">No more markers until I verify this</p>
+<p begin="00:03:33.452" end="00:03:36.092" style="s2">myself.</p>
+<p begin="00:03:36.152" end="00:03:38.172" style="s2">&gt;&gt; [music]</p>
+<p begin="00:03:41.732" end="00:03:45.532" style="s2">&gt;&gt; So now like this one I did,</p>
+<p begin="00:03:43.412" end="00:03:46.492" style="s2">enter person farm, spoil crop, then say</p>
+<p begin="00:03:45.532" end="00:03:47.372" style="s2">government don&#39;t carry</p>
+<p begin="00:03:46.492" end="00:03:49.172" style="s2">&gt;&gt; say that.</p>
+<p begin="00:03:47.372" end="00:03:50.612" style="s2">&gt;&gt; But now your people they do them.</p>
+<p begin="00:03:49.172" end="00:03:51.012" style="s2">&gt;&gt; I want the truth. Show me the [music]</p>
+<p begin="00:03:50.612" end="00:03:52.452" style="s2">land.</p>
+<p begin="00:03:51.012" end="00:03:53.332" style="s2">&gt;&gt; You want enter farm with this your fine</p>
+<p begin="00:03:52.452" end="00:03:54.332" style="s2">fine shoe?</p>
+<p begin="00:03:53.332" end="00:03:57.852" style="s2">&gt;&gt; I&#39;ll survive.</p>
+<p begin="00:03:54.332" end="00:03:57.852" style="s2">&gt;&gt; Now you sabi. Follow me.</p>
+<p begin="00:03:57.932" end="00:04:00.812" style="s2">See am. I tell you, this your shoe never</p>
+<p begin="00:04:00.012" end="00:04:02.454" style="s2">suffer before.</p>
+<p begin="00:04:00.812" end="00:04:03.662" style="s2">&gt;&gt; My shoes have suffered.</p>
+<p begin="00:04:02.454" end="00:04:05.682" style="s2">&gt;&gt; For office?</p>
+<p begin="00:04:03.662" end="00:04:05.682" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:04:09.214" end="00:04:13.254" style="s2">&gt;&gt; How much of it belongs to your family?</p>
+<p begin="00:04:10.774" end="00:04:17.494" style="s2">&gt;&gt; Before, plenty. Now,</p>
+<p begin="00:04:13.254" end="00:04:17.494" style="s2">every year, it is somehow reduced.</p>
+<p begin="00:04:19.454" end="00:04:22.214" style="s2">&gt;&gt; You saw them?</p>
+<p begin="00:04:20.614" end="00:04:23.934" style="s2">&gt;&gt; With my two eyes. Or you want me to</p>
+<p begin="00:04:22.214" end="00:04:25.774" style="s2">borrow another two?</p>
+<p begin="00:04:23.934" end="00:04:27.534" style="s2">&gt;&gt; She is telling you the truth, Oga. They</p>
+<p begin="00:04:25.774" end="00:04:28.254" style="s2">came last week. We were here. You saw</p>
+<p begin="00:04:27.534" end="00:04:29.934" style="s2">them yourself.</p>
+<p begin="00:04:28.254" end="00:04:31.173" style="s2">&gt;&gt; Papa Emeka was here with his two legs.</p>
+<p begin="00:04:29.934" end="00:04:31.734" style="s2">Where else he for see them?</p>
+<p begin="00:04:31.173" end="00:04:33.134" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:04:31.734" end="00:04:34.854" style="s2">&gt;&gt; Your people moved the boundary from</p>
+<p begin="00:04:33.134" end="00:04:35.654" style="s2">there to here. Everybody in this village</p>
+<p begin="00:04:34.854" end="00:04:37.654" style="s2">knows it.</p>
+<p begin="00:04:35.654" end="00:04:38.134" style="s2">&gt;&gt; Land no get leg, but somehow this one</p>
+<p begin="00:04:37.654" end="00:04:40.214" style="s2">they work out.</p>
+<p begin="00:04:38.134" end="00:04:42.054" style="s2">&gt;&gt; Where was the original boundary?</p>
+<p begin="00:04:40.214" end="00:04:42.894" style="s2">&gt;&gt; Why they look me like that? Something</p>
+<p begin="00:04:42.054" end="00:04:44.214" style="s2">there my face?</p>
+<p begin="00:04:42.894" end="00:04:45.254" style="s2">&gt;&gt; No.</p>
+<p begin="00:04:44.214" end="00:04:47.174" style="s2">There&#39;s nothing on your face.</p>
+<p begin="00:04:45.254" end="00:04:48.414" style="s2">&gt;&gt; Then face front before cassava go pursue</p>
+<p begin="00:04:47.174" end="00:04:50.014" style="s2">you.</p>
+<p begin="00:04:48.414" end="00:04:50.374" style="s2">Why you they laugh? I speak something</p>
+<p begin="00:04:50.014" end="00:04:51.814" style="s2">wrong?</p>
+<p begin="00:04:50.374" end="00:04:53.894" style="s2">&gt;&gt; understood you perfectly.</p>
+<p begin="00:04:51.814" end="00:04:54.753" style="s2">&gt;&gt; Good. My English is understandable very</p>
+<p begin="00:04:53.894" end="00:04:55.814" style="s2">well.</p>
+<p begin="00:04:54.753" end="00:04:57.614" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:04:55.814" end="00:04:59.494" style="s2">&gt;&gt; I&#39;ll check every record. If something</p>
+<p begin="00:04:57.614" end="00:05:00.894" style="s2">was done wrongly here, I&#39;ll find out.</p>
+<p begin="00:04:59.494" end="00:05:02.454" style="s2">&gt;&gt; Okay. But no come tomorrow and be</p>
+<p begin="00:05:00.894" end="00:05:04.414" style="s2">speaking another English for us. From</p>
+<p begin="00:05:02.454" end="00:05:05.494" style="s2">that tree reach this side now, aka for</p>
+<p begin="00:05:04.414" end="00:05:07.094" style="s2">people own.</p>
+<p begin="00:05:05.494" end="00:05:08.934" style="s2">&gt;&gt; And you know all these boundaries?</p>
+<p begin="00:05:07.094" end="00:05:11.374" style="s2">&gt;&gt; Uh-uh. You think because they no write</p>
+<p begin="00:05:08.934" end="00:05:13.134" style="s2">them for computer, nobody know?</p>
+<p begin="00:05:11.374" end="00:05:15.174" style="s2">&gt;&gt; Where did you study agriculture?</p>
+<p begin="00:05:13.134" end="00:05:17.454" style="s2">&gt;&gt; Study agriculture where?</p>
+<p begin="00:05:15.174" end="00:05:19.694" style="s2">Hunger University.</p>
+<p begin="00:05:17.454" end="00:05:21.534" style="s2">My papa teach me. Ground no need</p>
+<p begin="00:05:19.694" end="00:05:22.774" style="s2">certificate before it go teach you.</p>
+<p begin="00:05:21.534" end="00:05:23.573" style="s2">&gt;&gt; That&#39;s actually very true.</p>
+<p begin="00:05:22.774" end="00:05:24.574" style="s2">&gt;&gt; I know.</p>
+<p begin="00:05:23.573" end="00:05:25.894" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:05:24.574" end="00:05:27.254" style="s2">&gt;&gt; You&#39;ve made more sense than most</p>
+<p begin="00:05:25.894" end="00:05:29.468" style="s2">consultants I&#39;ve hired.</p>
+<p begin="00:05:27.254" end="00:05:29.614" style="s2">&gt;&gt; Wait. This consultant people,</p>
+<p begin="00:05:29.468" end="00:05:31.254" style="s2">&gt;&gt; [music]</p>
+<p begin="00:05:29.614" end="00:05:32.814" style="s2">&gt;&gt; they get sense or they no get sense?</p>
+<p begin="00:05:31.254" end="00:05:33.774" style="s2">&gt;&gt; They are supposed to. Your father taught</p>
+<p begin="00:05:32.814" end="00:05:36.254" style="s2">you all this?</p>
+<p begin="00:05:33.774" end="00:05:38.174" style="s2">&gt;&gt; Everything. Farming, land.</p>
+<p begin="00:05:36.254" end="00:05:38.814" style="s2">&gt;&gt; Even how to know rain before it come.</p>
+<p begin="00:05:38.174" end="00:05:41.374" style="s2">Where is he now?</p>
+<p begin="00:05:38.814" end="00:05:43.094" style="s2">&gt;&gt; He died two years ago. I&#39;m sorry. Thank</p>
+<p begin="00:05:41.374" end="00:05:43.854" style="s2">you. Now me and my mama remain. She</p>
+<p begin="00:05:43.094" end="00:05:44.814" style="s2">still there there.</p>
+<p begin="00:05:43.854" end="00:05:46.814" style="s2">&gt;&gt; Nearby?</p>
+<p begin="00:05:44.814" end="00:05:48.814" style="s2">&gt;&gt; Very near. If she shout my name, now</p>
+<p begin="00:05:46.814" end="00:05:51.414" style="s2">even you go hear am. You ask plenty</p>
+<p begin="00:05:48.814" end="00:05:52.934" style="s2">question. Now na my turn.</p>
+<p begin="00:05:51.414" end="00:05:56.774" style="s2">&gt;&gt; Go ahead.</p>
+<p begin="00:05:52.934" end="00:05:56.774" style="s2">&gt;&gt; Who you really be for that company?</p>
+<p begin="00:06:15.415" end="00:06:20.295" style="s2">&gt;&gt; This signature doesn&#39;t match. This is</p>
+<p begin="00:06:17.335" end="00:06:20.295" style="s2">not the same person.</p>
+<p begin="00:06:22.975" end="00:06:28.415" style="s2">Same parcel, same date, different</p>
+<p begin="00:06:24.815" end="00:06:28.415" style="s2">compensation figures. How?</p>
+<p begin="00:06:28.815" end="00:06:33.175" style="s2">Freeze development on every disputed</p>
+<p begin="00:06:30.735" end="00:06:34.415" style="s2">parcel in Umaru Village. [music] Nothing</p>
+<p begin="00:06:33.175" end="00:06:37.375" style="s2">moves until I clear it.</p>
+<p begin="00:06:34.415" end="00:06:39.775" style="s2">&gt;&gt; Yes, sir. But, sir, freezing those</p>
+<p begin="00:06:37.375" end="00:06:41.775" style="s2">parcels could cost us millions.</p>
+<p begin="00:06:39.775" end="00:06:43.484" style="s2">Contractors are mobilized.</p>
+<p begin="00:06:41.775" end="00:06:44.495" style="s2">&gt;&gt; And if these documents are wrong,</p>
+<p begin="00:06:43.484" end="00:06:46.415" style="s2">&gt;&gt; [music]</p>
+<p begin="00:06:44.495" end="00:06:48.455" style="s2">&gt;&gt; then we&#39;ll lose millions, honestly. I</p>
+<p begin="00:06:46.415" end="00:06:49.895" style="s2">want the truth, not convenience. Find</p>
+<p begin="00:06:48.455" end="00:06:50.935" style="s2">out who authorized these documents and</p>
+<p begin="00:06:49.895" end="00:06:52.375" style="s2">trace every payment. [music]</p>
+<p begin="00:06:50.935" end="00:06:54.895" style="s2">&gt;&gt; Yes, sir.</p>
+<p begin="00:06:52.375" end="00:06:57.975" style="s2">&gt;&gt; Study agriculture where?</p>
+<p begin="00:06:54.895" end="00:07:01.879" style="s2">Hunger University?</p>
+<p begin="00:06:57.975" end="00:07:01.879" style="s2">&gt;&gt; Hunger University. This girl. [music]</p>
+<p begin="00:07:05.754" end="00:07:07.774" style="s2">&gt;&gt; [music]</p>
+<p begin="00:07:09.615" end="00:07:13.695" style="s2">&gt;&gt; What are you doing here? You don&#39;t come</p>
+<p begin="00:07:11.095" end="00:07:15.415" style="s2">carry another person land.</p>
+<p begin="00:07:13.695" end="00:07:16.495" style="s2">&gt;&gt; No. No.</p>
+<p begin="00:07:15.415" end="00:07:18.935" style="s2">I came to see you.</p>
+<p begin="00:07:16.495" end="00:07:20.135" style="s2">&gt;&gt; Hm. To see me? You people don&#39;t just</p>
+<p begin="00:07:18.935" end="00:07:22.015" style="s2">come and see.</p>
+<p begin="00:07:20.135" end="00:07:23.455" style="s2">&gt;&gt; Big English must follow. Can&#39;t I just</p>
+<p begin="00:07:22.015" end="00:07:25.215" style="s2">visit?</p>
+<p begin="00:07:23.455" end="00:07:27.775" style="s2">Let me help you with that.</p>
+<p begin="00:07:25.215" end="00:07:29.135" style="s2">&gt;&gt; Eh. See this your soft hand.</p>
+<p begin="00:07:27.775" end="00:07:30.135" style="s2">Now, this one you want use carry farm</p>
+<p begin="00:07:29.135" end="00:07:31.655" style="s2">load?</p>
+<p begin="00:07:30.135" end="00:07:33.920" style="s2">&gt;&gt; My hands have suffered.</p>
+<p begin="00:07:31.655" end="00:07:35.015" style="s2">&gt;&gt; Which suffering? From laptop?</p>
+<p begin="00:07:33.920" end="00:07:37.615" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:07:35.015" end="00:07:39.455" style="s2">&gt;&gt; Give me the baskets.</p>
+<p begin="00:07:37.615" end="00:07:40.335" style="s2">&gt;&gt; Careful, oh, because you want prove</p>
+<p begin="00:07:39.455" end="00:07:41.855" style="s2">manhood.</p>
+<p begin="00:07:40.335" end="00:07:44.400" style="s2">&gt;&gt; I&#39;m perfectly fine.</p>
+<p begin="00:07:41.855" end="00:07:44.775" style="s2">&gt;&gt; Your face no agree.</p>
+<p begin="00:07:44.400" end="00:07:45.815" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:07:44.775" end="00:07:47.735" style="s2">&gt;&gt; Uh-uh.</p>
+<p begin="00:07:45.815" end="00:07:48.175" style="s2">City man don&#39;t enter road. See your fine</p>
+<p begin="00:07:47.735" end="00:07:49.655" style="s2">clothes.</p>
+<p begin="00:07:48.175" end="00:07:50.375" style="s2">&gt;&gt; So, this is the suffering you wanted for</p>
+<p begin="00:07:49.655" end="00:07:53.215" style="s2">my hands. [music]</p>
+<p begin="00:07:50.375" end="00:07:56.415" style="s2">&gt;&gt; Small. You never start.</p>
+<p begin="00:07:53.215" end="00:07:56.415" style="s2">This is our house.</p>
+<p begin="00:07:56.575" end="00:07:59.495" style="s2">&gt;&gt; It&#39;s beautiful.</p>
+<p begin="00:08:01.695" end="00:08:05.015" style="s2">Good afternoon, ma.</p>
+<p begin="00:08:02.775" end="00:08:07.325" style="s2">&gt;&gt; Good afternoon, my son. You&#39;re welcome.</p>
+<p begin="00:08:05.015" end="00:08:08.417" style="s2">&gt;&gt; Mama, he&#39;s just company person.</p>
+<p begin="00:08:07.325" end="00:08:10.137" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:08:08.417" end="00:08:11.897" style="s2">&gt;&gt; Company person?</p>
+<p begin="00:08:10.137" end="00:08:13.417" style="s2">&gt;&gt; Yes, ma.</p>
+<p begin="00:08:11.897" end="00:08:15.457" style="s2">&gt;&gt; Hmm.</p>
+<p begin="00:08:13.417" end="00:08:18.617" style="s2">Company person.</p>
+<p begin="00:08:15.457" end="00:08:19.537" style="s2">Okay, no wahala. My son, company person,</p>
+<p begin="00:08:18.617" end="00:08:22.217" style="s2">come inside.</p>
+<p begin="00:08:19.537" end="00:08:22.217" style="s2">&gt;&gt; Thank [music] you, ma.</p>
+<p begin="00:08:24.257" end="00:08:27.297" style="s2">&gt;&gt; Mama, those other papers papa kept, let</p>
+<p begin="00:08:26.417" end="00:08:28.457" style="s2">me bring them for him.</p>
+<p begin="00:08:27.297" end="00:08:29.017" style="s2">&gt;&gt; They&#39;re inside the old file, my</p>
+<p begin="00:08:28.457" end="00:08:31.537" style="s2">daughter.</p>
+<p begin="00:08:29.017" end="00:08:32.897" style="s2">&gt;&gt; Take your time. Take your time.</p>
+<p begin="00:08:31.537" end="00:08:34.577" style="s2">&gt;&gt; You must eat something, [music] my son.</p>
+<p begin="00:08:32.897" end="00:08:35.057" style="s2">You cannot enter my house and go like</p>
+<p begin="00:08:34.577" end="00:08:36.537" style="s2">that.</p>
+<p begin="00:08:35.057" end="00:08:37.577" style="s2">&gt;&gt; Thank you, ma. That&#39;s very kind.</p>
+<p begin="00:08:36.537" end="00:08:39.457" style="s2">&gt;&gt; Ah, mama, [music] you don&#39;t already</p>
+<p begin="00:08:37.577" end="00:08:40.977" style="s2">adopt company person?</p>
+<p begin="00:08:39.457" end="00:08:42.457" style="s2">&gt;&gt; Eat well, my son.</p>
+<p begin="00:08:40.977" end="00:08:44.097" style="s2">&gt;&gt; This is delicious, ma.</p>
+<p begin="00:08:42.457" end="00:08:45.316" style="s2">&gt;&gt; See, company person, you don&#39;t forget</p>
+<p begin="00:08:44.097" end="00:08:45.737" style="s2">your big big food.</p>
+<p begin="00:08:45.316" end="00:08:47.617" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:08:45.737" end="00:08:49.737" style="s2">&gt;&gt; Food is food when it&#39;s good.</p>
+<p begin="00:08:47.617" end="00:08:53.176" style="s2">&gt;&gt; After her father died, things became</p>
+<p begin="00:08:49.737" end="00:08:53.417" style="s2">hard. That land was what he left for us.</p>
+<p begin="00:08:53.176" end="00:08:56.897" style="s2">&gt;&gt; [music]</p>
+<p begin="00:08:53.417" end="00:08:56.897" style="s2">&gt;&gt; We&#39;ve been managing since then.</p>
+<p begin="00:08:59.577" end="00:09:02.257" style="s2">&gt;&gt; This name.</p>
+<p begin="00:09:03.297" end="00:09:05.621" style="s2">&gt;&gt; These are the remaining papers my papa</p>
+<p begin="00:09:04.937" end="00:09:05.817" style="s2">kept.</p>
+<p begin="00:09:05.621" end="00:09:06.857" style="s2">&gt;&gt; [music]</p>
+<p begin="00:09:05.817" end="00:09:07.537" style="s2">&gt;&gt; Please look at them.</p>
+<p begin="00:09:06.857" end="00:09:09.297" style="s2">&gt;&gt; I will.</p>
+<p begin="00:09:07.537" end="00:09:11.297" style="s2">&gt;&gt; Thank you. We don&#39;t want trouble, my</p>
+<p begin="00:09:09.297" end="00:09:13.417" style="s2">son. We just [music] want the truth.</p>
+<p begin="00:09:11.297" end="00:09:14.977" style="s2">Please, go through these files.</p>
+<p begin="00:09:13.417" end="00:09:16.137" style="s2">&gt;&gt; I will, ma. I&#39;ll take a look and get</p>
+<p begin="00:09:14.977" end="00:09:17.457" style="s2">back to you.</p>
+<p begin="00:09:16.137" end="00:09:20.217" style="s2">Thank you for the food, ma. I should</p>
+<p begin="00:09:17.457" end="00:09:20.217" style="s2">take my leave.</p>
+<p begin="00:09:27.377" end="00:09:29.977" style="s2">You always make too much food.</p>
+<p begin="00:09:28.777" end="00:09:31.337" style="s2">&gt;&gt; You always eat it all.</p>
+<p begin="00:09:29.977" end="00:09:33.131" style="s2">&gt;&gt; I do not argue like that.</p>
+<p begin="00:09:31.337" end="00:09:33.777" style="s2">&gt;&gt; Yes, you definitely do.</p>
+<p begin="00:09:33.131" end="00:09:36.217" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:09:33.777" end="00:09:37.537" style="s2">&gt;&gt; No, you do it like this.</p>
+<p begin="00:09:36.217" end="00:09:40.417" style="s2">&gt;&gt; Not like that.</p>
+<p begin="00:09:37.537" end="00:09:43.177" style="s2">&gt;&gt; This farming is harder than it looks.</p>
+<p begin="00:09:40.417" end="00:09:43.177" style="s2">&gt;&gt; City man.</p>
+<p begin="00:09:43.337" end="00:09:46.417" style="s2">Marachi, your company friend don&#39;t come</p>
+<p begin="00:09:45.417" end="00:09:48.377" style="s2">again?</p>
+<p begin="00:09:46.417" end="00:09:49.506" style="s2">Mama, leave this man.</p>
+<p begin="00:09:48.377" end="00:09:51.526" style="s2">&gt;&gt; Good afternoon, ma.</p>
+<p begin="00:09:49.506" end="00:09:51.526" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:09:52.297" end="00:09:55.257" style="s2">&gt;&gt; I don&#39;t know say sensitive boy they chop</p>
+<p begin="00:09:54.057" end="00:09:56.711" style="s2">this kind food.</p>
+<p begin="00:09:55.257" end="00:09:58.731" style="s2">&gt;&gt; Sensitive boy?</p>
+<p begin="00:09:56.711" end="00:09:58.731" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:10:01.617" end="00:10:07.137" style="s2">&gt;&gt; Which kind grandma be that?</p>
+<p begin="00:10:04.297" end="00:10:07.137" style="s2">Say I&#39;m well.</p>
+<p begin="00:10:08.657" end="00:10:12.458" style="s2">&gt;&gt; Ah,</p>
+<p begin="00:10:09.578" end="00:10:12.458" style="s2">Prince Kamsi.</p>
+<p begin="00:10:17.058" end="00:10:21.378" style="s2">&gt;&gt; Prince Kamsi? [laughter]</p>
+<p begin="00:10:19.578" end="00:10:23.818" style="s2">&gt;&gt; Mala, I I I can explain.</p>
+<p begin="00:10:21.378" end="00:10:26.187" style="s2">&gt;&gt; Wait.</p>
+<p begin="00:10:23.818" end="00:10:26.338" style="s2">Why didn&#39;t you tell me?</p>
+<p begin="00:10:26.187" end="00:10:28.298" style="s2">&gt;&gt; [music]</p>
+<p begin="00:10:26.338" end="00:10:30.098" style="s2">&gt;&gt; I wanted you to know me first.</p>
+<p begin="00:10:28.298" end="00:10:31.338" style="s2">&gt;&gt; You should have told me.</p>
+<p begin="00:10:30.098" end="00:10:33.418" style="s2">&gt;&gt; I know.</p>
+<p begin="00:10:31.338" end="00:10:35.538" style="s2">&gt;&gt; Jesus. So, all this time I&#39;ve been</p>
+<p begin="00:10:33.418" end="00:10:39.458" style="s2">talking anyhow in front of Prince? God</p>
+<p begin="00:10:35.538" end="00:10:41.458" style="s2">forbid. Let me first arrange my English.</p>
+<p begin="00:10:39.458" end="00:10:45.658" style="s2">&gt;&gt; You&#39;ve been very quiet.</p>
+<p begin="00:10:41.458" end="00:10:45.658" style="s2">&gt;&gt; I&#39;m just trying to behave properly.</p>
+<p begin="00:10:45.778" end="00:10:50.058" style="s2">I am exceedingly</p>
+<p begin="00:10:48.298" end="00:10:51.418" style="s2">appreciative</p>
+<p begin="00:10:50.058" end="00:10:52.418" style="s2">concerning your</p>
+<p begin="00:10:51.418" end="00:10:54.818" style="s2">&gt;&gt; Mala.</p>
+<p begin="00:10:52.418" end="00:10:54.818" style="s2">&gt;&gt; Mhm.</p>
+<p begin="00:10:55.258" end="00:10:58.937" style="s2">&gt;&gt; You don&#39;t have to do that.</p>
+<p begin="00:10:57.338" end="00:10:58.978" style="s2">&gt;&gt; Do what?</p>
+<p begin="00:10:58.937" end="00:11:00.498" style="s2">&gt;&gt; [music]</p>
+<p begin="00:10:58.978" end="00:11:02.058" style="s2">&gt;&gt; Trying to act like you&#39;re not the same</p>
+<p begin="00:11:00.498" end="00:11:03.338" style="s2">woman who told me my shoes never</p>
+<p begin="00:11:02.058" end="00:11:04.938" style="s2">suffered before.</p>
+<p begin="00:11:03.338" end="00:11:07.452" style="s2">&gt;&gt; Because it&#39;s true.</p>
+<p begin="00:11:04.938" end="00:11:07.898" style="s2">They still look too clean.</p>
+<p begin="00:11:07.452" end="00:11:10.018" style="s2">&gt;&gt; [music]</p>
+<p begin="00:11:07.898" end="00:11:12.698" style="s2">&gt;&gt; Once people know who I am, they start</p>
+<p begin="00:11:10.018" end="00:11:14.978" style="s2">behaving differently.</p>
+<p begin="00:11:12.698" end="00:11:16.698" style="s2">I wanted you to know me first. [music]</p>
+<p begin="00:11:14.978" end="00:11:18.538" style="s2">&gt;&gt; And me?</p>
+<p begin="00:11:16.698" end="00:11:20.018" style="s2">&gt;&gt; You insulted my shoes.</p>
+<p begin="00:11:18.538" end="00:11:21.862" style="s2">&gt;&gt; Your shoes deserved it.</p>
+<p begin="00:11:20.018" end="00:11:23.018" style="s2">&gt;&gt; I knew you&#39;d say that.</p>
+<p begin="00:11:21.862" end="00:11:24.818" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:11:23.018" end="00:11:27.978" style="s2">&gt;&gt; Stay like this, Mala. [music]</p>
+<p begin="00:11:24.818" end="00:11:30.938" style="s2">&gt;&gt; Even when I insult your shoes?</p>
+<p begin="00:11:27.978" end="00:11:30.938" style="s2">&gt;&gt; Especially then.</p>
+<p begin="00:11:32.997" end="00:11:35.017" style="s2">&gt;&gt; [music]</p>
+<p begin="00:11:44.133" end="00:11:46.153" style="s2">[music]</p>
+<p begin="00:11:50.138" end="00:11:55.418" style="s2">&gt;&gt; Zara, look at you. Beautiful as always.</p>
+<p begin="00:11:53.978" end="00:11:57.778" style="s2">&gt;&gt; Good evening, Auntie. You look</p>
+<p begin="00:11:55.418" end="00:11:59.498" style="s2">beautiful, too. Come and sit.</p>
+<p begin="00:11:57.778" end="00:12:02.178" style="s2">&gt;&gt; Honestly, I don&#39;t know what Kamsi is</p>
+<p begin="00:11:59.498" end="00:12:03.018" style="s2">looking for. Beauty, class, sense, you</p>
+<p begin="00:12:02.178" end="00:12:06.538" style="s2">have everything.</p>
+<p begin="00:12:03.018" end="00:12:08.138" style="s2">&gt;&gt; Auntie, please. Leave Kamsi alone.</p>
+<p begin="00:12:06.538" end="00:12:10.058" style="s2">Kamsi, look who&#39;s here.</p>
+<p begin="00:12:08.138" end="00:12:13.139" style="s2">&gt;&gt; Zara, when did you get in?</p>
+<p begin="00:12:10.058" end="00:12:13.139" style="s2">&gt;&gt; 5 minutes ago.</p>
+<p begin="00:12:16.899" end="00:12:20.299" style="s2">&gt;&gt; You&#39;re smiling too much.</p>
+<p begin="00:12:20.619" end="00:12:23.619" style="s2">No, seriously. You&#39;re different.</p>
+<p begin="00:12:22.859" end="00:12:25.219" style="s2">&gt;&gt; Different how?</p>
+<p begin="00:12:23.619" end="00:12:27.539" style="s2">&gt;&gt; Happy, distracted.</p>
+<p begin="00:12:25.219" end="00:12:30.638" style="s2">&gt;&gt; Is being happy now a crime?</p>
+<p begin="00:12:27.539" end="00:12:32.658" style="s2">&gt;&gt; There&#39;s someone, isn&#39;t there?</p>
+<p begin="00:12:30.638" end="00:12:32.658" style="s2">&gt;&gt; [music]</p>
+<p begin="00:12:32.779" end="00:12:36.979" style="s2">&gt;&gt; Oh.</p>
+<p begin="00:12:34.699" end="00:12:38.939" style="s2">You don&#39;t have to explain.</p>
+<p begin="00:12:36.979" end="00:12:40.739" style="s2">I hope she makes you happy.</p>
+<p begin="00:12:38.939" end="00:12:43.019" style="s2">&gt;&gt; Zara.</p>
+<p begin="00:12:40.739" end="00:12:45.619" style="s2">&gt;&gt; I&#39;m fine.</p>
+<p begin="00:12:43.019" end="00:12:49.899" style="s2">I hope she&#39;s worth it, Kamsi.</p>
+<p begin="00:12:45.619" end="00:12:49.899" style="s2">Good night, Queen. Good night, Kamsi.</p>
+<p begin="00:12:50.943" end="00:12:52.963" style="s2">&gt;&gt; [music]</p>
+<p begin="00:12:56.838" end="00:13:00.459" style="s2">[music]</p>
+<p begin="00:12:57.939" end="00:13:01.939" style="s2">&gt;&gt; Prince Kamsi has gone out again, Ma.</p>
+<p begin="00:13:00.459" end="00:13:02.819" style="s2">&gt;&gt; To that community again?</p>
+<p begin="00:13:01.939" end="00:13:03.979" style="s2">&gt;&gt; Yes, Ma.</p>
+<p begin="00:13:02.819" end="00:13:05.779" style="s2">&gt;&gt; Hmm.</p>
+<p begin="00:13:03.979" end="00:13:07.539" style="s2">Let him finish.</p>
+<p begin="00:13:05.779" end="00:13:08.339" style="s2">&gt;&gt; Ma, Prince Kamsi went there again</p>
+<p begin="00:13:07.539" end="00:13:09.499" style="s2">yesterday.</p>
+<p begin="00:13:08.339" end="00:13:13.259" style="s2">&gt;&gt; Again? [music]</p>
+<p begin="00:13:09.499" end="00:13:13.259" style="s2">Who is this girl? Who is she?</p>
+<p begin="00:13:13.419" end="00:13:17.799" style="s2">&gt;&gt; We don&#39;t know yet, Ma.</p>
+<p begin="00:13:15.379" end="00:13:18.099" style="s2">&gt;&gt; Find out. I want to know who she is.</p>
+<p begin="00:13:17.799" end="00:13:19.179" style="s2">&gt;&gt; [music]</p>
+<p begin="00:13:18.099" end="00:13:21.779" style="s2">&gt;&gt; Family,</p>
+<p begin="00:13:19.179" end="00:13:22.419" style="s2">education, no gossip, facts.</p>
+<p begin="00:13:21.779" end="00:13:23.779" style="s2">&gt;&gt; Yes, Ma.</p>
+<p begin="00:13:22.419" end="00:13:25.499" style="s2">&gt;&gt; Quietly.</p>
+<p begin="00:13:23.779" end="00:13:27.619" style="s2">&gt;&gt; The young lady from the school, she is</p>
+<p begin="00:13:25.499" end="00:13:28.279" style="s2">well regarded here. Marachi is our</p>
+<p begin="00:13:27.619" end="00:13:28.539" style="s2">daughter.</p>
+<p begin="00:13:28.279" end="00:13:31.379" style="s2">&gt;&gt; [music]</p>
+<p begin="00:13:28.539" end="00:13:34.139" style="s2">&gt;&gt; A good heart and very educated. Her name</p>
+<p begin="00:13:31.379" end="00:13:35.339" style="s2">is Marachi. Farmer&#39;s daughter, limited</p>
+<p begin="00:13:34.139" end="00:13:36.539" style="s2">formal education.</p>
+<p begin="00:13:35.339" end="00:13:39.219" style="s2">&gt;&gt; Anything troubling?</p>
+<p begin="00:13:36.539" end="00:13:41.979" style="s2">&gt;&gt; No, Ma. People speak well of her.</p>
+<p begin="00:13:39.219" end="00:13:42.899" style="s2">Should I do anything else, Ma?</p>
+<p begin="00:13:41.979" end="00:13:43.539" style="s2">&gt;&gt; Invite her.</p>
+<p begin="00:13:42.899" end="00:13:46.619" style="s2">&gt;&gt; Here, Ma.</p>
+<p begin="00:13:43.539" end="00:13:48.639" style="s2">&gt;&gt; I want to meet her myself.</p>
+<p begin="00:13:46.619" end="00:13:48.639" style="s2">&gt;&gt; [music]</p>
+<p begin="00:13:49.499" end="00:13:51.419" style="s2">&gt;&gt; Good afternoon, Madam. They&#39;re expecting</p>
+<p begin="00:13:51.059" end="00:13:54.019" style="s2">you.</p>
+<p begin="00:13:51.419" end="00:13:54.019" style="s2">&gt;&gt; Thank you.</p>
+<p begin="00:13:54.179" end="00:13:56.659" style="s2">Marachi.</p>
+<p begin="00:13:55.499" end="00:13:58.499" style="s2">Welcome to our home.</p>
+<p begin="00:13:56.659" end="00:14:00.739" style="s2">&gt;&gt; Thank you very much, Ma.</p>
+<p begin="00:13:58.499" end="00:14:02.459" style="s2">&gt;&gt; Kamsi has told us quite a bit about you.</p>
+<p begin="00:14:00.739" end="00:14:03.659" style="s2">&gt;&gt; Good things, I hope.</p>
+<p begin="00:14:02.459" end="00:14:05.939" style="s2">&gt;&gt; You must be Marachi. [music]</p>
+<p begin="00:14:03.659" end="00:14:07.579" style="s2">I&#39;m Zara. So glad you could come.</p>
+<p begin="00:14:05.939" end="00:14:09.539" style="s2">&gt;&gt; Thank you. You are very kind, Ma.</p>
+<p begin="00:14:07.579" end="00:14:11.979" style="s2">&gt;&gt; Oh, please, just Zara. Come, lunch is</p>
+<p begin="00:14:09.539" end="00:14:11.979" style="s2">ready.</p>
+<p begin="00:14:12.819" end="00:14:14.839" style="s2">&gt;&gt; [music]</p>
+<p begin="00:14:17.404" end="00:14:20.701" style="s2">[music]</p>
+<p begin="00:14:18.061" end="00:14:22.221" style="s2">&gt;&gt; Start from the outside. This one?</p>
+<p begin="00:14:20.701" end="00:14:23.221" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:14:22.221" end="00:14:25.941" style="s2">You&#39;re fine.</p>
+<p begin="00:14:23.221" end="00:14:25.941" style="s2">&gt;&gt; Thank you.</p>
+<p begin="00:14:26.981" end="00:14:30.581" style="s2">Thank you.</p>
+<p begin="00:14:28.421" end="00:14:32.470" style="s2">This spoon and fork plenty pass people</p>
+<p begin="00:14:30.581" end="00:14:34.490" style="s2">way want eat.</p>
+<p begin="00:14:32.470" end="00:14:34.490" style="s2">&gt;&gt; [music]</p>
+<p begin="00:14:35.581" end="00:14:39.421" style="s2">&gt;&gt; So, Marachi,</p>
+<p begin="00:14:37.261" end="00:14:42.301" style="s2">tell us about your background.</p>
+<p begin="00:14:39.421" end="00:14:44.261" style="s2">How far did you go in school?</p>
+<p begin="00:14:42.301" end="00:14:47.221" style="s2">&gt;&gt; I finished secondary school, ma. I</p>
+<p begin="00:14:44.261" end="00:14:50.341" style="s2">wanted to go further, but</p>
+<p begin="00:14:47.221" end="00:14:52.301" style="s2">family situation didn&#39;t allow it then.</p>
+<p begin="00:14:50.341" end="00:14:52.941" style="s2">&gt;&gt; And your family? What does your mother</p>
+<p begin="00:14:52.301" end="00:14:56.021" style="s2">do?</p>
+<p begin="00:14:52.941" end="00:14:58.181" style="s2">&gt;&gt; She farms, ma. We both do. My father was</p>
+<p begin="00:14:56.021" end="00:14:59.781" style="s2">a farmer, too, before he died.</p>
+<p begin="00:14:58.181" end="00:15:00.541" style="s2">&gt;&gt; Have you traveled outside Nigeria</p>
+<p begin="00:14:59.781" end="00:15:01.461" style="s2">before?</p>
+<p begin="00:15:00.541" end="00:15:04.061" style="s2">&gt;&gt; No, [music] ma.</p>
+<p begin="00:15:01.461" end="00:15:06.101" style="s2">&gt;&gt; Any university, professional training?</p>
+<p begin="00:15:04.061" end="00:15:08.941" style="s2">&gt;&gt; No, ma. Not yet. [music]</p>
+<p begin="00:15:06.101" end="00:15:10.101" style="s2">&gt;&gt; I see. Zara here holds a master&#39;s from</p>
+<p begin="00:15:08.941" end="00:15:11.770" style="s2">London.</p>
+<p begin="00:15:10.101" end="00:15:11.821" style="s2">In our world, Marachi,</p>
+<p begin="00:15:11.770" end="00:15:14.541" style="s2">&gt;&gt; [music]</p>
+<p begin="00:15:11.821" end="00:15:17.301" style="s2">&gt;&gt; exposure matters. Affection can make</p>
+<p begin="00:15:14.541" end="00:15:18.981" style="s2">differences look small, Marachi.</p>
+<p begin="00:15:17.301" end="00:15:21.021" style="s2">Marriage has a way of making them</p>
+<p begin="00:15:18.981" end="00:15:23.181" style="s2">impossible to ignore.</p>
+<p begin="00:15:21.021" end="00:15:26.221" style="s2">Kamsi was raised among women who can</p>
+<p begin="00:15:23.181" end="00:15:28.381" style="s2">stand beside him anywhere in the world</p>
+<p begin="00:15:26.221" end="00:15:30.101" style="s2">without needing to be taught how.</p>
+<p begin="00:15:28.381" end="00:15:32.501" style="s2">&gt;&gt; Mother, what?</p>
+<p begin="00:15:30.101" end="00:15:34.021" style="s2">&gt;&gt; I&#39;m simply getting to know her.</p>
+<p begin="00:15:32.501" end="00:15:35.461" style="s2">&gt;&gt; No,</p>
+<p begin="00:15:34.021" end="00:15:36.861" style="s2">you&#39;re not.</p>
+<p begin="00:15:35.461" end="00:15:38.501" style="s2">&gt;&gt; Kamsi, I&#39;m only saying</p>
+<p begin="00:15:36.861" end="00:15:41.141" style="s2">&gt;&gt; Mother, enough.</p>
+<p begin="00:15:38.501" end="00:15:44.341" style="s2">Marachi isn&#39;t somebody I&#39;m helping.</p>
+<p begin="00:15:41.141" end="00:15:44.341" style="s2">She&#39;s the woman I love.</p>
+<p begin="00:15:45.175" end="00:15:47.195" style="s2">&gt;&gt; [music]</p>
+<p begin="00:15:50.901" end="00:15:53.541" style="s2">&gt;&gt; Mara, wait.</p>
+<p begin="00:15:52.221" end="00:15:55.581" style="s2">You&#39;re leaving already?</p>
+<p begin="00:15:53.541" end="00:15:57.341" style="s2">&gt;&gt; Kamsi, I beg. Make I go before your mama</p>
+<p begin="00:15:55.581" end="00:15:59.261" style="s2">interview me again.</p>
+<p begin="00:15:57.341" end="00:16:00.901" style="s2">Your mama look me like I be mosquito way</p>
+<p begin="00:15:59.261" end="00:16:03.061" style="s2">enter her soup.</p>
+<p begin="00:16:00.901" end="00:16:04.141" style="s2">&gt;&gt; I&#39;m sorry. She shouldn&#39;t have spoken to</p>
+<p begin="00:16:03.061" end="00:16:05.461" style="s2">you like that.</p>
+<p begin="00:16:04.141" end="00:16:07.141" style="s2">&gt;&gt; Hmm.</p>
+<p begin="00:16:05.461" end="00:16:09.101" style="s2">At least you know.</p>
+<p begin="00:16:07.141" end="00:16:10.301" style="s2">Kamsi, love easy when na only two</p>
+<p begin="00:16:09.101" end="00:16:13.981" style="s2">people.</p>
+<p begin="00:16:10.301" end="00:16:15.901" style="s2">Your own love get board of directors.</p>
+<p begin="00:16:13.981" end="00:16:19.062" style="s2">&gt;&gt; My [music] family can have opinions.</p>
+<p begin="00:16:15.901" end="00:16:20.062" style="s2">They don&#39;t get to choose my life.</p>
+<p begin="00:16:19.062" end="00:16:22.511" style="s2">&gt;&gt; You sure?</p>
+<p begin="00:16:20.062" end="00:16:24.531" style="s2">&gt;&gt; Very.</p>
+<p begin="00:16:22.511" end="00:16:24.531" style="s2">&gt;&gt; [music]</p>
+<p begin="00:16:27.096" end="00:16:29.116" style="s2">[music]</p>
+<p begin="00:16:33.646" end="00:16:35.666" style="s2">[music]</p>
+<p begin="00:16:39.541" end="00:16:41.561" style="s2">[music]</p>
+<p begin="00:16:48.056" end="00:16:50.076" style="s2">[music]</p>
+<p begin="00:16:54.606" end="00:16:56.626" style="s2">[music]</p>
+<p begin="00:16:59.191" end="00:17:01.211" style="s2">[music]</p>
+<p begin="00:17:03.776" end="00:17:05.796" style="s2">[music]</p>
+<p begin="00:17:06.102" end="00:17:10.142" style="s2">&gt;&gt; You carry me come here again.</p>
+<p begin="00:17:08.462" end="00:17:13.502" style="s2">What thing you dey plan?</p>
+<p begin="00:17:10.142" end="00:17:15.622" style="s2">&gt;&gt; Can&#39;t I bring you somewhere beautiful?</p>
+<p begin="00:17:13.502" end="00:17:16.982" style="s2">&gt;&gt; This place remember us well, well.</p>
+<p begin="00:17:15.622" end="00:17:17.782" style="s2">&gt;&gt; It&#39;s where you stopped treating me like</p>
+<p begin="00:17:16.982" end="00:17:18.841" style="s2">the enemy.</p>
+<p begin="00:17:17.782" end="00:17:20.662" style="s2">&gt;&gt; Who say I stop?</p>
+<p begin="00:17:18.841" end="00:17:22.116" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:17:20.662" end="00:17:23.262" style="s2">&gt;&gt; I realized something at lunch today.</p>
+<p begin="00:17:22.116" end="00:17:24.822" style="s2">[music]</p>
+<p begin="00:17:23.262" end="00:17:27.062" style="s2">I&#39;ve spent my whole life trying to be</p>
+<p begin="00:17:24.822" end="00:17:28.702" style="s2">what everyone else wanted</p>
+<p begin="00:17:27.062" end="00:17:31.542" style="s2">until I met you.</p>
+<p begin="00:17:28.702" end="00:17:34.022" style="s2">&gt;&gt; Why you dey talk like this today?</p>
+<p begin="00:17:31.542" end="00:17:36.302" style="s2">&gt;&gt; Because there&#39;s something I need to ask</p>
+<p begin="00:17:34.022" end="00:17:36.302" style="s2">you.</p>
+<p begin="00:17:38.022" end="00:17:42.142" style="s2">Marachi,</p>
+<p begin="00:17:39.262" end="00:17:42.142" style="s2">will you marry me?</p>
+<p begin="00:17:46.062" end="00:17:51.822" style="s2">&gt;&gt; You know your mother will nearly faint.</p>
+<p begin="00:17:49.502" end="00:17:54.867" style="s2">&gt;&gt; Is that a yes?</p>
+<p begin="00:17:51.822" end="00:17:55.782" style="s2">&gt;&gt; Let her [music] faint first.</p>
+<p begin="00:17:54.867" end="00:17:57.822" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:17:55.782" end="00:18:02.342" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:17:57.822" end="00:18:02.342" style="s2">Yes, Kamsi. I will marry you.</p>
+<p begin="00:18:04.622" end="00:18:10.502" style="s2">So, when we go tell your mama?</p>
+<p begin="00:18:07.222" end="00:18:10.502" style="s2">&gt;&gt; Soon. Together.</p>
+<p begin="00:18:11.242" end="00:18:13.262" style="s2">&gt;&gt; [music]</p>
+<p begin="00:18:14.342" end="00:18:16.622" style="s2">&gt;&gt; Kamsi, your mama no go like this thing.</p>
+<p begin="00:18:16.482" end="00:18:19.622" style="s2">[music]</p>
+<p begin="00:18:16.622" end="00:18:19.622" style="s2">&gt;&gt; I&#39;m here with you.</p>
+<p begin="00:18:21.067" end="00:18:25.703" style="s2">&gt;&gt; [music]</p>
+<p begin="00:18:22.822" end="00:18:25.703" style="s2">&gt;&gt; What is that?</p>
+<p begin="00:18:26.063" end="00:18:29.063" style="s2">Over my dead body will you marry that</p>
+<p begin="00:18:28.063" end="00:18:31.103" style="s2">girl.</p>
+<p begin="00:18:29.063" end="00:18:34.023" style="s2">&gt;&gt; I will marry [music] her.</p>
+<p begin="00:18:31.103" end="00:18:36.503" style="s2">&gt;&gt; Choose her and you lose everything. Your</p>
+<p begin="00:18:34.023" end="00:18:37.903" style="s2">position in Douglas Holdings, your</p>
+<p begin="00:18:36.503" end="00:18:40.383" style="s2">shares,</p>
+<p begin="00:18:37.903" end="00:18:43.703" style="s2">the estate, the family trust. [music]</p>
+<p begin="00:18:40.383" end="00:18:43.703" style="s2">You will lose all of it.</p>
+<p begin="00:18:44.223" end="00:18:47.263" style="s2">&gt;&gt; Then keep everything.</p>
+<p begin="00:18:47.922" end="00:18:49.942" style="s2">&gt;&gt; [music]</p>
+<p begin="00:18:50.063" end="00:18:54.063" style="s2">&gt;&gt; No.</p>
+<p begin="00:18:52.023" end="00:18:55.623" style="s2">I can&#39;t let you do this.</p>
+<p begin="00:18:54.063" end="00:18:57.093" style="s2">I won&#39;t marry you.</p>
+<p begin="00:18:55.623" end="00:18:59.663" style="s2">Today you can give up everything for</p>
+<p begin="00:18:57.093" end="00:19:01.943" style="s2">[music] me, but one day when life gets</p>
+<p begin="00:18:59.663" end="00:19:05.183" style="s2">hard, you may look at me and remember</p>
+<p begin="00:19:01.943" end="00:19:06.303" style="s2">what you lost. I love you,</p>
+<p begin="00:19:05.183" end="00:19:08.943" style="s2">but I won&#39;t become the woman [music]</p>
+<p begin="00:19:06.303" end="00:19:11.063" style="s2">everybody says destroyed your life.</p>
+<p begin="00:19:08.943" end="00:19:12.423" style="s2">&gt;&gt; Mara, wait. I don&#39;t care about any of</p>
+<p begin="00:19:11.063" end="00:19:14.943" style="s2">it. I choose you.</p>
+<p begin="00:19:12.423" end="00:19:14.943" style="s2">&gt;&gt; I know.</p>
+<p begin="00:19:16.088" end="00:19:18.108" style="s2">&gt;&gt; [music]</p>
+<p begin="00:19:21.328" end="00:19:23.348" style="s2">[music]</p>
+<p begin="00:19:24.023" end="00:19:26.703" style="s2">&gt;&gt; I hope you&#39;re happy now, mother.</p>
+<p begin="00:19:26.568" end="00:19:29.063" style="s2">&gt;&gt; [music]</p>
+<p begin="00:19:26.703" end="00:19:32.623" style="s2">&gt;&gt; She&#39;s gone.</p>
+<p begin="00:19:29.063" end="00:19:32.623" style="s2">&gt;&gt; One day you&#39;ll understand.</p>
+<p begin="00:19:33.383" end="00:19:37.943" style="s2">I&#39;m trying [music] to protect you.</p>
+<p begin="00:19:35.743" end="00:19:40.183" style="s2">&gt;&gt; Protect me from what?</p>
+<p begin="00:19:37.943" end="00:19:41.633" style="s2">Being happy?</p>
+<p begin="00:19:40.183" end="00:19:42.463" style="s2">Is that what you&#39;re protecting me from?</p>
+<p begin="00:19:41.633" end="00:19:43.983" style="s2">&gt;&gt; [music]</p>
+<p begin="00:19:42.463" end="00:19:45.663" style="s2">&gt;&gt; You care more about class than my</p>
+<p begin="00:19:43.983" end="00:19:48.838" style="s2">happiness.</p>
+<p begin="00:19:45.663" end="00:19:50.423" style="s2">You&#39;d rather lose me than accept her.</p>
+<p begin="00:19:48.838" end="00:19:52.143" style="s2">&gt;&gt; [music]</p>
+<p begin="00:19:50.423" end="00:19:54.423" style="s2">&gt;&gt; Marriage is bigger than happiness,</p>
+<p begin="00:19:52.143" end="00:19:55.583" style="s2">Khumalo. Family,</p>
+<p begin="00:19:54.423" end="00:19:58.023" style="s2">background, [music]</p>
+<p begin="00:19:55.583" end="00:20:01.343" style="s2">legacy. These things</p>
+<p begin="00:19:58.023" end="00:20:01.343" style="s2">That girl&#39;s family has nothing. [music]</p>
+<p begin="00:20:01.383" end="00:20:03.263" style="s2">They couldn&#39;t even hold on to their own</p>
+<p begin="00:20:02.943" end="00:20:03.903" style="s2">land.</p>
+<p begin="00:20:03.263" end="00:20:05.783" style="s2">&gt;&gt; What did you say?</p>
+<p begin="00:20:03.903" end="00:20:07.743" style="s2">&gt;&gt; [music]</p>
+<p begin="00:20:05.783" end="00:20:09.143" style="s2">&gt;&gt; I said her family lost their land years</p>
+<p begin="00:20:07.743" end="00:20:10.063" style="s2">ago.</p>
+<p begin="00:20:09.143" end="00:20:12.503" style="s2">&gt;&gt; [music]</p>
+<p begin="00:20:10.063" end="00:20:15.543" style="s2">&gt;&gt; How do you know that?</p>
+<p begin="00:20:12.503" end="00:20:17.663" style="s2">&gt;&gt; Douglas Holdings acquired land there for</p>
+<p begin="00:20:15.543" end="00:20:19.823" style="s2">years. [music]</p>
+<p begin="00:20:17.663" end="00:20:22.463" style="s2">&gt;&gt; Of course I know.</p>
+<p begin="00:20:19.823" end="00:20:26.705" style="s2">You knew her family lost that land?</p>
+<p begin="00:20:22.463" end="00:20:26.705" style="s2">&gt;&gt; Khumalo, it was company business.</p>
+<p begin="00:20:30.745" end="00:20:33.865" style="s2">&gt;&gt; I [music] need to check something.</p>
+<p begin="00:20:39.274" end="00:20:41.294" style="s2">&gt;&gt; [music]</p>
+<p begin="00:20:43.859" end="00:20:45.879" style="s2">[music]</p>
+<p begin="00:20:51.064" end="00:20:53.084" style="s2">[music]</p>
+<p begin="00:20:53.225" end="00:20:55.649" style="s2">&gt;&gt; They couldn&#39;t even hold on to their own</p>
+<p begin="00:20:55.025" end="00:20:57.669" style="s2">land.</p>
+<p begin="00:20:55.649" end="00:20:57.669" style="s2">&gt;&gt; [music]</p>
+<p begin="00:21:02.199" end="00:21:04.219" style="s2">[music]</p>
+<p begin="00:21:14.985" end="00:21:18.105" style="s2">&gt;&gt; Old paper does not mean old truth,</p>
+<p begin="00:21:16.609" end="00:21:19.705" style="s2">[music] Oga.</p>
+<p begin="00:21:18.105" end="00:21:20.585" style="s2">&gt;&gt; They couldn&#39;t even hold on to their own</p>
+<p begin="00:21:19.705" end="00:21:23.869" style="s2">land.</p>
+<p begin="00:21:20.585" end="00:21:23.869" style="s2">&gt;&gt; Mother, what did you do? [music]</p>
+<p begin="00:21:24.105" end="00:21:27.865" style="s2">Do you recognize this report, Mother?</p>
+<p begin="00:21:30.364" end="00:21:33.825" style="s2">&gt;&gt; [music]</p>
+<p begin="00:21:30.865" end="00:21:36.914" style="s2">&gt;&gt; Khamsi, that is an old internal document</p>
+<p begin="00:21:33.825" end="00:21:37.105" style="s2">from years ago. It has no relevance now.</p>
+<p begin="00:21:36.914" end="00:21:38.665" style="s2">&gt;&gt; [music]</p>
+<p begin="00:21:37.105" end="00:21:41.345" style="s2">&gt;&gt; It has relevance because these</p>
+<p begin="00:21:38.665" end="00:21:42.785" style="s2">acquisitions began the very month after</p>
+<p begin="00:21:41.345" end="00:21:44.545" style="s2">father died.</p>
+<p begin="00:21:42.785" end="00:21:47.585" style="s2">&gt;&gt; Because the company was on the brink of</p>
+<p begin="00:21:44.545" end="00:21:49.545" style="s2">bankruptcy when your father died.</p>
+<p begin="00:21:47.585" end="00:21:50.785" style="s2">I authorized the land acquisition</p>
+<p begin="00:21:49.545" end="00:21:53.225" style="s2">program</p>
+<p begin="00:21:50.785" end="00:21:55.465" style="s2">to save Douglas Holdings.</p>
+<p begin="00:21:53.225" end="00:21:56.945" style="s2">To save your future.</p>
+<p begin="00:21:55.465" end="00:21:58.825" style="s2">&gt;&gt; And when your internal investigation</p>
+<p begin="00:21:56.945" end="00:22:00.585" style="s2">found forged signatures, you didn&#39;t fix</p>
+<p begin="00:21:58.825" end="00:22:03.065" style="s2">it, you buried it.</p>
+<p begin="00:22:00.585" end="00:22:05.385" style="s2">&gt;&gt; Because exposing it back then would have</p>
+<p begin="00:22:03.065" end="00:22:07.985" style="s2">brought down the entire company.</p>
+<p begin="00:22:05.385" end="00:22:10.065" style="s2">&gt;&gt; So, you chose the company over innocent</p>
+<p begin="00:22:07.985" end="00:22:12.185" style="s2">people,</p>
+<p begin="00:22:10.065" end="00:22:14.305" style="s2">including Marachi&#39;s father.</p>
+<p begin="00:22:12.185" end="00:22:16.385" style="s2">He reported his signature was forged was</p>
+<p begin="00:22:14.305" end="00:22:16.825" style="s2">forged, and your office [music] rejected</p>
+<p begin="00:22:16.385" end="00:22:19.345" style="s2">it.</p>
+<p begin="00:22:16.825" end="00:22:21.425" style="s2">&gt;&gt; I knew about his claim, Khamsi, and I</p>
+<p begin="00:22:19.345" end="00:22:23.105" style="s2">chose not to reopen it.</p>
+<p begin="00:22:21.425" end="00:22:25.105" style="s2">&gt;&gt; Because reopening it would have revealed</p>
+<p begin="00:22:23.105" end="00:22:27.306" style="s2">what happened</p>
+<p begin="00:22:25.105" end="00:22:29.706" style="s2">and exposed the company.</p>
+<p begin="00:22:27.306" end="00:22:31.946" style="s2">&gt;&gt; I chose my family, [music] Khumalo. I</p>
+<p begin="00:22:29.706" end="00:22:33.626" style="s2">chose your future over a scandal that</p>
+<p begin="00:22:31.946" end="00:22:35.210" style="s2">would have destroyed us all.</p>
+<p begin="00:22:33.626" end="00:22:36.306" style="s2">&gt;&gt; My inheritance was built on their loss.</p>
+<p begin="00:22:35.210" end="00:22:38.106" style="s2">[music]</p>
+<p begin="00:22:36.306" end="00:22:40.906" style="s2">That wasn&#39;t protection, mother. That was</p>
+<p begin="00:22:38.106" end="00:22:40.906" style="s2">theft.</p>
+<p begin="00:22:41.760" end="00:22:43.906" style="s2">&gt;&gt; [music]</p>
+<p begin="00:22:41.946" end="00:22:47.226" style="s2">&gt;&gt; I will fix this.</p>
+<p begin="00:22:43.906" end="00:22:47.226" style="s2">With or without your support.</p>
+<p begin="00:22:49.620" end="00:22:51.640" style="s2">&gt;&gt; [music]</p>
+<p begin="00:22:55.515" end="00:23:00.186" style="s2">[music]</p>
+<p begin="00:22:56.746" end="00:23:01.826" style="s2">&gt;&gt; Khumalo, I beg. Not today.</p>
+<p begin="00:23:00.186" end="00:23:02.720" style="s2">&gt;&gt; I found what happened to your father&#39;s</p>
+<p begin="00:23:01.826" end="00:23:02.906" style="s2">land.</p>
+<p begin="00:23:02.720" end="00:23:04.386" style="s2">&gt;&gt; [music]</p>
+<p begin="00:23:02.906" end="00:23:06.466" style="s2">&gt;&gt; What do you mean?</p>
+<p begin="00:23:04.386" end="00:23:07.586" style="s2">&gt;&gt; Your father complained. I found his</p>
+<p begin="00:23:06.466" end="00:23:10.186" style="s2">records.</p>
+<p begin="00:23:07.586" end="00:23:10.186" style="s2">&gt;&gt; Let me see.</p>
+<p begin="00:23:10.546" end="00:23:15.146" style="s2">My father told them?</p>
+<p begin="00:23:12.546" end="00:23:16.786" style="s2">&gt;&gt; Yes. He said his signature was forged.</p>
+<p begin="00:23:15.146" end="00:23:18.906" style="s2">&gt;&gt; And they knew?</p>
+<p begin="00:23:16.786" end="00:23:20.506" style="s2">&gt;&gt; My mother [music] knew.</p>
+<p begin="00:23:18.906" end="00:23:21.826" style="s2">&gt;&gt; My father died fighting people who knew</p>
+<p begin="00:23:20.506" end="00:23:23.681" style="s2">the truth?</p>
+<p begin="00:23:21.826" end="00:23:24.066" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:23:23.681" end="00:23:26.666" style="s2">&gt;&gt; [music]</p>
+<p begin="00:23:24.066" end="00:23:28.586" style="s2">&gt;&gt; My father thought nobody believed him.</p>
+<p begin="00:23:26.666" end="00:23:29.826" style="s2">But they believed him. They just didn&#39;t</p>
+<p begin="00:23:28.586" end="00:23:31.626" style="s2">care.</p>
+<p begin="00:23:29.826" end="00:23:33.066" style="s2">And your mother sat there judging my</p>
+<p begin="00:23:31.626" end="00:23:35.266" style="s2">family?</p>
+<p begin="00:23:33.066" end="00:23:37.186" style="s2">After helping to put us there?</p>
+<p begin="00:23:35.266" end="00:23:38.466" style="s2">&gt;&gt; I will expose everything.</p>
+<p begin="00:23:37.186" end="00:23:40.146" style="s2">The reports.</p>
+<p begin="00:23:38.466" end="00:23:42.026" style="s2">The records. I will shut the project</p>
+<p begin="00:23:40.146" end="00:23:44.706" style="s2">down if I have to.</p>
+<p begin="00:23:42.026" end="00:23:46.946" style="s2">And the workers?</p>
+<p begin="00:23:44.706" end="00:23:47.986" style="s2">&gt;&gt; Their children stole our land, too?</p>
+<p begin="00:23:46.946" end="00:23:49.946" style="s2">&gt;&gt; No.</p>
+<p begin="00:23:47.986" end="00:23:52.466" style="s2">&gt;&gt; They didn&#39;t. Then why should innocent</p>
+<p begin="00:23:49.946" end="00:23:54.626" style="s2">people suffer?</p>
+<p begin="00:23:52.466" end="00:23:57.786" style="s2">I want justice, [music] Khumalo.</p>
+<p begin="00:23:54.626" end="00:24:00.386" style="s2">Not revenge. Check every land. Return</p>
+<p begin="00:23:57.786" end="00:24:01.666" style="s2">what you can. What you can&#39;t return, pay</p>
+<p begin="00:24:00.386" end="00:24:03.866" style="s2">them properly.</p>
+<p begin="00:24:01.666" end="00:24:06.466" style="s2">And our people must benefit, too. I may</p>
+<p begin="00:24:03.866" end="00:24:07.626" style="s2">not speak all the big English, Khumalo.</p>
+<p begin="00:24:06.466" end="00:24:08.666" style="s2">But I know when [music] something is</p>
+<p begin="00:24:07.626" end="00:24:10.626" style="s2">fair.</p>
+<p begin="00:24:08.666" end="00:24:12.026" style="s2">&gt;&gt; I know.</p>
+<p begin="00:24:10.626" end="00:24:14.506" style="s2">&gt;&gt; And your mother?</p>
+<p begin="00:24:12.026" end="00:24:18.786" style="s2">She must tell the truth herself.</p>
+<p begin="00:24:14.506" end="00:24:18.786" style="s2">&gt;&gt; Nothing is settled. I understand.</p>
+<p begin="00:24:21.321" end="00:24:23.341" style="s2">&gt;&gt; [music]</p>
+<p begin="00:24:25.346" end="00:24:28.306" style="s2">&gt;&gt; What did she say?</p>
+<p begin="00:24:27.216" end="00:24:30.427" style="s2">&gt;&gt; [music]</p>
+<p begin="00:24:28.306" end="00:24:32.467" style="s2">&gt;&gt; She doesn&#39;t want revenge.</p>
+<p begin="00:24:30.427" end="00:24:34.107" style="s2">She wants us to make it right. [music]</p>
+<p begin="00:24:32.467" end="00:24:35.427" style="s2">Every disputed acquisition gets</p>
+<p begin="00:24:34.107" end="00:24:37.696" style="s2">reviewed.</p>
+<p begin="00:24:35.427" end="00:24:40.107" style="s2">Land we can return, we return. The</p>
+<p begin="00:24:37.696" end="00:24:42.668" style="s2">[music] rest gets proper compensation.</p>
+<p begin="00:24:40.107" end="00:24:45.107" style="s2">And the communities must benefit.</p>
+<p begin="00:24:42.668" end="00:24:47.227" style="s2">Local [music] jobs, scholarships,</p>
+<p begin="00:24:45.107" end="00:24:48.177" style="s2">transparent contracts, no more hidden</p>
+<p begin="00:24:47.227" end="00:24:48.547" style="s2">arrangements.</p>
+<p begin="00:24:48.177" end="00:24:50.107" style="s2">&gt;&gt; [music]</p>
+<p begin="00:24:48.547" end="00:24:52.547" style="s2">&gt;&gt; Do it.</p>
+<p begin="00:24:50.107" end="00:24:55.507" style="s2">&gt;&gt; Mother.</p>
+<p begin="00:24:52.547" end="00:24:59.347" style="s2">&gt;&gt; I said do it.</p>
+<p begin="00:24:55.507" end="00:25:00.707" style="s2">Independent review, compensation, jobs,</p>
+<p begin="00:24:59.347" end="00:25:02.707" style="s2">scholarships.</p>
+<p begin="00:25:00.707" end="00:25:05.427" style="s2">&gt;&gt; Whatever is fair.</p>
+<p begin="00:25:02.707" end="00:25:07.587" style="s2">It could cost the company millions.</p>
+<p begin="00:25:05.427" end="00:25:12.347" style="s2">&gt;&gt; It should. We benefited [music] from</p>
+<p begin="00:25:07.587" end="00:25:12.347" style="s2">what happened. Now we pay what we owe.</p>
+<p begin="00:25:12.547" end="00:25:19.148" style="s2">I knew it was wrong.</p>
+<p begin="00:25:15.627" end="00:25:19.148" style="s2">And I chose to look away.</p>
+<p begin="00:25:19.947" end="00:25:24.067" style="s2">Then I judged [music] that girl for what</p>
+<p begin="00:25:21.347" end="00:25:25.547" style="s2">we helped take from her.</p>
+<p begin="00:25:24.067" end="00:25:28.787" style="s2">No.</p>
+<p begin="00:25:25.547" end="00:25:30.807" style="s2">I have to make this right myself.</p>
+<p begin="00:25:28.787" end="00:25:30.807" style="s2">&gt;&gt; [music]</p>
+<p begin="00:25:33.372" end="00:25:35.392" style="s2">[music]</p>
+<p begin="00:25:41.067" end="00:25:45.947" style="s2">&gt;&gt; Good afternoon, Marachi.</p>
+<p begin="00:25:42.987" end="00:25:45.947" style="s2">&gt;&gt; Good afternoon, Ma.</p>
+<p begin="00:25:45.987" end="00:25:48.227" style="s2">&gt;&gt; I came to apologize.</p>
+<p begin="00:25:47.782" end="00:25:50.747" style="s2">&gt;&gt; [music]</p>
+<p begin="00:25:48.227" end="00:25:53.028" style="s2">&gt;&gt; I knew wrong things were happening.</p>
+<p begin="00:25:50.747" end="00:25:54.987" style="s2">I could have stopped them. I didn&#39;t.</p>
+<p begin="00:25:53.028" end="00:25:55.347" style="s2">Your father told us the truth.</p>
+<p begin="00:25:54.987" end="00:25:56.587" style="s2">&gt;&gt; [music]</p>
+<p begin="00:25:55.347" end="00:25:58.747" style="s2">&gt;&gt; And we failed.</p>
+<p begin="00:25:56.587" end="00:26:01.268" style="s2">I judged you for your education, your</p>
+<p begin="00:25:58.747" end="00:26:03.947" style="s2">family. After what my family helped take</p>
+<p begin="00:26:01.268" end="00:26:05.627" style="s2">from yours, that was cruel. I was wrong.</p>
+<p begin="00:26:03.947" end="00:26:07.347" style="s2">&gt;&gt; I forgive you, Ma.</p>
+<p begin="00:26:05.627" end="00:26:08.707" style="s2">But forgiveness no mean everything don&#39;t</p>
+<p begin="00:26:07.347" end="00:26:09.867" style="s2">become okay.</p>
+<p begin="00:26:08.707" end="00:26:11.627" style="s2">Trust.</p>
+<p begin="00:26:09.867" end="00:26:14.268" style="s2">&gt;&gt; You will have to earn that [music] one.</p>
+<p begin="00:26:11.627" end="00:26:14.268" style="s2">&gt;&gt; And I will.</p>
+<p begin="00:26:14.507" end="00:26:17.307" style="s2">Thank you.</p>
+<p begin="00:26:16.187" end="00:26:20.227" style="s2">I&#39;ll make sure [music] everything we</p>
+<p begin="00:26:17.307" end="00:26:20.227" style="s2">agreed is done.</p>
+<p begin="00:26:25.118" end="00:26:27.138" style="s2">&gt;&gt; [music]</p>
+<p begin="00:26:27.148" end="00:26:31.668" style="s2">&gt;&gt; We are correcting the wrongs.</p>
+<p begin="00:26:29.587" end="00:26:33.749" style="s2">We are investing in the people and</p>
+<p begin="00:26:31.668" end="00:26:36.589" style="s2">[music] their future.</p>
+<p begin="00:26:33.749" end="00:26:39.149" style="s2">What is yours will be returned.</p>
+<p begin="00:26:36.589" end="00:26:42.149" style="s2">What cannot be returned will be properly</p>
+<p begin="00:26:39.149" end="00:26:42.149" style="s2">compensated.</p>
+<p begin="00:26:42.389" end="00:26:45.909" style="s2">&gt;&gt; This project will employ people from</p>
+<p begin="00:26:44.109" end="00:26:48.043" style="s2">this community first.</p>
+<p begin="00:26:45.909" end="00:26:48.149" style="s2">&gt;&gt; Education opens doors.</p>
+<p begin="00:26:48.043" end="00:26:50.229" style="s2">&gt;&gt; [music]</p>
+<p begin="00:26:48.149" end="00:26:52.628" style="s2">&gt;&gt; You deserve that opportunity.</p>
+<p begin="00:26:50.229" end="00:26:54.648" style="s2">&gt;&gt; Thank you, Ma.</p>
+<p begin="00:26:52.628" end="00:26:54.648" style="s2">&gt;&gt; [applause]</p>
+<p begin="00:26:56.558" end="00:26:58.578" style="s2">[music]</p>
+<p begin="00:27:04.229" end="00:27:07.693" style="s2">&gt;&gt; I can do this.</p>
+<p begin="00:27:05.869" end="00:27:09.269" style="s2">One big English at a time.</p>
+<p begin="00:27:07.693" end="00:27:12.789" style="s2">&gt;&gt; [music]</p>
+<p begin="00:27:09.269" end="00:27:14.549" style="s2">&gt;&gt; It&#39;s supply chain, not supply change.</p>
+<p begin="00:27:12.789" end="00:27:16.208" style="s2">&gt;&gt; Since you know everything, come and</p>
+<p begin="00:27:14.549" end="00:27:17.518" style="s2">write the exam.</p>
+<p begin="00:27:16.208" end="00:27:19.538" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:27:17.518" end="00:27:19.538" style="s2">[applause and music]</p>
+<p begin="00:27:19.709" end="00:27:24.709" style="s2">&gt;&gt; I did it.</p>
+<p begin="00:27:21.229" end="00:27:24.709" style="s2">And this is just the beginning.</p>
+<p begin="00:27:25.378" end="00:27:27.669" style="s2">&gt;&gt; [music]</p>
+<p begin="00:27:25.629" end="00:27:29.469" style="s2">&gt;&gt; This is what I love.</p>
+<p begin="00:27:27.669" end="00:27:32.029" style="s2">I want to build something real for our</p>
+<p begin="00:27:29.469" end="00:27:32.029" style="s2">people.</p>
+<p begin="00:27:34.109" end="00:27:40.444" style="s2">I was always enough.</p>
+<p begin="00:27:36.669" end="00:27:42.464" style="s2">Now I just have more tools to do more.</p>
+<p begin="00:27:40.444" end="00:27:42.464" style="s2">&gt;&gt; [music]</p>
+<p begin="00:27:47.829" end="00:27:49.909" style="s2">&gt;&gt; Zara?</p>
+<p begin="00:27:49.109" end="00:27:52.869" style="s2">Wow.</p>
+<p begin="00:27:49.909" end="00:27:54.509" style="s2">&gt;&gt; It&#39;s been a while. Yes, it has.</p>
+<p begin="00:27:52.869" end="00:27:56.989" style="s2">&gt;&gt; How have you been?</p>
+<p begin="00:27:54.509" end="00:27:59.029" style="s2">&gt;&gt; I&#39;m good. Busy, but I&#39;m good.</p>
+<p begin="00:27:56.989" end="00:28:00.709" style="s2">&gt;&gt; I&#39;m glad.</p>
+<p begin="00:27:59.029" end="00:28:02.109" style="s2">&gt;&gt; I suppose we never really talked after</p>
+<p begin="00:28:00.709" end="00:28:04.069" style="s2">everything.</p>
+<p begin="00:28:02.109" end="00:28:05.909" style="s2">I won&#39;t lie.</p>
+<p begin="00:28:04.069" end="00:28:07.709" style="s2">I did hope that one day you&#39;d see me the</p>
+<p begin="00:28:05.909" end="00:28:09.229" style="s2">way your mother did.</p>
+<p begin="00:28:07.709" end="00:28:10.709" style="s2">&gt;&gt; I&#39;m sorry, Zara.</p>
+<p begin="00:28:09.229" end="00:28:11.909" style="s2">If I ever made you believe that could</p>
+<p begin="00:28:10.709" end="00:28:13.749" style="s2">happen,</p>
+<p begin="00:28:11.909" end="00:28:14.869" style="s2">I should have been clearer. I never</p>
+<p begin="00:28:13.749" end="00:28:17.189" style="s2">meant to hurt you.</p>
+<p begin="00:28:14.869" end="00:28:19.149" style="s2">&gt;&gt; Don&#39;t flatter yourself. I&#39;ll survive.</p>
+<p begin="00:28:17.189" end="00:28:20.549" style="s2">She loves you enough to walk away from</p>
+<p begin="00:28:19.149" end="00:28:23.674" style="s2">you.</p>
+<p begin="00:28:20.549" end="00:28:23.749" style="s2">Don&#39;t make her regret coming back.</p>
+<p begin="00:28:23.674" end="00:28:25.269" style="s2">&gt;&gt; [music]</p>
+<p begin="00:28:23.749" end="00:28:27.189" style="s2">&gt;&gt; Thank you, Zara.</p>
+<p begin="00:28:25.269" end="00:28:29.429" style="s2">For everything.</p>
+<p begin="00:28:27.189" end="00:28:31.989" style="s2">&gt;&gt; Take care of her.</p>
+<p begin="00:28:29.429" end="00:28:31.989" style="s2">&gt;&gt; I [music] will.</p>
+<p begin="00:28:36.910" end="00:28:39.550" style="s2">&gt;&gt; You&#39;re here.</p>
+<p begin="00:28:38.190" end="00:28:42.390" style="s2">Come in.</p>
+<p begin="00:28:39.550" end="00:28:42.390" style="s2">&gt;&gt; Good evening, Ma.</p>
+<p begin="00:28:42.950" end="00:28:46.950" style="s2">&gt;&gt; Marachi, [music]</p>
+<p begin="00:28:43.910" end="00:28:46.950" style="s2">come and sit with me.</p>
+<p begin="00:28:50.390" end="00:28:54.310" style="s2">A lot has changed since the first time</p>
+<p begin="00:28:52.230" end="00:28:56.510" style="s2">you came into this house.</p>
+<p begin="00:28:54.310" end="00:28:59.670" style="s2">Especially me.</p>
+<p begin="00:28:56.510" end="00:29:02.510" style="s2">There&#39;s something I kept.</p>
+<p begin="00:28:59.670" end="00:29:04.910" style="s2">This [music] belonged to Kamsi.</p>
+<p begin="00:29:02.510" end="00:29:06.510" style="s2">I used to think this ring meant blood,</p>
+<p begin="00:29:04.910" end="00:29:08.430" style="s2">inheritance,</p>
+<p begin="00:29:06.510" end="00:29:10.590" style="s2">status.</p>
+<p begin="00:29:08.430" end="00:29:12.750" style="s2">I was wrong. Legacy isn&#39;t only what a</p>
+<p begin="00:29:10.590" end="00:29:14.870" style="s2">family inherits.</p>
+<p begin="00:29:12.750" end="00:29:17.110" style="s2">It&#39;s also what we repair after [music]</p>
+<p begin="00:29:14.870" end="00:29:19.550" style="s2">we&#39;ve done wrong. If you will still have</p>
+<p begin="00:29:17.110" end="00:29:22.230" style="s2">this family, I would be honored to have</p>
+<p begin="00:29:19.550" end="00:29:22.230" style="s2">you in it.</p>
+<p begin="00:29:22.590" end="00:29:25.070" style="s2">&gt;&gt; Ma,</p>
+<p begin="00:29:23.510" end="00:29:26.630" style="s2">after everything,</p>
+<p begin="00:29:25.070" end="00:29:29.190" style="s2">you still [music] have to ask?</p>
+<p begin="00:29:26.630" end="00:29:29.190" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:29:29.630" end="00:29:31.850" style="s2">&gt;&gt; Yes. [music]</p>
+<p begin="00:29:32.910" end="00:29:37.950" style="s2">I never thought I&#39;d see this.</p>
+<p begin="00:29:34.990" end="00:29:37.950" style="s2">&gt;&gt; Neither did I.</p>
+<p begin="00:29:39.000" end="00:29:41.020" style="s2">&gt;&gt; [music]</p>
+<p begin="00:29:46.205" end="00:29:48.225" style="s2">[music]</p>
+<p begin="00:29:51.445" end="00:29:53.465" style="s2">[music]</p>
+<p begin="00:29:54.430" end="00:29:56.950" style="s2">&gt;&gt; Wow, Mara.</p>
+<p begin="00:29:56.685" end="00:29:59.710" style="s2">&gt;&gt; [music]</p>
+<p begin="00:29:56.950" end="00:29:59.710" style="s2">&gt;&gt; My wife.</p>
+<p begin="00:30:00.670" end="00:30:04.910" style="s2">&gt;&gt; Look at her.</p>
+<p begin="00:30:02.190" end="00:30:06.510" style="s2">She never needed changing.</p>
+<p begin="00:30:04.910" end="00:30:06.910" style="s2">Your father would have been so proud of</p>
+<p begin="00:30:06.510" end="00:30:08.630" style="s2">[music] you.</p>
+<p begin="00:30:06.910" end="00:30:11.590" style="s2">&gt;&gt; I know, Mama.</p>
+<p begin="00:30:08.630" end="00:30:13.470" style="s2">&gt;&gt; And I am proud of you, too.</p>
+<p begin="00:30:11.590" end="00:30:15.510" style="s2">You look [music] beautiful.</p>
+<p begin="00:30:13.470" end="00:30:17.645" style="s2">&gt;&gt; Thank you, Zara.</p>
+<p begin="00:30:15.510" end="00:30:18.630" style="s2">Take care of that stubborn man.</p>
+<p begin="00:30:17.645" end="00:30:21.070" style="s2">&gt;&gt; [music]</p>
+<p begin="00:30:18.630" end="00:30:23.110" style="s2">&gt;&gt; Why are you looking at me like that?</p>
+<p begin="00:30:21.070" end="00:30:24.510" style="s2">&gt;&gt; I&#39;m checking if this is real.</p>
+<p begin="00:30:23.110" end="00:30:26.030" style="s2">&gt;&gt; Better check [music] fast. Pastor is</p>
+<p begin="00:30:24.510" end="00:30:28.781" style="s2">waiting.</p>
+<p begin="00:30:26.030" end="00:30:29.030" style="s2">You met me when my life was not easy.</p>
+<p begin="00:30:28.781" end="00:30:30.950" style="s2">&gt;&gt; [music]</p>
+<p begin="00:30:29.030" end="00:30:33.070" style="s2">&gt;&gt; And you listened to me before you tried</p>
+<p begin="00:30:30.950" end="00:30:34.070" style="s2">to change anything. You chose me as I</p>
+<p begin="00:30:33.070" end="00:30:35.310" style="s2">was.</p>
+<p begin="00:30:34.070" end="00:30:37.552" style="s2">&gt;&gt; You taught me that [music] the life I</p>
+<p begin="00:30:35.310" end="00:30:40.152" style="s2">inherited means nothing if I don&#39;t</p>
+<p begin="00:30:37.552" end="00:30:42.152" style="s2">choose the life I truly want.</p>
+<p begin="00:30:40.152" end="00:30:44.192" style="s2">&gt;&gt; Kamsi, do you take Marachi [music] to be</p>
+<p begin="00:30:42.152" end="00:30:46.152" style="s2">your lawfully wedded wife?</p>
+<p begin="00:30:44.192" end="00:30:48.472" style="s2">And Marachi, do you take Kamsi to be</p>
+<p begin="00:30:46.152" end="00:30:50.392" style="s2">your lawfully wedded husband?</p>
+<p begin="00:30:48.472" end="00:30:52.312" style="s2">&gt;&gt; I do.</p>
+<p begin="00:30:50.392" end="00:30:55.032" style="s2">&gt;&gt; I do, [music] before your mother changes</p>
+<p begin="00:30:52.312" end="00:30:55.032" style="s2">her mind.</p>
+<p begin="00:30:55.231" end="00:30:58.152" style="s2">&gt;&gt; You know I would still choose you if I</p>
+<p begin="00:30:56.592" end="00:30:59.872" style="s2">had to lose everything again.</p>
+<p begin="00:30:58.152" end="00:31:00.912" style="s2">&gt;&gt; Please, don&#39;t start. People [music] are</p>
+<p begin="00:30:59.872" end="00:31:02.632" style="s2">looking.</p>
+<p begin="00:31:00.912" end="00:31:04.952" style="s2">&gt;&gt; Mrs. Douglas.</p>
+<p begin="00:31:02.632" end="00:31:07.426" style="s2">&gt;&gt; Leave her. She&#39;s perfect.</p>
+<p begin="00:31:04.952" end="00:31:08.032" style="s2">&gt;&gt; stop admiring my wife for 1 minute?</p>
+<p begin="00:31:07.426" end="00:31:11.512" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:31:08.032" end="00:31:11.512" style="s2">&gt;&gt; You better get used to it.</p>
+<p begin="00:31:12.011" end="00:31:14.031" style="s2">&gt;&gt; [music]</p>
+<p begin="00:31:17.906" end="00:31:19.926" style="s2">[music]</p>
+<p begin="00:31:23.272" end="00:31:26.552" style="s2">&gt;&gt; Madam Project Director.</p>
+<p begin="00:31:24.832" end="00:31:28.472" style="s2">&gt;&gt; Don&#39;t [music] start. We still have work</p>
+<p begin="00:31:26.552" end="00:31:30.312" style="s2">to do.</p>
+<p begin="00:31:28.472" end="00:31:31.792" style="s2">&gt;&gt; Thinking about the first day?</p>
+<p begin="00:31:30.312" end="00:31:32.832" style="s2">&gt;&gt; You mean the day your people entered our</p>
+<p begin="00:31:31.792" end="00:31:33.351" style="s2">farm like they owned [music] the whole</p>
+<p begin="00:31:32.832" end="00:31:35.592" style="s2">world?</p>
+<p begin="00:31:33.351" end="00:31:37.231" style="s2">&gt;&gt; I was hoping you&#39;d forgotten that part.</p>
+<p begin="00:31:35.592" end="00:31:38.752" style="s2">&gt;&gt; You see?</p>
+<p begin="00:31:37.231" end="00:31:39.992" style="s2">I told you this ground [music] knows the</p>
+<p begin="00:31:38.752" end="00:31:41.512" style="s2">truth.</p>
+<p begin="00:31:39.992" end="00:31:42.792" style="s2">&gt;&gt; You were right.</p>
+<p begin="00:31:41.512" end="00:31:43.552" style="s2">And I thought I came here to teach</p>
+<p begin="00:31:42.792" end="00:31:44.512" style="s2">people something.</p>
+<p begin="00:31:43.552" end="00:31:45.912" style="s2">&gt;&gt; You did.</p>
+<p begin="00:31:44.512" end="00:31:48.036" style="s2">&gt;&gt; What?</p>
+<p begin="00:31:45.912" end="00:31:50.056" style="s2">&gt;&gt; How to spoil good [music] shoes.</p>
+<p begin="00:31:48.036" end="00:31:50.056" style="s2">&gt;&gt; [laughter]</p>
+</div>
+</body>
+</tt>

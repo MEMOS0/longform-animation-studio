@@ -1,0 +1,50 @@
+{
+  "video_id": "tJ6sB3UIgfk",
+  "probe": {
+    "duration": 761.335873,
+    "size": 34408995,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\tJ6sB3UIgfk\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\tJ6sB3UIgfk\\contact_sheets\\contact_001.jpg"
+  ],
+  "seconds_indexed": 761,
+  "shot_count": 24,
+  "shot_length_mean_seconds": 31.708333333333332,
+  "shot_length_median_seconds": 24.0,
+  "shot_length_p90_seconds": 70.19999999999999,
+  "visual_motion_mean": 0.08348917009237954,
+  "visual_brightness_mean": 0.34000983674681295,
+  "dialogue_cues": 159,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 120.492,
+      "text": "your father died."
+    },
+    "first_power_or_identity_language": null,
+    "first_care_or_belonging_language": {
+      "time": 243.494,
+      "text": "sorry, sir. So so sorry."
+    },
+    "dialogue_words_per_minute": [
+      24,
+      70,
+      62,
+      26,
+      31,
+      48,
+      30,
+      58,
+      40,
+      42,
+      76,
+      24,
+      26
+    ],
+    "cue_count": 159
+  }
+}

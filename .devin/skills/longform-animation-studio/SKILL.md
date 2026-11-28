@@ -783,3 +783,42 @@ Use `knowledge/market/gilded-myth-folk-ecological-reciprocity-hit-low-comparison
 ## Verse education-theft false-poverty doctrine
 
 Use `knowledge/market/verse-education-theft-false-poverty-hit-medium-low-comparison.md` before writing parental exploitation, false poverty, sibling favoritism, education theft, exam reversal, student-worker stories, or labor-dignity romance. Require immediate coercion/refusal, exact material economics, hidden assets/luxury contradiction, sibling resource transfer, institutional witnesses, evidence exposure, education-to-career compounding, material consequences, and bounded non-reconciliatory ending. Run `education_theft_false_poverty_integrity`. Treat the breakfast-vendor low comparator as strong craft and anti-overfit evidence.
+
+### Fake-death funeral reversal
+
+For fake-death revenge stories, make the betrayal procedural and ritualized: forged death certificate, debt transfer, sealed coffin, funeral rules, air holes, priest/police/mourners, forensic evidence, and public belief shifting in stages. The protagonist should counterperform inside the ritual, own the reversal strategy, and establish autonomy before replacement romance. Lethal counterperformance needs acknowledged legal/moral cost. Validator: `funeral_fake_death_reversal_integrity`.
+
+### Supernatural consent-rules
+
+When a supernatural predator uses ritual courtship/consent rules, make the rules actionable (number of asks, silence rules, limits, cost) and mirror real human coercion. Being asked can feel seductive to someone who has never been allowed refusal, but ritual consent is not freedom. Protectors should restore self-direction rather than claim the victim; endings should preserve agency and material memory. Validator: `supernatural_consent_rules_integrity`.
+
+### Cross-dress identity survival
+
+For gender-disguise stories, tie the disguise to systemic survival (school rules, inheritance law, tribal hunger, royal succession, plot determinism), build intimacy through daily proximity, make exposure procedural through exams/proof/records/ceremony, stagger secret knowledge, confront gendered assumptions and trust cost, and end by redefining identity/role rather than restoring the old binary. Validator: `crossdress_identity_survival_integrity`.
+
+## Rebirth chosen-contract creature romance doctrine
+
+For rebirth/creature-contract fantasy romance, open inside the live ritual decision rather than before it. Compress the prior-life wound into procedural stakes (theft, execution, betrayal, false accusation) within the first seconds, then make the magical contract scarce and consequential. A devalued creature or object should expose a broken status market: “useless” means mispriced by institutions, not inherently weak. Contract rules need explicit consent, cost, failure, and sacrifice logic. High-status assigned bonds represent control; chosen devalued bonds represent perception and agency. The creature must retain identity, political stakes, preferences, and refusal capacity. Climax should confront the control system (forced sacrifice, coercive contracts, rank hierarchy), and the ending must strip title/power/destiny away so the characters choose each other because they want to. Use low-performing comparators as anti-overfit controls: strong consent/care mechanics can still receive low discovery, so never treat this doctrine as a performance guarantee. See `knowledge/market/paris-rebirth-chosen-contract-hit-low-comparison.md`.
+
+## Queer visibility/autonomy romance doctrine
+
+For BL/queer public-claiming romance, secrecy must be institutional rather than decorative: draft boards, sponsors, coaches, media, family, law, racing stewards, or public image must create material consequences. Hidden love should cost dignity and ordinary life. “Claiming” works as public recognition/protection, not ownership. Coercion and forced-choice setups must be named and resisted; direct consent matters, especially under power asymmetry. Replacement romance must be justified by care at the protagonist's lowest point, not merely revenge or rebound. Endings should convert hiding into chosen visibility, legal/chosen family, domestic future, or public partnership while preserving real career/institutional stakes. Use Drama Fox as anti-overfit evidence: even polished, legible low-performing BL thumbnails/films can contain strong craft. See `knowledge/market/dramafox-queer-visibility-autonomy-hit-medium-low-comparison.md`.
+
+## YNA hidden-child cross-class family melodrama doctrine
+
+Use `knowledge/market/yna-hidden-child-cross-class-hit-medium-low-comparison.md` before writing hidden-child, secret-paternity, cross-class family reunion, or long-form Tagalog-style melodrama. Open through concrete care need; bond caregiver and child before biological revelation; give the child labor/agency/voice; materialize class through spaces, objects, transport, servants, titles, school, housing, and medical access; make secrecy procedural; antagonists should manipulate investigators, custody, property, class shame, or documents; kinship recognition needs evidence beyond resemblance; recognition must become responsibility. Romantic reunion must preserve mother/child autonomy and endings must convert wealth into child-inclusive care infrastructure. A sequel bridge should close the main emotional objective first, then transfer a new relational mechanism. Run `hidden_child_cross_class_integrity`. Treat the low time-return comparator as strong craft and anti-overfit evidence.
+
+### Legal-status dependent-care transaction doctrine
+
+For contract marriages driven by visa/residency/school/custody paperwork, open inside the institutional failure and tie the transaction to dependent care. Wrong-person setups must be procedural. Hidden wealth creates information-asymmetry betrayal, not just luxury surprise. Keep dependents active after marriage; reversal uses evidence/institutions; repair restores truth and agency; endings convert paperwork into child-inclusive shared burden. Evidence: `knowledge/market/endless-legal-status-care-transaction-hit-medium-low-comparison.md`.
+
+### Costly creature-birth protection-chain doctrine
+
+For last-of-kind creature melodrama, origin should carry human/ecological cost rather than mere rarity. The creature needs attachment, fear, grief, hunger, play, and choices. Protection should transfer through a costly relational chain and damage material survival; hunters commodify the creature institutionally. Community trust must be procedural. Episodes should advance micro-objectives with specific continuation hooks. Long compilations may outperform individual episodes because they accumulate context into a binge object, but that is discovery evidence, not proof of better retention. Evidence: `knowledge/market/maximus-dragon-tides-serial-compilation-hit-medium-low-comparison.md`.
+
+### Pregnancy-denial corporate-control doctrine
+
+For pregnancy/public-denial melodrama, stage the denial inside an opening institutional transaction and tie shame to investor/class/paperwork stakes. Pregnancy must affect autonomy, labor, and consent. Extraction should be procedural through signatures/share registers/presentations; verification should precede reversal. Public erasure and paper erasure should mirror each other. Endings should convert walking away into maternal autonomy, child care, and support infrastructure rather than coercive reconciliation. Evidence: `knowledge/market/epiccinema-pregnancy-denial-corporate-control-hit-medium-low-comparison.md`.
+
+### Care-debt fake-relationship serial doctrine
+Validate visible prior competence, concrete dependent-care debt, institutional relationship pressure, explicit rules, public shame reinterpreting care as purchase, procedural evidence reversal, and transformed rule objects. Treat stitched complete-series uploads as binge compilations, not standalone films. See `knowledge/market/drama-encore-care-debt-fake-engagement-serial-compilation.md`.

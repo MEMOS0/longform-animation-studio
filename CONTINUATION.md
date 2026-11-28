@@ -648,3 +648,81 @@ Verse downloads are large (~353m/~406m/~243m) and still running, but English TTM
 
 ## 2026-11-28 Verse education-theft integration complete
 Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15m), medium `MIWOa0KvVjY` (~38k, 2h36m), low thematic comparator `0dkR7SDNG-o` (~4.1k, 1h25m). Full videos machine indexed: 244/282/154 shots, median 10.5/15/16s. Core doctrine: false poverty is organized extraction when it suppresses education and transfers resources to a favored child; resistance must compound through work/study/law/exams/university/career/ownership; public exposure needs visual contradiction and evidence; ending should use boundaries/procedural fairness, not forced reconciliation. Low breakfast-vendor comparator is strong craft: false-poverty romantic testing requires apology/repair and honest-labor autonomy. `education_theft_false_poverty_integrity` integrated; tests 615 passed. Next: triage any review findings, then scan another uncovered mechanism.
+
+## Maple fake-death integration complete
+
+- Branch: `devin/1795860000-maple-funeral-revenge`.
+- Added Maple hit/medium/low report, full audiovisual machine evidence, thumbnail index, skill/thumbnail doctrine, and `funeral_fake_death_reversal_integrity`.
+- Hit metrics: 200 shots/median 9.5s/motion .143/brightness .225/1,054 cues; medium 190/13s/.125/.311/2,456; low 127/12s/.119/.324/736.
+- Tests: 616 passed.
+- Next: resume fresh low-subscriber breakout scan and triage any Devin Review findings.
+
+## Artilleon integration complete
+
+- Added Artilleon hit/low report, guardian-bond/contact-sheet evidence, thumbnail archive/index, fresh scan outputs, and `supernatural_consent_rules_integrity`.
+- Tests: 618 passed locally before report/evidence docs.
+- Next: continue fresh breakout analysis; handle new review findings.
+
+## Puffy crossdress integration complete
+
+- Added Puffy hit/medium/low report, crossdress validator, full media evidence, thumbnail index, and skill/thumbnail doctrine.
+- Hit/medium/low metrics: 119 shots/9s/.136/.352/1223 cues; 193/14s/.107/.311/2031; 85/12s/.139/.319/1140.
+- Tests: 620 passed before evidence/report docs.
+- Next: continue fresh breakout scan; handle review findings.
+
+## 2026-11-28 PR8 crossdress review fixed; Paris selected
+
+- Devin Review findings on crossdress validator fixed and triaged in commit `71d1f3a`: explicit gender-opposite disguise applicability, army/family-substitution stakes, positional opening/late checks, and partial-scene outline-ending handling.
+- Full tests now `623 passed`, resolving the prior count anomaly (new regression tests are collected).
+- Next uncovered fresh breakout selected: Paris AI Drama hit `hkswU7fj9zE` (~234k in 1.7d, 2h40m) rebirth/phoenix/black-egg/ancient black dragon. Channel comparator candidates: `Xp1yjZhnU1w` (~1.4k, forbidden mark/pact fantasy) and `-XHKhzR5gWw` (~387, leopard-clan nanny/cubs mind-hearing). Downloads started into external media queue; raw channel metadata saved.
+- Next after rotation: verify downloads, analyze full media and subtitles, compare hit/low within Paris, extract mate-choice/rebirth/creature-value doctrine without overfitting discovery to writing quality.
+
+## 2026-11-28 Paris chosen-contract analysis in progress
+
+- Paris AI Drama hit `hkswU7fj9zE` (~239.8k, 2h40m) plus low comparators `Xp1yjZhnU1w` (~1.4k, 1h58m) and `-XHKhzR5gWw` (~392, 1h40m) fully downloaded with English TTML subtitle evidence and maxres thumbnails.
+- Early subtitle evidence: hit opens with stolen Phoenix/family betrayal/execution/rebirth at 00:00-00:12; black-egg blood contract chosen at 00:03:32; hidden Black Dragon crown prince identified at 00:26:35; institutional sacrifice choice at 02:15:24; ending explicitly separates titles/bond from choice: "not because of our bond, but because I want to" and "This life, I choose my own path" at 02:39-02:40.
+- Important anti-overfit: both low comparators have strong mechanisms. Forbidden-mark maid explicitly debates forced contract/coercion and chosen contracts; leopard nanny ends with independent cub-care center, right to say no, and child collective agency. Low discovery is not weak-writing proof.
+- Thumbnail evidence archived. Hit thumbnail is mechanism-legible: ornate couple plus tiny black dragon and text "Reborn, I Chose the Useless Black Dragon." Low thumbnails are also polished/legible, so do not infer CTR failure.
+- Full machine media analysis was running at context handoff. Next: verify machine outputs, inspect contact sheets, write hit/low report, implement chosen-contract/rebirth validator, integrate skill/thumbnail doctrine, test/commit/push, handle review findings.
+
+## 2026-11-28 Paris chosen-contract integration nearly complete
+
+- Paris hit/low subtitle, thumbnail, visual contact-sheet, doctrine, and `rebirth_chosen_contract_integrity` validator drafted. Hit machine metrics: 290 shots, median 11.5s, motion .126, brightness .262, 3,679 cues. Leopard low: 181 shots, median 10s, motion .147, brightness .294, 1,991 cues.
+- Anti-overfit is central: both low comparators contain strong consent/care/contract mechanics and polished visuals; do not treat low discovery as weak-writing proof.
+- Full tests: 628 passed before final commit. Xp1 media frames/contact sheets generated but summary still pending at context handoff. Next: finish Xp summary if needed, integrate metrics into report, commit/push, triage review findings, then continue fresh scan.
+
+## 2026-11-28 Drama Fox queer visibility integration in progress
+
+- Selected Drama Fox BL cluster: hit `T2CKL2NwxlY` (~616k/71m), medium `agId27tPoo8` (~161k/69m), low `EC4tlNX66Y8` (~30k/63m). Full videos/subtitles/thumbnails downloaded.
+- Subtitle evidence extracted: hidden equipment-room relationship/draft pressure; “too cowardly to claim you”; “there's always a choice”; “I didn't choose you because Ryan failed”; final “real love doesn't require anyone to hide” and championship ring partner recognition. Medium shows total-obedience/life-support coercion transformed into body choice/legal family. Low shows racing rivalry, forced kiss-or-bleed game, later direct consent, domestic plates/home ending.
+- `queer_visibility_autonomy_integrity` validator and report drafted. Machine media analysis running at checkpoint. Next: finish machine metrics/contact sheets, commit evidence, triage review, continue fresh scan.
+
+## 2026-11-28 — YNA hidden-child Tagalog melodrama checkpoint
+- Selected fresh low-subscriber breakout cluster: YNA DRAMA HUB, 13.1k subscribers.
+- Hit `UYPP1XrjaTs` — *Kung ang Langit ay Umibig sa Lupa*, ~1.31m views, 11,476s, Filipino subtitles; medium `kEETG0Plx0A` — *Maging Sino Kaman*, ~696k views, 9,594s; low `RkbntGOHSNU` — *When Time Brings You Back*, ~38k views, 3,807s.
+- Full media downloaded externally; metadata/subtitles committed. Filipino subtitle evidence: hit opens with a poor seven-year-old buying medicine for his sick mother and a grieving rich man whose son died, then the man befriends/clothes the child before realizing the child may be his own son; medium opens as workplace/executive romance; low opens as grandmother-necklace time-return musician rescue/destiny romance.
+- Thumbnails downloaded and visually inspected. All three are polished; hit uniquely encodes class geography (mansion/urban wealth versus rural/village earth) and cross-class couple/child separation, while medium is luxury couple romance and low is polished time-travel romance. Do not infer CTR causality.
+- Machine analysis started but checkpointed before completion; after rotation, verify `evidence/media/{UYPP1XrjaTs,kEETG0Plx0A,RkbntGOHSNU}` summaries/contact sheets, inspect opening/ending sheets, then finish hit/medium/low report plus hidden-child/cross-class validator.
+
+## 2026-11-28 Endless Heartbeat legal-status checkpoint
+
+Completed hit/medium/low full-media machine analysis for `VjE_UAhhFBs`, `Fcecr7O95tY`, `L3J53p_lCGA`; sampled opening/ending contact sheets; wrote `knowledge/market/endless-legal-status-care-transaction-hit-medium-low-comparison.md`; integrated `legal_status_care_transaction_integrity` validator, regression tests, skill doctrine, and thumbnail lesson. Newest hidden-child review fixes in progress/committed on PR8 branch. Next: push, triage review wakeups, then continue fresh breakout scan.
+
+## 2026-11-28 Maximus Studio serial-compilation checkpoint
+
+Completed hit/medium/low full-media analysis for Maximus Studio `cOasMsUf2Yo`, `-cgot871WE4`, `Bln_1ErzN2s`; confirmed hit is a stitched multi-episode binge compilation rather than a standalone continuous feature; wrote `knowledge/market/maximus-dragon-tides-serial-compilation-hit-medium-low-comparison.md`; added `creature_birth_cost_protection_chain_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: finish any review wakeups, then evaluate another uncovered low-subscriber breakout candidate.
+
+## 2026-11-28 Epic Cinema pregnancy-corporate checkpoint
+
+Completed hit/medium/low full-media analysis for Epic Cinema `XhOb_myamfc`, `xVpOjI50BMY`, `vjAO_JZiuS4`; wrote `knowledge/market/epiccinema-pregnancy-denial-corporate-control-hit-medium-low-comparison.md`; added `pregnancy_denial_corporate_control_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: triage new review findings if any, then continue fresh low-subscriber breakout scan.
+
+
+## 2026-11-28 Drama Encore care-debt fake engagement checkpoint
+- Added Drama Encore serial-compilation analysis/evidence for `SmlX3W4Oj9I`, `hyBOIgqce6Y`, `tJ6sB3UIgfk`; doctrine integrated into skill and thumbnail intelligence.
+- Next: triage review if any; implement compact care-debt fake-relationship validator; continue another uncovered low-subscriber breakout.
+
+## 2026-11-28 fatal-choice checkpoint
+
+Drama Spotlight `itNnFyAXKPs` analyzed as a fresh low-subscriber breakout: fatal-choice ghost testimony, evidence-preserving victim agency, procedural homicide aftermath, no reconciliation. Integrated as `fatal_choice_ghost_testimony_integrity`; 657 tests pass. Next: if Devin Review findings arrive, triage them first. Then compare same-channel hit/medium/low `itNnFyAXKPs` / `NytJWQA-cb0` / `d4Z-yWtYOIc` more deeply, because channel cache is already stored at `data/raw/piped/channel_UCJITw6OnqSl9NjHsiHjl9yA.json`. Do not duplicate Story Vault: `knowledge/market/storyvault-trauma-informed-child-voice-hit-medium-low-comparison.md` and its validator already exist.
+
+Comparator downloads in progress at checkpoint: `NytJWQA-cb0` and `d4Z-yWtYOIc` for Drama Spotlight hit/medium/low deepening. Background shell may have been interrupted; verify and rerun if needed.

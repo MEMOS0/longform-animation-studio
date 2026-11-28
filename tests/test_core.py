@@ -5976,3 +5976,657 @@ def test_education_theft_false_poverty_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+
+
+def test_funeral_fake_death_reversal_integrity():
+ from studio.funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity as ev
+ p={'logline':'After an anonymous letter warns that her husband staged his death in a car accident to hide in a coffin and escape with his mistress, a wife turns his funeral into revenge while he leaves her with his debts.'}
+ a={'ending_payoff':'The forged death certificate, affair evidence, forensic report, account flows, and witnesses expose the scheme; police arrest the husband for fraud and murder, debts are reversed, and the single protagonist gives a new partner only a chance to prove himself.'}
+ scene={'summary':'The closed coffin, air holes, priest, mourners, funeral director, and unanimous-consent rule make the ritual a public truth arena. She says I know what you are planning and asks for three things: evidence of the affair, the fixer, and a forensic report. Police, media partners, public testimony, scratch marks, and account flows shift belief in stages. She handles the reversal herself while an ally only provides intel.'}
+ out=ev(p,a,[scene])
+ assert out['applies'] and out['score_0_to_1']>.65
+ assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+ assert ev({'logline':'At the funeral a wife learns her husband pretended to have died.'},{},[])['applies']
+ assert ev({'logline':'Relatives staged a death to seize the estate.'},{},[])['applies']
+
+
+def test_funeral_fake_death_reversal_precision():
+ from studio.funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity as ev
+ unrelated={'logline':'A gardener caring for a widow faces a deadline, debt, and forgiveness after a family dispute.'}
+ assert ev(unrelated,{'ending_payoff':'They repair the garden together.'},[])['applies'] is False
+ late={'logline':'A wife attends her husband funeral after a fatal accident.'}
+ a={'ending_payoff':'In the finale she learns he staged his death to escape debts, but she is forced to remarry him and remains dependent.'}
+ out=ev(late,a,[{'summary':'A quiet mourning ritual.'}])
+ assert out['applies']
+ assert out['checks']['opening_reveals_fake_death_scheme_and_material_stakes_immediately'] is False
+ assert out['checks']['ending_restores_autonomy_before_replacement_romance'] is False
+
+
+def test_supernatural_consent_rules_integrity():
+ from studio.supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity as ev
+ p={'logline':'A cheap young shaman protects a princess from a demon groom that takes brides under supernatural wedding rules while she is being sent west into an arranged marriage.'}
+ a={'ending_payoff':'After the demon gets three asks and silence counts as yes, she says no out loud, chooses to go east toward the sea, witnesses protect the lie, and seashells appear at the shrine every year.'}
+ sc={'summary':'The spirit thinks it is a groom, a wedding that never stopped. It cannot touch a woman it has not asked, gets three asks, and has to leave if she says no. She has never in her life said no to father or ministers and admits at least this one asked. The shaman tells her the hungry thing only makes coercion look like a choice, refuses to choose for her, and asks where she wants to go.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.7
+ assert ev({'logline':'A dragon attacks a castle.'},{},[])['applies'] is False
+
+
+def test_supernatural_consent_rules_precision():
+ from studio.supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity as ev
+ unrelated={'logline':'The platform demonstrates forced humiliation at a banquet.'}
+ assert ev(unrelated,{'bride_schema':'technical field'},[])['applies'] is False
+ p={'logline':'A demon groom takes brides through wedding rules and forced consent.'}
+ a={'opening':'A village appears at the start.','future_image':'A vague image with no agency.'}
+ sc={'summary':'The demon gets three asks, silence counts as yes, and the princess says she has never in her life said no because father and ministers arranged her marriage.'}
+ out=ev(p,a,[sc])
+ assert out['applies']
+ assert out['checks']['rescue_creates_capacity_for_self_direction'] is False
+ assert out['checks']['community_or_witnesses_protect_the_choice_afterward'] is False
+ assert out['checks']['ending_preserves_memory_or_continuing_agency'] is False
+ a2={'ending_payoff':'She says no out loud, chooses freedom, witnesses protect her choice, and seashells at the shrine preserve memory.'}
+ out2=ev(p,a2,[])
+ assert out2['checks']['rescue_creates_capacity_for_self_direction']
+ assert out2['checks']['community_or_witnesses_protect_the_choice_afterward']
+ assert out2['checks']['ending_preserves_memory_or_continuing_agency']
+ assert ev({'logline':'Ghosts take brides through forced marriage rules.'},{},[])['applies']
+ a3={'sequences':[{'summary':'opening rules'},{'summary':'Closing ritual: seashells at the shrine preserve memory as she chooses freedom and witnesses protect her choice.'}]}
+ out3=ev(p,a3,[])
+ assert out3['checks']['ending_preserves_memory_or_continuing_agency']
+ rewritten={'summary':'The final scene ends quietly on the road.'}
+ out4=ev(p,a2,[rewritten])
+ assert out4['checks']['ending_preserves_memory_or_continuing_agency'] is False
+ partial_draft_arch=dict(a2)
+ partial_draft_arch['sequences']=[{'summary':'opening rules'},{'summary':'middle rules'},{'summary':'final outline'}]
+ early_scene={'summary':'The demon gets three asks early in the draft.'}
+ out5=ev(p,partial_draft_arch,[early_scene])
+ assert out5['checks']['ending_preserves_memory_or_continuing_agency']
+
+
+def test_crossdress_identity_survival_integrity():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'Two friends are sucked into a novel and cross-dress as boys at an all-boys academy, knowing the plot will expose them, trash their reputations, and leave them dead meat.'}
+ a={'ending_payoff':'The truth is acknowledged, trust is repaired, and the side characters gain freedom beyond the original plot.'}
+ sc={'summary':'As roommates in the dorm, daily classroom and uniform intimacy grows. A mandatory medical exam creates procedural exposure risk; the male leads learn their real identities at different times and choose to protect them. The academy expulsion threat, parents kicking them out, evidence, deception, and comic danger all remain active.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.55
+ assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+
+def test_crossdress_rejects_non_gender_delivery_disguise():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A detective goes undercover as a delivery man inside an academy to investigate smuggling.'}
+ assert ev(p,{'ending_payoff':'The smugglers are exposed.'},[{'summary':'Records and evidence expose the gang.'}])['applies'] is False
+
+
+def test_crossdress_accepts_army_family_substitution_stakes():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy takes her father\'s place in the army, where discovery means death in war.'}
+ a={'ending_payoff':'Her truth is honored and she redefines service beyond gender.'}
+ sc=[{'summary':'Daily camp proximity creates intimacy, records create procedural exposure, evidence exposes betrayal, trust is repaired, and low-status soldiers gain agency.'}]
+ assert ev(p,a,[sc])['applies'] is True
+
+
+def test_crossdress_partial_draft_uses_outline_ending_and_opening_stakes_are_positional():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy survives an academy romance.'}
+ a={'sequences':[{'summary':'She enters the dorm.'},{'summary':'At the finale, inheritance is revealed and the truth is honored, trust repaired, and identity redefined.'}], 'ending_payoff':'The truth is honored, trust repaired, and identity redefined beyond gender.'}
+ out=ev(p,a,[{'summary':'Roommate proximity begins, but no early consequence is stated.'}])
+ assert out['checks']['ending_redefines_role_or_identity_beyond_binary_restoration'] is True
+ assert out['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is False
+
+def test_crossdress_accepts_plural_group_disguise():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'Girls disguised as boys enter an academy because discovery means expulsion.'}
+ a={'ending_payoff':'Truth is honored and identity is redefined.'}
+ sc={'summary':'Dorm proximity grows; medical exam creates exposure risk; evidence and repair follow.'}
+ assert ev(p,a,[sc])['applies'] is True
+
+
+def test_crossdress_opening_scene_is_not_truncated():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy enters an academy.'}
+ a={'sequences':[{'summary':'She enters the dorm.'},{'summary':'Truth is honored and identity redefined.'}], 'ending_payoff':'Truth is honored and identity redefined.'}
+ long_scene={'summary':'Roommate proximity begins. '+'awkward small talk '*80+'At the end she admits discovery means expulsion.'}
+ assert ev(p,a,[long_scene])['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is True
+
+
+def test_crossdress_awkward_greeting_does_not_count_as_war_stakes():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy survives an academy romance.'}
+ a={'sequences':[{'summary':'She enters the dorm.'},{'summary':'Truth is honored and identity redefined.'}], 'ending_payoff':'Truth is honored and identity redefined.'}
+ sc={'summary':'An awkward greeting begins the roommate proximity, but no consequence is stated.'}
+ assert ev(p,a,[sc])['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is False
+
+
+def test_crossdress_wartime_and_expulsion_variants_count():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'A girl posing as a boy joins the army in wartime.'}
+ a={'sequences':[{'summary':'Wartime discovery means death.'},{'summary':'The school ordering their expulsion becomes public evidence, truth is repaired, and identity is redefined.'}], 'ending_payoff':'Truth is repaired and identity redefined.'}
+ out=ev(p,a,[{'summary':'Wartime discovery means death; evidence and expulsion consequences end in public repair.'}])
+ assert out['applies'] is True
+ assert out['checks']['opening_states_disguise_necessity_and_concrete_consequences'] is True
+ assert out['checks']['climax_uses_evidence_or_public_institutional_consequences'] is True
+
+def test_rebirth_chosen_contract_integrity():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ p={'logline':'In her last life her sister stole her Phoenix, her family betrayed her, and she was executed; reborn, she chooses the black egg instead of the assigned Phoenix contract.'}
+ a={'ending_payoff':'She chooses the dragon not because of their bond but because she wants to; titles are only titles, and she chooses her own path.'}
+ sc={'summary':'A blood contract with the apparently useless black egg activates ancient rules. The hidden Black Dragon crown prince retains agency, academy evidence and relic knowledge drive the reversal, the council demands sacrifice, care and shared danger build intimacy, and low-status students gain agency.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.6
+ assert ev({'logline':'A simple office romance.'},{},[])['applies'] is False
+
+def test_rebirth_chosen_contract_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ # Creature rescue with bonding but no explicit contract/pact/mate is out of scope.
+ rescue={'logline':'A keeper rescues a dragon child and chooses to protect it.'}
+ assert ev(rescue,{},[])['applies'] is False
+ # Rebirth in a logline alone does not prove the opening dramatizes it.
+ p={'logline':'Reborn after betrayal, she chooses a dragon contract.'}
+ a={'opening_event':{'first_60_seconds':'She quietly eats breakfast.'},'ending_payoff':'Because I want to, I choose you and choose my own path.'}
+ out=ev(p,a,[])
+ assert out['checks']['opening_states_prior_betrayal_or_contract_stakes'] is False
+ # An early scene cannot hide the outline ending.
+ a2={'sequences':[{'summary':'Opening contract ritual.'},{'summary':'Ending: because I want to, I choose you; titles are only titles.'}]}
+ out2=ev(p,a2,[{'summary':'Opening contract ritual.'},{'summary':'A middle training scene.'}])
+ assert out2['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+ # Naming a dragon is not agency evidence.
+ p2={'logline':'Reborn, she forms a dragon contract and chooses to keep an obedient dragon.'}
+ out3=ev(p2,{'ending_payoff':'The dragon obeys.'},[])
+ assert out3['checks']['creature_or_child_retains_agency_not_owned_as_prize'] is False
+ # A forced marriage refusal does not count as freely chosen consent.
+ out4=ev(p2,{'ending_payoff':'I do not want to marry you, but the bond forces the marriage.'},[])
+ assert out4['checks']['ending_separates_title_power_or_bond_from_choice'] is False
+
+def test_queer_visibility_autonomy_integrity():
+ from studio.queer_visibility_autonomy_integrity import evaluate_queer_visibility_autonomy_integrity as ev
+ p={'logline':'BL sports romance: after the quarterback hides their secret boyfriend in the equipment room, a teammate claims him publicly.'}
+ a={'ending_payoff':'Real love does not require anyone to hide; the championship ring belongs with his partner in the light.'}
+ sc={'summary':'He sneaks through the side door because draft season, sponsors, coach, and campus paper pressure Ryan. Noah says he is too cowardly to claim him, there is always a choice, asks consent, cares when he is hurt, and Ethan says he did not choose Noah because Ryan failed but because Noah was there at his lowest. They make a public statement and build a domestic future.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.55
+ assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+
+
+def test_rebirth_chosen_contract_second_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ p={'logline':'Reborn, she forms a dragon blood bond in a binding ritual.'}
+ assert ev(p,{},[])['applies'] is True
+ # A one-chance binding opening counts as concrete stakes even before backstory is revealed.
+ a={'opening_event':{'first_60_seconds':'She has one chance to bind the dragon; if she fails, the pact is gone.'}}
+ assert ev(p,a,[])['checks']['opening_states_prior_betrayal_or_contract_stakes'] is True
+ # Choosing someone because of rank does not prove independence from title/power.
+ out=ev(p,{'ending_payoff':'I choose you because you are the king.'},[])
+ assert out['checks']['ending_separates_title_power_or_bond_from_choice'] is False
+
+
+def test_rebirth_chosen_contract_third_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ p={'logline':'Reborn, she forms a dragon contract.'}
+ # Ritual label alone is not a consequence.
+ out=ev(p,{'opening_event':{'first_60_seconds':'A binding ritual begins.'}},[])
+ assert out['checks']['opening_states_prior_betrayal_or_contract_stakes'] is False
+ # Explicit rejection of crown/rank counts as autonomy.
+ out2=ev(p,{'ending_payoff':'I choose you, not your crown.'},[])
+ assert out2['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+ # Family kinship blood bond alone does not count as a magical contract.
+ kin={'logline':'A dragon chooses between relatives because of their blood bond.'}
+ assert ev(kin,{},[])['applies'] is False
+ # Explicit agreed magical blood bond does count.
+ pact={'logline':'Reborn, she agrees to a blood bond with a dragon and both become bound.'}
+ assert ev(pact,{},[])['applies'] is True
+
+def test_rebirth_chosen_contract_fourth_review_regressions():
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ # Magical blood bond sealed through vows counts as a contract.
+ p={'logline':'Reborn, she seals a magical blood bond with a dragon by exchanging vows.'}
+ assert ev(p,{},[])['applies'] is True
+ # Lethal refusal consequence counts as opening stakes.
+ a={'opening_event':{'first_60_seconds':'The binding ritual will kill her if the dragon refuses.'}}
+ assert ev({'logline':'Reborn, she forms a dragon contract.'},a,[])['checks']['opening_states_prior_betrayal_or_contract_stakes'] is True
+ # Wanting the throne is not autonomy from political power, even if phrased as not wanting the title.
+ out=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I want your throne, not your title.'},[])
+ assert out['checks']['ending_separates_title_power_or_bond_from_choice'] is False
+ # Choosing the person rather than the crown still counts.
+ out2=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I choose you, not your crown.'},[])
+ assert out2['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+
+def test_queer_and_rebirth_fifth_review_regressions():
+ from studio.queer_visibility_autonomy_integrity import evaluate_queer_visibility_autonomy_integrity as q
+ from studio.rebirth_chosen_contract_integrity import evaluate_rebirth_chosen_contract_integrity as ev
+ # Straight boyfriend pressure alone is not queer evidence.
+ assert q({'logline':'A woman hides her boyfriend from the public.'},{},[])['applies'] is False
+ # Explicit lesbian romance can be in scope.
+ assert q({'logline':'A lesbian romance hidden from family and career pressure.'},{},[])['applies'] is True
+ # Coercive wording alone cannot satisfy consent/resistance/recognition checks.
+ base={'logline':'A gay secret romance under public career pressure.'}
+ out=q(base,{'opening_event':'Total obedience is required.','ending_payoff':'He claimed me like property without consent.'},[])
+ assert out['checks']['coercion_or_forced_choice_is_named_and_resisted'] is False
+ assert out['checks']['direct_consent_is_asked_and_refusal_is_possible'] is False
+ assert out['checks']['claiming_means_visibility_not_possession'] is False
+ # A drafted final scene supersedes the planned ending when the screenplay drops visibility.
+ arch={'ending_payoff':'They become public partners.'}
+ hidden_scene=[{'scene_number':1,'action':'They keep hiding and separate secretly.'}]
+ out2=q(base,arch,hidden_scene)
+ assert out2['checks']['ending_builds_chosen_visibility_family_or_domestic_future'] is False
+ # Refusal must carry a stated consequence, not merely occur.
+ a={'opening_event':{'first_60_seconds':'The ceremony continues unchanged if the dragon refuses.'}}
+ assert ev({'logline':'Reborn, she forms a dragon contract.'},a,[])['checks']['opening_states_prior_betrayal_or_contract_stakes'] is False
+ # Explicit love rather than rank counts as separation from title.
+ out3=ev({'logline':'Reborn, she forms a dragon contract.'},{'ending_payoff':'I love you, not your title.'},[])
+ assert out3['checks']['ending_separates_title_power_or_bond_from_choice'] is True
+
+def test_hidden_child_cross_class_integrity_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ premise={'logline':'A wealthy heir bonds with a poor hidden child before learning the boy is his secret son.','opening_event':{'first_60_seconds':'The child buys medicine for his sick mother, and a grieving rich stranger gives him a ride home.'}}
+ assert ev(premise,{},[])['applies'] is True
+ # Class difference alone is not enough: the hidden-child mechanism must be explicit.
+ assert ev({'logline':'A rich heir falls in love with a poor village woman.'},{},[])['applies'] is False
+ # Resemblance-only recognition must not count as proof; DNA/records/witness evidence is needed.
+ arch={'ending_payoff':'They become a family at a wedding attended by their son.'}
+ out=ev(premise,arch,[{'scene_number':1,'action':'He notices the boy looks just like him and immediately accepts him.'}])
+ assert out['checks']['kinship_reveal_requires_evidence_not_only_resemblance'] is False
+ # Explicit evidence and child-inclusive care infrastructure satisfy their respective checks.
+ strong_arch={
+  'opening_event':'The child buys medicine for his sick mother in the opening.',
+  'ending_payoff':'DNA evidence confirms paternity; the wedding includes their son, and the family builds a home, school support, and daily care together.'
+ }
+ out2=ev(premise,strong_arch,[])
+ assert out2['checks']['kinship_reveal_requires_evidence_not_only_resemblance'] is True
+ assert out2['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+
+def test_hidden_child_cross_class_first_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ # Resemblance plus an explicit absence of proof is not evidence.
+ p={'logline':'A wealthy man discovers that the poor boy he helps is his own son.'}
+ out=ev(p,{},[{'scene_number':1,'action':'He recognizes the boy by resemblance, but there is no proof.'}])
+ assert out['applies'] is True
+ assert out['checks']['kinship_reveal_requires_evidence_not_only_resemblance'] is False
+ # A partial draft does not erase the planned ending, but a complete final screenplay supersedes it.
+ arch={'sequences':[{'name':'opening'},{'name':'middle'},{'name':'finale','summary':'The family shares care at home.'}], 'ending_payoff':'The family shares care at home.'}
+ opening_scene=[{'scene_number':1,'action':'The boy buys medicine.'}]
+ out_partial=ev(p,arch,opening_scene)
+ assert out_partial['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ three_scenes=[{'scene_number':1,'action':'opening'},{'scene_number':2,'action':'middle'},{'scene_number':3,'action':'The adults leave without the boy during the last shot.'}]
+ out_complete=ev(p,arch,three_scenes)
+ assert out_complete['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # Forced marriage is not autonomy.
+ out_forced=ev(p,{},[{'scene_number':1,'action':'The mother has no choice but to marry him.'}])
+ assert out_forced['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
+ # A non-kinship hidden-child kidnapping rescue does not trigger paternity validation.
+ assert ev({'logline':'A detective rescues a hidden child in a village.'},{},[])['applies'] is False
+ # Bonding only after learning identity is not pre-reveal bonding.
+ out_after=ev(p,{},[{'scene_number':1,'action':'After learning the boy is his son, he bonds with the child.'}])
+ assert out_after['checks']['caregiver_bonds_with_child_before_identity_reveal'] is False
+
+def test_hidden_child_cross_class_second_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ # A mother searching for her known missing son is not a secret-paternity plot.
+ assert ev({'logline':'A poor mother searches for her missing son, the boy she loves.'},{},[])['applies'] is False
+ # Ordered bonding before an identity discovery counts even without a boilerplate timing phrase.
+ p={'logline':'A wealthy man discovers that the poor boy he helps is his own son.'}
+ scenes=[{'scene_number':1,'action':'He befriends the child and helps the boy. Later, he discovers the boy is his son.'}]
+ assert ev(p,{},scenes)['checks']['caregiver_bonds_with_child_before_identity_reveal'] is True
+ # A bare unawareness phrase without any bonding does not count.
+ out=ev(p,{},[{'scene_number':1,'action':'He was unaware that war was coming.'}])
+ assert out['checks']['caregiver_bonds_with_child_before_identity_reveal'] is False
+ # Shared custody and child naming can cross separate ending fields.
+ arch={'ending_payoff':'Shared custody is established.','final_image':'Their son finally has a stable home.'}
+ assert ev(p,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Voluntary remarriage on her own terms counts as autonomy.
+ out2=ev(p,{},[{'scene_number':1,'action':'The mother chooses to remarry him on her own terms.'}])
+ assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
+
+def test_legal_status_care_transaction_integrity_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as ev
+ premise={'logline':'A single mom enters a contract marriage with a stranger for residency so her son can pass the preschool enrollment review.'}
+ assert ev(premise,{},[])['applies'] is True
+ # Hidden wealth alone without legal-status paperwork does not trigger this specialized validator.
+ assert ev({'logline':'A single mom marries a stranger who is secretly a billionaire.'},{},[])['applies'] is False
+ # Paperwork danger must be visible in the opening, not only implied by the premise label.
+ out=ev(premise,{},[{'scene_number':1,'action':'They chat at a cafe.'}])
+ assert out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is False
+ # A childless lifestyle-upgrade visa marriage does not belong to the dependent-care doctrine.
+ assert ev({'logline':'A model enters a contract marriage for a visa and luxury access.'},{},[])['applies'] is False
+ # Ending must connect family/child and shared burden across fields.
+ arch={'ending_payoff':'Some things carried by two people are not hard.','final_image':'Mommy and daddy come eat cake with their son.'}
+ assert ev(premise,arch,[])['checks']['ending_converts_transaction_into_chosen_shared_family_burden'] is True
+
+def test_hidden_child_cross_class_third_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ # Discovery-before-boy word order still triggers validation.
+ assert ev({'logline':'A wealthy man discovers the boy he helped is his son.'},{},[])['applies'] is True
+ # A father's demanded remarriage on his own terms is not the mother's free choice.
+ p={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ out=ev(p,{},[{'scene_number':1,'action':'The father demands remarriage on his own terms.'}])
+ assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
+ # Endings that separate mother and child are not child-inclusive care even when fields mention home/son.
+ arch={'ending_payoff':'The mother goes home alone.','final_image':'Their son is remaining with strangers.'}
+ assert ev(p,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_hidden_child_cross_class_fourth_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ p={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # Inheritance/bequest wording is not child abandonment.
+ arch={'ending_payoff':'Grandmother left the boy her house.','final_image':'The boy and his parents make the house their home.'}
+ assert ev(p,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Bullying another child is not a family-identity discovery.
+ assert ev({'logline':'A wealthy mother discovers a boy bullying her son.'},{},[])['applies'] is False
+ # A child can set reunion terms without hiding coercion behind the father's terms.
+ out=ev(p,{},[{'scene_number':1,'action':'The son agrees to reunite on his own terms.'}])
+ assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
+
+def test_legal_status_and_hidden_child_fifth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Custody and school enrollment are legal-status stakes even without immigration vocabulary.
+ assert lev({'logline':'A mother enters a contract marriage to retain custody of her child.'},{},[])['applies'] is True
+ assert lev({'logline':'A mother enters a contract marriage for her son’s school enrollment.'},{},[])['applies'] is True
+ # “son” inside “person” is not dependent care.
+ assert lev({'logline':'A model enters a contract marriage with the wrong person for a visa.'},{},[])['applies'] is False
+ # Small-talk scenes do not inherit institutional stakes from an outline's dramatic question.
+ p={'logline':'A mother enters a contract marriage for residency so her son can attend school.'}
+ arch={'central_dramatic_question':'Will residency paperwork save the family?'}
+ out=lev(p,arch,[{'scene_number':1,'action':'They discuss the weather over coffee.'}])
+ assert out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is False
+ # Deliberate intended-person marriages do not need a wrong-person mechanism.
+ out=lev(p,{},[])
+ assert out['checks']['wrong_person_or_identity_error_is_procedural_not_vague_fate'] is True
+ # “discovers the boy to be his son” is an explicit paternity reveal.
+ assert hev({'logline':'A wealthy father discovers the boy to be his son.'},{},[])['applies'] is True
+ # Leaving the boy with strangers is abandonment, not shared care.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch2={'ending_payoff':'The mother leaves the boy with strangers.','final_image':'She starts a new family home.'}
+ assert hev(hp,arch2,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # A father's demand on his own terms is not the son's autonomous choice.
+ out2=hev(hp,{},[{'scene_number':1,'action':'The father ignores his son and demands reunion on his own terms.'}])
+ assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
+
+def test_legal_status_and_hidden_child_sixth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Plural dependents activate the care review.
+ assert lev({'logline':'A mother enters a contract marriage for residency for her two children.'},{},[])['applies'] is True
+ # Police custody is not dependent care.
+ assert lev({'logline':'A spy enters a marriage of convenience while a suspect is in police custody.'},{},[])['applies'] is False
+ # Explicit school enrollment denial counts as opening stakes.
+ p={'logline':'A mother enters a contract marriage for residency for her child.'}
+ out=lev(p,{},[{'scene_number':1,'action':'The school enrollment office rejects her child because the paperwork is incomplete.'}])
+ assert out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is True
+ # Impersonation is not hidden kinship.
+ assert hev({'logline':'A wealthy mother discovers a boy pretending to be her son.'},{},[])['applies'] is False
+ # Refusing abandonment is protective, not separation.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The mother refuses to leave the boy with strangers.','final_image':'They build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Ordinary words between the child and agreement do not erase autonomy.
+ out2=hev(hp,{},[{'scene_number':1,'action':'The son finally agrees to reunite on his own terms.'}])
+ assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
+
+def test_legal_status_and_hidden_child_seventh_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Keeping custody is legal-status dependent care.
+ assert lev({'logline':'A mother enters a contract marriage to keep custody of her child.'},{},[])['applies'] is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # Being told a reunion will happen is not the child choosing it.
+ out=hev(hp,{},[{'scene_number':1,'action':'The father tells his son they will reunite on his own terms.'}])
+ assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
+ # Breaking a promise and leaving a possessively referenced son behind is separation.
+ arch={'ending_payoff':'The father breaks his promise not to leave his son behind.','final_image':'He builds a new home while the boy stays in foster care.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_legal_status_and_hidden_child_eighth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # A vow never to leave is protective.
+ arch={'ending_payoff':'The father vows never to leave his son behind.','final_image':'They build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # A voluntary return home counts as autonomy.
+ out=hev(hp,{},[{'scene_number':1,'action':'The son returns home on his own terms.'}])
+ assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
+ # Police fighting for custody after an arrest is not dependent care.
+ assert lev({'logline':'A spy enters a marriage of convenience while police fight for custody after an arrest.'},{},[])['applies'] is False
+
+def test_legal_status_and_hidden_child_ninth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Twins are dependents.
+ assert lev({'logline':'A widower enters a contract marriage to keep custody of his twins.'},{},[])['applies'] is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # Breaking a vow not to leave is abandonment even though the vow itself is protective wording.
+ arch={'ending_payoff':'The father breaks his vow never to leave his son behind.','final_image':'He builds a home while the boy remains in foster care.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_legal_status_and_hidden_child_tenth_review_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Custody of twins counts as dependent care.
+ assert lev({'logline':'A widower enters a contract marriage to keep custody of his twins.'},{},[])['applies'] is True
+ # Adult twinship alone is not dependent care.
+ assert lev({'logline':'An adult twin enters a contract marriage for residency.'},{},[])['applies'] is False
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ # Breaking a promise to leave town can be protective staying, not abandonment.
+ arch={'ending_payoff':'The father breaks his promise to leave town and stays with his son.','final_image':'They build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Breaking a vow not to leave the child behind remains abandonment.
+ arch2={'ending_payoff':'The father breaks his vow never to leave his son behind.','final_image':'He builds a home while the boy remains in foster care.'}
+ assert hev(hp,arch2,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_creature_birth_cost_protection_chain_integrity_regressions():
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as ev
+ premise={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ assert ev(premise,{},[])['applies'] is True
+ # A creature adventure without a costly birth/origin does not trigger the specialized doctrine.
+ assert ev({'logline':'A girl protects a dragon from hunters.'},{},[])['applies'] is False
+ # Instantly trusted community care should not count as procedural trust.
+ out=ev(premise,{},[{'scene_number':1,'action':'The village instantly trusts her and everyone helps.'}])
+ assert out['checks']['community_trust_is_procedural_not_instant'] is False
+ # Rules, gradual belief, and supervised work count as procedural trust.
+ out2=ev(premise,{},[{'scene_number':1,'action':'There are rules. She must work here and earn trust while they get to know her.'}])
+ assert out2['checks']['community_trust_is_procedural_not_instant'] is True
+ # Ownership spectacle is not a creature-agency ending.
+ out3=ev(premise,{},[{'scene_number':1,'action':'At the end, the king owns the dragon forever.'}])
+ assert out3['checks']['ending_preserves_creature_agency_and_shared_future_not_ownership'] is False
+
+def test_creature_birth_and_care_eleventh_review_regressions():
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ # “begging” is not an egg/birth reference.
+
+ assert cev({'logline':'A girl begging a hunter protects a creature.'},{},[])['applies'] is False
+ base={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ # Rarity alone is not an origin cost.
+ assert cev(base,{},[])['checks']['creature_origin_has_cost_rules_or_irreversible_consequence'] is True
+ rare={'logline':'A princess protects the last dragon after it hatches while hunters seek a bounty.'}
+ assert cev(rare,{},[])['checks']['creature_origin_has_cost_rules_or_irreversible_consequence'] is False
+ # A single caregiver is not a protection transfer chain.
+ single={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ assert cev(single,{},[{'scene_number':1,'action':'The princess raises the dragon alone.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ # Captivity cancels agency credit.
+ out=cev(base,{},[{'scene_number':1,'action':'At the end, the king takes the dragon home in chains.'}])
+ assert out['checks']['ending_preserves_creature_agency_and_shared_future_not_ownership'] is False
+ # Breaking a vow never to leave the child with strangers is abandonment.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his vow never to leave his son with strangers.','final_image':'He builds a new home elsewhere.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # Family opposition plus adult twinship is not dependent care.
+ assert lev({'logline':'A model enters a contract marriage for a luxury visa despite family opposition from her adult twin.'},{},[])['applies'] is False
+
+def test_pregnancy_denial_corporate_control_integrity_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as ev
+ p={'logline':'A pregnant founder is denied as a wife at a gala while her husband tries to take control of the company.'}
+ assert ev(p,{},[])['applies'] is True
+ # Pregnancy denial without corporate/institutional control does not trigger this specialized validator.
+ assert ev({'logline':'A man denies his pregnant wife at a party.'},{},[])['applies'] is False
+ # Corporate extraction without pregnancy does not trigger it.
+ assert ev({'logline':'A husband denies his wife and steals the company.'},{},[])['applies'] is False
+ # Document verification counts before reversal.
+ out=ev(p,{},[{'scene_number':1,'action':'Her lawyer checks the original documents and share register before she acts.'}])
+ assert out['checks']['victim_verifies_truth_before_counterattack'] is True
+ # Hospital family care and selfhood count as a non-reconciliation ending.
+ out2=ev(p,{},[{'scene_number':1,'action':'At the hospital her father says she is not alone. She holds the baby and knows walking away helped her find herself.'}])
+ assert out2['checks']['ending_preserves_maternal_autonomy_child_care_and_selfhood'] is True
+
+def test_twelfth_review_validator_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # A maternity-rights workplace story is not necessarily a kinship-denial takeover story.
+ assert pev({'logline':'A pregnant employee wins paid maternity leave from her company.'},{},[])['applies'] is False
+ p={'logline':'A pregnant founder is denied as a wife at a gala while her husband tries to take control of the company.'}
+ # A public employee label alone is not pregnancy-autonomy stakes or paper erasure.
+ out=pev(p,{},[{'scene_number':1,'action':'At the gala he says she is just an employee.'}])
+ assert out['checks']['pregnancy_affects_autonomy_work_or_consent_not_only_appearance'] is False
+ assert out['checks']['public_denial_and_paper_erasure_mirror_each_other'] is False
+ # Dragon eggs count as birth origin, and a free “not property” ending is not captivity.
+ cp={'logline':'A guardian protects dragon eggs from hunters who want to sell them.'}
+ assert cev(cp,{},[])['applies'] is True
+ free=cev(cp,{'ending_payoff':'The dragon is not property and freely chooses the sanctuary as home.'},[])
+ assert free['checks']['ending_preserves_creature_agency_and_shared_future_not_ownership'] is True
+ # A guardian handing protection to another caregiver is a relational chain.
+ chain=cev(cp,{},[{'scene_number':1,'action':'The guardian entrusts the eggs to the captain and asks her to protect them.'}])
+ assert chain['checks']['protection_transfers_through_relational_chain'] is True
+ chain2=cev(cp,{},[{'scene_number':1,'action':'When the guardian can no longer shelter the dragon, an apprentice takes it in.'}])
+ assert chain2['checks']['protection_transfers_through_relational_chain'] is True
+ # A residency marriage paying for a parent's surgery is dependent care.
+ lp={'logline':'She enters a contract marriage for residency because her mother needs surgery.'}
+ assert lev(lp,{},[])['applies'] is True
+ # Breaking a promise to leave a child with strangers can mean keeping him, not abandonment.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise to leave his son with strangers and brings him home.','final_image':'The child and family share a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+
+def test_thirteenth_review_validator_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # Introducing a pregnant wife as an employee is kinship denial; an ordinary maternity-leave employee story is not.
+ assert pev({'logline':'A founder introduces his pregnant wife as an employee to take her company.'},{},[])['applies'] is True
+ assert pev({'logline':'A pregnant employee wins paid maternity leave from her company.'},{},[])['applies'] is False
+ p={'logline':'A husband denies his pregnant wife and tries to control the company.'}
+ out=pev(p,{},[{'scene_number':1,'action':'Because she is pregnant, he removes her name from the investor presentation without permission.'}])
+ assert out['checks']['pregnancy_affects_autonomy_work_or_consent_not_only_appearance'] is True
+ out=pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly and lists her as an employee in investor materials.'}])
+ assert out['checks']['public_denial_and_paper_erasure_mirror_each_other'] is True
+ # Breaking a promise to stay away can be reunion rather than abandonment.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise to stay away from his son and comes home.','final_image':'The father, son, and family build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ cp={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ # Two titles for the same sole caregiver are not a protection handoff.
+ assert cev(cp,{},[{'scene_number':1,'action':'The princess raises the dragon alone as its only guardian.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ # “career” is not dependent care.
+ assert lev({'logline':'She enters a contract marriage for residency while her family objects to her career.'},{},[])['applies'] is False
+ # Food eggs are not the wolf's birth origin, but dragon eggs are creature-origin evidence.
+ assert cev({'logline':'A girl protects a wolf from hunters and sells eggs for repairs.'},{},[])['applies'] is False
+ assert cev({'logline':'A guardian protects dragon eggs from hunters who want to sell them.'},{},[])['applies'] is True
+
+def test_fourteenth_review_validator_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ assert cev({'logline':'A guardian protects the dragon’s last egg from hunters.'},{},[])['applies'] is True
+ assert lev({'logline':'She enters a contract marriage for residency because her mother’s healthcare bills are due.'},{},[])['applies'] is True
+ assert pev({'logline':'A founder introduces his pregnant wife as an employee to take her company.'},{},[])['applies'] is True
+ assert pev({'logline':'A founder introduces a pregnant new hire as an employee at the company.'},{},[])['applies'] is False
+ p={'logline':'A husband denies his pregnant wife and tries to control the company.'}
+ assert pev(p,{},[{'scene_number':1,'action':'Because she is pregnant, he removes her name without permission.'}])['checks']['pregnancy_affects_autonomy_work_or_consent_not_only_appearance'] is True
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the investor presentation thanks employees.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is False
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise to stay by his son’s side.','final_image':'He builds a new home elsewhere.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ cp={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ assert cev(cp,{},[{'scene_number':1,'action':'The princess is its only guardian.'},{'scene_number':2,'action':'Later an apprentice continues the protection.'}])['checks']['protection_transfers_through_relational_chain'] is True
+
+def test_fifteenth_review_validator_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # A husband using “her” for his pregnant spouse can still be kinship denial.
+ assert pev({'logline':'A husband introduces her as an employee while his pregnant spouse watches, using the lie to seize the company.'},{},[])['applies'] is True
+ # A pregnant new hire being introduced as an employee is not necessarily denial.
+ assert pev({'logline':'A founder introduces a pregnant new hire as an employee at the company.'},{},[])['applies'] is False
+ p={'logline':'A husband denies his pregnant wife and tries to control the company.'}
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the investor presentation lists the founder by name as staff.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is True
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the investor presentation thanks employees.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is False
+ cp={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ # A village refusing to help is not a succession.
+ assert cev(cp,{},[{'scene_number':1,'action':'The princess is its only guardian. The village refuses to help.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ assert cev(cp,{},[{'scene_number':1,'action':'The princess is its only guardian.'},{'scene_number':2,'action':'Later an apprentice continues the protection.'}])['checks']['protection_transfers_through_relational_chain'] is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise to move away and stays by his son’s side.','final_image':'The father, son, and family build a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ arch2={'ending_payoff':'The father breaks his promise to stay by his son’s side.','final_image':'He builds a new home elsewhere.'}
+ assert hev(hp,arch2,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ # Healthcare employment is not dependent healthcare need.
+ assert lev({'logline':'She enters a contract marriage for a luxury visa while her family opposes her healthcare career.'},{},[])['applies'] is False
+ assert lev({'logline':'She enters a contract marriage for residency because her mother’s healthcare bills are due.'},{},[])['applies'] is True
+
+def test_care_debt_fake_relationship_integrity_regressions():
+ from studio.care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity as ev
+ p={'logline':'After years as an invisible assistant, a woman accepts a fake engagement to her CEO because her mother needs surgery and company bylaws require the heir to be engaged.'}
+ arch={'opening_event':'She has worked for years, scheduling his life and covering weekends while her mother’s surgery bill comes due.','episodes':[{'title':'Episode 1','summary':'The board invokes bylaws; he offers a 90-day contract with rules, boundaries, separate rooms, and an exit.'}], 'ending_payoff':'At the gala the contract is exposed as payment for hospital bills, but phone records and documents prove blackmail. She freely chooses him; rule four rewrites the manual and the ring becomes chosen care.'}
+ out=ev(p,arch,[])
+ assert out['applies'] is True
+ assert out['checks']['opening_establishes_invisible_competence_before_romantic_desirability'] is True
+ assert out['checks']['public_exposure_reinterprets_care_as_purchase_or_shame'] is True
+ assert out['checks']['ending_transforms_rule_objects_into_chosen_meaning'] is True
+ # Fake dating without dependent care and institutional pressure stays outside this doctrine.
+ assert ev({'logline':'Two coworkers fake date for fun.'},{},[])['applies'] is False
+ # Care debt without a fake relationship also stays outside it.
+ assert ev({'logline':'A woman works for a CEO to pay her mother’s hospital bills.'},{},[])['applies'] is False
+
+def test_sixteenth_review_validator_regressions():
+ from studio.care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity as cdev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as xev
+ bare={'logline':'A CEO requires a contract engagement because company bylaws demand it; his mother needs surgery.'}
+ out=cdev(bare,{},[])
+ assert out['checks']['public_exposure_reinterprets_care_as_purchase_or_shame'] is False
+ assert out['checks']['relationship_terms_rules_exit_and_consent_are_explicit'] is False
+ assert out['checks']['antagonist_exploits_institutional_access_not_only_jealousy'] is False
+ assert cdev({'logline':'A CEO’s bride signs in person at a hospital for a publicity marriage.'},{},[])['applies'] is False
+ assert lev({'logline':'She enters a contract marriage for residency to secure her parent’s access to healthcare.'},{},[])['applies'] is True
+ p={'logline':'A husband denies his pregnant wife and tries to control the company.'}
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the deck lists other managers as staff.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is False
+ assert pev(p,{},[{'scene_number':1,'action':'He calls her an employee publicly; the investor presentation lists the founder by name as staff.'}])['checks']['public_denial_and_paper_erasure_mirror_each_other'] is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise that he would stay by his son.','final_image':'He builds a new family home elsewhere while the boy stays in foster care.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+ cp={'logline':'A captain protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ assert xev(cp,{},[{'scene_number':1,'action':'The captain protects the dragon alone.'}])['checks']['protection_transfers_through_relational_chain'] is False
+ assert xev(cp,{},[{'scene_number':1,'action':'The previous guardian can never return, so an apprentice takes over.'}])['checks']['protection_transfers_through_relational_chain'] is True
+ assert pev({'logline':'A husband introduces a new hire as an employee while his pregnant wife watches at the company.'},{},[])['applies'] is False
+
+def test_seventeenth_review_validator_regressions():
+ from studio.care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity as cdev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ from studio.creature_birth_cost_protection_chain_integrity import _has_successor_action
+ p={'logline':'A rival uses the board to force apart a couple in a contract engagement because his parents need surgery.'}
+ assert cdev(p,{},[])['checks']['antagonist_exploits_institutional_access_not_only_jealousy'] is True
+ assert cdev({'logline':'A contract engagement pays for both parents’ surgery and company bylaws require the CEO to be engaged.'},{},[])['applies'] is True
+ q={'logline':'A fake engagement contract required by company bylaws pays for his mother’s surgery.'}
+ sc=[{'scene_number':1,'action':'The agreement forbids kissing, expires Friday, and lets either partner walk away; both partners sign willingly.'}]
+ assert cdev(q,{},sc)['checks']['relationship_terms_rules_exit_and_consent_are_explicit'] is True
+ assert _has_successor_action('the guardian dies and the captain does not take the hatchling in') is False
+ assert _has_successor_action('the captain dies and her sister cares for the hatchling') is True
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'He never breaks his promise that he would stay with his son.','final_image':'They move into a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+
+def test_fatal_choice_ghost_testimony_integrity():
+ from studio.fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity as ev
+ p={'logline':'A pregnant woman becomes a ghost after her fiance abandons her in a fatal balloon accident to save his first love.'}
+ a={'sequences':[{'purpose':'opening','action':'The parachute is damaged and leaking at height.'},{'purpose':'ending','action':'She says she no longer loves him.'}]}
+ s=[{'scene_number':1,'action':'She learned skydiving, but he calls her dramatic and says just jump while rescue pilots are fully booked. She clung to evidence with fingerprints. He was unaware and avoids prison, but is fired, ashamed, and not worthy to touch her body.'}]
+ assert ev(p,a,s)['applies'] is True
+ assert ev({'logline':'A couple argues at a wedding.'},{},[])['applies'] is False
