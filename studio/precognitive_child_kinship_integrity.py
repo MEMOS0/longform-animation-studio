@@ -16,6 +16,8 @@ def evaluate_precognitive_child_kinship_integrity(premise:dict[str,Any],architec
     kinship=bool(re.search(r'real dad|father|paternity|dna|kinship|parent|family',full))
     if not(child and precog and kinship):return {'applies':False,'score_0_to_1':1.0,'warnings':[],'checks':{}}
     opening_parts=[]
+    if isinstance(premise,dict):
+        opening_parts.extend(_text(premise.get(key)).lower() for key in ('opening_event','opening','hook','inciting_incident','first_minute','first_60_seconds') if premise.get(key) is not None)
     if isinstance(architecture,dict) and isinstance(architecture.get('sequences'),list) and architecture['sequences']:
         count=max(1,(len(architecture['sequences'])+2)//3)
         opening_parts.extend(_text(x).lower() for x in architecture['sequences'][:count])
