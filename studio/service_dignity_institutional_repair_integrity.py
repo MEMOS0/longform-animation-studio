@@ -55,11 +55,15 @@ def evaluate_service_dignity_institutional_repair_integrity(
     worker_subjects = "waitress|server|worker|cashier|maid|cleaner|she|her|woman"
     if worker_names:
         worker_subjects += "|" + "|".join(re.escape(name) for name in sorted(set(worker_names)))
-    worker_cost_re = rf"(?:{worker_subjects})\s+(?:paid|pays|paying|covered|covers)\s+(?:the |his |her )?(?:check|bill)"
+    worker_cost_re = rf"\b(?:{worker_subjects})\b\s+(?:paid|pays|paying|covered|covers)\s+(?:the |his |her )?(?:check|bill)"
+    payment_match = re.search(worker_cost_re, full)
+    other_cost_before_reward = bool(re.search(r"own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full))
+    reward_match = re.search(r"\breward(?:ed|s)?\b|promot\w*|rais\w+ (?:her|his)|offers? (?:her|him) (?:a )?(?:job|promotion)|makes? (?:her|him) (?:partner|manager)|gives? (?:her|him) (?:the )?(?:restaurant|job|shop)|propos\w*|marri\w+", full)
+    payment_before_reward = bool(payment_match) and not (reward_match and reward_match.start() < payment_match.start())
     ending = _ending_text(architecture, scenes, full)
     checks = {
         "opening_humiliation_is_object_specific_and_public": bool(re.search(r"card|check|bill|billfold|register|receipt|payment|lobster|grocer", opening)) and bool(re.search(r"laugh|camera|video|filmed|public|embarrass|humiliat|mock", opening)),
-        "kindness_costs_the_worker_before_any_reward": bool(re.search(worker_cost_re + r"|own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full)),
+        "kindness_costs_the_worker_before_any_reward": other_cost_before_reward or payment_before_reward,
         "covert_testing_is_ethically_contested_not_romanticized": bool(re.search(r"test|keeping score|deciding for me|you ask me|without telling me|manipulat|not a test|i'm scared of you deciding", full)),
         "worker_competence_is_procedural_not decorative": bool(re.search(r"notebook|stub|payroll|ledger|records?|receipts?|bank|numbers on paper|shift|tables|work|labor|schedule", full)),
         "institutional_exploitation_has_a_named_mechanism": bool(re.search(r"house share|tips? .*never reached|unpaid wages?|wage theft|payroll|skim\w*|fifteen percent|took .*tips|stolen wages", full)),
