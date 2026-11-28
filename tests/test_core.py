@@ -7301,3 +7301,25 @@ def test_pr9_twentyfifth_review_semantic_scope_regressions():
     assert injury['checks']['deprioritization_includes_acute_bodily_or_irreversible_cost'] is True
     refusal=spouse({'logline':'A wife whose husband chose his mistress during her hospital crisis walks away.'},{'ending_payoff':'His regret is too late. She is not ready for a new relationship and keeps independent authority.'},[])
     assert refusal['checks']['new_romance_does_not_replace_self_reclamation'] is True
+
+
+def test_pr9_twentysixth_review_negation_and_replacement_regressions():
+    from studio.public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity as public
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as cross
+    from studio.deprioritized_spouse_power_reversal_integrity import evaluate_deprioritized_spouse_power_reversal_integrity as spouse
+
+    date_story={'logline':'After a public prank video humiliates her at school, the leads go on a date.'}
+    assert public(date_story,{},[])['applies'] is True
+    restored=public(date_story,{'ending_payoff':'She starts out with no friends. Later her friends help her heal and a teacher verifies the record.'},[])
+    assert restored['checks']['dependency_is_distributed_not_romantic_monopoly'] is True
+    abandoned=public(date_story,{'ending_payoff':'She abandons the scholarship and never returns to the stage.'},[])
+    assert abandoned['checks']['protagonist_ambition_survives_independent_of_romance'] is False
+    assert abandoned['checks']['public_reversal_replays_original_stage_with_reversed_agency'] is False
+
+    marketplace={'logline':'A village shop cannot make rent, so the owner trades through an online marketplace portal.'}
+    assert cross(marketplace,{},[])['applies'] is False
+
+    kinship=spouse({'logline':'A wife whose husband chose his mistress walks away and turns to blood relatives.'},{'ending_payoff':'His regret is too late. She has authority and self-rule.'},[])
+    assert kinship['checks']['deprioritization_includes_acute_bodily_or_irreversible_cost'] is False
+    replacement=spouse({'logline':'A wife whose husband chose his mistress during her hospital crisis walks away.'},{'ending_payoff':'She rejects one suitor but takes another new partner immediately. His regret is too late.'},[])
+    assert replacement['checks']['new_romance_does_not_replace_self_reclamation'] is False
