@@ -7402,3 +7402,24 @@ def test_magical_child_outcome_and_final_scene_review_regressions():
     assert storm['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is True
     rewritten=ev(premise,arch,[{'scene_number':99,'action':'The child is sent away into permanent exile, never returns, and the family remains separated forever.'}])
     assert rewritten['checks']['ending_restores_ecological_family_continuity'] is False
+
+
+def test_magical_child_exploitation_sentence_polarity_regressions():
+    import json
+    from studio.magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity as ev
+    arch=json.load(open('examples/stormglass_keepers/architecture.json',encoding='utf8'))
+    premise={'logline':'A magical child and protective chosen family restore a cursed coastal village forest and water system.'}
+    used=ev(premise,arch,[{'scene_number':99,'action':'In the finale they use the child as a weapon.'}])
+    assert used['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is False
+    protected=ev(premise,arch,[{'scene_number':99,'action':'They kept the child safe. The child is never a weapon.'}])
+    assert protected['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is True
+    curse=ev(premise,arch,[{'scene_number':99,'action':'The child banishes the curse forever.'}])
+    assert curse['checks']['ending_restores_ecological_family_continuity'] is True
+
+
+def test_bed_sharing_safeguard_not_mistaken_for_coercion():
+    from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as ev
+    premise={'logline':'A contract marriage gives a mother surgery money for her daughter in exchange for caring for his child.'}
+    arch={'opening_event':'The couple agrees to separate bedrooms and forbids forced bed sharing.'}
+    out=ev(premise,arch,[])
+    assert out['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True

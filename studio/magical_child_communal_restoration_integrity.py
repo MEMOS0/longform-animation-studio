@@ -16,6 +16,28 @@ def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _sentence_containing(text: str, start: int, end: int) -> str:
+    left = max(text.rfind(mark, 0, start) for mark in ".!?\n") + 1
+    right_positions = [pos for mark in ".!?\n" if (pos := text.find(mark, end)) != -1]
+    right = min(right_positions) if right_positions else len(text)
+    return text[left:right]
+
+
+def _unnegated_exploitation_positions(text: str) -> list[int]:
+    exploitation = re.compile(
+        r"(?:use|weaponize|turn|make)s?\s+the\s+child\s+(?:into|as)\s+a\s+weapon|"
+        r"(?:child|she|he)\s+(?:is|becomes|remains)\s+.{0,35}(?:weapon|pet|mascot|owned asset)|"
+        r"(?:sold|auctioned)\s+(?:the\s+)?child|kept\s+as\s+(?:a\s+)?(?:weapon|pet|asset)|owned\s+asset"
+    )
+    positions = []
+    for match in exploitation.finditer(text):
+        sentence = _sentence_containing(text, match.start(), match.end())
+        if re.search(r"\b(?:never|not|no longer|without|refus\w+|avoid\w+|prevent\w+|thwart\w+|fail\w+|attempt\w+|tries?|plan(?:s|ned)?)\b", sentence):
+            continue
+        positions.append(match.start())
+    return positions
+
+
 def evaluate_magical_child_communal_restoration_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
@@ -50,15 +72,30 @@ def evaluate_magical_child_communal_restoration_integrity(
     final_scene_positive_restoration = bool(
         re.search(r"together|come back|returns? home|reunit\w*|celebrat\w*|dance|restored|heals?|flowers|party|peaceful", final_scene)
     )
+    victim_banished = bool(
+        re.search(
+            r"(?:child|she|he|they)\s+(?:is|are|was|were)?\s*(?:banished|exiled|sent away)|(?:banish|exile|send away|sends? away|sent)\s+(?:the\s+)?(?:child|girl|boy|her|him|them)",
+            final_scene,
+        )
+    )
     final_scene_negates_restoration = bool(
         scenes
-        and re.search(r"exile|banish|sent away|leaves forever|never returns|separated forever|alone in exile|taken from (?:her|his|their) family", final_scene)
+        and (
+            victim_banished
+            or re.search(r"leaves forever|never returns|separated forever|alone in exile|taken from (?:her|his|their) family", final_scene)
+        )
         and not final_scene_positive_restoration
     )
     if final_scene_negates_restoration:
         restoration_visible = False
+    exploitation_positions = _unnegated_exploitation_positions(end)
+    liberation_positions = [
+        match.start()
+        for match in re.finditer(r"free(?:d|dom)?|release[sd]?|rescue[sd]?|safe|protect(?:ed|s)?|chosen family|belonging", end)
+    ]
     child_reduced_in_outcome = bool(
-        re.search(r"(?:child|she|he) (?:is|becomes|remains) .{0,35}(?:weapon|pet|mascot|owned asset)|(?:sold|auctioned|kept) (?:the )?child|kept as (?:a )?(?:weapon|pet|asset)|owned asset", end)
+        exploitation_positions
+        and not any(liberation > exploitation_positions[-1] for liberation in liberation_positions)
     )
     checks = {
         "child_first_appears_as_vulnerable_person_not_power_solution": bool(

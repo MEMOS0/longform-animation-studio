@@ -30,7 +30,9 @@ def _positive_match(pattern: str, text: str, negated_window: int = 18, coercion_
         if re.search(r"(?:no|not|never|without|lack(?:s|ed|ing)?)\s*$", prefix):
             continue
         if invalidating_pattern and re.search(invalidating_pattern, sentence):
-            continue
+            safeguarded = re.search(r"\b(?:forbid\w*|prohibit\w*|never|no|not|prevent\w*|ban\w*|refus\w*|stop\w*)\b", sentence)
+            if not safeguarded:
+                continue
         if coercion_sensitive:
             refusal = re.search(r"\brefus\w+\s+(.{0,45})", sentence)
             if refusal:
