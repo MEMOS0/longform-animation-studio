@@ -44,8 +44,9 @@ def _active_destructive_force(text: str) -> bool:
             object_part = re.split(r"\band\b|\bbut\b|\bthen\b|,", remainder, maxsplit=1)[0]
             target_in_object = bool(re.search(r"titan|guardian|machine|ancient power|engine|\bit\b|him|them", object_part))
             passive_target = bool(re.search(r"titan|guardian|machine|ancient power|engine", prefix) and re.search(r"\b(?:is|was|were|are|gets?|got)\b", prefix))
+            direct_target = bool(re.match(r"\s*(?:the\s+)?(?:titan|guardian|machine|ancient power|engine|it|him|them)\b(?!['’]s)", object_part))
             liberating_object = bool(re.search(r"(?:titan|guardian|machine|ancient power|engine)['’]s\s+(?:collar|chain|control device|control collar|restraint)", object_part))
-            if (target_in_object and not liberating_object) or passive_target:
+            if direct_target or (target_in_object and not liberating_object) or passive_target:
                 return True
     return False
 
@@ -58,6 +59,8 @@ def _active_control_seizure(text: str) -> bool:
             prefix = clause[: match.start()]
             suffix = clause[match.end():]
             if re.search(r"refus\w*|never|not|stop\w*|prevent\w*|undo\w*|undid|break|broke|free\w*|release\w*", prefix[-100:]):
+                continue
+            if re.search(r"hand\w*|giv\w*|return\w*|restor\w*", prefix[-80:]) and re.search(r"\bback\b", suffix[:80]):
                 continue
             if re.search(r"undo\w*|stop\w*|prevent\w*|break|broke|free\w*|release\w*", suffix[:120]):
                 continue
