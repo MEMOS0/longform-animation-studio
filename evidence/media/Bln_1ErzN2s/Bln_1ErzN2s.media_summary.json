@@ -1,0 +1,55 @@
+{
+  "video_id": "Bln_1ErzN2s",
+  "probe": {
+    "duration": 837.961723,
+    "size": 46050351,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\Bln_1ErzN2s\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\Bln_1ErzN2s\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\Bln_1ErzN2s\\contact_sheets\\contact_002.jpg"
+  ],
+  "seconds_indexed": 838,
+  "shot_count": 27,
+  "shot_length_mean_seconds": 31.037037037037038,
+  "shot_length_median_seconds": 14.0,
+  "shot_length_p90_seconds": 91.2,
+  "visual_motion_mean": 0.11606252288972291,
+  "visual_brightness_mean": 0.21444078411668388,
+  "dialogue_cues": 215,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 96.2,
+      "text": "You brought death upon us."
+    },
+    "first_power_or_identity_language": {
+      "time": 324.694,
+      "text": "My dragon."
+    },
+    "first_care_or_belonging_language": {
+      "time": 399.495,
+      "text": "I was a princess. I had a home,"
+    },
+    "dialogue_words_per_minute": [
+      8,
+      13,
+      4,
+      8,
+      26,
+      47,
+      118,
+      176,
+      150,
+      13,
+      159,
+      112,
+      65,
+      51
+    ],
+    "cue_count": 215
+  }
+}

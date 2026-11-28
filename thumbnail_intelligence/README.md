@@ -14,3 +14,7 @@ The hidden-child hit thumbnail literalizes class geography: mansion/car/black-su
 ### Endless Heartbeat legal-status romance packaging lesson
 
 Hit, medium, and low thumbnails are all polished. Medium has the clearest farm-versus-mansion class geography; hit's embedded text foregrounds hidden-child secret-dad rather than the visa/wrong-man mechanism in the title; low uses generic luxury billionaire romance. This confirms that packaging polish alone does not rank performance and title-thumbnail mechanism alignment cannot be inferred as CTR without private data. Archive: `data/processed/endless_thumbnail_reference_index.json`.
+
+### Maximus Studio creature-protection packaging lesson
+
+The hit thumbnail creates a clear protection triangle: princess/caregiver, infant dragon, and watching threat in one emotionally legible close-up. Medium shows a strong pirate-dragon dyad; low is a polished but crowded ensemble battle tableau. All three are competent, so do not infer CTR. The reusable mechanic is relational clarity: infant creature as emotional focal object, protector gaze, and threat proximity. Archive: `data/processed/maximus_thumbnail_reference_index.json`.

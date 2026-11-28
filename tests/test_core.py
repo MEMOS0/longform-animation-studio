@@ -6324,3 +6324,19 @@ def test_legal_status_and_hidden_child_tenth_review_regressions():
  # Breaking a vow not to leave the child behind remains abandonment.
  arch2={'ending_payoff':'The father breaks his vow never to leave his son behind.','final_image':'He builds a home while the boy remains in foster care.'}
  assert hev(hp,arch2,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
+
+def test_creature_birth_cost_protection_chain_integrity_regressions():
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as ev
+ premise={'logline':'A princess protects the last dragon born through a forbidden pact while hunters seek a bounty.'}
+ assert ev(premise,{},[])['applies'] is True
+ # A creature adventure without a costly birth/origin does not trigger the specialized doctrine.
+ assert ev({'logline':'A girl protects a dragon from hunters.'},{},[])['applies'] is False
+ # Instantly trusted community care should not count as procedural trust.
+ out=ev(premise,{},[{'scene_number':1,'action':'The village instantly trusts her and everyone helps.'}])
+ assert out['checks']['community_trust_is_procedural_not_instant'] is False
+ # Rules, gradual belief, and supervised work count as procedural trust.
+ out2=ev(premise,{},[{'scene_number':1,'action':'There are rules. She must work here and earn trust while they get to know her.'}])
+ assert out2['checks']['community_trust_is_procedural_not_instant'] is True
+ # Ownership spectacle is not a creature-agency ending.
+ out3=ev(premise,{},[{'scene_number':1,'action':'At the end, the king owns the dragon forever.'}])
+ assert out3['checks']['ending_preserves_creature_agency_and_shared_future_not_ownership'] is False

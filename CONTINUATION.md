@@ -674,3 +674,7 @@ Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15
 ## 2026-11-28 Endless Heartbeat legal-status checkpoint
 
 Completed hit/medium/low full-media machine analysis for `VjE_UAhhFBs`, `Fcecr7O95tY`, `L3J53p_lCGA`; sampled opening/ending contact sheets; wrote `knowledge/market/endless-legal-status-care-transaction-hit-medium-low-comparison.md`; integrated `legal_status_care_transaction_integrity` validator, regression tests, skill doctrine, and thumbnail lesson. Newest hidden-child review fixes in progress/committed on PR8 branch. Next: push, triage review wakeups, then continue fresh breakout scan.
+
+## 2026-11-28 Maximus Studio serial-compilation checkpoint
+
+Completed hit/medium/low full-media analysis for Maximus Studio `cOasMsUf2Yo`, `-cgot871WE4`, `Bln_1ErzN2s`; confirmed hit is a stitched multi-episode binge compilation rather than a standalone continuous feature; wrote `knowledge/market/maximus-dragon-tides-serial-compilation-hit-medium-low-comparison.md`; added `creature_birth_cost_protection_chain_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: finish any review wakeups, then evaluate another uncovered low-subscriber breakout candidate.

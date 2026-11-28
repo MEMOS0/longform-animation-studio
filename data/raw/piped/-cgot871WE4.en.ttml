@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:18.000" end="00:00:21.900" style="s2">THE SHIP IS BREAKING. ROW!</p>
+<p begin="00:00:25.200" end="00:00:28.800" style="s2">&gt;&gt; NEXT!</p>
+<p begin="00:00:26.700" end="00:00:28.800" style="s2">NEXT!</p>
+<p begin="00:00:30.900" end="00:00:33.200" style="s2">I&#39;M COMING IN!</p>
+<p begin="00:00:36.200" end="00:00:39.900" style="s2">NO, LITTLE ONE. YOU&#39;LL DROWN.</p>
+<p begin="00:00:41.200" end="00:00:45.100" style="s2">CAPTAIN,</p>
+<p begin="00:00:42.200" end="00:00:47.400" style="s2">WE have to save her.</p>
+<p begin="00:00:45.100" end="00:00:50.400" style="s2">&gt;&gt; If we go after her, we all die. TURN THE</p>
+<p begin="00:00:47.400" end="00:00:50.400" style="s2">SHIP NOW!</p>
+<p begin="00:00:58.000" end="00:01:02.300" style="s2">&gt;&gt; CAPTAIN,</p>
+<p begin="00:00:59.100" end="00:01:02.300" style="s2">YOU THINK SHE&#39;S REALLY GONE?</p>
+<p begin="00:01:02.600" end="00:01:08.400" style="s2">&gt;&gt; No one survives a wreck like that.</p>
+<p begin="00:01:05.400" end="00:01:08.400" style="s2">&gt;&gt; Someone [snorts] ought to tell him.</p>
+<p begin="00:01:08.500" end="00:01:14.500" style="s2">Easy, little mate.</p>
+<p begin="00:01:11.400" end="00:01:17.400" style="s2">He keeps looking for her.</p>
+<p begin="00:01:14.500" end="00:01:17.400" style="s2">&gt;&gt; She was all he heard.</p>
+<p begin="00:01:19.100" end="00:01:24.200" style="s2">&gt;&gt; Poor little devil.</p>
+<p begin="00:01:21.200" end="00:01:24.200" style="s2">&gt;&gt; We couldn&#39;t save her, Grim.</p>
+<p begin="00:01:24.400" end="00:01:28.200" style="s2">&gt;&gt; Then we look after what she left us.</p>
+<p begin="00:01:30.700" end="00:01:34.100" style="s2">Still waiting for her, aren&#39;t you?</p>
+<p begin="00:01:34.600" end="00:01:37.800" style="s2">He doesn&#39;t know she&#39;s gone.</p>
+<p begin="00:01:37.900" end="00:01:41.000" style="s2">&gt;&gt; He&#39;s tougher than he looks.</p>
+<p begin="00:01:45.400" end="00:01:48.400" style="s2">What is it, little beast?</p>
+<p begin="00:01:50.800" end="00:01:54.100" style="s2">I know.</p>
+<p begin="00:01:52.200" end="00:01:57.400" style="s2">You miss her.</p>
+<p begin="00:01:54.100" end="00:01:57.400" style="s2">&gt;&gt; Another sailor, captain.</p>
+<p begin="00:01:57.800" end="00:02:00.892" style="s2">Want to earn your keep, mate?</p>
+<p begin="00:02:02.092" end="00:02:07.692" style="s2">Come on, you little rascal.</p>
+<p begin="00:02:04.992" end="00:02:07.692" style="s2">Good lad.</p>
+<p begin="00:02:09.892" end="00:02:13.692" style="s2">&gt;&gt; The rigging&#39;s falling apart.</p>
+<p begin="00:02:11.992" end="00:02:16.892" style="s2">And we&#39;re running out of coin.</p>
+<p begin="00:02:13.692" end="00:02:16.892" style="s2">&gt;&gt; Then we need a port, captain.</p>
+<p begin="00:02:20.692" end="00:02:25.892" style="s2">&gt;&gt; Trying to help, are you?</p>
+<p begin="00:02:22.392" end="00:02:25.892" style="s2">&gt;&gt; He&#39;s a proper little pirate.</p>
+<p begin="00:02:27.492" end="00:02:32.092" style="s2">&gt;&gt; Captain, the main rigging won&#39;t last</p>
+<p begin="00:02:29.492" end="00:02:33.492" style="s2">another storm.</p>
+<p begin="00:02:32.092" end="00:02:36.792" style="s2">&gt;&gt; How bad is it?</p>
+<p begin="00:02:33.492" end="00:02:36.792" style="s2">&gt;&gt; Bad enough to lose the mask.</p>
+<p begin="00:02:37.892" end="00:02:40.792" style="s2">There&#39;s a trading port beyond those</p>
+<p begin="00:02:39.192" end="00:02:42.092" style="s2">cliffs.</p>
+<p begin="00:02:40.792" end="00:02:45.192" style="s2">&gt;&gt; How far?</p>
+<p begin="00:02:42.092" end="00:02:45.192" style="s2">&gt;&gt; Half a day&#39;s sail, captain.</p>
+<p begin="00:02:47.092" end="00:02:50.492" style="s2">That&#39;s Blackwater Port, captain.</p>
+<p begin="00:02:54.892" end="00:02:58.592" style="s2">That &#39;s Blackwater Port, captain.</p>
+<p begin="00:02:58.692" end="00:03:03.292" style="s2">Plenty of gold.</p>
+<p begin="00:03:00.692" end="00:03:05.392" style="s2">Plenty of thieves.</p>
+<p begin="00:03:03.292" end="00:03:09.492" style="s2">&gt;&gt; I don&#39;t like this place, captain.</p>
+<p begin="00:03:05.392" end="00:03:09.492" style="s2">&gt;&gt; We need repairs. We have no choice.</p>
+<p begin="00:03:09.992" end="00:03:13.092" style="s2">&gt;&gt; Stay close, little mate.</p>
+<p begin="00:03:26.492" end="00:03:32.892" style="s2">&gt;&gt; Easy, mate. We&#39;re already broke.</p>
+<p begin="00:03:29.792" end="00:03:35.492" style="s2">&gt;&gt; Now that is a rare creature.</p>
+<p begin="00:03:32.892" end="00:03:35.492" style="s2">What do you want?</p>
+<p begin="00:03:36.292" end="00:03:39.892" style="s2">I &#39;ll give you 100 gold crowns.</p>
+<p begin="00:03:40.492" end="00:03:43.492" style="s2">&gt;&gt; For the dragon?</p>
+<p begin="00:03:42.292" end="00:03:44.592" style="s2">&gt;&gt; 100</p>
+<p begin="00:03:43.492" end="00:03:47.492" style="s2">paid now.</p>
+<p begin="00:03:44.592" end="00:03:47.492" style="s2">&gt;&gt; He&#39;s not for sale.</p>
+<p begin="00:03:48.192" end="00:03:50.992" style="s2">&gt;&gt; We&#39;re not interested.</p>
+<p begin="00:04:00.192" end="00:04:02.694" style="s2">&gt;&gt; Captain, we&#39;ve got company.</p>
+<p begin="00:04:02.592" end="00:04:03.894" style="s2">&gt;&gt; Don&#39;t</p>
+<p begin="00:04:02.694" end="00:04:06.394" style="s2">&gt;&gt; look at them.</p>
+<p begin="00:04:03.894" end="00:04:06.394" style="s2">Keep walking.</p>
+<p begin="00:04:15.194" end="00:04:18.094" style="s2">&gt;&gt; That&#39;s not yours.</p>
+<p begin="00:04:34.094" end="00:04:38.394" style="s2">&gt;&gt; A dragon! A DRAGON! A DRAGON!</p>
+<p begin="00:04:44.094" end="00:04:48.794" style="s2">&gt;&gt; 50 CROWNS BY sundown</p>
+<p begin="00:04:45.994" end="00:04:48.794" style="s2">or we lose the ship.</p>
+<p begin="00:04:50.594" end="00:04:54.394" style="s2">&gt;&gt; You&#39;re not thinking about that offer</p>
+<p begin="00:04:52.094" end="00:04:54.394" style="s2">again?</p>
+<p begin="00:04:55.094" end="00:04:58.794" style="s2">&gt;&gt; I&#39;m thinking about keeping us alive.</p>
+<p begin="00:05:15.794" end="00:05:19.294" style="s2">&gt;&gt; The merchant wants another word.</p>
+<p begin="00:05:23.994" end="00:05:27.094" style="s2">&gt;&gt; Keep your hands off him.</p>
+<p begin="00:05:28.158" end="00:05:30.178" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:05:32.294" end="00:05:35.294" style="s2">&gt;&gt; Then he can speak to me.</p>
+<p begin="00:05:41.994" end="00:05:47.394" style="s2">&gt;&gt; 200 crowns</p>
+<p begin="00:05:43.894" end="00:05:47.394" style="s2">and your ship sails tonight.</p>
+<p begin="00:05:49.794" end="00:05:53.094" style="s2">&gt;&gt; You can&#39;t put a price on him.</p>
+<p begin="00:05:54.294" end="00:05:58.994" style="s2">One dragon</p>
+<p begin="00:05:55.894" end="00:05:58.994" style="s2">or your entire crew.</p>
+<p begin="00:06:01.294" end="00:06:06.395" style="s2">Come alone.</p>
+<p begin="00:06:02.894" end="00:06:06.395" style="s2">We can discuss another arrangement.</p>
+<p begin="00:06:12.595" end="00:06:17.895" style="s2">Take him back to the ship.</p>
+<p begin="00:06:15.295" end="00:06:17.895" style="s2">&gt;&gt; What about you?</p>
+<p begin="00:06:18.095" end="00:06:23.395" style="s2">&gt;&gt; I&#39;ve got unfinished business.</p>
+<p begin="00:06:20.395" end="00:06:23.395" style="s2">&gt;&gt; You&#39;re not selling him, are you?</p>
+<p begin="00:06:23.795" end="00:06:26.995" style="s2">&gt;&gt; I&#39;d never heard the little beast.</p>
+<p begin="00:06:34.395" end="00:06:37.395" style="s2">What&#39;s this supposed to buy?</p>
+<p begin="00:06:37.795" end="00:06:43.595" style="s2">&gt;&gt; A chance to save your ship.</p>
+<p begin="00:06:40.595" end="00:06:45.795" style="s2">&gt;&gt; The dragon stays with my crew.</p>
+<p begin="00:06:43.595" end="00:06:48.195" style="s2">Then bring him for an examination.</p>
+<p begin="00:06:45.795" end="00:06:48.195" style="s2">Nothing more.</p>
+<p begin="00:06:48.295" end="00:06:52.595" style="s2">&gt;&gt; And why would I trust you?</p>
+<p begin="00:06:50.795" end="00:06:55.095" style="s2">&gt;&gt; Because your ship won&#39;t survive another</p>
+<p begin="00:06:52.595" end="00:06:55.095" style="s2">storm.</p>
+<p begin="00:06:55.595" end="00:06:59.095" style="s2">No one touches that dragon without me.</p>
+<p begin="00:07:02.695" end="00:07:07.995" style="s2">Follow the captain.</p>
+<p begin="00:07:04.695" end="00:07:07.995" style="s2">Find out where he keeps the dragon.</p>
+<p begin="00:07:24.095" end="00:07:26.895" style="s2">So that&#39;s your game.</p>
+<p begin="00:07:33.795" end="00:07:36.295" style="s2">He&#39;s turning.</p>
+<p begin="00:07:39.895" end="00:07:42.495" style="s2">Where&#39;s he gone?</p>
+<p begin="00:07:49.895" end="00:07:52.895" style="s2">Nearly home, little mate.</p>
+<p begin="00:08:13.097" end="00:08:18.397" style="s2">&gt;&gt; The captain won&#39;t hand it over,</p>
+<p begin="00:08:15.197" end="00:08:21.597" style="s2">then we take it ourselves.</p>
+<p begin="00:08:18.397" end="00:08:21.597" style="s2">You lying bastard.</p>
+<p begin="00:08:27.097" end="00:08:32.797" style="s2">&gt;&gt; I told your master</p>
+<p begin="00:08:29.497" end="00:08:36.297" style="s2">the dragon stays with me.</p>
+<p begin="00:08:32.797" end="00:08:36.297" style="s2">&gt;&gt; Then you&#39;re making a mistake, captain.</p>
+<p begin="00:08:40.697" end="00:08:44.197" style="s2">&gt;&gt; Keep your filthy hands off him.</p>
+<p begin="00:08:46.697" end="00:08:49.897" style="s2">&gt;&gt; You&#39;ll regret this, captain.</p>
+<p begin="00:08:50.697" end="00:08:53.497" style="s2">Get off my pier.</p>
+<p begin="00:08:58.997" end="00:09:03.997" style="s2">50 crowns</p>
+<p begin="00:09:00.797" end="00:09:03.997" style="s2">and not a penny to spare.</p>
+<p begin="00:09:07.897" end="00:09:10.897" style="s2">I&#39;ll find another way.</p>
+<p begin="00:09:16.397" end="00:09:20.297" style="s2">&gt;&gt; Did you finally come to your senses,</p>
+<p begin="00:09:17.897" end="00:09:20.297" style="s2">captain?</p>
+<p begin="00:09:20.997" end="00:09:26.797" style="s2">&gt;&gt; The deal&#39;s finished.</p>
+<p begin="00:09:23.597" end="00:09:26.797" style="s2">&gt;&gt; You should never have considered it.</p>
+<p begin="00:09:27.697" end="00:09:29.997" style="s2">&gt;&gt; I know.</p>
+<p begin="00:09:32.697" end="00:09:36.097" style="s2">No one&#39;s taking [music] you, little</p>
+<p begin="00:09:33.697" end="00:09:39.097" style="s2">beast.</p>
+<p begin="00:09:36.097" end="00:09:39.097" style="s2">&gt;&gt; Then how do we save the ship?</p>
+<p begin="00:10:07.297" end="00:10:10.597" style="s2">&gt;&gt; I&#39;m alive.</p>
+<p begin="00:10:14.598" end="00:10:18.382" style="s2">God.</p>
+<p begin="00:10:16.362" end="00:10:18.382" style="s2">[sighs and gasps]</p>
+<p begin="00:10:19.637" end="00:10:21.657" style="s2">[snorts]</p>
+<p begin="00:10:24.498" end="00:10:27.798" style="s2">Come on.</p>
+<p begin="00:10:25.498" end="00:10:27.798" style="s2">Come on.</p>
+<p begin="00:10:28.807" end="00:10:30.827" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:10:36.598" end="00:10:41.298" style="s2">&gt;&gt; My ship.</p>
+<p begin="00:10:38.698" end="00:10:41.298" style="s2">My men.</p>
+<p begin="00:10:41.898" end="00:10:45.298" style="s2">You cursed us all.</p>
+<p begin="00:10:46.498" end="00:10:50.698" style="s2">&gt;&gt; No.</p>
+<p begin="00:10:48.298" end="00:10:50.698" style="s2">Please.</p>
+<p begin="00:11:21.098" end="00:11:24.398" style="s2">Oh,</p>
+<p begin="00:11:21.898" end="00:11:24.398" style="s2">my leg.</p>
+<p begin="00:11:41.798" end="00:11:45.398" style="s2">Please.</p>
+<p begin="00:11:42.698" end="00:11:45.398" style="s2">Leave me alone.</p>
+<p begin="00:11:50.683" end="00:11:52.703" style="s2">&gt;&gt; [groaning]</p>
+<p begin="00:12:14.698" end="00:12:18.903" style="s2">&gt;&gt; You cost me everything.</p>
+<p begin="00:12:16.883" end="00:12:18.903" style="s2">&gt;&gt; [groaning]</p>
+<p begin="00:12:32.299" end="00:12:35.599" style="s2">&gt;&gt; Please.</p>
+<p begin="00:12:33.299" end="00:12:35.599" style="s2">Don&#39;t.</p>
+<p begin="00:12:39.499" end="00:12:42.899" style="s2">&gt;&gt; You brought death upon us.</p>
+<p begin="00:13:06.664" end="00:13:08.684" style="s2">&gt;&gt; [panting]</p>
+<p begin="00:13:25.799" end="00:13:30.199" style="s2">&gt;&gt; We need timber, canvas, and rope, and 50</p>
+<p begin="00:13:28.399" end="00:13:33.199" style="s2">gold crowns, captain.</p>
+<p begin="00:13:30.199" end="00:13:33.199" style="s2">&gt;&gt; We haven&#39;t got 50.</p>
+<p begin="00:13:36.299" end="00:13:39.399" style="s2">&gt;&gt; Then we find another way.</p>
+<p begin="00:13:46.299" end="00:13:49.299" style="s2">&gt;&gt; The captain refused.</p>
+<p begin="00:13:49.599" end="00:13:54.299" style="s2">&gt;&gt; Then he won&#39;t leave Blackwater.</p>
+<p begin="00:13:52.599" end="00:13:55.899" style="s2">&gt;&gt; What are your orders?</p>
+<p begin="00:13:54.299" end="00:13:57.499" style="s2">&gt;&gt; No timber,</p>
+<p begin="00:13:55.899" end="00:13:59.999" style="s2">no canvas,</p>
+<p begin="00:13:57.499" end="00:13:59.999" style="s2">no rope.</p>
+<p begin="00:14:04.599" end="00:14:08.899" style="s2">The dragon</p>
+<p begin="00:14:05.999" end="00:14:08.899" style="s2">stays here.</p>
+<p begin="00:14:12.819" end="00:14:14.839" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:14:16.599" end="00:14:19.401" style="s2">&gt;&gt; What&#39;s wrong, mate?</p>
+<p begin="00:14:23.101" end="00:14:25.801" style="s2">&gt;&gt; What&#39;s he looking at?</p>
+<p begin="00:14:26.201" end="00:14:29.001" style="s2">&gt;&gt; I don&#39;t know, captain.</p>
+<p begin="00:14:50.801" end="00:14:54.401" style="s2">&gt;&gt; No supplies for the Black Serpent.</p>
+<p begin="00:15:07.901" end="00:15:13.901" style="s2">Every warehouse is close to us, captain.</p>
+<p begin="00:15:10.301" end="00:15:13.901" style="s2">He&#39;s buying the whole Blood Harbor.</p>
+<p begin="00:15:17.901" end="00:15:21.201" style="s2">Then we look beyond the harbor.</p>
+<p begin="00:15:21.901" end="00:15:25.001" style="s2">The supplies are sealed.</p>
+<p begin="00:15:27.901" end="00:15:31.701" style="s2">Something that remembers dragons.</p>
+<p begin="00:15:36.401" end="00:15:40.601" style="s2">&gt;&gt; Easy, little mate.</p>
+<p begin="00:15:37.901" end="00:15:40.601" style="s2">What&#39;s frightened you?</p>
+<p begin="00:15:44.501" end="00:15:47.301" style="s2">&gt;&gt; Something&#39;s out there.</p>
+<p begin="00:15:56.501" end="00:15:59.501" style="s2">Keep him close, Grim.</p>
+<p begin="00:17:01.302" end="00:17:04.302" style="s2">&gt;&gt; Easy little mate.</p>
+<p begin="00:17:05.502" end="00:17:08.302" style="s2">Someone&#39;s aboard.</p>
+<p begin="00:17:10.802" end="00:17:13.802" style="s2">They&#39;re after him, aren&#39;t they?</p>
+<p begin="00:17:32.602" end="00:17:35.402" style="s2">Looking for something.</p>
+<p begin="00:17:57.202" end="00:17:59.902" style="s2">That was good rum.</p>
+<p begin="00:18:21.103" end="00:18:23.303" style="s2">&gt;&gt; Help me.</p>
+</div>
+</body>
+</tt>

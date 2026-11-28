@@ -806,3 +806,7 @@ Use `knowledge/market/yna-hidden-child-cross-class-hit-medium-low-comparison.md`
 ### Legal-status dependent-care transaction doctrine
 
 For contract marriages driven by visa/residency/school/custody paperwork, open inside the institutional failure and tie the transaction to dependent care. Wrong-person setups must be procedural. Hidden wealth creates information-asymmetry betrayal, not just luxury surprise. Keep dependents active after marriage; reversal uses evidence/institutions; repair restores truth and agency; endings convert paperwork into child-inclusive shared burden. Evidence: `knowledge/market/endless-legal-status-care-transaction-hit-medium-low-comparison.md`.
+
+### Costly creature-birth protection-chain doctrine
+
+For last-of-kind creature melodrama, origin should carry human/ecological cost rather than mere rarity. The creature needs attachment, fear, grief, hunger, play, and choices. Protection should transfer through a costly relational chain and damage material survival; hunters commodify the creature institutionally. Community trust must be procedural. Episodes should advance micro-objectives with specific continuation hooks. Long compilations may outperform individual episodes because they accumulate context into a binge object, but that is discovery evidence, not proof of better retention. Evidence: `knowledge/market/maximus-dragon-tides-serial-compilation-hit-medium-low-comparison.md`.
