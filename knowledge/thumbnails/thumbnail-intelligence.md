@@ -283,3 +283,7 @@ The hit thumbnail physically dramatizes education theft: a parent tugs textbooks
 ### Maple fake-death funeral lesson
 
 `26p5QeLQzhQ` shows near-perfect ritual/reversal legibility: widow, coffin/portrait, evidence board, police arrest, and public witnesses appear in one frame. The wedding low comparator `K7utjnLZffc` is also visually legible (bride aligned with sanitation-worker parents against angry groom), so discovery cannot be explained by thumbnail readability alone. Use thumbnails to fuse ritual object + proof + reversal + witnesses; treat visual clarity as necessary craft, not guaranteed distribution. See `data/processed/maple_funeral_thumbnail_reference_index.json`.
+
+### Artilleon guardian/consent lesson
+
+`Home Guardian` shows strongest mechanism legibility: two brothers, one home, paired guardians, and explicit stakes in one frame. `Storm Keeper` is cleaner but more relational than conflict-specific. The low Shaman film is polished yet broader; low discovery cannot be reduced to thumbnail unreadability. See `data/processed/artilleon_thumbnail_reference_index.json`.

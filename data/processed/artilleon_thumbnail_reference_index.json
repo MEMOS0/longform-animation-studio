@@ -1,0 +1,75 @@
+{
+  "channel": "Artilleon Films",
+  "items": [
+    {
+      "video_id": "r0HRn1bJ2hA",
+      "performance_position": "hit",
+      "title": "He Swore to Protect the Storm Dragon — Until He Learned Why They Hid Her",
+      "views_at_measurement_approx": 260570,
+      "runtime": "62.8m",
+      "thumbnail_path": "data/raw/thumbnails/artilleon/r0HRn1bJ2hA.jpg",
+      "brightness_mean": 0.368,
+      "contrast_std": 0.185,
+      "edge_density_mean": 0.096,
+      "mobile_contrast_std": 0.166,
+      "mechanism_legibility": "boy-dragon face-to-face relational bond",
+      "ctr_note": "Packaging evidence only; no CTR data."
+    },
+    {
+      "video_id": "QaHCJFg8HLs",
+      "performance_position": "hit",
+      "title": "To Save His Orphanage, He Must Defeat the Brother Who Disowned Him",
+      "views_at_measurement_approx": 252478,
+      "runtime": "53.4m",
+      "thumbnail_path": "data/raw/thumbnails/artilleon/QaHCJFg8HLs.jpg",
+      "brightness_mean": 0.331,
+      "contrast_std": 0.234,
+      "edge_density_mean": 0.167,
+      "mobile_contrast_std": 0.197,
+      "mechanism_legibility": "two brothers + one home + paired guardians",
+      "ctr_note": "Packaging evidence only; no CTR data."
+    },
+    {
+      "video_id": "1olqdVhhRWk",
+      "performance_position": "low",
+      "title": "The Time Our Village Hired a BOY — He Was the STRONGEST Shaman Alive",
+      "views_at_measurement_approx": 5559,
+      "runtime": "27.0m",
+      "thumbnail_path": "data/raw/thumbnails/artilleon/1olqdVhhRWk.jpg",
+      "brightness_mean": 0.312,
+      "contrast_std": 0.259,
+      "edge_density_mean": 0.176,
+      "mobile_contrast_std": 0.202,
+      "mechanism_legibility": "animated shaman/princess/spirit montage",
+      "ctr_note": "Packaging evidence only; no CTR data."
+    },
+    {
+      "video_id": "FqXq9pVh1RM",
+      "performance_position": "medium-low",
+      "title": "The Dead Couldn't Leave — Only a Stranger Could Hear Them",
+      "views_at_measurement_approx": 32000,
+      "runtime": "unknown",
+      "thumbnail_path": "data/raw/thumbnails/artilleon/FqXq9pVh1RM.jpg",
+      "brightness_mean": 0.158,
+      "contrast_std": 0.144,
+      "edge_density_mean": 0.061,
+      "mobile_contrast_std": 0.13,
+      "mechanism_legibility": "dark lone kneeling sword figure",
+      "ctr_note": "Packaging evidence only; no CTR data."
+    },
+    {
+      "video_id": "6KyONPJBEsc",
+      "performance_position": "low",
+      "title": "Every Town Has a Monster — Alric: Silver Toll",
+      "views_at_measurement_approx": 1200,
+      "runtime": "unknown",
+      "thumbnail_path": "data/raw/thumbnails/artilleon/6KyONPJBEsc.jpg",
+      "brightness_mean": 0.197,
+      "contrast_std": 0.18,
+      "edge_density_mean": 0.112,
+      "mobile_contrast_std": 0.155,
+      "mechanism_legibility": "dark monster short atmosphere",
+      "ctr_note": "Packaging evidence only; no CTR data."
+    }
+  ]
+}

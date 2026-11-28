@@ -782,3 +782,7 @@ Use `knowledge/market/verse-education-theft-false-poverty-hit-medium-low-compari
 ### Fake-death funeral reversal
 
 For fake-death revenge stories, make the betrayal procedural and ritualized: forged death certificate, debt transfer, sealed coffin, funeral rules, air holes, priest/police/mourners, forensic evidence, and public belief shifting in stages. The protagonist should counterperform inside the ritual, own the reversal strategy, and establish autonomy before replacement romance. Lethal counterperformance needs acknowledged legal/moral cost. Validator: `funeral_fake_death_reversal_integrity`.
+
+### Supernatural consent-rules
+
+When a supernatural predator uses ritual courtship/consent rules, make the rules actionable (number of asks, silence rules, limits, cost) and mirror real human coercion. Being asked can feel seductive to someone who has never been allowed refusal, but ritual consent is not freedom. Protectors should restore self-direction rather than claim the victim; endings should preserve agency and material memory. Validator: `supernatural_consent_rules_integrity`.

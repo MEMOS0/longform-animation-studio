@@ -623,3 +623,9 @@ Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15
 - Hit metrics: 200 shots/median 9.5s/motion .143/brightness .225/1,054 cues; medium 190/13s/.125/.311/2,456; low 127/12s/.119/.324/736.
 - Tests: 616 passed.
 - Next: resume fresh low-subscriber breakout scan and triage any Devin Review findings.
+
+## Artilleon integration complete
+
+- Added Artilleon hit/low report, guardian-bond/contact-sheet evidence, thumbnail archive/index, fresh scan outputs, and `supernatural_consent_rules_integrity`.
+- Tests: 618 passed locally before report/evidence docs.
+- Next: continue fresh breakout analysis; handle new review findings.
