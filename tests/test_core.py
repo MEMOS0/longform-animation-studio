@@ -6169,3 +6169,21 @@ def test_hidden_child_cross_class_first_review_regressions():
  # Bonding only after learning identity is not pre-reveal bonding.
  out_after=ev(p,{},[{'scene_number':1,'action':'After learning the boy is his son, he bonds with the child.'}])
  assert out_after['checks']['caregiver_bonds_with_child_before_identity_reveal'] is False
+
+def test_hidden_child_cross_class_second_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ # A mother searching for her known missing son is not a secret-paternity plot.
+ assert ev({'logline':'A poor mother searches for her missing son, the boy she loves.'},{},[])['applies'] is False
+ # Ordered bonding before an identity discovery counts even without a boilerplate timing phrase.
+ p={'logline':'A wealthy man discovers that the poor boy he helps is his own son.'}
+ scenes=[{'scene_number':1,'action':'He befriends the child and helps the boy. Later, he discovers the boy is his son.'}]
+ assert ev(p,{},scenes)['checks']['caregiver_bonds_with_child_before_identity_reveal'] is True
+ # A bare unawareness phrase without any bonding does not count.
+ out=ev(p,{},[{'scene_number':1,'action':'He was unaware that war was coming.'}])
+ assert out['checks']['caregiver_bonds_with_child_before_identity_reveal'] is False
+ # Shared custody and child naming can cross separate ending fields.
+ arch={'ending_payoff':'Shared custody is established.','final_image':'Their son finally has a stable home.'}
+ assert ev(p,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
+ # Voluntary remarriage on her own terms counts as autonomy.
+ out2=ev(p,{},[{'scene_number':1,'action':'The mother chooses to remarry him on her own terms.'}])
+ assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True

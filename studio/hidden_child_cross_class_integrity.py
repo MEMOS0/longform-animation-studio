@@ -51,18 +51,24 @@ def evaluate_hidden_child_cross_class_integrity(
         opening += "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
     late = arch_text[-max(1, len(arch_text) // 3) :] + "\n" + scene_text[-max(1, len(scene_text) // 3) :] + "\n" + end
 
-    hidden_child = bool(re.search(r"(?:secret|unknown|illegitimate|love) (?:son|daughter|child)|paternity|biological father|father he never knew|child he never knew|son he never knew|daughter she never knew|own (?:son|daughter|child)|(?:boy|girl|child)[^\n]{0,60}(?:his|her) (?:son|daughter|child)|(?:his|her) (?:son|daughter|child)[^\n]{0,60}(?:boy|girl|child)|hidden (?:son|daughter)|hidden child[^\n]{0,80}(?:father|mother|parent|paternity|heir|family)|(?:father|mother|parent|paternity|heir|family)[^\n]{0,80}hidden child", full))
+    hidden_child = bool(re.search(r"(?:secret|unknown|illegitimate|love) (?:son|daughter|child)|paternity|biological father|father he never knew|child he never knew|son he never knew|daughter she never knew|own (?:son|daughter|child)|(?:boy|girl|child)[^\n]{0,80}(?:discover\w*|learn\w*|reveal\w*|turns out|actually|really)[^\n]{0,40}(?:his|her) (?:son|daughter|child)|(?:his|her) (?:son|daughter|child)[^\n]{0,80}(?:discover\w*|learn\w*|reveal\w*|turns out|actually|really)[^\n]{0,40}(?:boy|girl|child)|hidden (?:son|daughter)|hidden child[^\n]{0,80}(?:father|mother|parent|paternity|heir|family)|(?:father|mother|parent|paternity|heir|family)[^\n]{0,80}hidden child", full))
     family_class = bool(re.search(r"rich|wealthy|poor|class|mansion|village|servant|heir|inheritance|ceo|fianc\w+|family|mother|father", full))
     reunion = bool(re.search(r"reunion|reunite|recognize|reveal|identity|secret|hidden|find|search|return|discover", full))
     if not (hidden_child and family_class and reunion):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
+
+    narrative_order = arch_text + "\n" + scene_text
+    bond_match = re.search(r"bond(?:s|ed|ing)? with|befriend(?:s|ed|ing)?|care(?:s|d)? for|protect(?:s|ed|ing)?|kindness|helps? (?:the )?(?:boy|girl|child)", narrative_order)
+    reveal_match = re.search(r"learn(?:s|ed|ing)?|discover(?:s|ed|ing)?|reveal(?:s|ed|ing)?|identity|paternity|dna|biological", narrative_order)
+    ordered_pre_reveal_bond = bool(bond_match and reveal_match and bond_match.start() < reveal_match.start())
+    end_flat = re.sub(r"\s+", " ", end)
 
     checks = {
         "opening_seeds_cross_class_care_through_concrete_need": bool(
             re.search(r"medicine|sick mother|hospital|ride home|food|meal|clothes|shelter|tuition|school fees|work|job|helping (?:her|his|their) mother|concrete need", opening)
         ),
         "caregiver_bonds_with_child_before_identity_reveal": bool(
-            re.search(r"before (?:learning|knowing|discovering)|before the reveal|without knowing|not knowing|unaware (?:that|of)|sees himself in the child", full)
+            re.search(r"before (?:learning|knowing|discovering)|before the reveal|without knowing|not knowing|sees himself in the child", full) or ordered_pre_reveal_bond
         ),
         "child_has_agency_needs_and_labor_not_only_plot_device": bool(
             re.search(r"child (?:works|helps|asks|chooses|refuses|protects|hides|earns)|helps? (?:his|her) mother|sick mother|school|buys medicine|runs errands|voice|choice", full)
@@ -83,13 +89,13 @@ def evaluate_hidden_child_cross_class_integrity(
             re.search(r"time with|presence|care|protect|responsibility|school|education|home|medicine|support|provide|shows up|keeps promise", full)
         ),
         "romance_reunion_preserves_child_and_parent_autonomy": bool(
-            re.search(r"consent is|gives consent|asks consent|mother decides|child decides|freely chooses|chooses freely|not property|cannot force|no forced reconciliation|right to refuse|not because of the child", full)
+            re.search(r"consent is|gives consent|asks consent|mother decides|child decides|freely chooses|chooses freely|chooses to remarry|on (?:her|his|their) own terms|not property|cannot force|no forced reconciliation|right to refuse|not because of the child", full)
         ),
         "public_or_family_consequences_resolve_class_breach": bool(
             re.search(r"public|family confrontation|expos\w+|legal|custody|inheritance|truth|witnesses|acceptance|consequences|fired|stripped", late)
         ),
         "ending_converts_wealth_into_care_infrastructure_and_shared_family": bool(
-            re.search(r"(?:home|school|education|hospital|care|presence|family dinner|chosen family|legal adoption|shared custody|future together)[^\n]{0,60}(?:child|son|daughter|family)|(?:child|son|daughter|family)[^\n]{0,60}(?:home|school|education|hospital|care|presence|family dinner|chosen family|legal adoption|shared custody|future together)|child included|wedding[^\n]{0,60}(?:child|son|daughter)|(?:child|son|daughter)[^\n]{0,60}wedding", end)
+            re.search(r"(?:home|school|education|hospital|care|presence|family dinner|chosen family|legal adoption|shared custody|future together).{0,60}(?:child|son|daughter|family)|(?:child|son|daughter|family).{0,60}(?:home|school|education|hospital|care|presence|family dinner|chosen family|legal adoption|shared custody|future together)|child included|wedding.{0,60}(?:child|son|daughter)|(?:child|son|daughter).{0,60}wedding", end_flat)
         ),
         "care_objects_recur_with_transformed_meaning": bool(
             re.search(r"medicine|clothes|phone|ring|meal|house|song|photograph|letter|toy|schoolbag|mangoes|paper bag|keepsake", full)
