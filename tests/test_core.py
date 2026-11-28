@@ -7171,3 +7171,39 @@ def test_pr9_twentieth_review_exchange_and_suggestion_scope():
     assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is True
     scenes=[{'description':'He kneels and proposes to Anna. Then Anna pays his check.'}]
     assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is False
+
+
+def test_pr7_stale_precognitive_opening_and_television_regressions():
+    from studio.precognitive_child_kinship_integrity import evaluate_precognitive_child_kinship_integrity as ev
+    ordinary={'logline':'A girl helps her family fix a television.'}
+    assert ev(ordinary,{},[])['applies'] is False
+    p={'logline':'A child with visions seeks her real dad.'}
+    a={'sequences':[{'function':'She arrives looking for family.'},{'function':'Kinship is questioned.'},{'function':'In the finale she sees a countdown before an explosion.'}], 'ending':'Police use footage and she becomes a normal six-year-old with family.'}
+    scenes=[{'description':'She arrives at the foster home.'},{'description':'A DNA report is contested.'},{'description':'At the climax she predicts the explosion.'}]
+    assert ev(p,a,scenes)['checks']['precognition_opens_with_concrete_countdown_and_preventable_harm'] is False
+    a['sequences'][0]['function']='She sees three, two, one before the explosion and tries to stop it.'
+    assert ev(p,a,scenes)['checks']['precognition_opens_with_concrete_countdown_and_preventable_harm'] is True
+
+
+def test_pr7_stale_opening_scope_regressions_across_validators():
+    from studio.elder_remittance_care_integrity import evaluate_elder_remittance_care_integrity as elder
+    from studio.folk_ecological_reciprocity_integrity import evaluate_folk_ecological_reciprocity_integrity as folk
+    from studio.education_theft_false_poverty_integrity import evaluate_education_theft_false_poverty_integrity as edu
+
+    p={'logline':'A mother whose son sends money is exploited by a caregiver through power of attorney.'}
+    a={'sequences':[{'function':'The son works abroad.'},{'function':'Records accumulate.'},{'function':'At the end he sends money while she begs for rice.'}], 'ending':'The order is vacated and she goes home.'}
+    assert elder(p,a,[{'description':'Openingquiet.'},{'description':'Middle.'},{'description':'Ending money and rice.'}])['checks']['opening_juxtaposes_apparent_support_with_material_neglect'] is False
+    a['sequences'][0]['function']='He sends money monthly while she begs for rice.'
+    assert elder(p,a,[{'description':'Openingquiet.'},{'description':'Middle.'},{'description':'Ending money and rice.'}])['checks']['opening_juxtaposes_apparent_support_with_material_neglect'] is True
+
+    p={'logline':'A village legend of a forest guardian who heals people is threatened when hunters steal honey and strip the slope.'}
+    a={'sequences':[{'function':'A stranger arrives.'},{'function':'The violation spreads.'},{'function':'Finally charcoal, honey, and harvest labor appear.'}], 'ending':'The village remembers the spring.'}
+    assert folk(p,a,[])['checks']['opening_grounds_legend_in_ordinary_labor_and_material_culture'] is False
+    a['sequences'][0]['function']='A shepherd harvests honey and mends rope by the hearth.'
+    assert folk(p,a,[])['checks']['opening_grounds_legend_in_ordinary_labor_and_material_culture'] is True
+
+    p={'logline':'A daughter is forced to quit school by parents pretending to be poor while favoring her sister.'}
+    a={'sequences':[{'function':'She arrives home.'},{'function':'Evidence accumulates.'},{'function':'At the end she refuses dropping out and pays her own tuition.'}], 'ending':'She graduates and keeps boundaries.'}
+    assert edu(p,a,[])['checks']['opening_makes_education_coercion_and_refusal_immediately_specific'] is False
+    a['sequences'][0]['function']='She says she is not quitting school and will pay her own tuition.'
+    assert edu(p,a,[])['checks']['opening_makes_education_coercion_and_refusal_immediately_specific'] is True
