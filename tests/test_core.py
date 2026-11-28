@@ -6380,3 +6380,31 @@ def test_pregnancy_denial_corporate_control_integrity_regressions():
  # Hospital family care and selfhood count as a non-reconciliation ending.
  out2=ev(p,{},[{'scene_number':1,'action':'At the hospital her father says she is not alone. She holds the baby and knows walking away helped her find herself.'}])
  assert out2['checks']['ending_preserves_maternal_autonomy_child_care_and_selfhood'] is True
+
+def test_twelfth_review_validator_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as pev
+ from studio.creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity as cev
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as lev
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as hev
+ # A maternity-rights workplace story is not necessarily a kinship-denial takeover story.
+ assert pev({'logline':'A pregnant employee wins paid maternity leave from her company.'},{},[])['applies'] is False
+ p={'logline':'A pregnant founder is denied as a wife at a gala while her husband tries to take control of the company.'}
+ # A public employee label alone is not pregnancy-autonomy stakes or paper erasure.
+ out=pev(p,{},[{'scene_number':1,'action':'At the gala he says she is just an employee.'}])
+ assert out['checks']['pregnancy_affects_autonomy_work_or_consent_not_only_appearance'] is False
+ assert out['checks']['public_denial_and_paper_erasure_mirror_each_other'] is False
+ # Dragon eggs count as birth origin, and a free “not property” ending is not captivity.
+ cp={'logline':'A guardian protects dragon eggs from hunters who want to sell them.'}
+ assert cev(cp,{},[])['applies'] is True
+ free=cev(cp,{'ending_payoff':'The dragon is not property and freely chooses the sanctuary as home.'},[])
+ assert free['checks']['ending_preserves_creature_agency_and_shared_future_not_ownership'] is True
+ # A guardian handing protection to another caregiver is a relational chain.
+ chain=cev(cp,{},[{'scene_number':1,'action':'The guardian entrusts the eggs to the captain and asks her to protect them.'}])
+ assert chain['checks']['protection_transfers_through_relational_chain'] is True
+ # A residency marriage paying for a parent's surgery is dependent care.
+ lp={'logline':'She enters a contract marriage for residency because her mother needs surgery.'}
+ assert lev(lp,{},[])['applies'] is True
+ # Breaking a promise to leave a child with strangers can mean keeping him, not abandonment.
+ hp={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ arch={'ending_payoff':'The father breaks his promise to leave his son with strangers and brings him home.','final_image':'The child and family share a home together.'}
+ assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is True
