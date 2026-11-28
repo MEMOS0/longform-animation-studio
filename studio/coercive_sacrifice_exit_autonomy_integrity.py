@@ -30,23 +30,42 @@ def _ending_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], ful
                 walk(child, str(child_key))
 
     walk(architecture)
+    if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+        parts.append(_text(architecture["sequences"][-1]))
     parts.append(_text(scenes[-2:]))
     joined = "\n".join(parts).lower()
     return joined or full[-max(1, len(full) // 4):]
+
+
+def _sequence_slice(architecture: Any, index: int) -> str:
+    if isinstance(architecture, dict):
+        sequences = architecture.get("sequences")
+        if isinstance(sequences, list) and sequences:
+            return _text(sequences[index])
+    return ""
+
+
+def _relational_coercion(text: str) -> bool:
+    coercion = re.compile(r"give up|sacrific\w+|needs? (?:it|this|the title) more|family needs|heir|last wish|blessing|for (?:her|his) own good|protection")
+    intimate = re.compile(r"first love|ex\b|fiancé|fiance|husband|wife|partner|lover|wedding|marry")
+    return any(
+        intimate.search(text[max(0, match.start() - 140): match.end() + 140])
+        for match in coercion.finditer(text)
+    )
 
 
 def evaluate_coercive_sacrifice_exit_autonomy_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    coercive_sacrifice = bool(re.search(r"give up|sacrific\w+|needs? (?:it|this|the title) more|family needs|heir|alliance|last wish|blessing|for (?:her|his) own good|protection", full)) and bool(
-        re.search(r"first love|ex\b|fiancé|fiance|husband|wife|wedding|marry|betray", full)
-    )
-    exit_vocation = bool(re.search(r"cancel\w* (?:the )?wedding|walk(?:s|ed)? away|leave|left|sever(?:ed|ing)? ties|cut ties|chose(?: choosing)? (?:her|his|their) career|medical career|research|institute|doctor|scientist|career|profession", full))
+    coercive_sacrifice = _relational_coercion(full)
+    exit_action = bool(re.search(r"cancel\w* (?:the )?wedding|walk(?:s|ed)? away|\bleave\b|\bleft\b|sever(?:ed|ing)? ties|cut ties|(?:chooses|chose|choosing) (?:her|his|their) [^\n.]{0,30}career", full))
+    vocation = bool(re.search(r"medical career|international medical|research\b|hospital|institute|lab\b|scientist|doctor|profession|school|business|career", full))
+    exit_vocation = exit_action and vocation
     if not (coercive_sacrifice and exit_vocation):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    opening = "\n".join([_text(premise), _text(scenes[:2])]).lower()
+    opening = "\n".join([_text(premise), _sequence_slice(architecture, 0), _text(scenes[:2])]).lower()
     end = _ending_text(architecture, scenes, full)
     checks = {
         "opening_demand_is_moralized_institutional_sacrifice": bool(re.search(r"family needs|heir|blood|alliance|last wish|owe|debt|title|protection|tradition|elders|institution", opening)),

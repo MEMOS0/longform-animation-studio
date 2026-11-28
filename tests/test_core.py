@@ -6660,3 +6660,26 @@ def test_coercive_sacrifice_exit_autonomy_integrity():
  assert out['applies'] is True
  assert out['score_0_to_1'] >= .7
  assert ev({'logline':'A couple plans an ordinary wedding.'},{},[])['applies'] is False
+
+
+def test_pr9_review_regressions():
+    import json
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+    from studio.fatal_choice_ghost_testimony_integrity import _victim_evidence_action, evaluate_fatal_choice_ghost_testimony_integrity as evf
+
+    clock = json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json', encoding='utf8'))
+    assert evc(clock, {}, [])['applies'] is False
+
+    arch = {'sequences': [
+        {'sequence': 1, 'function': 'pregnant victim at height with damaged parachute leak no escape cliff', 'turn': 'x', 'protagonist_choice': 'x', 'emotional_shift': 'x', 'retention_hook': 'x'},
+        {'sequence': 8, 'function': 'ending no longer love final boundary walk away fired lost ashamed', 'turn': 'x', 'protagonist_choice': 'x', 'emotional_shift': 'x', 'retention_hook': 'x'},
+    ]}
+    premise = {'logline': 'A ghost victim named Astrid gives posthumous testimony after her fiance abandons her in a fatal balloon choice for his first love. She is skilled, he calls her dramatic. Rescue has no pilot. She clung to the parachute evidence. The antagonist slashed it. He was unaware but morally culpable.'}
+    out = evf(premise, arch, [])
+    assert out['applies'] is True
+    assert out['checks']['opening_choice_has_irreversible_physical_stakes'] is True
+    assert out['checks']['betrayer_loses_access_identity_or_right_to_grieve'] is True
+    assert out['checks']['ending_refuses_reconciliation_and_restores_victim_boundary'] is True
+
+    assert _victim_evidence_action('after the victim died, the detective saved her phone as evidence.') is False
+    assert _victim_evidence_action('astrid, the victim, knew the risk. astrid hid the phone as evidence.') is True
