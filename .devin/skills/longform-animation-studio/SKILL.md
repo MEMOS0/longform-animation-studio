@@ -778,3 +778,7 @@ Use `knowledge/market/gilded-myth-folk-ecological-reciprocity-hit-low-comparison
 ## Verse education-theft false-poverty doctrine
 
 Use `knowledge/market/verse-education-theft-false-poverty-hit-medium-low-comparison.md` before writing parental exploitation, false poverty, sibling favoritism, education theft, exam reversal, student-worker stories, or labor-dignity romance. Require immediate coercion/refusal, exact material economics, hidden assets/luxury contradiction, sibling resource transfer, institutional witnesses, evidence exposure, education-to-career compounding, material consequences, and bounded non-reconciliatory ending. Run `education_theft_false_poverty_integrity`. Treat the breakfast-vendor low comparator as strong craft and anti-overfit evidence.
+
+### Fake-death funeral reversal
+
+For fake-death revenge stories, make the betrayal procedural and ritualized: forged death certificate, debt transfer, sealed coffin, funeral rules, air holes, priest/police/mourners, forensic evidence, and public belief shifting in stages. The protagonist should counterperform inside the ritual, own the reversal strategy, and establish autonomy before replacement romance. Lethal counterperformance needs acknowledged legal/moral cost. Validator: `funeral_fake_death_reversal_integrity`.

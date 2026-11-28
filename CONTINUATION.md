@@ -615,3 +615,11 @@ Verse downloads are large (~353m/~406m/~243m) and still running, but English TTM
 
 ## 2026-11-28 Verse education-theft integration complete
 Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15m), medium `MIWOa0KvVjY` (~38k, 2h36m), low thematic comparator `0dkR7SDNG-o` (~4.1k, 1h25m). Full videos machine indexed: 244/282/154 shots, median 10.5/15/16s. Core doctrine: false poverty is organized extraction when it suppresses education and transfers resources to a favored child; resistance must compound through work/study/law/exams/university/career/ownership; public exposure needs visual contradiction and evidence; ending should use boundaries/procedural fairness, not forced reconciliation. Low breakfast-vendor comparator is strong craft: false-poverty romantic testing requires apology/repair and honest-labor autonomy. `education_theft_false_poverty_integrity` integrated; tests 615 passed. Next: triage any review findings, then scan another uncovered mechanism.
+
+## Maple fake-death integration complete
+
+- Branch: `devin/1795860000-maple-funeral-revenge`.
+- Added Maple hit/medium/low report, full audiovisual machine evidence, thumbnail index, skill/thumbnail doctrine, and `funeral_fake_death_reversal_integrity`.
+- Hit metrics: 200 shots/median 9.5s/motion .143/brightness .225/1,054 cues; medium 190/13s/.125/.311/2,456; low 127/12s/.119/.324/736.
+- Tests: 616 passed.
+- Next: resume fresh low-subscriber breakout scan and triage any Devin Review findings.

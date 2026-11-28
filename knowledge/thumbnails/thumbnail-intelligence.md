@@ -279,3 +279,7 @@ The two hits use culturally explicit legend typography plus a singular creature/
 ## Verse education-theft packaging
 
 The hit thumbnail physically dramatizes education theft: a parent tugs textbooks from the daughter, the uniformed sister appears as beneficiary, work papers and a rebirth clock clarify the mechanism. The medium luxury-family confrontation is emotionally legible but less object-specific. The low breakfast-vendor image is warm and polished but hides the false-poverty test and class conflict. Reuse: stolen-resource stories need the stolen object visibly contested; this is not CTR proof.
+
+### Maple fake-death funeral lesson
+
+`26p5QeLQzhQ` shows near-perfect ritual/reversal legibility: widow, coffin/portrait, evidence board, police arrest, and public witnesses appear in one frame. The wedding low comparator `K7utjnLZffc` is also visually legible (bride aligned with sanitation-worker parents against angry groom), so discovery cannot be explained by thumbnail readability alone. Use thumbnails to fuse ritual object + proof + reversal + witnesses; treat visual clarity as necessary craft, not guaranteed distribution. See `data/processed/maple_funeral_thumbnail_reference_index.json`.

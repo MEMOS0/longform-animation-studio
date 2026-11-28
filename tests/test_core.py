@@ -5887,3 +5887,13 @@ def test_education_theft_false_poverty_integrity():
  out=ev(p,a,[scene])
  assert out['applies'] and out['score_0_to_1']>.65
  assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
+
+
+def test_funeral_fake_death_reversal_integrity():
+ from studio.funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity as ev
+ p={'logline':'After an anonymous letter warns that her husband staged his death in a car accident to hide in a coffin and escape with his mistress, a wife turns his funeral into revenge while he leaves her with his debts.'}
+ a={'ending_payoff':'The forged death certificate, affair evidence, forensic report, account flows, and witnesses expose the scheme; police arrest the husband for fraud and murder, debts are reversed, and the single protagonist gives a new partner only a chance to prove himself.'}
+ scene={'summary':'The closed coffin, air holes, priest, mourners, funeral director, and unanimous-consent rule make the ritual a public truth arena. She says I know what you are planning and asks for three things: evidence of the affair, the fixer, and a forensic report. Police, media partners, public testimony, scratch marks, and account flows shift belief in stages. She handles the reversal herself while an ally only provides intel.'}
+ out=ev(p,a,[scene])
+ assert out['applies'] and out['score_0_to_1']>.65
+ assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
