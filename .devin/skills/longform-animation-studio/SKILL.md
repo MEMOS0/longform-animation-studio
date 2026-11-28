@@ -822,3 +822,11 @@ For pregnancy/public-denial melodrama, stage the denial inside an opening instit
 
 ### Care-debt fake-relationship serial doctrine
 Validate visible prior competence, concrete dependent-care debt, institutional relationship pressure, explicit rules, public shame reinterpreting care as purchase, procedural evidence reversal, and transformed rule objects. Treat stitched complete-series uploads as binge compilations, not standalone films. See `knowledge/market/drama-encore-care-debt-fake-engagement-serial-compilation.md`.
+
+## Coercive-sacrifice exit-autonomy doctrine
+
+Drama Spotlight comparison (`knowledge/market/drama-spotlight-hit-medium-low-comparison.md`) separates ordinary betrayal/regret from scalable exit-autonomy drama. When family, bloodline, title, alliance, dying wish, or protection rhetoric demands the protagonist's body, career, status, or future, the story should make the betrayal materially visible before the exit: pregnancy report, transferred title, intercepted gifts, signed papers, witnesses. The protagonist should exit early into concrete independent infrastructure (medical research, lab, school, business, legal or craft institution), not merely disappear or fall into another man's protection.
+
+The betrayer must first misread the boundary as a tantrum, ploy, or performance. When apology arrives, cross-examine the entire relational pattern rather than letting one hidden sacrifice, injury, or rescue purchase forgiveness. The rival is not the whole problem; the chooser's entitlement and values are. New romance, if present, is a nonpossessive contrast rather than the reward. End with a concrete closure object or ritual — letter, grave flower, wedding invitation, ring, badge — that makes the boundary irreversible.
+
+Use `coercive_sacrifice_exit_autonomy_integrity` for this spectrum. For lethal irreversible versions, combine it with `fatal_choice_ghost_testimony_integrity`: victim competence is weaponized, rescue constraints are procedural, the victim preserves evidence or agency while dying, legal and moral guilt remain distinct, and the ending refuses reconciliation. These are warnings, not performance predictors.

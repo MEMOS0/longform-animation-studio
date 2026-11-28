@@ -25,3 +25,7 @@ Hit packaging combines pregnancy bodily vulnerability, public luxury shame, the 
 
 ### Drama Encore complete-series packaging lesson
 Drama Encore episodes and the hit compilation share the same luxury-office almost-kiss base thumbnail; the compilation adds “The Complete Series / Episodes 1–6.” Use this as evidence that completeness signaling can alter binge packaging independently of base romantic imagery, without inferring CTR causality.
+
+## Drama Spotlight physical-jeopardy packaging lesson
+
+`data/raw/thumbnails/drama_spotlight/montage.jpg` compares a hit, medium, and low comparator from the same channel. The hit thumbnail encodes altitude, parachute escape, crying pregnancy stakes, and “HE LEFT HER AT 1,000 METERS FOR HIS EX!” in one glance. The medium airport/wedding image is clear but more socially conventional; the low comparator is polished but sells generalized self-choice (“THIS TIME, I CHOOSE ME!”) rather than a specific irreversible dilemma. Treat this as a packaging hypothesis, not CTR proof: visual specificity of irreversible cost may outperform generic empowerment even when all three images are technically polished.
