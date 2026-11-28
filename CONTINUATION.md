@@ -636,3 +636,10 @@ Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15
 - Hit/medium/low metrics: 119 shots/9s/.136/.352/1223 cues; 193/14s/.107/.311/2031; 85/12s/.139/.319/1140.
 - Tests: 620 passed before evidence/report docs.
 - Next: continue fresh breakout scan; handle review findings.
+
+## 2026-11-28 PR8 crossdress review fixed; Paris selected
+
+- Devin Review findings on crossdress validator fixed and triaged in commit `71d1f3a`: explicit gender-opposite disguise applicability, army/family-substitution stakes, positional opening/late checks, and partial-scene outline-ending handling.
+- Full tests now `623 passed`, resolving the prior count anomaly (new regression tests are collected).
+- Next uncovered fresh breakout selected: Paris AI Drama hit `hkswU7fj9zE` (~234k in 1.7d, 2h40m) rebirth/phoenix/black-egg/ancient black dragon. Channel comparator candidates: `Xp1yjZhnU1w` (~1.4k, forbidden mark/pact fantasy) and `-XHKhzR5gWw` (~387, leopard-clan nanny/cubs mind-hearing). Downloads started into external media queue; raw channel metadata saved.
+- Next after rotation: verify downloads, analyze full media and subtitles, compare hit/low within Paris, extract mate-choice/rebirth/creature-value doctrine without overfitting discovery to writing quality.
