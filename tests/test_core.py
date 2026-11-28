@@ -7158,3 +7158,16 @@ def test_pr9_nineteenth_review_life_conditional_and_named_proposal():
     assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is False
     scenes=[{'description':'Anna proposes splitting the check, then Anna pays his check.'}]
     assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is True
+
+
+def test_pr9_twentieth_review_exchange_and_suggestion_scope():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    assert _has_coerced_romance('There is no debt in return for marriage. She says yes.') is True
+    assert _has_coerced_romance('There is no debt, so she says yes to a life together.') is False
+    p={'logline':'Anna is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+    a={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}]}
+    scenes=[{'description':'He proposes to Anna that they split the bill. Then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is True
+    scenes=[{'description':'He kneels and proposes to Anna. Then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is False
