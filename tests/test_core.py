@@ -6849,3 +6849,16 @@ def test_pr9_relic_fifth_review_regressions():
     destructive={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':'They listen for a signal and then destroy the Titan.'}
     assert ev(base,destructive,[])['checks']['climax_prefers_communication_or_calibration_over_conquest'] is False
     assert ev(base,{},[])['checks']['opening_starts_inside_active_expedition_not_exposition'] is True
+
+
+def test_pr9_relic_sixth_review_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('She refuses to destroy the Titan, but he destroys it. They calibrate the key.') is False
+    assert climax('Raiders threaten to destroy the Titan, but the crew listens and calms it.') is True
+    assert climax('They calibrate the key and destroy the ancient mechanical guardian.') is False
+    assert climax('They listen to the Titan and the conflict ends peacefully.') is True
+    assert climax('They calibrate the seals instead of destroying the Titan.') is True

@@ -26,6 +26,25 @@ def _sequence_text(architecture: Any, indexes: list[int]) -> str:
     return _text([sequences[index] for index in indexes if -len(sequences) <= index < len(sequences)])
 
 
+def _active_destructive_force(text: str) -> bool:
+    target_present = bool(re.search(r"titan|guardian|machine|ancient power|engine", text))
+    clauses = [part.strip() for part in re.split(r"[.!?\n]+|\bbut\b|\band then\b|\bthen\b", text) if part.strip()]
+    for clause in clauses:
+        action = re.search(r"\b(?:destroy\w*|kill\w*|defeat\w*)\b", clause)
+        if not action:
+            continue
+        prefix = clause[: action.start()]
+        if re.search(r"instead of|rather than|refus\w* to|choos\w* not to|not to|avoid\w*|prevent\w*", prefix):
+            continue
+        if re.search(r"threaten\w*|vow\w*|promis\w*|plan\w*|intend\w*|try(?:ing)? to|attempt\w*", prefix):
+            continue
+        if re.search(r"\b(?:will|would|could|might|may)\b", prefix):
+            continue
+        if target_present or re.search(r"titan|guardian|machine|ancient power|engine|\bit\b|him|them", clause):
+            return True
+    return False
+
+
 def evaluate_relic_expedition_guardian_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
@@ -47,13 +66,8 @@ def evaluate_relic_expedition_guardian_integrity(
     ]).lower()
     if not end.strip():
         end = full[-max(1, len(full) // 4):]
-    end_without_negated_force = re.sub(
-        r"(?:instead of|rather than|refuse\w* to|choos\w* not to|not to)\s+(?:destroy\w*|kill\w*|defeat\w*)[^.\n]*",
-        " ",
-        end,
-    )
-    climax_force = bool(re.search(r"defeat\w* (?:the )?(?:titan|guardian|machine)[^.\n]*force|destroy\w* (?:the )?(?:titan|guardian|machine)|kill\w* (?:the )?(?:titan|guardian|machine)", end_without_negated_force))
-    climax_restraint = bool(re.search(r"not to control.*calm|calm the|pulse matches|guardian craft|protect|communicat", end))
+    climax_force = _active_destructive_force(end)
+    climax_restraint = bool(re.search(r"not to control.*calm|calm the|pulse matches|guardian craft|protect|listen|communicat", end))
     climax_technical = bool(re.search(r"sequence|calibrat|it's working|working", end))
     checks = {
         "opening_starts_inside_active_expedition_not_exposition": bool(re.search(r"signal|tracks|smoke|steady|almost there|route|entrance|pursuit|hold on|move fast", opening)),
