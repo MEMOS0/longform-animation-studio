@@ -870,3 +870,6 @@ When compressing a 45–120 minute dignity/romance mechanism into 15–30 minute
 ## Reversible domestic labor under consent
 
 A domestic act exploitative under coercion can become proof of healing when repeated under explicit choice. Restore professional identity before romantic reward, frame ex regression as extraction of unpaid cook/nurse/nanny labor, make caregiving vulnerability mutual, and climax with public self-naming rather than wealth display. See `knowledge/market/hushfall-longform-caregiving-autonomy-hit-low-comparison.md`.
+
+## Embodied sensory-competence action doctrine
+For action/adventure animation, prefer a protagonist whose memorable competence has a visible sensory procedure and cost (hearing breath/heartbeat, reading vibration, wind, timing, footwork) over interchangeable artifact or status power. Align title/thumbnail/opening/training/climax on that same competence object chain, and connect violence to protection or liberation. Do not imitate repackaged live-action fragment truncation; this doctrine is packaging/mechanism evidence, not a closure exemption. See `knowledge/market/kingly-kungfu-sensory-competence-action-hit-medium-low-comparison.md`.

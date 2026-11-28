@@ -794,3 +794,6 @@ Completed Nightfall hit/medium/aged-low comparison for `qVXG1XlPYcw`, `GJK-iy4jP
 ## 2026-11-28 compressed dignity checkpoint
 
 Completed Hushfall `Hv8PNJrmsgA` long-form comparison and Beyond Black & Gold `025_DDWiohg` vs `LERWEsVkh80` compressed hit/low analysis. Key doctrine: compression removes subplot width, not the causal object chain; low ranch film is a strong anti-overfit counterexample validating elder-care/procedural doctrine. No new validator added because overlap is covered by service dignity, elder remittance, labor romance, and dignified-labor validators. Tests were 693 passed after latest review fixes. Next: triage current review if needed; then choose next uncovered fresh breakout lead, prioritizing novel rather than duplicate hidden-billionaire mechanisms.
+
+## 2026-11-28 Kingly Kung Fu sensory-competence checkpoint
+Completed `20M5XdFPr7I` hit / `msyn8ytI-d0` medium / `vWxm79RpHpE` early-low comparison. Key output: embodied sensory competence and title-image alignment are reusable action-design mechanisms; all three are repackaged live-action fragments with unresolved endings, so they are not evidence against causal closure. Tests 697 passed after latest review fixes. Next: triage new review if present, otherwise continue fresh breakout dedupe with non-repackaged low-subscriber fiction.

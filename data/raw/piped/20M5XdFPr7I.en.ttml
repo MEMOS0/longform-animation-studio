@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:00.300" end="00:00:01.000" style="s2">Hurry up.</p>
+<p begin="00:00:02.566" end="00:00:03.266" style="s2">Go!</p>
+<p begin="00:00:05.666" end="00:00:06.433" style="s2">Go!</p>
+<p begin="00:00:08.066" end="00:00:09.333" style="s2">Don&#39;t dawdle!</p>
+<p begin="00:00:09.866" end="00:00:10.400" style="s2">Go!</p>
+<p begin="00:00:11.900" end="00:00:13.166" style="s2">Hurry up. Go!</p>
+<p begin="00:00:39.200" end="00:00:39.866" style="s2">Brother</p>
+<p begin="00:00:56.533" end="00:00:57.600" style="s2">.</p>
+<p begin="00:00:57.666" end="00:00:59.400" style="s2">Good!</p>
+<p begin="00:00:59.433" end="00:00:59.866" style="s2">Good!</p>
+<p begin="00:00:59.866" end="00:01:00.366" style="s2">Good!</p>
+<p begin="00:01:03.766" end="00:01:05.300" style="s2">Bravo</p>
+<p begin="00:01:05.333" end="00:01:06.966" style="s2">!</p>
+<p begin="00:01:07.000" end="00:01:08.800" style="s2">Brother, what good archery skills.</p>
+<p begin="00:01:23.533" end="00:01:24.766" style="s2">In</p>
+<p begin="00:01:24.800" end="00:01:26.033" style="s2">the</p>
+<p begin="00:01:27.866" end="00:01:31.933" style="s2">whole Ming,</p>
+<p begin="00:01:33.066" end="00:01:36.266" style="s2">no one can shoot like you</p>
+<p begin="00:01:37.133" end="00:01:39.566" style="s2">.</p>
+<p begin="00:01:40.433" end="00:01:42.533" style="s2">What</p>
+<p begin="00:01:48.866" end="00:01:50.900" style="s2">? didn&#39;t expect a blind woman like you</p>
+<p begin="00:01:51.466" end="00:01:53.166" style="s2">to have such knowledge.</p>
+<p begin="00:01:54.133" end="00:01:56.966" style="s2">You think your archery skills are better than mine?</p>
+<p begin="00:01:57.500" end="00:01:58.966" style="s2">I&#39;m a blind woman.</p>
+<p begin="00:01:59.433" end="00:02:00.666" style="s2">How can I shoot arrows?</p>
+<p begin="00:02:03.233" end="00:02:05.433" style="s2">Ming</p>
+<p begin="00:02:05.466" end="00:02:07.233" style="s2">is full of talents.</p>
+<p begin="00:02:07.266" end="00:02:10.466" style="s2">There are many extraordinary people. What</p>
+<p begin="00:02:14.100" end="00:02:16.700" style="s2">&#39;s impossible about a blind person shooting arrows?</p>
+<p begin="00:02:21.233" end="00:02:23.533" style="s2">If</p>
+<p begin="00:02:24.800" end="00:02:27.833" style="s2">you can also shoot two birds with one</p>
+<p begin="00:02:28.566" end="00:02:30.066" style="s2">arrow</p>
+<p begin="00:03:27.100" end="00:03:28.600" style="s2">,</p>
+<p begin="00:03:28.633" end="00:03:29.233" style="s2">I</p>
+<p begin="00:03:29.300" end="00:03:30.666" style="s2">&#39;ll</p>
+<p begin="00:03:30.700" end="00:03:31.700" style="s2">let</p>
+<p begin="00:03:31.733" end="00:03:32.366" style="s2">you</p>
+<p begin="00:03:32.400" end="00:03:32.900" style="s2">guys</p>
+<p begin="00:03:35.500" end="00:03:39.266" style="s2">go</p>
+<p begin="00:03:39.300" end="00:03:40.933" style="s2">home</p>
+<p begin="00:03:41.300" end="00:03:41.966" style="s2">.</p>
+<p begin="00:03:43.500" end="00:03:44.766" style="s2">archery skills.</p>
+<p begin="00:03:52.200" end="00:03:54.366" style="s2">Can we go now?</p>
+<p begin="00:03:56.533" end="00:03:58.033" style="s2">Boss, Miss is here.</p>
+<p begin="00:03:58.066" end="00:03:59.066" style="s2">What should we do?</p>
+<p begin="00:04:09.466" end="00:04:11.100" style="s2">Miss, what brings you here?</p>
+<p begin="00:04:11.166" end="00:04:12.600" style="s2">Did you go to Qingshui Village?</p>
+<p begin="00:04:12.600" end="00:04:13.333" style="s2">Yes.</p>
+<p begin="00:04:13.433" end="00:04:14.466" style="s2">The captives are right ahead.</p>
+<p begin="00:04:14.466" end="00:04:15.766" style="s2">I was about to take them on board.</p>
+<p begin="00:04:15.766" end="00:04:18.200" style="s2">Have you seen a boy carrying a bow and arrows?</p>
+<p begin="00:04:19.233" end="00:04:20.100" style="s2">No.</p>
+<p begin="00:04:20.166" end="00:04:21.300" style="s2">Think</p>
+<p begin="00:04:21.366" end="00:04:22.633" style="s2">carefully.</p>
+<p begin="00:04:22.666" end="00:04:23.600" style="s2">If you kill him,</p>
+<p begin="00:04:28.066" end="00:04:30.866" style="s2">I&#39;ll kill you.</p>
+<p begin="00:04:31.000" end="00:04:31.733" style="s2">You</p>
+<p begin="00:05:14.000" end="00:05:14.866" style="s2">&#39;ve</p>
+<p begin="00:05:20.766" end="00:05:23.400" style="s2">seen someone</p>
+<p begin="00:05:25.500" end="00:05:27.033" style="s2">wearing</p>
+<p begin="00:05:27.566" end="00:05:28.833" style="s2">this longevity</p>
+<p begin="00:05:29.833" end="00:05:30.533" style="s2">lock</p>
+<p begin="00:05:31.266" end="00:05:33.366" style="s2">? lady.</p>
+<p begin="00:05:33.466" end="00:05:35.100" style="s2">I promised to let them go home.</p>
+<p begin="00:05:35.266" end="00:05:36.333" style="s2">But don&#39;t worry.</p>
+<p begin="00:05:36.366" end="00:05:37.800" style="s2">I&#39;ll go catch some other people</p>
+<p begin="00:05:37.833" end="00:05:40.433" style="s2">from other villages to fill the gap in numbers.</p>
+<p begin="00:05:41.833" end="00:05:43.933" style="s2">Although Japan is a small place,</p>
+<p begin="00:05:44.633" end="00:05:47.333" style="s2">but we Japanese always keep our word.</p>
+<p begin="00:05:48.866" end="00:05:49.766" style="s2">Thank you, Miss.</p>
+<p begin="00:06:00.133" end="00:06:01.266" style="s2">Get</p>
+<p begin="00:06:01.566" end="00:06:02.733" style="s2">lost .</p>
+<p begin="00:06:02.733" end="00:06:03.933" style="s2">If it weren&#39;t for this lady,</p>
+<p begin="00:06:06.166" end="00:06:07.366" style="s2">you would all be</p>
+<p begin="00:06:11.266" end="00:06:11.900" style="s2">dead</p>
+<p begin="00:06:11.900" end="00:06:13.300" style="s2">.</p>
+<p begin="00:06:13.300" end="00:06:14.366" style="s2">Thank</p>
+<p begin="00:06:14.533" end="00:06:15.533" style="s2">you</p>
+<p begin="00:06:15.566" end="00:06:16.633" style="s2">,</p>
+<p begin="00:06:16.633" end="00:06:17.633" style="s2">Xiaoping</p>
+<p begin="00:06:17.666" end="00:06:18.666" style="s2">.</p>
+<p begin="00:06:20.166" end="00:06:21.466" style="s2">that easy!</p>
+<p begin="00:06:26.466" end="00:06:27.266" style="s2">Miss.</p>
+<p begin="00:06:28.866" end="00:06:30.600" style="s2">Do you see that stream?</p>
+<p begin="00:06:31.966" end="00:06:33.966" style="s2">I&#39;ll shoot as soon as you leave.</p>
+<p begin="00:06:34.000" end="00:06:35.933" style="s2">Whoever runs across that stream</p>
+<p begin="00:06:37.766" end="00:06:39.100" style="s2">can go home.</p>
+<p begin="00:06:40.266" end="00:06:43.566" style="s2">This time, I&#39;ll keep my promise.</p>
+<p begin="00:06:44.700" end="00:06:45.400" style="s2">Miss!</p>
+<p begin="00:06:46.300" end="00:06:48.266" style="s2">I never said I wouldn&#39;t let them go.</p>
+<p begin="00:06:48.900" end="00:06:50.566" style="s2">They just have to pay a price.</p>
+<p begin="00:06:51.700" end="00:06:52.800" style="s2">Get ready to shoot.</p>
+<p begin="00:06:59.633" end="00:07:03.333" style="s2">Run! Bu, run</p>
+<p begin="00:07:05.433" end="00:07:06.766" style="s2">!</p>
+<p begin="00:07:10.566" end="00:07:11.666" style="s2">Hurry</p>
+<p begin="00:09:36.666" end="00:09:37.666" style="s2">Miss</p>
+<p begin="00:09:40.833" end="00:09:42.900" style="s2">!</p>
+<p begin="00:09:44.000" end="00:09:46.100" style="s2">She</p>
+<p begin="00:09:46.833" end="00:09:49.033" style="s2">&#39;s</p>
+<p begin="00:09:50.566" end="00:09:52.866" style="s2">already</p>
+<p begin="00:09:53.466" end="00:09:54.366" style="s2">across that stream</p>
+<p begin="00:09:55.800" end="00:09:56.633" style="s2">.</p>
+<p begin="00:10:04.200" end="00:10:05.666" style="s2">That</p>
+<p begin="00:10:06.566" end="00:10:08.233" style="s2">woman</p>
+<p begin="00:10:09.766" end="00:10:12.833" style="s2">is</p>
+<p begin="00:10:13.966" end="00:10:15.666" style="s2">extremely</p>
+<p begin="00:10:16.233" end="00:10:17.866" style="s2">intelligent</p>
+<p begin="00:10:19.866" end="00:10:21.266" style="s2">.</p>
+<p begin="00:10:33.833" end="00:10:36.500" style="s2">don&#39;t want to die.</p>
+<p begin="00:10:36.533" end="00:10:37.766" style="s2">Nor do I want you to die.</p>
+<p begin="00:10:38.266" end="00:10:40.200" style="s2">Kill me if you want.</p>
+<p begin="00:11:15.433" end="00:11:17.266" style="s2">Miss, please withdraw your order</p>
+<p begin="00:11:17.633" end="00:11:19.000" style="s2">to uphold our dignity.</p>
+<p begin="00:11:19.366" end="00:11:20.366" style="s2">I told you,</p>
+<p begin="00:11:21.666" end="00:11:23.000" style="s2">if you disobey my order,</p>
+<p begin="00:11:24.700" end="00:11:26.000" style="s2">all of you will die.</p>
+<p begin="00:11:42.166" end="00:11:42.766" style="s2">Let&#39;s go.</p>
+<p begin="00:14:54.633" end="00:14:55.400" style="s2">Xiaoping!</p>
+<p begin="00:14:59.000" end="00:15:00.000" style="s2">Xiaoping!</p>
+<p begin="00:15:00.433" end="00:15:01.433" style="s2">Xiaoping!</p>
+<p begin="00:15:02.066" end="00:15:03.000" style="s2">Hai!</p>
+<p begin="00:15:04.433" end="00:15:05.766" style="s2">Hai!</p>
+<p begin="00:15:05.800" end="00:15:07.033" style="s2">Xiaoping!</p>
+<p begin="00:15:07.100" end="00:15:08.233" style="s2">Xiaoping!</p>
+<p begin="00:15:08.300" end="00:15:09.366" style="s2">Hai!</p>
+<p begin="00:15:09.900" end="00:15:11.000" style="s2">Hai!</p>
+<p begin="00:15:32.233" end="00:15:34.433" style="s2">Xiaoping! Xiaoping!</p>
+<p begin="00:16:39.900" end="00:16:41.100" style="s2">We must leave now.</p>
+<p begin="00:16:41.666" end="00:16:43.133" style="s2">We&#39;ll die if we stay here.</p>
+<p begin="00:16:43.866" end="00:16:46.800" style="s2">But the villagers are still in their hands.</p>
+<p begin="00:16:46.900" end="00:16:48.366" style="s2">We must save them!</p>
+<p begin="00:16:48.433" end="00:16:49.666" style="s2">There are too many of them.</p>
+<p begin="00:16:49.666" end="00:16:51.900" style="s2">I can&#39;t save them all. I can only save you.</p>
+<p begin="00:16:55.266" end="00:16:56.800" style="s2">If</p>
+<p begin="00:16:57.966" end="00:16:59.600" style="s2">they are all dead,</p>
+<p begin="00:17:02.566" end="00:17:05.733" style="s2">we</p>
+<p begin="00:17:12.433" end="00:17:13.333" style="s2">&#39;ll</p>
+<p begin="00:17:14.100" end="00:17:15.300" style="s2">be too guilty to live on. If you don&#39;t save</p>
+<p begin="00:17:18.666" end="00:17:19.400" style="s2">them</p>
+<p begin="00:17:20.100" end="00:17:21.200" style="s2">,</p>
+<p begin="00:17:22.500" end="00:17:23.600" style="s2">I will</p>
+<p begin="00:19:27.633" end="00:19:28.733" style="s2">.</p>
+<p begin="00:19:29.700" end="00:19:31.933" style="s2">I&#39;ll spare your life.</p>
+<p begin="00:19:35.266" end="00:19:36.533" style="s2">You are sheep.</p>
+<p begin="00:19:36.700" end="00:19:37.933" style="s2">We are wolves.</p>
+<p begin="00:19:37.933" end="00:19:39.766" style="s2">Wolves are born to eat sheep.</p>
+<p begin="00:19:40.566" end="00:19:43.300" style="s2">This world is unfair.</p>
+<p begin="00:19:46.666" end="00:19:48.500" style="s2">Your archery skills are amazing.</p>
+<p begin="00:19:49.066" end="00:19:52.000" style="s2">If you follow me, you&#39;ll become a great hero.</p>
+<p begin="00:19:52.066" end="00:19:53.266" style="s2">Nonsense!</p>
+<p begin="00:21:52.433" end="00:21:55.100" style="s2">Only those who bear</p>
+<p begin="00:21:55.966" end="00:21:58.500" style="s2">the people in mind</p>
+<p begin="00:21:58.533" end="00:22:00.200" style="s2">can win</p>
+<p begin="00:22:00.233" end="00:22:02.100" style="s2">the</p>
+<p begin="00:22:02.766" end="00:22:05.433" style="s2">hearts of the people, gather</p>
+<p begin="00:22:06.333" end="00:22:08.900" style="s2">the strength of them,</p>
+<p begin="00:22:08.933" end="00:22:10.533" style="s2">and</p>
+<p begin="00:22:10.733" end="00:22:12.566" style="s2">achieve</p>
+<p begin="00:22:13.300" end="00:22:15.933" style="s2">great achievements.</p>
+<p begin="00:22:16.833" end="00:22:19.400" style="s2">hearts of the people,</p>
+<p begin="00:22:19.433" end="00:22:21.233" style="s2">gather the strength of them,</p>
+<p begin="00:22:21.266" end="00:22:23.133" style="s2">and achieve great achievements.</p>
+<p begin="00:22:23.800" end="00:22:26.700" style="s2">Only those who bear the people in mind</p>
+<p begin="00:22:27.333" end="00:22:29.800" style="s2">can win the hearts of the people,</p>
+<p begin="00:22:29.866" end="00:22:31.866" style="s2">gather the strength of them...</p>
+<p begin="00:23:22.366" end="00:23:23.766" style="s2">What a beauty.</p>
+<p begin="00:23:25.900" end="00:23:27.700" style="s2">However, you&#39;re blind.</p>
+<p begin="00:23:31.500" end="00:23:33.633" style="s2">Hai won&#39;t like you.</p>
+<p begin="00:23:34.966" end="00:23:36.300" style="s2">Let him go.</p>
+<p begin="00:23:41.566" end="00:23:42.666" style="s2">Miss,</p>
+<p begin="00:23:44.933" end="00:23:46.933" style="s2">I can only live for one year.</p>
+<p begin="00:23:48.133" end="00:23:50.600" style="s2">Can</p>
+<p begin="00:23:52.666" end="00:23:54.800" style="s2">you let Hai accompany me for a year?</p>
+<p begin="00:23:56.233" end="00:23:59.133" style="s2">You</p>
+<p begin="00:24:09.166" end="00:24:10.766" style="s2">are a murderer</p>
+<p begin="00:24:12.100" end="00:24:14.100" style="s2">.</p>
+<p begin="00:24:16.633" end="00:24:18.600" style="s2">You</p>
+<p begin="00:24:19.466" end="00:24:21.166" style="s2">&#39;d</p>
+<p begin="00:24:21.400" end="00:24:22.466" style="s2">better pray not to see Hai</p>
+<p begin="00:24:48.666" end="00:24:50.533" style="s2">.</p>
+<p begin="00:24:51.833" end="00:24:52.833" style="s2">not you.</p>
+<p begin="00:24:54.933" end="00:24:57.233" style="s2">How could he love a blind girl?</p>
+<p begin="00:24:59.433" end="00:25:00.766" style="s2">Stop dreaming.</p>
+<p begin="00:25:05.166" end="00:25:06.466" style="s2">You don&#39;t believe me?</p>
+<p begin="00:25:08.600" end="00:25:10.566" style="s2">I&#39;ll show you how Hai</p>
+<p begin="00:25:12.233" end="00:25:13.700" style="s2">comes to me,</p>
+<p begin="00:25:14.566" end="00:25:16.133" style="s2">lives happily with me,</p>
+<p begin="00:25:18.200" end="00:25:19.800" style="s2">and never separates from me.</p>
+<p begin="00:25:25.200" end="00:25:26.933" style="s2">Now I think</p>
+<p begin="00:25:29.833" end="00:25:32.133" style="s2">being unable to be with the person you love</p>
+<p begin="00:25:36.466" end="00:25:37.966" style="s2">is more painful than death.</p>
+<p begin="00:25:58.000" end="00:25:58.633" style="s2">Go!</p>
+<p begin="00:25:58.666" end="00:25:59.233" style="s2">Hurry!</p>
+<p begin="00:25:59.533" end="00:26:00.033" style="s2">Let&#39;s go.</p>
+<p begin="00:26:18.266" end="00:26:18.933" style="s2">Miss</p>
+<p begin="00:26:19.133" end="00:26:19.666" style="s2">.</p>
+<p begin="00:26:20.933" end="00:26:21.633" style="s2">Miss.</p>
+<p begin="00:26:22.166" end="00:26:22.766" style="s2">Miss</p>
+<p begin="00:26:23.633" end="00:26:24.366" style="s2">.</p>
+<p begin="00:26:25.800" end="00:26:26.700" style="s2">Miss. Miss !</p>
+<p begin="00:26:47.800" end="00:26:48.700" style="s2">Don&#39;t touch her.</p>
+<p begin="00:26:49.233" end="00:26:49.733" style="s2">Bring</p>
+<p begin="00:27:17.766" end="00:27:18.366" style="s2">me</p>
+<p begin="00:27:26.233" end="00:27:28.533" style="s2">wine</p>
+<p begin="00:27:29.000" end="00:27:29.900" style="s2">.</p>
+<p begin="00:27:30.700" end="00:27:32.600" style="s2">now on.</p>
+<p begin="00:27:42.900" end="00:27:43.600" style="s2">Hurry up.</p>
+<p begin="00:28:14.233" end="00:28:16.033" style="s2">It&#39;s an arrow through the heart,</p>
+<p begin="00:28:16.466" end="00:28:17.333" style="s2">isn&#39;t it?</p>
+<p begin="00:28:18.033" end="00:28:18.766" style="s2">Yes.</p>
+<p begin="00:28:20.166" end="00:28:22.666" style="s2">How could there be such great archery skills?</p>
+<p begin="00:28:33.566" end="00:28:36.766" style="s2">The grass was suddenly swayed by the wind in the dim woods.</p>
+<p begin="00:28:36.866" end="00:28:40.066" style="s2">The general thought that was a wild beast, and hastened to shoot with his bow.</p>
+<p begin="00:28:40.066" end="00:28:42.366" style="s2">When people went to search for the arrow at dawn,</p>
+<p begin="00:28:42.366" end="00:28:45.366" style="s2">they found it had sunk deep into the prongs of the rock.</p>
+<p begin="00:28:45.933" end="00:28:47.133" style="s2">What are you reading?</p>
+<p begin="00:28:48.966" end="00:28:52.300" style="s2">It is said that the Flying General of the Han Dynasty, Li Guang</p>
+<p begin="00:28:52.333" end="00:28:54.966" style="s2">had a bow named Dahuang.</p>
+<p begin="00:28:55.733" end="00:28:57.133" style="s2">It had amazing strength.</p>
+<p begin="00:28:57.533" end="00:29:00.566" style="s2">It can shoot arrows into a stone.</p>
+<p begin="00:29:01.133" end="00:29:02.600" style="s2">But it&#39;s just a legend.</p>
+<p begin="00:29:03.333" end="00:29:06.366" style="s2">His arrow was powerful and fast.</p>
+<p begin="00:29:06.900" end="00:29:08.500" style="s2">It was like a meteor falling.</p>
+<p begin="00:29:09.100" end="00:29:11.833" style="s2">People without 200 catties of tiger-like strength couldn&#39;t draw it.</p>
+<p begin="00:29:11.866" end="00:29:13.900" style="s2">200 catties of tiger-like strength?</p>
+<p begin="00:29:14.966" end="00:29:15.766" style="s2">Impossible.</p>
+<p begin="00:29:16.366" end="00:29:19.933" style="s2">When one</p>
+<p begin="00:29:19.933" end="00:29:22.233" style="s2">concentrates his whole intention on one point,</p>
+<p begin="00:29:22.266" end="00:29:23.966" style="s2">he will be able to unleash his</p>
+<p begin="00:29:24.100" end="00:29:25.800" style="s2">strongest</p>
+<p begin="00:29:26.166" end="00:29:27.466" style="s2">power</p>
+<p begin="00:29:29.233" end="00:29:30.366" style="s2">.</p>
+<p begin="00:29:31.266" end="00:29:33.666" style="s2">Ming?</p>
+<p begin="00:29:34.333" end="00:29:35.233" style="s2">It&#39;s Hai.</p>
+<p begin="00:29:36.900" end="00:29:38.000" style="s2">Hai is here.</p>
+<p begin="00:29:41.266" end="00:29:42.866" style="s2">Your time is up.</p>
+<p begin="00:29:43.866" end="00:29:44.766" style="s2">Hide!</p>
+<p begin="00:31:25.833" end="00:31:26.833" style="s2">I told you</p>
+<p begin="00:31:27.633" end="00:31:29.000" style="s2">that we were wolves</p>
+<p begin="00:31:29.100" end="00:31:30.400" style="s2">and you were sheep.</p>
+<p begin="00:31:31.166" end="00:31:33.500" style="s2">Wolves are born to eat sheep.</p>
+<p begin="00:31:34.433" end="00:31:35.833" style="s2">No matter how hard you try to escape,</p>
+<p begin="00:31:35.866" end="00:31:37.500" style="s2">you can&#39;t escape your fate.</p>
+<p begin="00:31:38.900" end="00:31:40.900" style="s2">Just like the grass.</p>
+<p begin="00:31:40.966" end="00:31:44.033" style="s2">Where it falls depends on the direction of the wind.</p>
+<p begin="00:31:47.733" end="00:31:48.533" style="s2">Hai.</p>
+<p begin="00:32:45.566" end="00:32:49.666" style="s2">Distinguishing directions by hearing sounds is a long-lost archery technique.</p>
+<p begin="00:32:49.700" end="00:32:51.833" style="s2">You need to avoid the distractions</p>
+<p begin="00:32:52.000" end="00:32:55.600" style="s2">and feel the opponent&#39;s breaths and heartbeats with your heart.</p>
+<p begin="00:33:38.900" end="00:33:40.133" style="s2">You are not wolves,</p>
+<p begin="00:33:41.733" end="00:33:43.000" style="s2">nor are we sheep.</p>
+<p begin="00:33:44.666" end="00:33:46.000" style="s2">We are all humans.</p>
+<p begin="00:33:48.100" end="00:33:49.833" style="s2">How can we eat one another?</p>
+<p begin="00:34:33.066" end="00:34:34.300" style="s2">Hai,</p>
+<p begin="00:34:35.733" end="00:34:39.766" style="s2">am I pretty?</p>
+<p begin="00:34:41.866" end="00:34:42.566" style="s2">Yes.</p>
+<p begin="00:34:44.566" end="00:34:46.766" style="s2">You are the prettiest girl in the world.</p>
+<p begin="00:34:51.566" end="00:34:56.866" style="s2">Will</p>
+<p begin="00:34:58.200" end="00:34:58.900" style="s2">you</p>
+<p begin="00:35:00.000" end="00:35:01.033" style="s2">marry</p>
+<p begin="00:35:17.166" end="00:35:21.866" style="s2">me</p>
+<p begin="00:35:24.333" end="00:35:30.766" style="s2">? I</p>
+<p begin="00:36:46.466" end="00:36:49.900" style="s2">will</p>
+<p begin="00:36:52.933" end="00:36:55.333" style="s2">.</p>
+<p begin="00:37:30.866" end="00:37:32.133" style="s2">Xiaoping said</p>
+<p begin="00:37:32.166" end="00:37:34.900" style="s2">there was a general named Qi Jiguang in Ming.</p>
+<p begin="00:37:35.266" end="00:37:38.600" style="s2">He is leading his brave soldiers</p>
+<p begin="00:37:38.633" end="00:37:40.433" style="s2">to fight the enemies at Mount Long.</p>
+<p begin="00:37:40.466" end="00:37:41.200" style="s2">She said</p>
+<p begin="00:37:41.900" end="00:37:45.866" style="s2">that&#39;s where the good men should go.</p>
+<p begin="00:38:07.700" end="00:38:11.933" style="s2">Uh-huh.</p>
+<p begin="00:38:16.866" end="00:38:17.933" style="s2">Hey</p>
+<p begin="00:39:05.233" end="00:39:05.866" style="s2">,</p>
+<p begin="00:39:07.200" end="00:39:07.800" style="s2">hey.</p>
+<p begin="00:39:08.200" end="00:39:09.000" style="s2">Good job.</p>
+<p begin="00:39:09.000" end="00:39:09.633" style="s2">Let</p>
+<p begin="00:39:31.366" end="00:39:32.233" style="s2">are we going?</p>
+<p begin="00:39:34.966" end="00:39:35.766" style="s2">Home</p>
+<p begin="00:39:36.800" end="00:39:37.900" style="s2">. Let</p>
+<p begin="00:39:37.933" end="00:39:39.066" style="s2">&#39;s</p>
+<p begin="00:39:39.100" end="00:39:40.066" style="s2">go</p>
+<p begin="00:39:40.100" end="00:39:41.233" style="s2">home</p>
+<p begin="00:39:41.300" end="00:39:43.566" style="s2">! Hai</p>
+<p begin="00:39:43.633" end="00:39:46.133" style="s2">. to death.</p>
+<p begin="00:39:46.333" end="00:39:48.000" style="s2">Since you excel in archery,</p>
+<p begin="00:39:48.366" end="00:39:50.200" style="s2">help me shoot the wolf to death tonight.</p>
+<p begin="00:39:50.233" end="00:39:51.133" style="s2">Aunt,</p>
+<p begin="00:39:51.200" end="00:39:52.633" style="s2">you have such a bad memory.</p>
+<p begin="00:39:52.900" end="00:39:54.366" style="s2">Last</p>
+<p begin="00:39:54.400" end="00:39:56.266" style="s2">time, you lost one of your sheep</p>
+<p begin="00:39:56.266" end="00:39:58.366" style="s2">and insisted that Bu stole and ate it.</p>
+<p begin="00:39:58.366" end="00:40:00.300" style="s2">You scolded me in front of our house for a long time,</p>
+<p begin="00:40:00.333" end="00:40:01.200" style="s2">saying</p>
+<p begin="00:40:01.400" end="00:40:03.866" style="s2">that</p>
+<p begin="00:40:04.233" end="00:40:06.766" style="s2">my</p>
+<p begin="00:40:06.866" end="00:40:09.466" style="s2">whole</p>
+<p begin="00:40:09.500" end="00:40:11.966" style="s2">family</p>
+<p begin="00:40:12.833" end="00:40:13.600" style="s2">were</p>
+<p begin="00:40:13.666" end="00:40:15.066" style="s2">thieves</p>
+<p begin="00:40:28.100" end="00:40:28.800" style="s2">.</p>
+<p begin="00:40:43.766" end="00:40:45.000" style="s2">What&#39;s wrong with her?</p>
+<p begin="00:41:06.166" end="00:41:06.900" style="s2">Hey,</p>
+<p begin="00:41:07.600" end="00:41:10.100" style="s2">your hairpin is too old. I&#39;ll buy you a new one.</p>
+<p begin="00:41:12.133" end="00:41:13.000" style="s2">No need.</p>
+<p begin="00:41:14.300" end="00:41:15.766" style="s2">I can&#39;t see it.</p>
+<p begin="00:41:15.800" end="00:41:16.900" style="s2">I can see it.</p>
+<p begin="00:41:16.933" end="00:41:18.000" style="s2">Others can see it.</p>
+<p begin="00:41:18.766" end="00:41:20.800" style="s2">I hunted several wild rabbits today. I</p>
+<p begin="00:41:21.166" end="00:41:22.600" style="s2">&#39;ll take them to the town</p>
+<p begin="00:41:22.633" end="00:41:24.300" style="s2">and sell the rabbit skin tomorrow</p>
+<p begin="00:41:24.300" end="00:41:25.700" style="s2">to</p>
+<p begin="00:41:28.566" end="00:41:29.600" style="s2">get you a</p>
+<p begin="00:41:30.533" end="00:41:32.200" style="s2">gold</p>
+<p begin="00:41:33.033" end="00:41:34.833" style="s2">hairpin</p>
+<p begin="00:41:49.233" end="00:41:51.333" style="s2">.</p>
+<p begin="00:41:52.033" end="00:41:53.833" style="s2">people in this world</p>
+<p begin="00:41:53.933" end="00:41:54.966" style="s2">It&#39;s you and Abu</p>
+<p begin="00:41:55.600" end="00:41:56.400" style="s2">other</p>
+<p begin="00:41:58.733" end="00:41:59.800" style="s2">No good stuff</p>
+<p begin="00:42:01.033" end="00:42:02.333" style="s2">Your eyes are too small.</p>
+<p begin="00:42:03.133" end="00:42:04.700" style="s2">That&#39;s not very nice.</p>
+<p begin="00:42:06.300" end="00:42:07.766" style="s2">I was a nomad.</p>
+<p begin="00:42:07.833" end="00:42:08.900" style="s2">suffer</p>
+<p begin="00:42:10.433" end="00:42:12.333" style="s2">At that time, I saw the world clearly</p>
+<p begin="00:42:12.800" end="00:42:14.000" style="s2">Then I swore</p>
+<p begin="00:42:14.500" end="00:42:16.333" style="s2">I will treat whoever is nice to me.</p>
+<p begin="00:42:17.100" end="00:42:18.133" style="s2">Anyone who hurts me</p>
+<p begin="00:42:18.900" end="00:42:20.400" style="s2">I&#39;ll give it back double</p>
+<p begin="00:42:27.600" end="00:42:28.966" style="s2">Bai has grown so big</p>
+<p begin="00:42:29.900" end="00:42:31.033" style="s2">He&#39;s a kid.</p>
+<p begin="00:42:31.600" end="00:42:32.733" style="s2">I&#39;m 18.</p>
+<p begin="00:42:33.800" end="00:42:35.100" style="s2">Who said I was a child?</p>
+<p begin="00:42:41.033" end="00:42:43.400" style="s2">When can I draw this bow?</p>
+<p begin="00:42:44.400" end="00:42:46.566" style="s2">This is a 100-kilogram bow</p>
+<p begin="00:42:46.733" end="00:42:48.166" style="s2">Non-tiger power cannot be</p>
+<p begin="00:42:49.033" end="00:42:52.900" style="s2">In today&#39;s world, only my father can pull it away</p>
+<p begin="00:42:54.500" end="00:42:56.500" style="s2">I&#39;m going to draw this bow sooner or later</p>
+<p begin="00:42:57.400" end="00:42:59.500" style="s2">When you can draw this bow</p>
+<p begin="00:43:00.233" end="00:43:03.166" style="s2">You are a true adult</p>
+<p begin="00:43:19.333" end="00:43:23.433" style="s2">[Xiangshan Town]</p>
+<p begin="00:43:40.033" end="00:43:41.933" style="s2">This is made of pure gold.</p>
+<p begin="00:43:42.000" end="00:43:42.833" style="s2">Buy</p>
+<p begin="00:43:44.400" end="00:43:45.133" style="s2">a pair?</p>
+<p begin="00:43:45.166" end="00:43:46.600" style="s2">How</p>
+<p begin="00:43:50.566" end="00:43:52.500" style="s2">much</p>
+<p begin="00:43:52.733" end="00:43:53.566" style="s2">?</p>
+<p begin="00:45:13.800" end="00:45:14.400" style="s2">.</p>
+<p begin="00:45:19.233" end="00:45:20.500" style="s2">Okay</p>
+<p begin="00:45:20.533" end="00:45:21.933" style="s2">.</p>
+<p begin="00:45:22.133" end="00:45:23.333" style="s2">do wrong?</p>
+<p begin="00:45:24.800" end="00:45:26.866" style="s2">If I had been one more step late, you</p>
+<p begin="00:45:27.866" end="00:45:30.300" style="s2">would have been killed by these Ming people.</p>
+<p begin="00:45:31.000" end="00:45:33.666" style="s2">I&#39;ll sooner die or later. It doesn&#39;t matter.</p>
+<p begin="00:45:45.333" end="00:45:46.600" style="s2">How is my father?</p>
+<p begin="00:45:48.133" end="00:45:49.900" style="s2">You went out without permission.</p>
+<p begin="00:45:49.933" end="00:45:53.066" style="s2">The chief misses you</p>
+<p begin="00:45:53.100" end="00:45:55.066" style="s2">day and night and is so worried about you.</p>
+<p begin="00:45:55.066" end="00:45:58.566" style="s2">Please return to the chief as soon as possible.</p>
+<p begin="00:45:59.200" end="00:46:00.433" style="s2">[Wine]</p>
+<p begin="00:46:00.433" end="00:46:02.900" style="s2">[</p>
+<p begin="00:46:19.733" end="00:46:21.733" style="s2">Wanli</p>
+<p begin="00:46:23.133" end="00:46:25.933" style="s2">Restaurant</p>
+<p begin="00:46:28.200" end="00:46:31.033" style="s2">] Stop</p>
+<p begin="00:46:32.033" end="00:46:32.900" style="s2">kneeling</p>
+<p begin="00:46:40.333" end="00:46:43.033" style="s2">.</p>
+<p begin="00:46:48.000" end="00:46:50.666" style="s2">wolf.</p>
+<p begin="00:47:03.566" end="00:47:04.566" style="s2">What&#39;s wrong?</p>
+<p begin="00:47:06.466" end="00:47:07.233" style="s2">Nothing.</p>
+<p begin="00:47:37.933" end="00:47:40.966" style="s2">Did you meet anyone in town today?</p>
+<p begin="00:47:43.200" end="00:47:43.966" style="s2">No.</p>
+<p begin="00:47:45.800" end="00:47:47.100" style="s2">It&#39;s a girl.</p>
+<p begin="00:47:48.066" end="00:47:49.266" style="s2">And she&#39;s pretty.</p>
+<p begin="00:47:49.966" end="00:47:50.633" style="s2">Right?</p>
+<p begin="00:47:51.166" end="00:47:52.333" style="s2">How do you know?</p>
+<p begin="00:47:55.200" end="00:47:58.933" style="s2">Because your breathing is heavier than usual.</p>
+<p begin="00:48:09.300" end="00:48:11.366" style="s2">These are the wild rabbits you hunted.</p>
+<p begin="00:48:11.400" end="00:48:12.366" style="s2">Eat more.</p>
+<p begin="00:49:09.366" end="00:49:10.266" style="s2">Chief.</p>
+<p begin="00:49:10.733" end="00:49:12.433" style="s2">This</p>
+<p begin="00:49:12.466" end="00:49:14.000" style="s2">is a god of the Ming people.</p>
+<p begin="00:49:15.233" end="00:49:19.600" style="s2">It won&#39;t bless us</p>
+<p begin="00:49:21.033" end="00:49:21.700" style="s2">.</p>
+<p begin="00:49:23.133" end="00:49:24.200" style="s2">All</p>
+<p begin="00:49:25.033" end="00:49:26.433" style="s2">gods</p>
+<p begin="00:49:28.300" end="00:49:29.500" style="s2">will protect the</p>
+<p begin="00:49:30.133" end="00:49:32.200" style="s2">strong</p>
+<p begin="00:49:32.933" end="00:49:35.566" style="s2">. home.</p>
+<p begin="00:49:36.300" end="00:49:38.200" style="s2">Be careful and don&#39;t miss it.</p>
+<p begin="00:49:39.133" end="00:49:39.800" style="s2">Yes.</p>
+<p begin="00:49:43.166" end="00:49:46.633" style="s2">Our ship is berthed at the coast.</p>
+<p begin="00:49:47.533" end="00:49:52.233" style="s2">I hope you, I, everyone,</p>
+<p begin="00:49:52.866" end="00:49:54.166" style="s2">including Shizuka,</p>
+<p begin="00:49:54.566" end="00:49:57.266" style="s2">can get on the ship safely</p>
+<p begin="00:49:57.533" end="00:49:59.533" style="s2">and return to our hometown.</p>
+<p begin="00:50:00.166" end="00:50:03.266" style="s2">Do you understand what I mean?</p>
+<p begin="00:50:03.933" end="00:50:04.866" style="s2">Yes.</p>
+<p begin="00:50:07.700" end="00:50:09.866" style="s2">Especially</p>
+<p begin="00:50:10.733" end="00:50:13.066" style="s2">Shizuka.</p>
+<p begin="00:50:13.100" end="00:50:15.500" style="s2">Even though she has one more day of life,</p>
+<p begin="00:50:15.533" end="00:50:17.933" style="s2">I</p>
+<p begin="00:50:17.933" end="00:50:19.433" style="s2">want her to go back alive,</p>
+<p begin="00:50:21.433" end="00:50:22.266" style="s2">instead of being dead!</p>
+<p begin="00:50:22.600" end="00:50:25.500" style="s2">Do</p>
+<p begin="00:50:28.066" end="00:50:30.666" style="s2">you really understand</p>
+<p begin="00:50:30.666" end="00:50:33.966" style="s2">? been chopped into pieces!</p>
+<p begin="00:50:34.566" end="00:50:36.433" style="s2">If that&#39;s the case,</p>
+<p begin="00:50:36.466" end="00:50:38.066" style="s2">the lives of all of you</p>
+<p begin="00:51:01.600" end="00:51:03.900" style="s2">I can&#39;t shoot well no matter how hard I try.</p>
+<p begin="00:51:16.766" end="00:51:18.600" style="s2">Use your elbow to move your wrist.</p>
+<p begin="00:51:19.633" end="00:51:20.966" style="s2">Loose the arrow fast</p>
+<p begin="00:51:21.500" end="00:51:23.100" style="s2">as powerful as a tiger&#39;s tail.</p>
+<p begin="00:51:23.100" end="00:51:24.533" style="s2">Keep your left hand steady</p>
+<p begin="00:51:24.600" end="00:51:25.833" style="s2">as stable as Mount Tai.</p>
+<p begin="00:51:39.600" end="00:51:40.900" style="s2">Well done, Miss.</p>
+<p begin="00:51:42.933" end="00:51:45.366" style="s2">If you meet a young man with a bow and arrows</p>
+<p begin="00:51:45.400" end="00:51:46.866" style="s2">who is skilled at archery,</p>
+<p begin="00:51:48.200" end="00:51:49.266" style="s2">don&#39;t kill him.</p>
+<p begin="00:51:50.133" end="00:51:51.533" style="s2">Bring him to</p>
+<p begin="00:51:55.400" end="00:51:56.766" style="s2">me</p>
+<p begin="00:51:58.733" end="00:51:59.533" style="s2">.</p>
+<p begin="00:52:00.933" end="00:52:01.733" style="s2">You</p>
+<p begin="00:53:09.466" end="00:53:11.333" style="s2">like</p>
+<p begin="00:53:13.900" end="00:53:14.566" style="s2">him</p>
+<p begin="00:53:15.266" end="00:53:16.533" style="s2">?</p>
+<p begin="00:53:16.633" end="00:53:17.833" style="s2">is too high.</p>
+<p begin="00:53:18.000" end="00:53:20.200" style="s2">Didn&#39;t you charge five maces last time?</p>
+<p begin="00:53:20.233" end="00:53:21.800" style="s2">We&#39;re in a turmoil of war now.</p>
+<p begin="00:53:21.833" end="00:53:23.266" style="s2">The pirates are rampant.</p>
+<p begin="00:53:23.300" end="00:53:25.000" style="s2">How can the price of it not go up?</p>
+<p begin="00:53:27.133" end="00:53:28.566" style="s2">I&#39;ll buy it.</p>
+<p begin="00:53:31.200" end="00:53:32.366" style="s2">Why are you here?</p>
+<p begin="00:53:34.700" end="00:53:36.566" style="s2">Pack all of them for me.</p>
+<p begin="00:53:36.600" end="00:53:37.800" style="s2">I want</p>
+<p begin="00:53:37.866" end="00:53:38.566" style="s2">them</p>
+<p begin="00:53:38.566" end="00:53:39.966" style="s2">all.</p>
+<p begin="00:53:39.966" end="00:53:40.866" style="s2">Okay</p>
+<p begin="00:53:41.300" end="00:53:42.966" style="s2">. I did</p>
+<p begin="00:53:44.400" end="00:53:45.900" style="s2">run into the God of</p>
+<p begin="00:53:45.933" end="00:53:48.166" style="s2">Wealth</p>
+<p begin="00:53:58.466" end="00:53:59.133" style="s2">today</p>
+<p begin="00:54:00.800" end="00:54:01.466" style="s2">.</p>
+<p begin="00:54:05.666" end="00:54:08.266" style="s2">[Chunxiang Shop]</p>
+<p begin="00:54:08.300" end="00:54:10.033" style="s2">What do you mean?</p>
+<p begin="00:54:10.066" end="00:54:11.800" style="s2">I dare not take so many things.</p>
+<p begin="00:54:14.400" end="00:54:16.000" style="s2">You don&#39;t like them, do you?</p>
+<p begin="00:54:23.400" end="00:54:24.733" style="s2">Right.</p>
+<p begin="00:54:24.800" end="00:54:27.633" style="s2">These items of inferior quality are not worth much.</p>
+<p begin="00:54:28.666" end="00:54:30.366" style="s2">If you want to give them to your loved one as gifts,</p>
+<p begin="00:54:30.366" end="00:54:33.600" style="s2">you should go to a gold shop and pick something really nice.</p>
+<p begin="00:55:41.866" end="00:55:43.300" style="s2">The pirates are here!</p>
+<p begin="00:55:45.933" end="00:55:47.433" style="s2">Help! The pirates are here!</p>
+<p begin="00:55:50.300" end="00:55:51.166" style="s2">Run!</p>
+<p begin="00:56:12.833" end="00:56:16.600" style="s2">So, that girl took you in.</p>
+<p begin="00:56:17.700" end="00:56:19.166" style="s2">She is like my sister,</p>
+<p begin="00:56:19.566" end="00:56:21.666" style="s2">and she takes care of me like my mother.</p>
+<p begin="00:56:22.000" end="00:56:23.000" style="s2">Without her,</p>
+<p begin="00:56:23.966" end="00:56:25.266" style="s2">I might not be alive now.</p>
+<p begin="00:56:35.800" end="00:56:36.866" style="s2">Hurry up!</p>
+<p begin="00:56:39.100" end="00:56:39.600" style="s2">Go!</p>
+<p begin="00:56:39.966" end="00:56:40.566" style="s2">Go!</p>
+<p begin="00:56:41.433" end="00:56:42.233" style="s2">Hurry up.</p>
+<p begin="00:56:43.166" end="00:56:43.733" style="s2">Go!</p>
+<p begin="00:56:43.766" end="00:56:44.700" style="s2">Hurry up!</p>
+<p begin="00:56:45.866" end="00:56:47.100" style="s2">I&#39;ll whip you to death!</p>
+<p begin="00:56:47.866" end="00:56:48.366" style="s2">Hurry!</p>
+<p begin="00:58:36.666" end="00:58:38.533" style="s2">Otherwise, I will seek death</p>
+<p begin="00:58:39.566" end="00:58:41.166" style="s2">How can I help you to the end?</p>
+<p begin="00:58:41.633" end="00:58:43.300" style="s2">Don&#39;t go anywhere</p>
+<p begin="00:58:43.333" end="00:58:44.733" style="s2">and only stay with me this whole year.</p>
+<p begin="00:58:44.766" end="00:58:45.866" style="s2">Then</p>
+<p begin="00:58:53.133" end="00:58:54.166" style="s2">, I&#39;ll be happy.</p>
+<p begin="00:58:55.233" end="00:58:56.533" style="s2">You don&#39;t agree.</p>
+<p begin="00:59:04.966" end="00:59:05.766" style="s2">So</p>
+<p begin="01:01:25.033" end="01:01:26.366" style="s2">Why</p>
+<p begin="01:01:26.366" end="01:01:27.866" style="s2">are you in such a hurry to</p>
+<p begin="01:01:27.866" end="01:01:29.566" style="s2">go and accompany your blind &quot;sister&quot;?</p>
+<p begin="01:01:31.600" end="01:01:32.866" style="s2">Do</p>
+<p begin="01:01:32.900" end="01:01:35.533" style="s2">n&#39;t talk</p>
+<p begin="01:01:35.733" end="01:01:36.833" style="s2">about</p>
+<p begin="01:01:38.033" end="01:01:39.600" style="s2">her like</p>
+<p begin="01:01:43.633" end="01:01:44.700" style="s2">that</p>
+<p begin="01:01:44.733" end="01:01:45.900" style="s2">. come and find me.</p>
+<p begin="01:01:45.900" end="01:01:47.233" style="s2">I live in Qingshui Village.</p>
+<p begin="01:01:47.266" end="01:01:48.866" style="s2">It&#39;s 20 miles away from here.</p>
+<p begin="01:01:49.066" end="01:01:51.566" style="s2">No one can hurt you with me being there for you.</p>
+<p begin="01:04:31.600" end="01:04:33.400" style="s2">.</p>
+<p begin="01:04:33.433" end="01:04:34.266" style="s2">hungry.</p>
+<p begin="01:04:34.833" end="01:04:35.833" style="s2">I&#39;m not hungry.</p>
+<p begin="01:04:59.233" end="01:05:00.766" style="s2">There&#39;s still a long way to go.</p>
+<p begin="01:05:00.800" end="01:05:03.466" style="s2">Eat it if you want to live.</p>
+<p begin="01:05:10.833" end="01:05:12.066" style="s2">Where are we going?</p>
+<p begin="01:05:15.500" end="01:05:16.766" style="s2">To our country.</p>
+<p begin="01:05:17.633" end="01:05:18.733" style="s2">To be slaves?</p>
+<p begin="01:05:19.833" end="01:05:20.466" style="s2">Yes.</p>
+<p begin="01:05:39.800" end="01:05:40.633" style="s2">Black Fox!</p>
+<p begin="01:05:43.233" end="01:05:44.366" style="s2">Get everyone up.</p>
+<p begin="01:05:44.700" end="01:05:45.566" style="s2">Get ready to go.</p>
+<p begin="01:05:48.966" end="01:05:51.433" style="s2">Get up, you lazy pigs!</p>
+<p begin="01:05:51.466" end="01:05:53.533" style="s2">Get up!</p>
+<p begin="01:05:53.600" end="01:05:54.300" style="s2">And you!</p>
+<p begin="01:05:55.600" end="01:05:56.233" style="s2">Get up!</p>
+<p begin="01:05:58.300" end="01:05:59.100" style="s2">Get up!</p>
+<p begin="01:05:59.133" end="01:06:00.033" style="s2">We&#39;ll get going.</p>
+<p begin="01:06:00.800" end="01:06:01.533" style="s2">Get up!</p>
+<p begin="01:06:03.200" end="01:06:04.033" style="s2">Get up!</p>
+<p begin="01:06:05.700" end="01:06:07.700" style="s2">Stand still.</p>
+</div>
+</body>
+</tt>
