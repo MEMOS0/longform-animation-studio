@@ -18,3 +18,7 @@ Hit, medium, and low thumbnails are all polished. Medium has the clearest farm-v
 ### Maximus Studio creature-protection packaging lesson
 
 The hit thumbnail creates a clear protection triangle: princess/caregiver, infant dragon, and watching threat in one emotionally legible close-up. Medium shows a strong pirate-dragon dyad; low is a polished but crowded ensemble battle tableau. All three are competent, so do not infer CTR. The reusable mechanic is relational clarity: infant creature as emotional focal object, protector gaze, and threat proximity. Archive: `data/processed/maximus_thumbnail_reference_index.json`.
+
+### Epic Cinema pregnancy/ownership packaging lesson
+
+Hit packaging combines pregnancy bodily vulnerability, public luxury shame, the husband turning away, and ownership reversal text in one glance. Medium uses strong village-versus-mansion class geometry; low uses polished before/after humiliation and royalty. Do not infer CTR: the low thumbnail is competent. The reusable hit mechanic is not merely “crying woman” but body + relational betrayal + institutional ownership reversal. Archive: `data/processed/epiccinema_thumbnail_reference_index.json`.

@@ -6365,3 +6365,18 @@ def test_creature_birth_and_care_eleventh_review_regressions():
  assert hev(hp,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
  # Family opposition plus adult twinship is not dependent care.
  assert lev({'logline':'A model enters a contract marriage for a luxury visa despite family opposition from her adult twin.'},{},[])['applies'] is False
+
+def test_pregnancy_denial_corporate_control_integrity_regressions():
+ from studio.pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity as ev
+ p={'logline':'A pregnant founder is denied as a wife at a gala while her husband tries to take control of the company.'}
+ assert ev(p,{},[])['applies'] is True
+ # Pregnancy denial without corporate/institutional control does not trigger this specialized validator.
+ assert ev({'logline':'A man denies his pregnant wife at a party.'},{},[])['applies'] is False
+ # Corporate extraction without pregnancy does not trigger it.
+ assert ev({'logline':'A husband denies his wife and steals the company.'},{},[])['applies'] is False
+ # Document verification counts before reversal.
+ out=ev(p,{},[{'scene_number':1,'action':'Her lawyer checks the original documents and share register before she acts.'}])
+ assert out['checks']['victim_verifies_truth_before_counterattack'] is True
+ # Hospital family care and selfhood count as a non-reconciliation ending.
+ out2=ev(p,{},[{'scene_number':1,'action':'At the hospital her father says she is not alone. She holds the baby and knows walking away helped her find herself.'}])
+ assert out2['checks']['ending_preserves_maternal_autonomy_child_care_and_selfhood'] is True

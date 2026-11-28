@@ -1,0 +1,75 @@
+{
+  "video_id": "xVpOjI50BMY",
+  "probe": {
+    "duration": 1919.361451,
+    "size": 153909139,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\xVpOjI50BMY\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\xVpOjI50BMY\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\xVpOjI50BMY\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\xVpOjI50BMY\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\xVpOjI50BMY\\contact_sheets\\contact_004.jpg"
+  ],
+  "seconds_indexed": 1919,
+  "shot_count": 59,
+  "shot_length_mean_seconds": 32.52542372881356,
+  "shot_length_median_seconds": 8.0,
+  "shot_length_p90_seconds": 86.4,
+  "visual_motion_mean": 0.1381675686799905,
+  "visual_brightness_mean": 0.37719584107321336,
+  "dialogue_cues": 852,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 338.814,
+      "text": "He died two years ago. I'm sorry. Thank"
+    },
+    "first_power_or_identity_language": {
+      "time": 300.894,
+      "text": "speaking another English for us. From"
+    },
+    "first_care_or_belonging_language": {
+      "time": 48.48,
+      "text": "this family with nothing."
+    },
+    "dialogue_words_per_minute": [
+      126,
+      121,
+      98,
+      111,
+      177,
+      176,
+      89,
+      127,
+      139,
+      128,
+      97,
+      106,
+      91,
+      141,
+      131,
+      128,
+      65,
+      106,
+      111,
+      117,
+      81,
+      103,
+      123,
+      141,
+      118,
+      110,
+      109,
+      96,
+      121,
+      84,
+      165,
+      102
+    ],
+    "cue_count": 852
+  }
+}

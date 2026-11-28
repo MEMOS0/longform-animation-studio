@@ -1,0 +1,55 @@
+{
+  "video_id": "vjAO_JZiuS4",
+  "probe": {
+    "duration": 839.122721,
+    "size": 56602981,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\vjAO_JZiuS4\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\vjAO_JZiuS4\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\vjAO_JZiuS4\\contact_sheets\\contact_002.jpg"
+  ],
+  "seconds_indexed": 839,
+  "shot_count": 27,
+  "shot_length_mean_seconds": 31.074074074074073,
+  "shot_length_median_seconds": 8.0,
+  "shot_length_p90_seconds": 63.40000000000001,
+  "visual_motion_mean": 0.11417872475013936,
+  "visual_brightness_mean": 0.3455851802655692,
+  "dialogue_cues": 289,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 442.88,
+      "text": "on bended knee to seek an audience with"
+    },
+    "first_power_or_identity_language": {
+      "time": 9.6,
+      "text": "Princess Valerie walked the royal road,"
+    },
+    "first_care_or_belonging_language": {
+      "time": 42.0,
+      "text": "VALERIE. MY FAMILY owns this land and I"
+    },
+    "dialogue_words_per_minute": [
+      109,
+      73,
+      113,
+      139,
+      116,
+      96,
+      120,
+      126,
+      120,
+      156,
+      151,
+      97,
+      73,
+      67
+    ],
+    "cue_count": 289
+  }
+}

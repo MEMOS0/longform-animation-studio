@@ -810,3 +810,7 @@ For contract marriages driven by visa/residency/school/custody paperwork, open i
 ### Costly creature-birth protection-chain doctrine
 
 For last-of-kind creature melodrama, origin should carry human/ecological cost rather than mere rarity. The creature needs attachment, fear, grief, hunger, play, and choices. Protection should transfer through a costly relational chain and damage material survival; hunters commodify the creature institutionally. Community trust must be procedural. Episodes should advance micro-objectives with specific continuation hooks. Long compilations may outperform individual episodes because they accumulate context into a binge object, but that is discovery evidence, not proof of better retention. Evidence: `knowledge/market/maximus-dragon-tides-serial-compilation-hit-medium-low-comparison.md`.
+
+### Pregnancy-denial corporate-control doctrine
+
+For pregnancy/public-denial melodrama, stage the denial inside an opening institutional transaction and tie shame to investor/class/paperwork stakes. Pregnancy must affect autonomy, labor, and consent. Extraction should be procedural through signatures/share registers/presentations; verification should precede reversal. Public erasure and paper erasure should mirror each other. Endings should convert walking away into maternal autonomy, child care, and support infrastructure rather than coercive reconciliation. Evidence: `knowledge/market/epiccinema-pregnancy-denial-corporate-control-hit-medium-low-comparison.md`.

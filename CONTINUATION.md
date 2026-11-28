@@ -678,3 +678,7 @@ Completed hit/medium/low full-media machine analysis for `VjE_UAhhFBs`, `Fcecr7O
 ## 2026-11-28 Maximus Studio serial-compilation checkpoint
 
 Completed hit/medium/low full-media analysis for Maximus Studio `cOasMsUf2Yo`, `-cgot871WE4`, `Bln_1ErzN2s`; confirmed hit is a stitched multi-episode binge compilation rather than a standalone continuous feature; wrote `knowledge/market/maximus-dragon-tides-serial-compilation-hit-medium-low-comparison.md`; added `creature_birth_cost_protection_chain_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: finish any review wakeups, then evaluate another uncovered low-subscriber breakout candidate.
+
+## 2026-11-28 Epic Cinema pregnancy-corporate checkpoint
+
+Completed hit/medium/low full-media analysis for Epic Cinema `XhOb_myamfc`, `xVpOjI50BMY`, `vjAO_JZiuS4`; wrote `knowledge/market/epiccinema-pregnancy-denial-corporate-control-hit-medium-low-comparison.md`; added `pregnancy_denial_corporate_control_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: triage new review findings if any, then continue fresh low-subscriber breakout scan.
