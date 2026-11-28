@@ -35,17 +35,18 @@ def evaluate_service_dignity_institutional_repair_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    service_worker = bool(re.search(r"waitress|server|dishwasher|cashier|maid|cleaner|worker|clerk|nurse|staff", full))
-    hidden_power = bool(re.search(r"billionaire|millionaire|ceo|owner|boss|rich|wealthy", full)) and bool(re.search(r"pretend|hidden identity|secretly|dead card|card bounced|incognito|doesn.?t know|without the money", full))
-    payment_dignity = bool(re.search(r"card|check|bill|tip|wage|paycheck|payment|money|debt|rent|rice|credit", full)) and bool(re.search(r"laugh|humiliat|embarrass|shame|mock|filmed|video|camera|public", full))
+    service_worker = bool(re.search(r"\b(?:waitress|server|dishwasher|cashier|maid|cleaner|worker|clerk|nurse|staff)\b", full))
+    hidden_power = bool(re.search(r"\b(?:billionaire|millionaire|ceo|owner|boss|rich|wealthy)\b", full)) and bool(re.search(r"\bpretend\w*\b|hidden identity|\bsecretly\b|dead card|card bounced|\bincognito\b|doesn.?t know|without the money", full))
+    payment_dignity = bool(re.search(r"\b(?:cards?|checks?|bills?|tips?|wages?|paychecks?|payments?|money|debts?|rent|rice|credit)\b", full)) and bool(re.search(r"\b(?:laugh\w*|humiliat\w*|embarrass\w*|shame\w*|mock\w*|filmed|video|camera|public)\b", full))
     if not (service_worker and hidden_power and payment_dignity):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    opening = "\n".join([_text(premise), _text(scenes[:2])]).lower()
+    first_sequences = architecture.get("sequences", [])[:2] if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) else []
+    opening = "\n".join([_text(premise), _text(first_sequences), _text(scenes[:2])]).lower()
     ending = _ending_text(architecture, scenes, full)
     checks = {
         "opening_humiliation_is_object_specific_and_public": bool(re.search(r"card|check|bill|billfold|register|receipt|payment|lobster|grocer", opening)) and bool(re.search(r"laugh|camera|video|filmed|public|embarrass|humiliat|mock", opening)),
-        "kindness_costs_the_worker_before_any_reward": bool(re.search(r"paid? (?:the |his |her )?(?:check|bill)|own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full)),
+        "kindness_costs_the_worker_before_any_reward": bool(re.search(r"(?:paid|pays|paying|covered|covers) (?:the |his |her )?(?:check|bill)|own money|medicine money|fired|lost (?:her |his )?job|rent money|savings|risk\w* (?:her |his )?job", full)),
         "covert_testing_is_ethically_contested_not_romanticized": bool(re.search(r"test|keeping score|deciding for me|you ask me|without telling me|manipulat|not a test|i'm scared of you deciding", full)),
         "worker_competence_is_procedural_not decorative": bool(re.search(r"notebook|stub|payroll|ledger|records?|receipts?|bank|numbers on paper|shift|tables|work|labor|schedule", full)),
         "institutional_exploitation_has_a_named_mechanism": bool(re.search(r"house share|tips? .*never reached|unpaid wages?|wage theft|payroll|skim\w*|fifteen percent|took .*tips|stolen wages", full)),
