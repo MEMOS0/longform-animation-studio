@@ -6187,3 +6187,30 @@ def test_hidden_child_cross_class_second_review_regressions():
  # Voluntary remarriage on her own terms counts as autonomy.
  out2=ev(p,{},[{'scene_number':1,'action':'The mother chooses to remarry him on her own terms.'}])
  assert out2['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is True
+
+def test_legal_status_care_transaction_integrity_regressions():
+ from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as ev
+ premise={'logline':'A single mom enters a contract marriage with a stranger for residency so her son can pass the preschool enrollment review.'}
+ assert ev(premise,{},[])['applies'] is True
+ # Hidden wealth alone without legal-status paperwork does not trigger this specialized validator.
+ assert ev({'logline':'A single mom marries a stranger who is secretly a billionaire.'},{},[])['applies'] is False
+ # Paperwork danger must be visible in the opening, not only implied by the premise label.
+ out=ev(premise,{},[{'scene_number':1,'action':'They chat at a cafe.'}])
+ assert out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is False
+ # A childless lifestyle-upgrade visa marriage does not belong to the dependent-care doctrine.
+ assert ev({'logline':'A model enters a contract marriage for a visa and luxury access.'},{},[])['applies'] is False
+ # Ending must connect family/child and shared burden across fields.
+ arch={'ending_payoff':'Some things carried by two people are not hard.','final_image':'Mommy and daddy come eat cake with their son.'}
+ assert ev(premise,arch,[])['checks']['ending_converts_transaction_into_chosen_shared_family_burden'] is True
+
+def test_hidden_child_cross_class_third_review_regressions():
+ from studio.hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity as ev
+ # Discovery-before-boy word order still triggers validation.
+ assert ev({'logline':'A wealthy man discovers the boy he helped is his son.'},{},[])['applies'] is True
+ # A father's demanded remarriage on his own terms is not the mother's free choice.
+ p={'logline':'A wealthy man discovers the boy he helped is his own son.'}
+ out=ev(p,{},[{'scene_number':1,'action':'The father demands remarriage on his own terms.'}])
+ assert out['checks']['romance_reunion_preserves_child_and_parent_autonomy'] is False
+ # Endings that separate mother and child are not child-inclusive care even when fields mention home/son.
+ arch={'ending_payoff':'The mother goes home alone.','final_image':'Their son is remaining with strangers.'}
+ assert ev(p,arch,[])['checks']['ending_converts_wealth_into_care_infrastructure_and_shared_family'] is False
