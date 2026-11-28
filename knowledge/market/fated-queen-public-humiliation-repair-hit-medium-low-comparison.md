@@ -75,7 +75,7 @@ This film is not weak. It opens with an impossible wedding decision: the groom i
 - 94:00-94:13: asked whether Vance survived because she married Julian, she answers no: “I saved Vance because I never handed it over to anyone.” Her husband is her whole heart, not her whole career.
 - 94:20-94:44: “No board, no family, and no debt to repay. Just you and me.” He remains her toughest business rival but only wants to be her husband at home.
 
-The medium film has a strong autonomy doctrine too. Its lower discovery cannot be read as weak writing. Difference may involve packaging/novelty, upload age, competitive object clarity, or distribution, but CTR/retention evidence is unavailable.
+The medium film has a strong autonomy doctrine too. Its lower discovery cannot be read as weak writing. `evidence/media/rWLYaSQL_1E/sampled_contact_grid.jpg` shows the wedding reversal, corporate offices, contract/legal documents, supercar/engineering imagery, road tests, press/investigator material, and final business-facing two-shots. The object chain is materially visible rather than purely verbal. Difference may involve packaging/novelty, upload age, competitive object clarity, or distribution, but CTR/retention evidence is unavailable.
 
 ## Low comparator: `F9XTdDXGg08`
 
@@ -85,15 +85,15 @@ The low film is dark, fast-cut, and mafia/possession centered. It opens with wom
 - 74:14-74:19: protection is framed through threatened maiming: “Touch her and see what happens... you'll never use that hand again.”
 - 74:57-75:08: the new protector promises the other man will not come within a kilometer, and tells her not to waste another thought on him.
 
-There is no comparable victim-controlled evidence/disclosure chain, no distributed support network, and no explicit replay of the opening object with reversed agency. Yet it still has immediate conflict and procedural mafia stakes; low discovery is not proof of uniformly bad writing.
+There is no comparable victim-controlled evidence/disclosure chain, no distributed support network, and no explicit replay of the opening object with reversed agency. `evidence/media/F9XTdDXGg08/sampled_contact_grid.jpg` is dominated by dim luxury interiors, wheelchair/medical objects, cars, physically close controlling two-shots, and late coercive confrontation; it has polish but little visual space for institutional repair or independent ambition. Yet it still has immediate conflict and procedural mafia stakes; low discovery is not proof of uniformly bad writing.
 
 ## Thumbnail intelligence
 
 Archived in `data/raw/thumbnails/fated_queen_drama/`.
 
-- Hit: readable school-romance emotional triangle/humiliation cues; title and image align around crush/public shame/bad-boy rescue. The concept is socially specific.
-- Medium: luxury/car/romance reversal packaging, aligned with supercar/rival object chain but closer to many billionaire-rival thumbnails.
-- Low: feared mafia/cure romance packaging; dark possessive danger is generic and does not expose a unique evidence/repair mechanism.
+- Hit: a locker-room/school-corridor power tableau: Damian physically corners/smiles toward Nora while she faces camera with books and glasses; the jealous couple watches from behind. It communicates school hierarchy, nerd/bad-boy contrast, intimacy, and social judgment in one glance. The large text — “The School's Bad Boy Fell for a Nerd!” — is simpler than the video title but highly mobile-readable. It does not reveal the later consent/repair depth.
+- Medium: wedding veil, wealthy estate, silver supercar, shocked ex couple, and the replacement groom touching the bride's veil. It aligns tightly with the ex-fiancé/rival/supercar object chain, but belongs to a crowded luxury-wedding visual category.
+- Low: dense mafia collage — wheelchair, red vial, syringe, roses, estate, gun violence, and a man gripping the heroine's neck/shoulder from behind. It communicates possessive danger and cure/mafia iconography, but the grip visually centers control rather than repair/autonomy; the many elements are less legible as one irreversible situation.
 
 No CTR inference is made.
 
