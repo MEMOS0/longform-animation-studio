@@ -35,7 +35,13 @@ def evaluate_supernatural_consent_rules_integrity(
         for key in ("ending_payoff", "ending", "resolution", "final_image", "future_image")
     ).lower()
     outline_end = ending_fields + "\n" + final_outline_unit.lower()
-    end = final_scene if final_scene else outline_end
+    expected_units = 0
+    for key in ("sequences", "acts", "episodes", "structure"):
+        value = architecture.get(key)
+        if isinstance(value, (list, dict)) and value:
+            expected_units = max(expected_units, len(value))
+    scenes_are_partial_draft = bool(scenes) and expected_units and len(scenes) < expected_units
+    end = outline_end if (not scenes or scenes_are_partial_draft) else final_scene
 
     supernatural = bool(re.search(r"\bdemons?\b|\bspirits?\b|\bmonsters?\b|\bghosts?\b|\bshamans?\b|\bfae\b|\bcreatures?\b|supernatural|\bgods?\b|cursed", full))
     courtship = bool(

@@ -5947,3 +5947,18 @@ def test_supernatural_consent_rules_precision():
  rewritten={'summary':'The final scene ends quietly on the road.'}
  out4=ev(p,a2,[rewritten])
  assert out4['checks']['ending_preserves_memory_or_continuing_agency'] is False
+ partial_draft_arch=dict(a2)
+ partial_draft_arch['sequences']=[{'summary':'opening rules'},{'summary':'middle rules'},{'summary':'final outline'}]
+ early_scene={'summary':'The demon gets three asks early in the draft.'}
+ out5=ev(p,partial_draft_arch,[early_scene])
+ assert out5['checks']['ending_preserves_memory_or_continuing_agency']
+
+
+def test_crossdress_identity_survival_integrity():
+ from studio.crossdress_identity_survival_integrity import evaluate_crossdress_identity_survival_integrity as ev
+ p={'logline':'Two friends are sucked into a novel and cross-dress as boys at an all-boys academy, knowing the plot will expose them, trash their reputations, and leave them dead meat.'}
+ a={'ending_payoff':'The truth is acknowledged, trust is repaired, and the side characters gain freedom beyond the original plot.'}
+ sc={'summary':'As roommates in the dorm, daily classroom and uniform intimacy grows. A mandatory medical exam creates procedural exposure risk; the male leads learn their real identities at different times and choose to protect them. The academy expulsion threat, parents kicking them out, evidence, deception, and comic danger all remain active.'}
+ out=ev(p,a,[sc])
+ assert out['applies'] and out['score_0_to_1']>.55
+ assert ev({'logline':'A dragon guards a cave.'},{},[])['applies'] is False
