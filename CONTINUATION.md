@@ -797,3 +797,6 @@ Completed Hushfall `Hv8PNJrmsgA` long-form comparison and Beyond Black & Gold `0
 
 ## 2026-11-28 Kingly Kung Fu sensory-competence checkpoint
 Completed `20M5XdFPr7I` hit / `msyn8ytI-d0` medium / `vWxm79RpHpE` early-low comparison. Key output: embodied sensory competence and title-image alignment are reusable action-design mechanisms; all three are repackaged live-action fragments with unresolved endings, so they are not evidence against causal closure. Tests 697 passed after latest review fixes. Next: triage new review if present, otherwise continue fresh breakout dedupe with non-repackaged low-subscriber fiction.
+
+## 2026-11-28 review hardening checkpoint
+Latest pushed commit `c9861ca`; tests 698 passed. Kingly analysis commit `d30ec01` is pushed. Continue with fresh breakout dedupe prioritizing original/non-repackaged low-subscriber fiction; handle any new PR #9 review findings first.
