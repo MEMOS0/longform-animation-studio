@@ -2,7 +2,7 @@
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
 Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
-Latest verified pushed commit: `0595f73b0fa05c2d8b2bceb7b2a730f469230349` — `Add Lennard institutional truth comparison`  
+Latest verified pushed commit: `d984302b9a1fe30dfd53a2f30190072c2912b023` — `Add SeoulFate procedural romance comparison`  
 Latest verified tests: `723 passed`
 
 ## Standing user instructions
@@ -69,8 +69,8 @@ Latest verified tests: `723 passed`
 
 ## Post-checkpoint addition — SeoulFate
 
-Latest working addition not yet fully checkpointed before rotation: SeoulFate procedural-evidence romance hit/medium/low comparison.
+Committed in `d984302b9a1fe30dfd53a2f30190072c2912b023`: SeoulFate procedural-evidence romance hit/medium/low comparison.
 - Report: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`
 - Videos analyzed end-to-end with contact sheets/subtitles: hit `1CWrxsVxfUM`, medium `mDwMmlc0yJk`, low `mLKolnzGaU0`.
 - Key doctrine: procedural-evidence romance. Low upload is strong writing/procedural craft despite low views; do not treat low discovery as weak-writing evidence.
-- Evidence artifacts exist locally under `evidence/media/`, `data/processed/`, `data/raw/piped/`, `data/raw/thumbnails/seoulfate/` and should be committed with this report.
+- Evidence artifacts are committed under `evidence/media/`, `data/processed/`, `data/raw/piped/`, `data/raw/thumbnails/seoulfate/`.
