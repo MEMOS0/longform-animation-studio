@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 meta-outro packaging detection
+
+Latest small tooling patch: package classifier now flags terminal non-narrative/meta outro language (`that’s a wrap`, behind-scenes, subscribe CTAs) so story closure is assessed separately from post-story packaging, directly informed by When Crowns Bleed IV. Targeted tests pass. Dreamy love life remains blocked; do not fake analysis. Next: choose another accessible uncovered candidate or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 package classifier Roman numeral patch
 
 Latest small tooling patch: package classifier now treats Roman-numeral installment titles such as “The Last Assassin IV | …” as serialized packaging, alongside prequel/sequel/chapter markers and VTT cue parsing. Targeted classifier tests pass. Dreamy love life remains blocked; do not fake analysis. Next: choose another accessible uncovered candidate or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.

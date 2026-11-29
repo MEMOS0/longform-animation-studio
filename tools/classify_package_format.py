@@ -109,6 +109,10 @@ def cue_stats(ttml_path: Path) -> dict[str, Any]:
         closure_evidence = "inconclusive_terminal_language"
     else:
         closure_evidence = "no_terminal_dialogue_evidence"
+    non_narrative_outro_like = bool(
+        terminal_text
+        and re.search(r"that s a wrap|behind the scenes|like the film|subscribe|is that thing still recording", terminal_text)
+    )
     return {
         "cue_count": total,
         "repeated_long_line_count": repeated,
@@ -117,6 +121,7 @@ def cue_stats(ttml_path: Path) -> dict[str, Any]:
         "terminal_hook_like": terminal_hook_like,
         "terminal_closure_like": terminal_closure_like,
         "terminal_incomplete_like": terminal_incomplete_like,
+        "non_narrative_outro_like": non_narrative_outro_like,
         "closure_evidence": closure_evidence,
         "terminal_lines": terminal_text[-500:],
     }
@@ -177,6 +182,8 @@ def classify_video(video_id: str) -> dict[str, Any]:
 
     if terminal_static:
         reasons.append("terminal static subscribe/end-card packaging detected")
+    if cues.get("non_narrative_outro_like"):
+        reasons.append("terminal non-narrative/meta outro detected; assess story closure before the outro")
     if cues["repetition_ratio"] >= 0.08:
         reasons.append("elevated repeated subtitle-line ratio; check recap/reuse before comparing")
 

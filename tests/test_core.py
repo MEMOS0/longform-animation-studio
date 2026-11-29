@@ -9506,3 +9506,17 @@ def test_package_format_classifier_roman_numeral_installment():
     import tools.classify_package_format as clf
     assert clf.text_terms('The Last Assassin IV | Dark Fantasy AI Film')['season_or_part'] is True
     assert clf.text_terms('A standalone dark fantasy film')['season_or_part'] is False
+
+
+def test_package_format_classifier_detects_meta_outro(tmp_path):
+    import tools.classify_package_format as clf
+    path=tmp_path/'VID.en.ttml'
+    path.write_text('WEBVTT
+
+00:00:01.000 --> 00:00:03.000
+Your debts are closed
+
+00:00:04.000 --> 00:00:06.000
+That is a wrap. Like the film, subscribe
+',encoding='utf8')
+    assert clf.cue_stats(path)['non_narrative_outro_like'] is True
