@@ -8148,7 +8148,7 @@ def test_package_format_classifier_prequel_is_serialized():
 def test_package_format_classifier_reads_vtt_cues(tmp_path):
     import tools.classify_package_format as clf
     path=tmp_path/'VID.en.ttml'
-    path.write_text('WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nWe are going home together\n\n00:00:04.000 --> 00:00:06.000\nWe are going home together\n',encoding='utf8')
+    path.write_text('WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nYour debts are closed\n\n00:00:04.000 --> 00:00:06.000\nThat is a wrap. Like the film, subscribe\n',encoding='utf8')
     out=clf.cue_stats(path)
     assert out['cue_count']==2
     assert out['repeated_long_line_count']==1
@@ -9511,12 +9511,5 @@ def test_package_format_classifier_roman_numeral_installment():
 def test_package_format_classifier_detects_meta_outro(tmp_path):
     import tools.classify_package_format as clf
     path=tmp_path/'VID.en.ttml'
-    path.write_text('WEBVTT
-
-00:00:01.000 --> 00:00:03.000
-Your debts are closed
-
-00:00:04.000 --> 00:00:06.000
-That is a wrap. Like the film, subscribe
-',encoding='utf8')
+    path.write_text('WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nYour debts are closed\n\n00:00:04.000 --> 00:00:06.000\nThat is a wrap. Like the film, subscribe\n',encoding='utf8')
     assert clf.cue_stats(path)['non_narrative_outro_like'] is True
