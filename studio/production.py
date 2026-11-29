@@ -137,6 +137,8 @@ from .disguised_family_selection_labor_competence_integrity import evaluate_disg
 from .care_archive_institutional_stewardship_integrity import evaluate_care_archive_institutional_stewardship_integrity
 from .music_mediated_testimony_care_integrity import evaluate_music_mediated_testimony_care_integrity
 from .handwriting_forensics_service_autonomy_integrity import evaluate_handwriting_forensics_service_autonomy_integrity
+from .undervalued_craft_leverage_restoration_integrity import evaluate_undervalued_craft_leverage_restoration_integrity
+from .civic_procedure_reciprocity_integrity import evaluate_civic_procedure_reciprocity_integrity
 from .mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity
 from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
@@ -526,6 +528,8 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "care_archive_institutional_stewardship_integrity": evaluate_care_archive_institutional_stewardship_integrity(premise, architecture, scenes),
         "music_mediated_testimony_care_integrity": evaluate_music_mediated_testimony_care_integrity(premise, architecture, scenes),
         "handwriting_forensics_service_autonomy_integrity": evaluate_handwriting_forensics_service_autonomy_integrity(premise, architecture, scenes),
+        "undervalued_craft_leverage_restoration_integrity": evaluate_undervalued_craft_leverage_restoration_integrity(premise, architecture, scenes),
+        "civic_procedure_reciprocity_integrity": evaluate_civic_procedure_reciprocity_integrity(premise, architecture, scenes),
         "mutual_protection_hidden_kin_integrity": evaluate_mutual_protection_hidden_kin_integrity(premise, architecture, scenes),
         "public_humiliation_repair_autonomy_integrity": evaluate_public_humiliation_repair_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},

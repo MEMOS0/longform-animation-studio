@@ -8904,3 +8904,20 @@ def test_ember_new_validator_scopes_positive_negative():
     assert out['applies'] and out['score_0_to_1']>.6
     minimal=hand({'logline':'A father bartender sees a forged signature at a wedding'}, {}, [])
     assert (not minimal['applies']) or minimal['warnings']
+
+
+def test_compressed_craft_and_civic_validator_scopes_positive_negative():
+    from studio.undervalued_craft_leverage_restoration_integrity import evaluate_undervalued_craft_leverage_restoration_integrity as craft
+    assert not craft({'logline':'A dragon island survival story'}, {}, [])['applies']
+    good={'logline':'A rich shop owner calls a Black seamstress thrift junk and sends her to the staff entrance. The seamstress made every couture gown in the shop under a hidden label learned from her grandmother. A 22-petal stitch, signatures, email contracts, buyer records, and witnesses prove authorship when the owner tries a bribe and calls her a thief.','ending':'The buyer awards the license to the designer. The powerless partner stands up, the mother apologizes out loud, the contract says no staff entrance for anyone, the shop keeps the label under fair written terms, and the fountain gown enters the window.'}
+    out=craft(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    assert craft({'logline':'A poor carpenter inherits a rusty toolbox containing land deeds'}, {}, [])['warnings']
+
+    from studio.civic_procedure_reciprocity_integrity import evaluate_civic_procedure_reciprocity_integrity as civic
+    assert not civic({'logline':'A dragon island survival story'}, {}, [])['applies']
+    cg={'logline':'An HOA president illegally dumps yard debris over a delivery driver fence and fines him under section 11.2. He knows the ordinance, photographs the truck, uses timestamps, invoices, proof of delivery, registered office records, board minutes, and a sheriff report, then lawfully returns the labeled bags after notice.','ending':'At the public board meeting the recording and invoices prove fourteen loads came from her house. She repays $1,330, owes $3,360 in exact fines, is recalled, the Community Standards wall comes down, she apologizes, and they repair the sod together.'}
+    out=civic(cg,{},[])
+    assert out['applies'] and out['score_0_to_1']>.65
+    minimal_civic=civic({'logline':'An HOA debris dumping fine is reversed'}, {}, [])
+    assert (not minimal_civic['applies']) or minimal_civic['warnings']
