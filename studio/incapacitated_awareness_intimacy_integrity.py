@@ -69,7 +69,7 @@ def _has_consent_condemnation(context: str) -> bool:
         return True
     return bool(
         re.search(
-            r"calls?\s+(?:her|his|their|this|that|the)?\s*(?:plan|use|using|breeding|coercion|exploitation).{0,50}violation",
+            r"calls?\s+(?:her|his|their|this|that|the)?\s*(?:it|plan|use|using|breeding|coercion|exploitation).{0,50}violation",
             context,
         )
     )

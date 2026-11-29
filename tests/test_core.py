@@ -8352,3 +8352,17 @@ def test_systemic_venture_upgrade_system_dramatic_question_and_affection_regress
     out=ev(question_only,{},[])
     assert not out['checks']['opening_establishes_exclusion_before_system_reward']
     assert not out['checks']['first_reward_is_visible_concrete_and_fast']
+
+
+def test_review_regressions_vehicle_leveling_artifact_during_and_calls_it_violation():
+    import json
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity as artifact
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    vp={'logline':'A survival van becomes the crew mobile shelter.','middle':'The van gains levels and new modules while they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(vp,{},[])['applies'] is True
+    lantern=json.load(open('examples/generated_transformation_concepts/paper_lantern_understudy_premise.json',encoding='utf8'))
+    assert artifact(lantern,{},[])['applies'] is False
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. The nurse calls it a violation.'
+    out=incapacity({'logline':base,'ending':'They wait for recovery.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True

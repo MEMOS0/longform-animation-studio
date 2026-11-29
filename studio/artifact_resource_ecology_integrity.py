@@ -24,7 +24,7 @@ def evaluate_artifact_resource_ecology_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    artifact = bool(re.search(r"artifact|black pot|black jar|cauldron|mirror|ring|orb|duplicat|copy|companion artifact", full))
+    artifact = bool(re.search(r"artifact|black pot|black jar|cauldron|mirror|ring|orb|duplicat|copy|companion artifact", full))
     resource = bool(re.search(r"pill|herb|spirit stone|spirit root|cultivat|alchemy|refin|craft|resource|market|mine|artifact", full))
     progression = bool(re.search(r"cultivat|level|tier|rank|realm|progression|master|sect|power|upgrade", full))
     if not (artifact and resource and progression):
