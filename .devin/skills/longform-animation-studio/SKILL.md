@@ -998,3 +998,8 @@ Choose a sound envelope from the story's evidence system, not from a generic gen
 ## Soul-debt sound-cost doctrine
 
 For supernatural revenge bargains, align sonic intensity with irreversible cost rather than generic danger. Combat and creditor spectacle can be loud, but exact bargain terms, moral warnings, voice mimicry, memory echoes, and identity recognition should remain intelligible — often quieter than the action around them. Preserve a quiet sonic pocket for the moment the protagonist understands what the bargain has made him. Evidence: `knowledge/market/veylora-soul-debt-revenge-hit-medium-low-comparison.md`.
+
+
+## Near-wordless creature sound doctrine
+
+Do not force dialogue analysis onto near-wordless creature cinema. Machine transcription can hallucinate short exclamation loops over wind, music, creature vocals, and combat noise. Use a transcript-quality gate; if rejected, analyze care/growth/quiet texture, threat/percussive escalation, and return-to-relational-quiet through visual/contact-sheet and acoustic evidence instead. Absence of dialogue-forward sound modes can be correct for the form. Evidence: `knowledge/market/zephyr-dragonveil-fresh-fantasy-breakout-comparison.md` and `knowledge/craft/sound-arc-methodology.md`.

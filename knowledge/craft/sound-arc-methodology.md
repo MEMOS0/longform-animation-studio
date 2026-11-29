@@ -70,3 +70,9 @@ Some fantasy/animation uploads expose no usable platform subtitles through Piped
 4. regenerate `sound_arc` and label the evidence as machine-assisted, not independently verified verbatim.
 
 Do not silently mix platform-subtitle and machine-transcript evidence. Platform captions, uploaded TTML, ASR captions, and local machine transcription have different error profiles. When machine transcription quality is uncertain, use it to locate windows for human/model inspection rather than as exact quotation evidence.
+
+## Machine-transcript quality gate
+
+Machine transcription can hallucinate dense short exclamations over near-wordless action, wind, music, creature vocals, or combat noise. Never merge machine transcripts into dialogue timelines solely because a file exists. The pipeline now removes pure non-speech/interjection rows from dialogue consideration, computes repetition/diversity/substance metrics, and suppresses low-confidence transcripts from `dialogue_text`, narrative markers, and dialogue-dependent sound modes.
+
+This means an empty dialogue-dependent sound mode can be the correct result for a genuinely near-wordless film. Preserve the transcript as an inspection artifact, but do not treat hallucinated “oh/no/ha/run” loops as screenplay evidence. When a transcript is suppressed, use contact sheets, visual objects, action rhythm, and any reliable manual review instead.

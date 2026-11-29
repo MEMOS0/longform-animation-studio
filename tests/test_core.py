@@ -7662,7 +7662,7 @@ def test_sound_index_uses_existing_metadata_fallback(tmp_path):
     assert result["metadata_missing"] == []
 
 
-def test_backfill_transcript_timeline_rebuilds_dialogue_and_sound_arc(tmp_path):
+def test_backfill_transcript_timeline_rebuilds_dialogue_and_sound_arc(tmp_path, monkeypatch):
     import importlib.util
     import json
 
@@ -7683,6 +7683,7 @@ def test_backfill_transcript_timeline_rebuilds_dialogue_and_sound_arc(tmp_path):
     transcript = tmp_path / "transcript.jsonl"
     transcript.write_text(json.dumps({"t": 0, "end": 1.5, "text": "hello proof"}) + "\n", encoding="utf-8")
 
+    monkeypatch.setattr(module, "assess_machine_transcript", lambda rows: {"dialogue_evidence_reliable": True, "status": "usable_machine_evidence"})
     result = module.backfill("vid", tmp_path, transcript)
     assert result["machine_transcript_cues"] == 1
     rows = [json.loads(line) for line in (media / "vid.timeline.jsonl").open(encoding="utf-8")]
@@ -7693,7 +7694,7 @@ def test_backfill_transcript_timeline_rebuilds_dialogue_and_sound_arc(tmp_path):
     assert summary["sound_arc"]["dialogue_evidence_available"] is True
 
 
-def test_backfill_accepts_machine_transcript_start_key_and_refreshes_summary(tmp_path):
+def test_backfill_accepts_machine_transcript_start_key_and_refreshes_summary(tmp_path, monkeypatch):
     import importlib.util
     import json
 
@@ -7713,6 +7714,7 @@ def test_backfill_accepts_machine_transcript_start_key_and_refreshes_summary(tmp
     transcript = tmp_path / "transcript.jsonl"
     transcript.write_text(json.dumps({"start": 0, "end": 1.5, "text": "hello dragon home"}) + "\n", encoding="utf-8")
 
+    monkeypatch.setattr(module, "assess_machine_transcript", lambda rows: {"dialogue_evidence_reliable": True, "status": "usable_machine_evidence"})
     module.backfill("vid", tmp_path, transcript)
     summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
     assert summary["dialogue_cues"] == 1
@@ -7803,7 +7805,7 @@ def test_dialogue_word_count_ignores_standalone_music_cue():
     assert dialogue_word_count("The music stops") == 3
 
 
-def test_backfill_clamps_transcript_to_video_duration(tmp_path):
+def test_backfill_clamps_transcript_to_video_duration(tmp_path, monkeypatch):
     import importlib.util
     import json
 
@@ -7823,7 +7825,48 @@ def test_backfill_clamps_transcript_to_video_duration(tmp_path):
     transcript = tmp_path / "transcript.jsonl"
     transcript.write_text(json.dumps({"start": 1.5, "end": 4.0, "text": "too late"}) + "\n" + json.dumps({"start": 3.0, "end": 4.0, "text": "after end"}) + "\n", encoding="utf-8")
 
+    monkeypatch.setattr(module, "assess_machine_transcript", lambda rows: {"dialogue_evidence_reliable": True, "status": "usable_machine_evidence"})
     module.backfill("vid", tmp_path, transcript)
     summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
     assert summary["dialogue_cues"] == 1
     assert len(summary["narrative_markers"]["dialogue_words_per_minute"]) == 1
+
+
+def test_machine_transcript_quality_flags_repetitive_short_exclamations():
+    from studio.transcript_quality import assess_machine_transcript
+
+    rows = [{"t": i, "end": i + 1, "text": "Run fast"} for i in range(20)]
+    quality = assess_machine_transcript(rows)
+    assert quality["status"] == "low_confidence_machine_transcript"
+    assert quality["dialogue_evidence_reliable"] is False
+    assert "repetitive_short_exclamations" in quality["flags"]
+
+
+def test_backfill_suppresses_low_confidence_machine_dialogue(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool_quality", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    (media / "vid.timeline.jsonl").write_text(json.dumps({"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid"}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text("".join(json.dumps({"start": i / 10, "end": i / 10 + 0.1, "text": "No!"}) + "\n" for i in range(20)), encoding="utf-8")
+
+    result = module.backfill("vid", tmp_path, transcript)
+    assert result["machine_transcript_used_for_dialogue"] is False
+    rows = [json.loads(line) for line in (media / "vid.timeline.jsonl").open(encoding="utf-8")]
+    assert rows[0]["dialogue_word_count"] == 0
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["dialogue_cues"] == 0
+    assert summary["machine_transcript_cues"] == 20
+    assert summary["machine_transcript_quality"]["status"] == "low_confidence_machine_transcript"

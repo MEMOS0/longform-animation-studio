@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from studio.media_analysis import dialogue_word_count, merge_timeline, summarize
 from studio.sound_arc import summarize_sound_arc
+from studio.transcript_quality import assess_machine_transcript, substantive_transcript_rows
 
 
 def load_jsonl(path: Path) -> list[dict]:
@@ -44,13 +45,17 @@ def backfill(video_id: str, evidence_root: Path, transcript_path: Path) -> dict:
             for key, value in row.items()
             if key.startswith("audio_")
         }
-    timeline = merge_timeline(visual_rows, audio, cues)
+    quality = assess_machine_transcript(cues)
+    dialogue_cues = substantive_transcript_rows(cues) if quality["dialogue_evidence_reliable"] else []
+    timeline = merge_timeline(visual_rows, audio, dialogue_cues)
     write_jsonl(timeline_path, timeline)
 
     summary = json.loads(summary_path.read_text(encoding="utf-8"))
-    has_speech = any(dialogue_word_count(row.get("text", "")) > 0 for row in cues)
-    summary.update(summarize(timeline, visual_rows, cues))
+    has_speech = any(dialogue_word_count(row.get("text", "")) > 0 for row in dialogue_cues)
+    summary.update(summarize(timeline, visual_rows, dialogue_cues))
     summary["machine_transcript_cues"] = len(cues)
+    summary["machine_transcript_used_for_dialogue"] = bool(dialogue_cues)
+    summary["machine_transcript_quality"] = quality
     summary["machine_transcript_evidence"] = "machine-assisted audio transcription; not independently verified verbatim"
     summary["sound_arc"] = summarize_sound_arc(timeline, dialogue_evidence_available=has_speech)
     summary_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -59,6 +64,8 @@ def backfill(video_id: str, evidence_root: Path, transcript_path: Path) -> dict:
         "timeline_rows": len(timeline),
         "machine_transcript_cues": len(cues),
         "has_speech": has_speech,
+        "machine_transcript_used_for_dialogue": bool(dialogue_cues),
+        "machine_transcript_quality_status": quality["status"],
         "mode_seconds": summary["sound_arc"].get("mode_seconds", {}),
     }
 
