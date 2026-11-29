@@ -922,3 +922,8 @@ When a low-status worker, husband, cleaner, farmer, servant, or caregiver secret
 ## Soul-debt revenge cost doctrine
 
 For supernatural revenge bargains, anchor the wound before the transaction in a concrete person/home, preserve a pre-power survival ritual or object, and state exact bargain terms: price, collection trigger, loophole, and creditor. Give the protagonist a prior moral warning and a living relational tether. Let power erode memory/body/choice before collection, make the creditor exact-letter clever, and end with reckoning rather than consequence-free revenge. Valid endings include tragedy, memory echo, relational grief, partial redemption, or a broken cycle. Preserve Veylora `b90gB-DdNjM` as anti-overfit evidence: compressed strong craft and strong packaging can still have low discovery.
+
+
+## Serialized compilation packaging integrity
+
+For long uploads labeled full drama/all episodes/season, separate container runtime from narrative runtime before drawing conclusions. Detect and exclude terminal static subscribe/end-card padding from story-length and ending analysis; Bill's Films repeatedly uses a 225-second terminal static card. Treat vertical low-resolution microdrama compilations as binge objects with serialized turns, not standalone continuous features. Evaluate relational continuity, escalation density, finite contract rules, and ordinary-life endings within that format. Strong low performers such as Bill's Films `QvWbWBous34` must remain anti-overfit evidence: explicit moral-code openings, layered revenge evidence, institutional reversal, action escalation, and ordinary-life restoration can coexist with low discovery.
