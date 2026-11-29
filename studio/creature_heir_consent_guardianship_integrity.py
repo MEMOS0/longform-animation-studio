@@ -76,7 +76,7 @@ def evaluate_creature_heir_consent_guardianship_integrity(
             heir_free_choice = True
         if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:[a-z]+ly\s+){0,2}consents?\b", sentence):
             heir_free_choice = True
-        if re.search(r"(?:^|)(?:the\s+)?(?:" + heir_terms + r")\s+freely\s+(?:sing|sings|seal|seals|give|gives|offer|offers|step|steps|act|acts|help|helps)", sentence):
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+freely\s+(?:sing|sings|seal|seals|give|gives|offer|offers|step|steps|act|acts|help|helps)\b", sentence):
             heir_free_choice = True
         if re.search(r"let (?:him|her|them|the child) choose", sentence):
             heir_free_choice = True
