@@ -1,0 +1,14 @@
+{
+  "videos": [
+    "-CmUqMydh5E",
+    "I0_5F2mvMXs"
+  ],
+  "brightness_pearson": 0.9999,
+  "edge_density_pearson": 0.9993,
+  "colorfulness_pearson": 0.9999,
+  "motion_mean_abs_diff_pearson": 1.0,
+  "histogram_diff_pearson": 0.9995,
+  "saturation_pearson": 0.9776,
+  "warm_ratio_pearson": 0.9966,
+  "interpretation": "per-second visual fingerprints are effectively identical after resolution/compression differences; this independently corroborates duplicate underlying video."
+}

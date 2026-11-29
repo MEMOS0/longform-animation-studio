@@ -1,7 +1,7 @@
 {
   "generated_by": "tools/build_sound_arc_index.py",
   "interpretation_warning": "Relative descriptive machine audio evidence only; not retention, emotion, CTR, or audience-response causality.",
-  "video_count": 303,
+  "video_count": 304,
   "videos": {
     "-5YdZLLKMqY": {
       "timeline_path": "evidence/media/-5YdZLLKMqY/-5YdZLLKMqY.timeline.jsonl",
@@ -15409,6 +15409,118 @@
           "silence_ratio": 0.3227,
           "dialogue_word_count": 9,
           "dialogue_excerpt": "I schedule his meetings, Mr. Hale, not his heart."
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "I0_5F2mvMXs": {
+      "timeline_path": "evidence/media/I0_5F2mvMXs/I0_5F2mvMXs.timeline.jsonl",
+      "title": "[FULL MOVIE] She Ate Through the Dragons' Last Food Supply. Now She's Looking for Dad",
+      "uploader": "Odin Drama",
+      "duration_seconds": 6482,
+      "views": 1365,
+      "likes": 10,
+      "upload_date": "2026-11-17T04:00:08-08:00",
+      "category": "People & Blogs",
+      "window_count": 649,
+      "mode_seconds": {
+        "action_or_event_dense": 200,
+        "mixed": 2800,
+        "dialogue_forward": 2420,
+        "sparse_reconsolidation": 1062
+      },
+      "mode_percent": {
+        "action_or_event_dense": 3.09,
+        "mixed": 43.2,
+        "dialogue_forward": 37.33,
+        "sparse_reconsolidation": 16.38
+      },
+      "segment_count": 148,
+      "onset_peaks": [
+        {
+          "start": 6260,
+          "end": 6270,
+          "rms_mean": 0.11242,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.0032,
+          "dialogue_word_count": 32,
+          "dialogue_excerpt": "I thought I was Uncle Julia's daughter. >> I'm sorry. I'm so sorry. Daddy didn't recognize you. I'm "
+        },
+        {
+          "start": 2750,
+          "end": 2760,
+          "rms_mean": 0.1257,
+          "onsets_per_second": 9.0,
+          "silence_ratio": 0.099,
+          "dialogue_word_count": 43,
+          "dialogue_excerpt": "king. >> Daddy, when you offer the sword, remember to say Lannister has served the royal family for "
+        },
+        {
+          "start": 5240,
+          "end": 5250,
+          "rms_mean": 0.18361,
+          "onsets_per_second": 8.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 43,
+          "dialogue_excerpt": "in the clan. The Council of Elders is waiting in the hall for you to handle it personally. >> Aunt M"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 170,
+          "end": 180,
+          "rms_mean": 0.28161,
+          "onsets_per_second": 5.6,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": ">> Run. Somebody protect Lady Violet."
+        },
+        {
+          "start": 180,
+          "end": 190,
+          "rms_mean": 0.2602,
+          "onsets_per_second": 3.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": ">> A monster. Solar holy flame."
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "rms_mean": 0.25511,
+          "onsets_per_second": 5.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 4330,
+          "end": 4340,
+          "rms_mean": 0.01596,
+          "onsets_per_second": 3.3,
+          "silence_ratio": 0.7188,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "staying in the dales you should learn the rules. >> Okay, Your Grace. I need to find my real father "
+        },
+        {
+          "start": 3500,
+          "end": 3510,
+          "rms_mean": 0.01657,
+          "onsets_per_second": 4.2,
+          "silence_ratio": 0.6294,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "It's only a coincidence. Just a coincidence. >> Serena is right, Alistair. You're being a little too"
+        },
+        {
+          "start": 3670,
+          "end": 3680,
+          "rms_mean": 0.01768,
+          "onsets_per_second": 3.5,
+          "silence_ratio": 0.722,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": ">> I swear I have absolute proof that Lilith is your lost child, your Grace. >> How? >> Our Lilith w"
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -33623,22 +33735,23 @@
       }
     },
     "Odin Drama": {
-      "video_count": 2,
+      "video_count": 3,
       "video_ids": [
         "-CmUqMydh5E",
-        "Czvjo6yZwLg"
+        "Czvjo6yZwLg",
+        "I0_5F2mvMXs"
       ],
       "mode_seconds": {
-        "action_or_event_dense": 750,
-        "mixed": 5150,
-        "dialogue_forward": 5850,
-        "sparse_reconsolidation": 1608
+        "action_or_event_dense": 950,
+        "mixed": 7950,
+        "dialogue_forward": 8270,
+        "sparse_reconsolidation": 2670
       },
       "mode_percent": {
-        "action_or_event_dense": 5.61,
-        "mixed": 38.55,
-        "dialogue_forward": 43.79,
-        "sparse_reconsolidation": 12.04
+        "action_or_event_dense": 4.79,
+        "mixed": 40.07,
+        "dialogue_forward": 41.68,
+        "sparse_reconsolidation": 13.46
       }
     },
     "Paris AI Drama": {

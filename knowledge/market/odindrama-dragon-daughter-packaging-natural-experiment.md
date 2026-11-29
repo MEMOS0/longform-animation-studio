@@ -17,10 +17,11 @@ Channel: Odin Drama (`UCrR0Q06tDFsyzZRPVUwbjuQ`), about 9.1k subscribers at coll
 `-CmUqMydh5E` and `I0_5F2mvMXs` have:
 
 - identical container duration and frame count: 6481.908767s, 194,263 frames;
-- near-identical platform-subtitle sequence: 0.927 sequence similarity across 2,488 vs 2,484 cues, with differences mostly segmentation;
+- near-identical platform-subtitle sequence: normalized sequence similarity 0.9972 across 2,488 vs 2,484 cues, with exact positional mismatch caused mostly by segmentation/timing rather than different dialogue;
 - the same opening line at 0.11m: “Good morning, Fiona. Don't tell Elder Rose I'm here”;
 - the same closing line at 107.94m: “That's right our precious daughter”;
-- visually matching frames at 10s, 300s, 1500s, 3000s, and 6000s. Mean absolute pixel difference after scaling was only 1.6–2.6 because the copies use different resolutions/compression (202x360 vs 360x640), not because the pictures differ.
+- visually matching frames at 10s, 300s, 1500s, 3000s, and 6000s. Mean absolute pixel difference after scaling was only 1.6–2.6 because the copies use different resolutions/compression (202x360 vs 360x640), not because the pictures differ;
+- independent per-second visual fingerprints are effectively identical: Pearson correlations .9999 brightness, 1.0000 motion-difference, .9995 histogram-difference, .9993 edge-density, .9999 colorfulness, .9966 warm-ratio, and .9776 saturation. Artifact: `data/processed/odin_duplicate_visual_correlation.json`;
 
 Evidence artifact: `evidence/media/odin_packaging_comparison/duplicate_frame_comparison.jpg`.
 
@@ -51,9 +52,12 @@ Thumbnail evidence artifact: `evidence/media/odin_packaging_comparison/thumbnail
 | Video | Geometry | Shots | Median shot | Motion mean | Brightness mean | Dialogue cues |
 |---|---:|---:|---:|---:|---:|---:|
 | `-CmUqMydh5E` | 202x360 vertical | 196 | 10s | .104 | .220 | 2,488 |
+| `I0_5F2mvMXs` | 360x640 vertical | 196 | 10s | .104 | .217 | 2,466 machine-parsed cues / 2,484 platform cues |
 | `Czvjo6yZwLg` | 202x360 vertical | 208 | 13s | .107 | .259 | 2,602 |
 
 The hit’s terminal final shot is not filler: the last 121 seconds still contain 43 dialogue cues and 213 words. The medium ends without meaningful filler. These are serialized vertical compilation objects, not conventional horizontal standalone films.
+
+Sound/pacing duplication further supports the natural experiment: `I0_5F2mvMXs` has 2,420s dialogue-forward, 2,800s mixed, 1,062s sparse reconsolidation, and only 200s action/event-dense time. The exact duplicate therefore lets packaging be isolated from pacing, dialogue density, and sound-arc differences.
 
 ## Dragon-daughter film: timestamped story mechanics
 
