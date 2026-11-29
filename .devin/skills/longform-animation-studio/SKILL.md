@@ -1013,3 +1013,8 @@ For cozy disaster survival, use loud/onset-dense sound for weather, structural p
 ## Anonymous-care economic-dignity doctrine
 
 Care melodrama becomes durable when anonymous kindness protects receivers from performative debt while plot pressure exposes exploitation, misattribution, or underpricing. Prefer dignity-preserving rescue — customers at fair price, salaried care infrastructure, restored work, ownership retention — over miracle charity. Objects should carry labor and memory. Romantic repair must happen only after truth/evidence repair. Evidence: `knowledge/market/prime-movie-anonymous-care-economic-dignity-comparison.md`.
+
+
+## Vampire visibility-oath coexistence doctrine
+
+For long-form vampire fantasy, do not open with encyclopedic clan lore. Open through a perception anomaly, institutional erasure, or impossible witness problem, then let blood/oath/conversion rules acquire material cost. Care should be procedural and bounded — shelter, clothes, food, transport, restraint — while protection is interrogated as possible bodily control or consent violation. If the antagonist has a valid institutional grievance, separate understanding from absolution: harm to innocents still creates accountable repair. Public exposure should become civic evidence conflict — leak, registry, panic, witness testimony, audit, coexistence law — and the ending should convert romance into public/domestic integration plus reparative infrastructure. Evidence: `knowledge/market/bibi-vampire-format-hit-serial-low-comparison.md`; validator: `vampire_visibility_oath_coexistence_integrity`.

@@ -7971,3 +7971,20 @@ def test_anonymous_care_scope_ordering_and_dependency_regressions():
     assert out['applies'] is True
     assert out['checks']['romance_waits_for_truth_or_epistemic_repair'] is False
     assert out['checks']['rescue_preserves_economic_agency_not_dependency'] is False
+
+
+def test_vampire_visibility_oath_coexistence_integrity():
+    from studio.vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity as ev
+    premise={'logline':'A human student sees a vampire murder that police cannot verify because only she can see them; a blood oath and public exposure force vampires and humans toward coexistence.'}
+    arch={'ending':'After open coexistence, transparent audit, witness testimony, and a reparative foundation, the vampire boyfriend meets her parents in a domestic public integration scene. Quiet testimony and aftermath remain in the sound plan.'}
+    scenes=[
+      {'action':'Opening: she sees him when no one else can, police find no witnesses, and glamour/secrecy rules carry social consequences. Blood leaving the family can kill beyond resurrection; failed conversions have material cost.'},
+      {'action':'He prepares clothes, food, shelter, and safe transport but keeps restraint. She challenges protection after learning teleporting her human body gambled with her life without consent.'},
+      {'action':'Arthur forces a blood oath to obey every order. His mother was branded a sinner and his father forced into an oath by council rumor, but his revenge hurts innocents and does not equal forgiveness. Public leaks create registry panic until a boss and professor provide social proof that not all vampires are dangerous.'},
+    ]
+    out=ev(premise,arch,scenes)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= .8
+    missing=[k for k,v in out['checks'].items() if not v]
+    assert 'antagonist_grievance_is_institutional_without_absolution' not in missing
+    assert ev({'logline':'A werewolf bakery rivalry.'},{},[])['applies'] is False

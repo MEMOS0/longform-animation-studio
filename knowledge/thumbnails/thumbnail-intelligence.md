@@ -296,3 +296,7 @@ The hit thumbnail physically dramatizes education theft: a parent tugs textbooks
 ### Puffy crossdress lesson
 
 `Two Besties Disguised as Boys` shows high mechanism legibility through paired disguised protagonists, academy uniforms, fake moustache, romantic dormmates, neon school iconography. The low male-Cinderella comparator is also visually singular, proving again that thumbnail readability does not guarantee discovery. See `data/processed/puffy_crossdress_thumbnail_reference_index.json`.
+
+### Bibi vampire visibility/oath packaging
+
+`oXECw-SVPF0` uses singular creature-legibility packaging: extreme close-up pale male face, bright red vampire eyes, cool negative space, and gold `BLOOD OATH` typography. The Ep 2 continuation preserves face/type continuity but weakens first-contact supernatural legibility; `Crimson Edict` sells near-kiss intimacy more than the school/corruption mythology; fresh `Kiss the Rival` returns to the clean creature-portrait formula. Reuse rule: for vampire coexistence/oath stories, make one supernatural signifier and one bond/law phrase readable at mobile scale, while connecting the portrait emotionally to the visibility or oath mechanism. Do not infer CTR causality. Evidence: `data/processed/bibi_vampire_thumbnail_reference_index.json` and `knowledge/market/bibi-vampire-format-hit-serial-low-comparison.md`.
