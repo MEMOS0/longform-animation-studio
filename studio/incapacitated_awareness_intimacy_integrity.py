@@ -65,7 +65,7 @@ def _response_refers_to_reproductive_event(response: str) -> bool:
         return True
     return bool(
         re.search(
-            r"\b(?:it|that|this|the act|the plan|using|use of|breeding|heir|baby|child|his body|her body|their body|without consent|cannot consent)\b",
+            r"\b(?:it|that|this|the act|plan|using|use of|breeding|heir|baby|child|his body|her body|their body|without consent|cannot consent)\b",
             response,
         )
     )
