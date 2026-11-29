@@ -8858,3 +8858,25 @@ def test_review_control_byte_and_named_force_regressions():
     from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
     out=sev({'logline':'A priest forces Mira to become the sea god bride as an offering for inheritance.'}, {}, [])
     assert out['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+
+
+def test_disguised_family_selection_labor_competence_scope():
+    from studio.disguised_family_selection_labor_competence_integrity import evaluate_disguised_family_selection_labor_competence_integrity as ev
+    assert not ev({'logline':'A dragon island survival film'}, {}, [])['applies']
+    good={'logline':'A hidden billionaire uses a beggar costume and pretends to be a broke mover so his daughter can choose a sincere stepmother. A truck driver with independent income criticizes the careless dad for letting the child go out in rags, gives shoes and band-aids, rejects family mortgage extraction, and later spots a bill of lading lie using port records.','ending':'After the truth and anger, he publicly introduces her as fiance and mother. She keeps her truck work, they marry, and the chosen family shares breakfast at home.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.65
+    bad={'logline':'A hidden billionaire pretends to be a broke mover to find a stepmother for his daughter while a truck driver watches.'}
+    assert ev(bad,{},[])['warnings']
+
+
+def test_review_third_round_negation_route_and_force_denials():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    assert wev({'logline':base,'ending':'They learn not only who runs Station 9 but why. They rescue the hatchling and reach sanctuary.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    assert wev({'logline':base,'ending':'The hatchling reaches sanctuary way up in the mountains.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    denied={'logline':'A sea god bride is offered for inheritance. No one forces Mira; she volunteers.'}
+    assert not sev(denied,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+    shelter={'logline':'A sea god bride is offered for inheritance. A storm forces her to take shelter, but she volunteers.'}
+    assert not sev(shelter,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
