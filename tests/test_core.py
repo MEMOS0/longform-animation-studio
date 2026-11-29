@@ -9815,3 +9815,10 @@ def test_validator_relevance_ignores_research_evidence_notes():
     tokens=_tokens(_flatten_text(premise))
     assert 'social' not in tokens or 'test' not in tokens
     assert 'inspired' not in tokens
+
+
+
+def test_mutual_trust_restore_counts_as_relational_reframe():
+    from studio.sound_music_arc_integrity import has_relational_reframe
+    assert has_relational_reframe('music withdraws as the characters restore mutual trust')
+    assert has_relational_reframe('they restore their mutual trust')
