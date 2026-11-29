@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-29T11:12:00Z",
+  "channel": "Fatebound Realms",
+  "channel_id": "UCWYKTiBbx5UjK1RVadB3TSA",
+  "items": [
+    {
+      "video_id": "s1TMcBAQzJg",
+      "cohort": "mega_hit",
+      "title": "She Found a Dragon in the Snow \u2014 The Village Called It a Monster | Full Fantasy Movie 4K",
+      "duration_seconds": 1503,
+      "views": 1446095,
+      "upload_date": "20260918",
+      "thumbnail_file": "data/raw/thumbnails/fatebound/s1TMcBAQzJg.maxresdefault.jpg",
+      "thumbnail_analysis": "knowledge/market/fatebound-thumbnail-hit-hit-low-analysis.md",
+      "evidence_limits": "visual thumbnail inspection plus public metadata; no CTR/impression data"
+    },
+    {
+      "video_id": "2yJJpxgOat0",
+      "cohort": "breakout_hit",
+      "title": "She Saved a Baby Ice Dragon\u2026 Then Its Mother Was Chained | Full Fantasy Movie 4K",
+      "duration_seconds": 1771,
+      "views": 327787,
+      "upload_date": "20261121",
+      "thumbnail_file": "data/raw/thumbnails/fatebound/2yJJpxgOat0.maxresdefault.jpg",
+      "thumbnail_analysis": "knowledge/market/fatebound-thumbnail-hit-hit-low-analysis.md",
+      "evidence_limits": "visual thumbnail inspection plus public metadata; no CTR/impression data"
+    },
+    {
+      "video_id": "1Vt8l9-WJl8",
+      "cohort": "low_counterexample",
+      "title": "He Saved Their Kingdom\u2026 Then They Called Him a Monster | Dragon Fantasy Full Movie 4K",
+      "duration_seconds": 1627,
+      "views": 1774,
+      "upload_date": "20261021",
+      "thumbnail_file": "data/raw/thumbnails/fatebound/1Vt8l9-WJl8.maxresdefault.jpg",
+      "thumbnail_analysis": "knowledge/market/fatebound-thumbnail-hit-hit-low-analysis.md",
+      "evidence_limits": "visual thumbnail inspection plus public metadata; no CTR/impression data"
+    }
+  ]
+}

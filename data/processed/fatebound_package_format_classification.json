@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "video_id": "s1TMcBAQzJg",
+      "package_type": "compressed_standalone_or_special",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 1503.374,
+      "title": "She Found a Dragon in the Snow — The Village Called It a Monster | Full Fantasy Movie 4K",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "full_movie_claim": true,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 188,
+        "repeated_long_line_count": 7,
+        "repetition_ratio": 0.0372,
+        "opening_recap_like": false,
+        "terminal_hook_like": false,
+        "terminal_closure_like": true,
+        "terminal_incomplete_like": false,
+        "closure_evidence": "closed_resolution_language",
+        "terminal_lines": "arrived  by the time he left  frostfell finally understood why the old mountain word for aaron meant the wind that returns home"
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "short runtime relative to 60-120 minute features"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "2yJJpxgOat0",
+      "package_type": "compressed_standalone_or_special",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 1771.194,
+      "title": "She Saved a Baby Ice Dragon… Then Its Mother Was Chained | Full Fantasy Movie 4K",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "full_movie_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 0,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "short runtime relative to 60-120 minute features"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "1Vt8l9-WJl8",
+      "package_type": "compressed_standalone_or_special",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 1627.234,
+      "title": "He Saved Their Kingdom… Then They Called Him a Monster | Dragon Fantasy Full Movie 4K",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "full_movie_claim": true,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 0,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "short runtime relative to 60-120 minute features"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    }
+  ]
+}

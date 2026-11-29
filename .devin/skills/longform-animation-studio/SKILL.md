@@ -1203,3 +1203,7 @@ Use `knowledge/market/bingeclip-hit-medium-low-child-truth-melodrama.md` before 
 ### Material proof-chain validation
 
 Use `material_proof_chain_integrity` whenever accusation, hidden identity, inheritance, theft, custody, fraud, or mystery depends on proof. Require a specific truth question, concrete emotionally meaningful carriers, multiple independent evidence legs, procedure/independent verification, antagonist attacks on proof, and material public correction. Do not let a late stranger/document solve the climax unless it was seeded earlier.
+
+### Fatebound compressed creature-care evidence
+
+Use `knowledge/market/fatebound-dragon-care-hit-hit-low-comparison.md` before planning dragon/creature-civic fantasy. Fatebound confirms that care precedes power: vulnerable rescue, feeding, hiding, carrying, warmth, and ordinary trust purchase the right to later spectacle. The mega hit ends through loving release rather than possession; the breakout hit makes spectacle legible by centering a chained mother/family rescue; the low comparator is polished and morally mature, so low discovery must not be treated as weak-writing evidence. Apply this through `creature_civic_reciprocity_integrity` and `creature_birth_cost_protection_chain_integrity` rather than creating a stack of dragon-specific validators.

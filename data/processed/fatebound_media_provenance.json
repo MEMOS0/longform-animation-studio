@@ -1,0 +1,15 @@
+{
+  "generated_utc": "2026-11-29T11:12:00Z",
+  "channel": "Fatebound Realms",
+  "channel_id": "UCWYKTiBbx5UjK1RVadB3TSA",
+  "videos": [
+    "s1TMcBAQzJg",
+    "2yJJpxgOat0",
+    "1Vt8l9-WJl8"
+  ],
+  "access_method": "Public YouTube videos were downloaded locally through yt-dlp after Piped/direct access failures, using browser-session cookies exported through CDP. No credential values or cookie contents are committed. Full video/audio files remain outside the repository; committed artifacts are derived evidence only.",
+  "derived_evidence": "Contact sheets and second-resolution visual/audio summaries are sampled full-runtime inspection, not continuous frame-by-frame annotation. TTML/platform captions and faster-whisper machine transcripts are not independently verified verbatim.",
+  "transcription": "small.en machine transcription completed for 2yJJpxgOat0 (120 segments) and 1Vt8l9-WJl8 (109 segments). The action-heavy hit transcript contains hallucination-prone repeated interjections; sampled audio review was used to corroborate key lines.",
+  "package_classification": "All three uploads are compressed_standalone_or_special, approximately 25-30 minutes; findings must not be treated as direct evidence for standalone 60-120 minute feature retention.",
+  "copyright_and_storage_note": "Only small derived analytical artifacts are committed. Full media and large audio wav files are intentionally omitted from git."
+}
