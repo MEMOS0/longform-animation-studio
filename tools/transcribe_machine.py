@@ -7,19 +7,35 @@ from __future__ import annotations
 
 import argparse
 import json
+import hashlib
 import subprocess
 import sys
 import time
 from pathlib import Path
 
 
+def file_sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
 def extract_audio(video: Path, wav: Path) -> None:
     wav.parent.mkdir(parents=True, exist_ok=True)
-    if wav.exists() and wav.stat().st_size > 1000:
-        return
+    source_hash = file_sha256(video)
+    source_meta = wav.with_suffix(".source.json")
+    if wav.exists() and wav.stat().st_size > 1000 and source_meta.exists():
+        try:
+            if json.loads(source_meta.read_text(encoding="utf-8")).get("video_sha256") == source_hash:
+                return
+        except json.JSONDecodeError:
+            pass
     subprocess.run([
         "ffmpeg", "-y", "-v", "error", "-i", str(video), "-vn", "-ac", "1", "-ar", "16000", str(wav)
     ], check=True, timeout=600)
+    source_meta.write_text(json.dumps({"video_sha256": source_hash}), encoding="utf-8")
 
 
 def transcribe(video: Path, output_jsonl: Path, work_dir: Path, model_name: str, beam_size: int) -> dict:
