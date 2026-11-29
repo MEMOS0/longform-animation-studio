@@ -489,7 +489,7 @@ def summarize(timeline: list[dict[str, Any]], visual_rows: list[dict[str, Any]],
         "dialogue_cues": len(cues),
         "terminal_static_segment": terminal_static_segment(visual_rows, cues),
         "narrative_markers": narrative_markers(cues),
-        "sound_arc": summarize_sound_arc(timeline, dialogue_evidence_available=bool(cues)),
+        "sound_arc": summarize_sound_arc(timeline, dialogue_evidence_available=any(dialogue_word_count(str(cue.get("text", ""))) > 0 for cue in cues)),
     }
 
 

@@ -7618,3 +7618,10 @@ def test_sound_arc_quiet_dense_zero_rms_ranks_first():
         "dialogue_text": "dialogue",
     } for index in range(6)]
     assert summarize_sound_arc(rows)["quiet_dense_dialogue"][0]["rms_mean"] == 0.0
+
+
+def test_sound_only_captions_do_not_count_as_dialogue_evidence():
+    from studio.media_analysis import dialogue_word_count
+
+    assert dialogue_word_count("[Music]") == 0
+    assert dialogue_word_count("[screaming]") == 0
