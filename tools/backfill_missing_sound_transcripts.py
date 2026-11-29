@@ -21,10 +21,10 @@ def missing_dialogue_videos(index_path: Path, media_dir: Path) -> list[str]:
     return result
 
 
-def process_one(repo: Path, video_id: str, model: str, beam_size: int) -> dict:
+def process_one(repo: Path, video_id: str, model: str, beam_size: int, media_dir: Path | None = None) -> dict:
     transcript = repo / "data" / "processed" / f"{video_id}_machine_transcript_segments.jsonl"
     commands = [
-        [sys.executable, "tools/transcribe_machine.py", "--video-id", video_id, "--model", model, "--beam-size", str(beam_size)],
+        [sys.executable, "tools/transcribe_machine.py", "--video-id", video_id, "--model", model, "--beam-size", str(beam_size)] + (["--media-dir", str(media_dir)] if media_dir else []),
         [sys.executable, "tools/backfill_transcript_timeline.py", "--video-id", video_id, "--transcript", str(transcript)],
     ]
     outputs = []
@@ -52,7 +52,7 @@ def main() -> None:
         ids = ids[: args.limit]
     results = []
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-        futures = [pool.submit(process_one, repo, video_id, args.model, args.beam_size) for video_id in ids]
+        futures = [pool.submit(process_one, repo, video_id, args.model, args.beam_size, Path(args.media_dir)) for video_id in ids]
         for future in as_completed(futures):
             result = future.result()
             print(json.dumps(result, ensure_ascii=False), flush=True)

@@ -7768,3 +7768,28 @@ def test_missing_dialogue_videos_requires_empty_modes_and_existing_media(tmp_pat
     (media / "empty_with_media.mp4").write_bytes(b"video")
 
     assert module.missing_dialogue_videos(index, media) == ["empty_with_media"]
+
+
+def test_missing_sound_process_one_propagates_media_dir(tmp_path, monkeypatch):
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("missing_sound_process", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    calls = []
+
+    class Proc:
+        returncode = 0
+        stdout = "{}"
+        stderr = ""
+
+    def fake_run(command, **kwargs):
+        calls.append(command)
+        return Proc()
+
+    monkeypatch.setattr(module.subprocess, "run", fake_run)
+    result = module.process_one(tmp_path, "vid", "base.en", 1, tmp_path / "custom-media")
+    assert result["ok"] is True
+    assert "--media-dir" in calls[0]
+    assert str(tmp_path / "custom-media") in calls[0]
