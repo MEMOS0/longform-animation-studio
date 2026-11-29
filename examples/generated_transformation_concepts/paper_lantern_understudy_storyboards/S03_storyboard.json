@@ -1,32 +1,33 @@
 {
   "scene_id": "S03",
-  "duration_seconds": 300.0,
+  "duration_seconds": 516.0,
   "coverage": "continuous_exact_format_director_seed",
   "shots": [
     {
       "shot_id": "S03_DS001",
-      "timecode": "0.00-16.67",
-      "duration_seconds": 16.67,
+      "timecode": "0.00-25.09",
+      "duration_seconds": 25.09,
       "scene_id": "S03",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
       "visual_action": "the protagonist runs speech/movement drills until she drops to the floor beside the key or whistle",
       "dialogue": "",
-      "sound_design": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
+      "sound_design": "use failed practice breath and room tone rather than continuous inspirational scoring",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image"
     },
     {
       "shot_id": "S03_DS002",
-      "timecode": "16.67-24.17",
-      "duration_seconds": 7.5,
+      "timecode": "25.09-36.38",
+      "duration_seconds": 11.29,
       "scene_id": "S03",
       "shot_size": "environment detail",
       "camera_intent": "insert drift",
@@ -35,18 +36,18 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
     {
       "shot_id": "S03_DS003",
-      "timecode": "24.17-31.67",
-      "duration_seconds": 7.5,
+      "timecode": "36.38-47.67",
+      "duration_seconds": 11.29,
       "scene_id": "S03",
       "shot_size": "environment detail",
       "camera_intent": "insert drift",
@@ -55,38 +56,61 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
     {
       "shot_id": "S03_DS004",
-      "timecode": "31.67-41.67",
-      "duration_seconds": 10.0,
+      "timecode": "47.67-62.72",
+      "duration_seconds": 15.05,
       "scene_id": "S03",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
-      "visual_action": "the protagonist's expression shifts from shame toward controlled attention when the turn lands",
+      "visual_action": "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders",
       "dialogue": "",
       "sound_design": "breath/room tone",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
       "shot_id": "S03_DS005",
-      "timecode": "41.67-54.86",
-      "duration_seconds": 13.19,
+      "timecode": "62.72-77.78",
+      "duration_seconds": 15.05,
+      "scene_id": "S03",
+      "shot_size": "intimate closeup",
+      "camera_intent": "settle",
+      "visual_action": "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "dialogue": "",
+      "sound_design": "breath/room tone",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
+    },
+    {
+      "shot_id": "S03_DS006",
+      "timecode": "77.78-97.64",
+      "duration_seconds": 19.86,
       "scene_id": "S03",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -95,58 +119,67 @@
       "sound_design": "environmental action foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
-      "shot_id": "S03_DS006",
-      "timecode": "54.86-61.53",
-      "duration_seconds": 6.67,
-      "scene_id": "S03",
-      "shot_size": "witness reaction",
-      "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from shame toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
-      "dialogue": "",
-      "sound_design": "crowd/room response",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
-    },
-    {
       "shot_id": "S03_DS007",
-      "timecode": "61.53-68.19",
-      "duration_seconds": 6.67,
+      "timecode": "97.64-107.67",
+      "duration_seconds": 10.04,
       "scene_id": "S03",
       "shot_size": "witness reaction",
       "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from shame toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "visual_action": "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
     },
     {
       "shot_id": "S03_DS008",
-      "timecode": "68.19-83.75",
-      "duration_seconds": 15.56,
+      "timecode": "107.67-117.71",
+      "duration_seconds": 10.04,
+      "scene_id": "S03",
+      "shot_size": "witness reaction",
+      "camera_intent": "reaction insert",
+      "visual_action": "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "dialogue": "",
+      "sound_design": "crowd/room response",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
+    },
+    {
+      "shot_id": "S03_DS009",
+      "timecode": "117.71-141.13",
+      "duration_seconds": 23.42,
       "scene_id": "S03",
       "shot_size": "power two-shot",
       "camera_intent": "slow tightening",
@@ -155,18 +188,21 @@
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
     },
     {
-      "shot_id": "S03_DS009",
-      "timecode": "83.75-92.36",
-      "duration_seconds": 8.61,
+      "shot_id": "S03_DS010",
+      "timecode": "141.13-154.09",
+      "duration_seconds": 12.96,
       "scene_id": "S03",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
@@ -175,78 +211,98 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
-      "shot_id": "S03_DS010",
-      "timecode": "92.36-103.19",
-      "duration_seconds": 10.83,
-      "scene_id": "S03",
-      "shot_size": "vertical composition",
-      "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
-      "dialogue": "",
-      "sound_design": "negative space",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
-    },
-    {
       "shot_id": "S03_DS011",
-      "timecode": "103.19-114.03",
-      "duration_seconds": 10.83,
+      "timecode": "154.09-167.05",
+      "duration_seconds": 12.96,
       "scene_id": "S03",
-      "shot_size": "vertical composition",
-      "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control; alternate coverage: alternate angle and detail coverage",
+      "shot_size": "pressure insert",
+      "camera_intent": "macro",
+      "visual_action": "the protagonist chooses change through training, craft, speech, movement, certification, or authorship rather than instant cosmetic reward; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
-      "sound_design": "negative space",
+      "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
       "shot_id": "S03_DS012",
-      "timecode": "114.03-128.61",
-      "duration_seconds": 14.58,
+      "timecode": "167.05-183.36",
+      "duration_seconds": 16.31,
+      "scene_id": "S03",
+      "shot_size": "vertical composition",
+      "camera_intent": "high or low angle",
+      "visual_action": "institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen",
+      "dialogue": "",
+      "sound_design": "negative space",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
+    },
+    {
+      "shot_id": "S03_DS013",
+      "timecode": "183.36-199.67",
+      "duration_seconds": 16.31,
+      "scene_id": "S03",
+      "shot_size": "vertical composition",
+      "camera_intent": "high or low angle",
+      "visual_action": "institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen; alternate coverage: alternate angle and detail coverage",
+      "dialogue": "",
+      "sound_design": "negative space",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
+    },
+    {
+      "shot_id": "S03_DS014",
+      "timecode": "199.67-221.62",
+      "duration_seconds": 21.95,
       "scene_id": "S03",
       "shot_size": "subtext two-shot",
       "camera_intent": "slow lateral drift",
       "visual_action": "Transformation is self-authorship only when behavior, practice, and consent carry it.",
       "dialogue": "",
-      "sound_design": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
+      "sound_design": "practice rhythm may form through failure and repetition, but never as glossy transformation montage",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
     },
     {
-      "shot_id": "S03_DS013",
-      "timecode": "128.61-136.67",
-      "duration_seconds": 8.06,
+      "shot_id": "S03_DS015",
+      "timecode": "221.62-233.75",
+      "duration_seconds": 12.13,
       "scene_id": "S03",
       "shot_size": "objection detail",
       "camera_intent": "insert or handheld detail",
@@ -255,18 +311,40 @@
       "sound_design": "breath/object texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
     {
-      "shot_id": "S03_DS014",
-      "timecode": "136.67-148.06",
-      "duration_seconds": 11.39,
+      "shot_id": "S03_DS016",
+      "timecode": "233.75-245.87",
+      "duration_seconds": 12.13,
+      "scene_id": "S03",
+      "shot_size": "objection detail",
+      "camera_intent": "insert or handheld detail",
+      "visual_action": "the protagonist chooses change through training, craft, speech, movement, certification, or authorship rather than instant cosmetic reward; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
+      "dialogue": "",
+      "sound_design": "breath/object texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
+    },
+    {
+      "shot_id": "S03_DS017",
+      "timecode": "245.87-263.02",
+      "duration_seconds": 17.14,
       "scene_id": "S03",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -275,18 +353,21 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
-      "shot_id": "S03_DS015",
-      "timecode": "148.06-159.44",
-      "duration_seconds": 11.39,
+      "shot_id": "S03_DS018",
+      "timecode": "263.02-280.16",
+      "duration_seconds": 17.14,
       "scene_id": "S03",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -295,18 +376,20 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
-      "shot_id": "S03_DS016",
-      "timecode": "159.44-166.94",
-      "duration_seconds": 7.5,
+      "shot_id": "S03_DS019",
+      "timecode": "280.16-291.45",
+      "duration_seconds": 11.29,
       "scene_id": "S03",
       "shot_size": "decision gesture insert",
       "camera_intent": "macro",
@@ -315,18 +398,20 @@
       "sound_design": "contact/object sound",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
     },
     {
-      "shot_id": "S03_DS017",
-      "timecode": "166.94-185.56",
-      "duration_seconds": 18.61,
+      "shot_id": "S03_DS020",
+      "timecode": "291.45-319.47",
+      "duration_seconds": 28.02,
       "scene_id": "S03",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -335,18 +420,17 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S03_DS018",
-      "timecode": "185.56-204.17",
-      "duration_seconds": 18.61,
+      "shot_id": "S03_DS021",
+      "timecode": "319.47-347.48",
+      "duration_seconds": 28.02,
       "scene_id": "S03",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -355,18 +439,19 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S03_DS019",
-      "timecode": "204.17-212.22",
-      "duration_seconds": 8.06,
+      "shot_id": "S03_DS022",
+      "timecode": "347.48-359.61",
+      "duration_seconds": 12.13,
       "scene_id": "S03",
       "shot_size": "turn wide",
       "camera_intent": "witness/relationship reaction",
@@ -375,18 +460,40 @@
       "sound_design": "breath/room tone shift",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
     },
     {
-      "shot_id": "S03_DS020",
-      "timecode": "212.22-225.00",
-      "duration_seconds": 12.78,
+      "shot_id": "S03_DS023",
+      "timecode": "359.61-371.74",
+      "duration_seconds": 12.13,
+      "scene_id": "S03",
+      "shot_size": "turn wide",
+      "camera_intent": "witness/relationship reaction",
+      "visual_action": "the protagonist chooses change through training, craft, speech, movement, certification, or authorship rather than instant cosmetic reward; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
+      "dialogue": "",
+      "sound_design": "breath/room tone shift",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
+    },
+    {
+      "shot_id": "S03_DS024",
+      "timecode": "371.74-390.97",
+      "duration_seconds": 19.24,
       "scene_id": "S03",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -395,18 +502,19 @@
       "sound_design": "consequence foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
-      "shot_id": "S03_DS021",
-      "timecode": "225.00-232.64",
-      "duration_seconds": 7.64,
+      "shot_id": "S03_DS025",
+      "timecode": "390.97-402.47",
+      "duration_seconds": 11.5,
       "scene_id": "S03",
       "shot_size": "cost detail",
       "camera_intent": "macro insert",
@@ -415,18 +523,18 @@
       "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
     {
-      "shot_id": "S03_DS022",
-      "timecode": "232.64-240.28",
-      "duration_seconds": 7.64,
+      "shot_id": "S03_DS026",
+      "timecode": "402.47-413.97",
+      "duration_seconds": 11.5,
       "scene_id": "S03",
       "shot_size": "cost detail",
       "camera_intent": "macro insert",
@@ -435,18 +543,18 @@
       "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
     {
-      "shot_id": "S03_DS023",
-      "timecode": "240.28-248.33",
-      "duration_seconds": 8.06,
+      "shot_id": "S03_DS027",
+      "timecode": "413.97-426.10",
+      "duration_seconds": 12.13,
       "scene_id": "S03",
       "shot_size": "proof insert",
       "camera_intent": "macro evidence detail",
@@ -455,18 +563,18 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
     {
-      "shot_id": "S03_DS024",
-      "timecode": "248.33-256.39",
-      "duration_seconds": 8.06,
+      "shot_id": "S03_DS028",
+      "timecode": "426.10-438.22",
+      "duration_seconds": 12.13,
       "scene_id": "S03",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
@@ -475,18 +583,38 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
-      "shot_id": "S03_DS025",
-      "timecode": "256.39-268.06",
-      "duration_seconds": 11.67,
+      "shot_id": "S03_DS029",
+      "timecode": "438.22-450.35",
+      "duration_seconds": 12.13,
+      "scene_id": "S03",
+      "shot_size": "sensory bridge",
+      "camera_intent": "insert or detail",
+      "visual_action": "she lifts the object, opens the practice-room door, and enters again after failure; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
+    },
+    {
+      "shot_id": "S03_DS030",
+      "timecode": "450.35-467.91",
+      "duration_seconds": 17.56,
       "scene_id": "S03",
       "shot_size": "evidence reaction",
       "camera_intent": "slow push",
@@ -495,18 +623,22 @@
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
     {
-      "shot_id": "S03_DS026",
-      "timecode": "268.06-279.72",
-      "duration_seconds": 11.67,
+      "shot_id": "S03_DS031",
+      "timecode": "467.91-485.47",
+      "duration_seconds": 17.56,
       "scene_id": "S03",
       "shot_size": "evidence reaction",
       "camera_intent": "slow push",
@@ -515,31 +647,36 @@
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
     {
-      "shot_id": "S03_DS027",
-      "timecode": "279.72-300.00",
-      "duration_seconds": 20.28,
+      "shot_id": "S03_DS032",
+      "timecode": "485.47-516.00",
+      "duration_seconds": 30.53,
       "scene_id": "S03",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",
       "visual_action": "she lifts the object, opens the practice-room door, and enters again after failure",
       "dialogue": "",
-      "sound_design": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
+      "sound_design": "practice-room impact, repeated breath, object contact, and door reopening unresolved",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power"
     }

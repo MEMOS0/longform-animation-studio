@@ -1159,3 +1159,7 @@ Use `lighting_color_arc` before visual production. Never accept lighting that is
 ## Edit-Hook Causality Rule
 
 Use `edit_hook_causality` before locking scene order. Do not accept generic "what happens next" exits or entries that restart cleanly. Each boundary should reorient the audience through visible prior consequence plus a specific unresolved trust/proof/power/public question, with eventual development or repayment and closure rather than sequel bait.
+
+## Storyboard Dependency Rule
+
+Use `storyboard_continuity_dependencies` before prompt export. Reject generic dependency lists pasted across shots. Object/proof inserts need material continuity, closeups need face/performance continuity, wides need geography/power maps, and dialogue needs eyeline/relationship-distance continuity.

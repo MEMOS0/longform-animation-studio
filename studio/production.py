@@ -24,6 +24,7 @@ from .visual_causality_continuity_integrity import evaluate_visual_causality_con
 from .full_runtime_pacing_integrity import evaluate_full_runtime_pacing
 from .lighting_color_arc_integrity import evaluate_lighting_color_arc
 from .edit_hook_causality_integrity import evaluate_edit_hook_causality
+from .storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
 from .character_psychology_integrity import evaluate_character_psychology_integrity
 from .emotional_retention_loops_integrity import evaluate_emotional_retention_loops
 from .dialogue_power_turn_integrity import evaluate_dialogue_power_turns
@@ -414,6 +415,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "shot_pipeline": shot_pipeline,
         "storyboard_coverage": board_report,
         "storyboard_pacing": evaluate_storyboard_pacing(scenes, boards),
+        "storyboard_continuity_dependencies": evaluate_storyboard_continuity_dependencies(boards),
         "dialogue_craft": evaluate_scenes_dialogue(scenes),
         "agency_intelligence": evaluate_agency(premise, scenes),
         "sound_design_quality": evaluate_sound_design(scenes),

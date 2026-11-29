@@ -42,6 +42,9 @@
     "subtext": {
       "type": "string"
     },
+    "meaning_carrier": {
+      "type": "object"
+    },
     "visual_action": {
       "type": "object",
       "required": [

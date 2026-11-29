@@ -77,6 +77,34 @@ def alternate_coverage(source: str, visual_action: str, occurrence: int) -> str:
     return visual_action + "; alternate coverage: " + label
 
 
+def infer_continuity_dependencies(scene: dict[str, Any], size: str, visual_action: str, dialogue: str, sound_text: str) -> list[str]:
+    text = " ".join([size, visual_action, dialogue, sound_text]).lower()
+    object_name = str((scene.get("meaning_carrier") or {}).get("object_or_space") or "")
+    if not object_name:
+        object_name = "meaning-carrier object/space"
+    deps = ["protagonist_identity_costume_body_state"]
+    if re.search(r"wide|environment|action|vertical|consequence|final image", size):
+        deps.append("location_geography_power_map")
+    if re.search(r"two-shot|reaction|witness|relationship|subtext", size) or dialogue:
+        deps.append("relationship_distance_and_eyeline_continuity")
+    if re.search(r"closeup|reaction|decision|evidence reaction", size) or dialogue:
+        deps.append("face_microexpression_performance_continuity")
+    if re.search(r"object|proof|evidence|ledger|record|key|cup|vial|form|paper|tool|insert|macro|final_image|meaning", text):
+        deps.append("meaning_carrier:" + object_name)
+        deps.append("proof_object_surface_state_continuity")
+    if re.search(r"cost|consequence|damage|wound|blood|burn|scar|fatigue|trembl", text):
+        deps.append("body_cost_damage_continuity")
+    if re.search(r"creature|child|caregiver|witness|son|animal|dragon|moth|turtle", text):
+        deps.append("vulnerable_anchor_identity_behavior_continuity")
+    if re.search(r"motif|music|sound|silence|breath|room tone", text):
+        deps.append("sound_motif_and_room_tone_continuity")
+    if (scene.get("visual_action") or {}).get("lighting_color_design"):
+        deps.append("lighting_color_arc_continuity")
+    if re.search(r"vertical|power|status|threshold|height|audience|crowd", text):
+        deps.append("spatial_status_power_position_continuity")
+    return list(dict.fromkeys(deps))
+
+
 def scene_value(scene: dict[str, Any], key: str) -> str:
     visual = scene.get("visual_action", {})
     if key in visual:
@@ -159,7 +187,7 @@ def build_seed_board(scene: dict[str, Any], continuity_dependencies: list[str] |
             "dialogue": dialogue,
             "sound_design": sound_text,
             "generation_lane": lane,
-            "continuity_dependencies": continuity_dependencies or ["protagonist_face_costume", "location_geography", "relationship_continuity", "meaning_carrier_continuity", "sound_motif_continuity"],
+            "continuity_dependencies": continuity_dependencies or infer_continuity_dependencies(scene, size, visual_action, dialogue, str(sound_text)),
             "director_note": "director seed generated from exact scene fields; refine staging before production: " + note + (("; subtext: " + str(exchange_turn.get("subtext"))) if exchange_turn and exchange_turn.get("subtext") and not repeated_dialogue_beat else ""),
         })
         cursor = shot_end

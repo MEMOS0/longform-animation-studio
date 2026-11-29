@@ -12,32 +12,32 @@
     "audio_direction": "quiet concentrated labor, location-specific reverberation, and proof-object texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -61,32 +61,32 @@
     "audio_direction": "object/room texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -110,32 +110,32 @@
     "audio_direction": "object/room texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -152,39 +152,49 @@
     "timecode": "37.14-48.87",
     "duration_seconds": 11.73,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from despair toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her eyes move from object to record to witness as separate facts become one proof chain. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -201,39 +211,49 @@
     "timecode": "48.87-60.59",
     "duration_seconds": 11.73,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from despair toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her eyes move from object to record to witness as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -257,32 +277,32 @@
     "audio_direction": "environmental action foley",
     "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -299,39 +319,59 @@
     "timecode": "76.07-83.89",
     "duration_seconds": 7.82,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from despair toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her eyes move from object to record to witness as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reaction insert",
     "dialogue": "",
     "audio_direction": "crowd/room response",
     "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -348,39 +388,59 @@
     "timecode": "83.89-91.70",
     "duration_seconds": 7.82,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from despair toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her eyes move from object to record to witness as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reaction insert",
     "dialogue": "",
     "audio_direction": "crowd/room response",
     "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -401,35 +461,45 @@
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow tightening",
     "dialogue": "Give me the proof. I can move faster than you.",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: help becomes dangerous when speed quietly transfers authorship away from the person who paid the cost",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -453,32 +523,27 @@
     "audio_direction": "object/room texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -502,32 +567,32 @@
     "audio_direction": "object/room texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -544,39 +609,44 @@
     "timecode": "130.15-142.85",
     "duration_seconds": 12.71,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; proof spreads across horizontal benches, ledgers, windows, and doorways rather than heroic elevation. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -593,39 +663,44 @@
     "timecode": "142.85-155.56",
     "duration_seconds": 12.71,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; proof spreads across horizontal benches, ledgers, windows, and doorways rather than heroic elevation; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -646,35 +721,45 @@
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
     "dialogue": "Fast hands can bury truth as easily as carry it.",
-    "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+    "audio_direction": "investigation rhythm is tactile and procedural; paper, measurement, witness movement, and object contact replace battle scoring",
     "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the witness understands that whoever controls proof can erase it",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -698,32 +783,37 @@
     "audio_direction": "breath/object texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -747,32 +837,37 @@
     "audio_direction": "breath/object texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -796,32 +891,32 @@
     "audio_direction": "music drops before decision",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist accepts support without surrendering accountability",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -845,32 +940,37 @@
     "audio_direction": "music drops before decision",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -894,32 +994,42 @@
     "audio_direction": "contact/object sound",
     "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -943,32 +1053,37 @@
     "audio_direction": "sound motif shifts",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -992,32 +1107,47 @@
     "audio_direction": "sound motif shifts",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -1041,32 +1171,47 @@
     "audio_direction": "breath/room tone shift",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -1090,32 +1235,47 @@
     "audio_direction": "breath/room tone shift",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -1139,32 +1299,37 @@
     "audio_direction": "consequence foley",
     "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -1188,32 +1353,32 @@
     "audio_direction": "material consequence texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -1237,32 +1402,32 @@
     "audio_direction": "material consequence texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -1279,39 +1444,39 @@
     "timecode": "322.51-331.96",
     "duration_seconds": 9.45,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; hairline-cracked lantern lens visible after the power shift, its meaning altered by: maker marks, timing, witness geometry, or object behavior contradict the frame-up; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; hairline-cracked lantern lens is measured beside independent records, changing from private memory into forensic proof; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro evidence detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -1328,39 +1493,39 @@
     "timecode": "331.96-341.41",
     "duration_seconds": 9.45,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; hairline-cracked lantern lens visible after the power shift, its meaning altered by: maker marks, timing, witness geometry, or object behavior contradict the frame-up; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; hairline-cracked lantern lens is measured beside independent records, changing from private memory into forensic proof; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -1377,39 +1542,39 @@
     "timecode": "341.41-350.85",
     "duration_seconds": 9.45,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; hairline-cracked lantern lens visible after the power shift, its meaning altered by: maker marks, timing, witness geometry, or object behavior contradict the frame-up; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; hairline-cracked lantern lens is measured beside independent records, changing from private memory into forensic proof; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -1430,35 +1595,50 @@
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -1479,35 +1659,50 @@
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -1524,39 +1719,59 @@
     "timecode": "378.22-402.00",
     "duration_seconds": 23.78,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; hairline-cracked lantern lens visible after the power shift, its meaning altered by: maker marks, timing, witness geometry, or object behavior contradict the frame-up. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; hairline-cracked lantern lens is measured beside independent records, changing from private memory into forensic proof. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow pull-back",
     "dialogue": "Then we need eyes on every angle before they close the room.",
-    "audio_direction": "a restrained tactile sound motif unresolved",
+    "audio_direction": "hairline-cracked lantern lens contact, material resonance, and restrained breath unresolved",
     "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: a proof chain becomes stronger when independent angles must all be answered",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "continuity reference asset for meaning_carrier:hairline-cracked lantern lens"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [

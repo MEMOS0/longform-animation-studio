@@ -9216,3 +9216,26 @@ def test_edit_hook_causality_flags_generic_cliffhangers_and_sequel_bait():
     evaluation = evaluate_edit_hook_causality(scenes)
     assert evaluation["score_0_to_1"] < 0.65
     assert evaluation["warnings"]
+
+
+def test_storyboard_continuity_dependencies_generated_seed_boards_pass():
+    from studio.storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.storyboard_seed import build_seed_board
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        boards = {scene["scene_id"]: {"data": build_seed_board(scene)} for scene in scenes}
+        evaluation = evaluate_storyboard_continuity_dependencies(boards)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_storyboard_continuity_dependencies_flags_generic_paste_list():
+    from studio.storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
+    shots = [{"shot_id": f"x{i}", "shot_size": "proof insert" if i % 2 else "wide establishing", "visual_action": "proof object detail", "dialogue": "line" if i % 2 else "", "sound_design": "motif", "continuity_dependencies": ["protagonist_face_costume", "location_geography", "relationship_continuity", "meaning_carrier_continuity", "sound_motif_continuity"]} for i in range(1, 8)]
+    evaluation = evaluate_storyboard_continuity_dependencies({"S01": {"data": {"shots": shots}}})
+    assert evaluation["score_0_to_1"] < 0.8
+    assert evaluation["warnings"]

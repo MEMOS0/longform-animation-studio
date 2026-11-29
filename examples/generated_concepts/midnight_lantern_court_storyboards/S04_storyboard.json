@@ -15,11 +15,10 @@
       "sound_design": "competence rhythm interrupted by institutional silence and door/lock sounds",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image"
     },
@@ -35,11 +34,11 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
@@ -55,11 +54,11 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
@@ -70,16 +69,15 @@
       "scene_id": "S04",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
-      "visual_action": "the protagonist's expression shifts from confidence toward controlled attention when the turn lands",
+      "visual_action": "her breath shortens when control interrupts the repair, but her fingers finish the exact motion",
       "dialogue": "",
       "sound_design": "breath/room tone",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
@@ -95,11 +93,9 @@
       "sound_design": "environmental action foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
@@ -115,11 +111,11 @@
       "sound_design": "environmental action foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
@@ -130,16 +126,19 @@
       "scene_id": "S04",
       "shot_size": "witness reaction",
       "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from confidence toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "visual_action": "her breath shortens when control interrupts the repair, but her fingers finish the exact motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
     },
@@ -152,14 +151,16 @@
       "camera_intent": "slow tightening",
       "visual_action": "chief engineer displays the accusation before the evidence is examined",
       "dialogue": "We don't have time for experiments. Shut the bench down.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: the accusation uses surface resemblance to avoid examining causality"
     },
@@ -172,14 +173,15 @@
       "camera_intent": "slow tightening",
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack",
       "dialogue": "",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
     },
@@ -195,11 +197,11 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
@@ -210,16 +212,15 @@
       "scene_id": "S04",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+      "visual_action": "office doors, locks, and raised authority frames interrupt but cannot fully contain the bench-level repair",
       "dialogue": "",
       "sound_design": "negative space",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
@@ -230,16 +231,15 @@
       "scene_id": "S04",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control; alternate coverage: alternate angle and detail coverage",
+      "visual_action": "office doors, locks, and raised authority frames interrupt but cannot fully contain the bench-level repair; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "negative space",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
@@ -252,14 +252,17 @@
       "camera_intent": "slow lateral drift",
       "visual_action": "practical witness speaks from direct use, not loyalty",
       "dialogue": "Her repair held through the morning rush. I watched it myself.",
-      "sound_design": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "sound_design": "a competent work pulse is interrupted by doors, locks, and institutional silence rather than becoming montage wallpaper",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: a practical witness matters because they verify outcomes rather than emotions"
     },
@@ -275,11 +278,12 @@
       "sound_design": "breath/object texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
@@ -295,11 +299,12 @@
       "sound_design": "breath/object texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
@@ -315,11 +320,13 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist asks for a finite procedural test instead of demanding trust"
     },
@@ -335,11 +342,11 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
@@ -355,11 +362,14 @@
       "sound_design": "contact/object sound",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
     },
@@ -375,11 +385,10 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
@@ -395,11 +404,12 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
@@ -415,11 +425,12 @@
       "sound_design": "breath/room tone shift",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
     },
@@ -435,11 +446,11 @@
       "sound_design": "consequence foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
@@ -455,11 +466,11 @@
       "sound_design": "consequence foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
@@ -475,11 +486,10 @@
       "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
@@ -490,16 +500,17 @@
       "scene_id": "S04",
       "shot_size": "proof insert",
       "camera_intent": "macro evidence detail",
-      "visual_action": "hairline-cracked lantern lens visible after the power shift, its meaning altered by: first contradiction in the antagonist's timeline/object story appears; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
@@ -510,16 +521,17 @@
       "scene_id": "S04",
       "shot_size": "proof insert",
       "camera_intent": "macro evidence detail",
-      "visual_action": "hairline-cracked lantern lens visible after the power shift, its meaning altered by: first contradiction in the antagonist's timeline/object story appears; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
@@ -530,16 +542,17 @@
       "scene_id": "S04",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
-      "visual_action": "hairline-cracked lantern lens visible after the power shift, its meaning altered by: first contradiction in the antagonist's timeline/object story appears; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
@@ -552,14 +565,17 @@
       "camera_intent": "slow push",
       "visual_action": "Competence threatens people whose power depends on others remaining illegible.",
       "dialogue": "",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
@@ -572,14 +588,17 @@
       "camera_intent": "slow push",
       "visual_action": "Competence threatens people whose power depends on others remaining illegible.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
@@ -590,16 +609,20 @@
       "scene_id": "S04",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",
-      "visual_action": "hairline-cracked lantern lens visible after the power shift, its meaning altered by: first contradiction in the antagonist's timeline/object story appears",
+      "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence",
       "dialogue": "The lens fracture pattern doesn't match the time they wrote down.",
-      "sound_design": "a restrained tactile sound motif unresolved",
+      "sound_design": "hairline-cracked lantern lens contact, material resonance, and restrained breath unresolved",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:hairline-cracked lantern lens",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: time and material evidence begin contradicting the institution's authored sequence"
     }

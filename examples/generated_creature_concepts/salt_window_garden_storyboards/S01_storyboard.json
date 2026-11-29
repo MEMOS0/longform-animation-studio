@@ -15,11 +15,14 @@
       "sound_design": "public clatter and accusation thin until creature breath, infant-like movement, and the first object touch remain audible",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image"
     },
@@ -35,11 +38,13 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
@@ -50,16 +55,17 @@
       "scene_id": "S01",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
-      "visual_action": "the protagonist's expression shifts from shame toward controlled attention when the turn lands",
+      "visual_action": "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
       "dialogue": "",
       "sound_design": "breath/room tone",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
@@ -75,11 +81,9 @@
       "sound_design": "environmental action foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
@@ -95,11 +99,11 @@
       "sound_design": "environmental action foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
@@ -110,16 +114,18 @@
       "scene_id": "S01",
       "shot_size": "witness reaction",
       "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from shame toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "visual_action": "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
     },
@@ -135,11 +141,13 @@
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: need is being framed as illegality so control of the resource stays unquestioned"
     },
@@ -155,11 +163,11 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
@@ -170,16 +178,15 @@
       "scene_id": "S01",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+      "visual_action": "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
       "dialogue": "",
       "sound_design": "negative space",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
@@ -195,11 +202,13 @@
       "sound_design": "no heroic score yet; let the protection choice register as close breath and contact before music enters",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: intervention can become exposure if panic drives the creature into the crowd"
     },
@@ -215,11 +224,13 @@
       "sound_design": "breath/object texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
@@ -235,11 +246,12 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: safety outranks being understood or socially approved"
     },
@@ -255,11 +267,11 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
@@ -275,11 +287,14 @@
       "sound_design": "contact/object sound",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
     },
@@ -295,11 +310,11 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
@@ -315,11 +330,12 @@
       "sound_design": "breath/room tone shift",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
     },
@@ -335,11 +351,11 @@
       "sound_design": "consequence foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
@@ -355,11 +371,10 @@
       "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
@@ -375,11 +390,12 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
@@ -395,11 +411,12 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
@@ -415,11 +432,12 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
@@ -435,11 +453,17 @@
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
@@ -455,11 +479,15 @@
       "sound_design": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance unresolved",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:blue glass salt vial",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the creature's response makes personhood materially visible before anyone can explain it"
     }

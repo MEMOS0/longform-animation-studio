@@ -334,6 +334,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         "turn": turn,
         "protagonist_decision": sequence.get("protagonist_choice", "act despite social cost"),
         "subtext": subtext,
+        "meaning_carrier": premise.get("meaning_carrier", {}),
         "character_psychology": {
             "mask_pressure": mask_pressure,
             "misbelief_test": misbelief_test,

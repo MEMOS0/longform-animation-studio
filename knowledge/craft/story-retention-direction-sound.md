@@ -231,3 +231,7 @@ Lighting is now directed as causal visibility rather than polish. Every scene sh
 ## Edit-hook causal-chain integration (2026-11-29)
 
 Edit hooks are now treated as audience reorientation infrastructure. Each scene after the opener should enter on the visible consequence of the prior turn while keeping the previous specific unanswered question legible; exits should create specific trust/proof/power/public questions rather than generic cliffhangers; hooks must later develop or repay; and the final hook should close the central material/relational question without sequel bait. Machine gate: `edit_hook_causality` / `studio/edit_hook_causality_integrity.py`.
+
+## Storyboard continuity-dependency integration (2026-11-29)
+
+Director-seed continuity dependencies are now inferred per shot function rather than pasted as a generic list. Object/proof shots must carry meaning-carrier and material-surface state; closeups/reactions carry face/performance; wides/action carry geography/power maps; dialogue carries eyeline/relationship distance; lighting and sound arcs remain explicit continuity assets. Machine gate: `storyboard_continuity_dependencies` / `studio/storyboard_continuity_dependency_integrity.py`.

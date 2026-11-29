@@ -1,32 +1,32 @@
 {
   "scene_id": "S05",
-  "duration_seconds": 330.0,
+  "duration_seconds": 564.0,
   "coverage": "continuous_exact_format_director_seed",
   "shots": [
     {
       "shot_id": "S05_DS001",
-      "timecode": "0.00-16.05",
-      "duration_seconds": 16.05,
+      "timecode": "0.00-27.47",
+      "duration_seconds": 27.47,
       "scene_id": "S05",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
       "visual_action": "a camera or rescue clock starts while the rival blocks the lane or stage entrance",
       "dialogue": "",
-      "sound_design": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
+      "sound_design": "pause machinery for the exact instant the protagonist chooses work over performance",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image"
     },
     {
       "shot_id": "S05_DS002",
-      "timecode": "16.05-23.27",
-      "duration_seconds": 7.22,
+      "timecode": "27.47-39.85",
+      "duration_seconds": 12.38,
       "scene_id": "S05",
       "shot_size": "environment detail",
       "camera_intent": "insert drift",
@@ -35,18 +35,18 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
     {
       "shot_id": "S05_DS003",
-      "timecode": "23.27-30.49",
-      "duration_seconds": 7.22,
+      "timecode": "39.85-52.24",
+      "duration_seconds": 12.38,
       "scene_id": "S05",
       "shot_size": "environment detail",
       "camera_intent": "insert drift",
@@ -55,58 +55,58 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
     {
       "shot_id": "S05_DS004",
-      "timecode": "30.49-40.11",
-      "duration_seconds": 9.63,
+      "timecode": "52.24-68.73",
+      "duration_seconds": 16.5,
       "scene_id": "S05",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
-      "visual_action": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands",
+      "visual_action": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect",
       "dialogue": "",
       "sound_design": "breath/room tone",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
       "shot_id": "S05_DS005",
-      "timecode": "40.11-49.74",
-      "duration_seconds": 9.63,
+      "timecode": "68.73-85.23",
+      "duration_seconds": 16.5,
       "scene_id": "S05",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
-      "visual_action": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "visual_action": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "breath/room tone",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
       "shot_id": "S05_DS006",
-      "timecode": "49.74-62.44",
-      "duration_seconds": 12.7,
+      "timecode": "85.23-106.99",
+      "duration_seconds": 21.75,
       "scene_id": "S05",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -115,58 +115,62 @@
       "sound_design": "environmental action foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
       "shot_id": "S05_DS007",
-      "timecode": "62.44-68.86",
-      "duration_seconds": 6.42,
+      "timecode": "106.99-118.00",
+      "duration_seconds": 11.01,
       "scene_id": "S05",
       "shot_size": "witness reaction",
       "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "visual_action": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
     },
     {
       "shot_id": "S05_DS008",
-      "timecode": "68.86-75.28",
-      "duration_seconds": 6.42,
+      "timecode": "118.00-129.01",
+      "duration_seconds": 11.01,
       "scene_id": "S05",
       "shot_size": "witness reaction",
       "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "visual_action": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
     },
     {
       "shot_id": "S05_DS009",
-      "timecode": "75.28-90.26",
-      "duration_seconds": 14.98,
+      "timecode": "129.01-154.65",
+      "duration_seconds": 25.64,
       "scene_id": "S05",
       "shot_size": "power two-shot",
       "camera_intent": "slow tightening",
@@ -175,18 +179,21 @@
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
     },
     {
       "shot_id": "S05_DS010",
-      "timecode": "90.26-98.55",
-      "duration_seconds": 8.29,
+      "timecode": "154.65-168.86",
+      "duration_seconds": 14.21,
       "scene_id": "S05",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
@@ -195,18 +202,18 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
       "shot_id": "S05_DS011",
-      "timecode": "98.55-106.84",
-      "duration_seconds": 8.29,
+      "timecode": "168.86-183.08",
+      "duration_seconds": 14.21,
       "scene_id": "S05",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
@@ -215,78 +222,83 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
       "shot_id": "S05_DS012",
-      "timecode": "106.84-117.26",
-      "duration_seconds": 10.43,
+      "timecode": "183.08-200.94",
+      "duration_seconds": 17.87,
       "scene_id": "S05",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+      "visual_action": "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level",
       "dialogue": "",
       "sound_design": "negative space",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
       "shot_id": "S05_DS013",
-      "timecode": "117.26-127.69",
-      "duration_seconds": 10.43,
+      "timecode": "200.94-218.81",
+      "duration_seconds": 17.87,
       "scene_id": "S05",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control; alternate coverage: alternate angle and detail coverage",
+      "visual_action": "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "negative space",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
       "shot_id": "S05_DS014",
-      "timecode": "127.69-141.73",
-      "duration_seconds": 14.04,
+      "timecode": "218.81-242.85",
+      "duration_seconds": 24.04,
       "scene_id": "S05",
       "shot_size": "subtext two-shot",
       "camera_intent": "slow lateral drift",
       "visual_action": "A second arena converts image into competence.",
       "dialogue": "",
-      "sound_design": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
+      "sound_design": "performance machinery/clock energy can rise, then narrow to controlled breath at the work decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
     },
     {
       "shot_id": "S05_DS015",
-      "timecode": "141.73-149.49",
-      "duration_seconds": 7.76,
+      "timecode": "242.85-256.15",
+      "duration_seconds": 13.3,
       "scene_id": "S05",
       "shot_size": "objection detail",
       "camera_intent": "insert or handheld detail",
@@ -295,18 +307,19 @@
       "sound_design": "breath/object texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
     {
       "shot_id": "S05_DS016",
-      "timecode": "149.49-157.24",
-      "duration_seconds": 7.76,
+      "timecode": "256.15-269.45",
+      "duration_seconds": 13.3,
       "scene_id": "S05",
       "shot_size": "objection detail",
       "camera_intent": "insert or handheld detail",
@@ -315,18 +328,19 @@
       "sound_design": "breath/object texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
     {
       "shot_id": "S05_DS017",
-      "timecode": "157.24-168.21",
-      "duration_seconds": 10.96,
+      "timecode": "269.45-288.23",
+      "duration_seconds": 18.78,
       "scene_id": "S05",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -335,18 +349,20 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
       "shot_id": "S05_DS018",
-      "timecode": "168.21-179.17",
-      "duration_seconds": 10.96,
+      "timecode": "288.23-307.02",
+      "duration_seconds": 18.78,
       "scene_id": "S05",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -355,18 +371,20 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
       "shot_id": "S05_DS019",
-      "timecode": "179.17-186.39",
-      "duration_seconds": 7.22,
+      "timecode": "307.02-319.40",
+      "duration_seconds": 12.38,
       "scene_id": "S05",
       "shot_size": "decision gesture insert",
       "camera_intent": "macro",
@@ -375,18 +393,20 @@
       "sound_design": "contact/object sound",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
     },
     {
       "shot_id": "S05_DS020",
-      "timecode": "186.39-204.31",
-      "duration_seconds": 17.92,
+      "timecode": "319.40-350.07",
+      "duration_seconds": 30.67,
       "scene_id": "S05",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -395,18 +415,19 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
       "shot_id": "S05_DS021",
-      "timecode": "204.31-222.23",
-      "duration_seconds": 17.92,
+      "timecode": "350.07-380.73",
+      "duration_seconds": 30.67,
       "scene_id": "S05",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -415,18 +436,21 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
       "shot_id": "S05_DS022",
-      "timecode": "222.23-229.98",
-      "duration_seconds": 7.76,
+      "timecode": "380.73-394.03",
+      "duration_seconds": 13.3,
       "scene_id": "S05",
       "shot_size": "turn wide",
       "camera_intent": "witness/relationship reaction",
@@ -435,18 +459,21 @@
       "sound_design": "breath/room tone shift",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
     },
     {
       "shot_id": "S05_DS023",
-      "timecode": "229.98-237.74",
-      "duration_seconds": 7.76,
+      "timecode": "394.03-407.33",
+      "duration_seconds": 13.3,
       "scene_id": "S05",
       "shot_size": "turn wide",
       "camera_intent": "witness/relationship reaction",
@@ -455,18 +482,21 @@
       "sound_design": "breath/room tone shift",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
     },
     {
       "shot_id": "S05_DS024",
-      "timecode": "237.74-250.04",
-      "duration_seconds": 12.3,
+      "timecode": "407.33-428.40",
+      "duration_seconds": 21.07,
       "scene_id": "S05",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -475,18 +505,19 @@
       "sound_design": "consequence foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
       "shot_id": "S05_DS025",
-      "timecode": "250.04-257.39",
-      "duration_seconds": 7.35,
+      "timecode": "428.40-441.01",
+      "duration_seconds": 12.61,
       "scene_id": "S05",
       "shot_size": "cost detail",
       "camera_intent": "macro insert",
@@ -495,18 +526,18 @@
       "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
     {
       "shot_id": "S05_DS026",
-      "timecode": "257.39-264.75",
-      "duration_seconds": 7.35,
+      "timecode": "441.01-453.62",
+      "duration_seconds": 12.61,
       "scene_id": "S05",
       "shot_size": "cost detail",
       "camera_intent": "macro insert",
@@ -515,18 +546,18 @@
       "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
     {
       "shot_id": "S05_DS027",
-      "timecode": "264.75-272.50",
-      "duration_seconds": 7.76,
+      "timecode": "453.62-466.92",
+      "duration_seconds": 13.3,
       "scene_id": "S05",
       "shot_size": "proof insert",
       "camera_intent": "macro evidence detail",
@@ -535,18 +566,19 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
     {
       "shot_id": "S05_DS028",
-      "timecode": "272.50-280.26",
-      "duration_seconds": 7.76,
+      "timecode": "466.92-480.22",
+      "duration_seconds": 13.3,
       "scene_id": "S05",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
@@ -555,18 +587,19 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
       "shot_id": "S05_DS029",
-      "timecode": "280.26-288.01",
-      "duration_seconds": 7.76,
+      "timecode": "480.22-493.52",
+      "duration_seconds": 13.3,
       "scene_id": "S05",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
@@ -575,18 +608,19 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
       "shot_id": "S05_DS030",
-      "timecode": "288.01-299.25",
-      "duration_seconds": 11.23,
+      "timecode": "493.52-512.76",
+      "duration_seconds": 19.24,
       "scene_id": "S05",
       "shot_size": "evidence reaction",
       "camera_intent": "slow push",
@@ -595,18 +629,22 @@
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
     {
       "shot_id": "S05_DS031",
-      "timecode": "299.25-310.48",
-      "duration_seconds": 11.23,
+      "timecode": "512.76-532.00",
+      "duration_seconds": 19.24,
       "scene_id": "S05",
       "shot_size": "evidence reaction",
       "camera_intent": "slow push",
@@ -615,31 +653,37 @@
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
     {
       "shot_id": "S05_DS032",
-      "timecode": "310.48-330.00",
-      "duration_seconds": 19.52,
+      "timecode": "532.00-564.00",
+      "duration_seconds": 32.0,
       "scene_id": "S05",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",
       "visual_action": "the protagonist enters the performance/training space and begins the work under witnesses",
       "dialogue": "",
-      "sound_design": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
+      "sound_design": "camera/stage/pool machinery, clock ticks, lane/stage impact, and narrow breath unresolved",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:scratched rescue whistle",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power"
     }

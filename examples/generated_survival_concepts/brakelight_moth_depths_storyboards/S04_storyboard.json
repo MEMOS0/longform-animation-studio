@@ -1,12 +1,12 @@
 {
   "scene_id": "S04",
-  "duration_seconds": 330.0,
+  "duration_seconds": 138.0,
   "coverage": "continuous_exact_format_director_seed",
   "shots": [
     {
       "shot_id": "S04_DS001",
-      "timecode": "0.00-21.65",
-      "duration_seconds": 21.65,
+      "timecode": "0.00-14.63",
+      "duration_seconds": 14.63,
       "scene_id": "S04",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
@@ -15,18 +15,18 @@
       "sound_design": "music withdraws so care is audible as time lost and risk accepted",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "body_cost_damage_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image"
     },
     {
       "shot_id": "S04_DS002",
-      "timecode": "21.65-31.39",
-      "duration_seconds": 9.74,
+      "timecode": "14.63-21.21",
+      "duration_seconds": 6.58,
       "scene_id": "S04",
       "shot_size": "environment detail",
       "camera_intent": "insert drift",
@@ -35,38 +35,19 @@
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "meaning_carrier:cracked red brake-light lens",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
     },
     {
       "shot_id": "S04_DS003",
-      "timecode": "31.39-44.38",
-      "duration_seconds": 12.99,
-      "scene_id": "S04",
-      "shot_size": "intimate closeup",
-      "camera_intent": "settle",
-      "visual_action": "the protagonist's expression shifts from panic toward controlled attention when the turn lands",
-      "dialogue": "",
-      "sound_design": "breath/room tone",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
-    },
-    {
-      "shot_id": "S04_DS004",
-      "timecode": "44.38-61.53",
-      "duration_seconds": 17.14,
+      "timecode": "21.21-32.79",
+      "duration_seconds": 11.58,
       "scene_id": "S04",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -75,138 +56,79 @@
       "sound_design": "environmental action foley",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
-      "shot_id": "S04_DS005",
-      "timecode": "61.53-70.19",
-      "duration_seconds": 8.66,
+      "shot_id": "S04_DS004",
+      "timecode": "32.79-38.64",
+      "duration_seconds": 5.85,
       "scene_id": "S04",
       "shot_size": "witness reaction",
       "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from panic toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "visual_action": "her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion",
       "dialogue": "",
       "sound_design": "crowd/room response",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
     },
     {
-      "shot_id": "S04_DS006",
-      "timecode": "70.19-90.39",
-      "duration_seconds": 20.21,
-      "scene_id": "S04",
-      "shot_size": "power two-shot",
-      "camera_intent": "slow tightening",
-      "visual_action": "the protagonist slows down to free, feed, warm, or protect a trapped railway pigeon with a red leg band even though the predator may still be near",
-      "dialogue": "",
-      "sound_design": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
-    },
-    {
-      "shot_id": "S04_DS007",
-      "timecode": "90.39-110.60",
-      "duration_seconds": 20.21,
-      "scene_id": "S04",
-      "shot_size": "power two-shot",
-      "camera_intent": "slow tightening",
-      "visual_action": "the protagonist slows down to free, feed, warm, or protect a trapped railway pigeon with a red leg band even though the predator may still be near; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
-      "dialogue": "",
-      "sound_design": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
-    },
-    {
-      "shot_id": "S04_DS008",
-      "timecode": "110.60-121.79",
-      "duration_seconds": 11.19,
+      "shot_id": "S04_DS005",
+      "timecode": "38.64-46.20",
+      "duration_seconds": 7.56,
       "scene_id": "S04",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
-      "visual_action": "the protagonist slows down to free, feed, warm, or protect a trapped railway pigeon with a red leg band even though the predator may still be near; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
+      "visual_action": "the protagonist slows down to free, feed, warm, or protect a trapped railway pigeon with a red leg band even though the predator may still be near",
       "dialogue": "",
       "sound_design": "object/room texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked red brake-light lens",
+        "proof_object_surface_state_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
-      "shot_id": "S04_DS009",
-      "timecode": "121.79-135.86",
-      "duration_seconds": 14.07,
+      "shot_id": "S04_DS006",
+      "timecode": "46.20-55.71",
+      "duration_seconds": 9.51,
       "scene_id": "S04",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
-      "visual_action": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+      "visual_action": "doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence",
       "dialogue": "",
       "sound_design": "negative space",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
-      "shot_id": "S04_DS010",
-      "timecode": "135.86-154.81",
-      "duration_seconds": 18.94,
-      "scene_id": "S04",
-      "shot_size": "subtext two-shot",
-      "camera_intent": "slow lateral drift",
-      "visual_action": "Small acts of care cost time but create direction, trust, and identity.",
-      "dialogue": "",
-      "sound_design": "tiny animal vocalization, cloth/wire/water texture, wind or cave tone, footsteps, and close breath at the quietest density",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
-    },
-    {
-      "shot_id": "S04_DS011",
-      "timecode": "154.81-165.27",
-      "duration_seconds": 10.46,
+      "shot_id": "S04_DS007",
+      "timecode": "55.71-62.78",
+      "duration_seconds": 7.07,
       "scene_id": "S04",
       "shot_size": "objection detail",
       "camera_intent": "insert or handheld detail",
@@ -215,18 +137,19 @@
       "sound_design": "breath/object texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked red brake-light lens",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
     {
-      "shot_id": "S04_DS012",
-      "timecode": "165.27-180.07",
-      "duration_seconds": 14.79,
+      "shot_id": "S04_DS008",
+      "timecode": "62.78-72.78",
+      "duration_seconds": 10.0,
       "scene_id": "S04",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -235,38 +158,17 @@
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "face_microexpression_performance_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
-      "shot_id": "S04_DS013",
-      "timecode": "180.07-189.81",
-      "duration_seconds": 9.74,
-      "scene_id": "S04",
-      "shot_size": "decision gesture insert",
-      "camera_intent": "macro",
-      "visual_action": "lose escape time to protect a vulnerable life that cannot yet help her; alternate coverage: gesture/consequence-facing coverage of the same decision",
-      "dialogue": "",
-      "sound_design": "contact/object sound",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
-    },
-    {
-      "shot_id": "S04_DS014",
-      "timecode": "189.81-213.99",
-      "duration_seconds": 24.18,
+      "shot_id": "S04_DS009",
+      "timecode": "72.78-89.11",
+      "duration_seconds": 16.34,
       "scene_id": "S04",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -275,18 +177,17 @@
       "sound_design": "sound motif shifts",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S04_DS015",
-      "timecode": "213.99-224.45",
-      "duration_seconds": 10.46,
+      "shot_id": "S04_DS010",
+      "timecode": "89.11-96.19",
+      "duration_seconds": 7.07,
       "scene_id": "S04",
       "shot_size": "turn wide",
       "camera_intent": "witness/relationship reaction",
@@ -295,78 +196,37 @@
       "sound_design": "breath/room tone shift",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
     },
     {
-      "shot_id": "S04_DS016",
-      "timecode": "224.45-241.05",
-      "duration_seconds": 16.6,
-      "scene_id": "S04",
-      "shot_size": "consequence wide",
-      "camera_intent": "backward track",
-      "visual_action": "visible consequence of lose escape time to protect a vulnerable life that cannot yet help her",
-      "dialogue": "",
-      "sound_design": "consequence foley",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
-    },
-    {
-      "shot_id": "S04_DS017",
-      "timecode": "241.05-257.65",
-      "duration_seconds": 16.6,
-      "scene_id": "S04",
-      "shot_size": "consequence wide",
-      "camera_intent": "backward track",
-      "visual_action": "visible consequence of lose escape time to protect a vulnerable life that cannot yet help her; alternate coverage: cost-detail coverage showing what materially changed",
-      "dialogue": "",
-      "sound_design": "consequence foley",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
-    },
-    {
-      "shot_id": "S04_DS018",
-      "timecode": "257.65-267.57",
-      "duration_seconds": 9.92,
+      "shot_id": "S04_DS011",
+      "timecode": "96.19-102.89",
+      "duration_seconds": 6.7,
       "scene_id": "S04",
       "shot_size": "cost detail",
       "camera_intent": "macro insert",
-      "visual_action": "visible consequence of lose escape time to protect a vulnerable life that cannot yet help her; alternate coverage: cost-detail coverage showing what materially changed",
+      "visual_action": "visible consequence of lose escape time to protect a vulnerable life that cannot yet help her",
       "dialogue": "",
       "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "body_cost_damage_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
     {
-      "shot_id": "S04_DS019",
-      "timecode": "267.57-278.04",
-      "duration_seconds": 10.46,
+      "shot_id": "S04_DS012",
+      "timecode": "102.89-109.96",
+      "duration_seconds": 7.07,
       "scene_id": "S04",
       "shot_size": "proof insert",
       "camera_intent": "macro evidence detail",
@@ -375,58 +235,43 @@
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "meaning_carrier:cracked red brake-light lens",
+        "proof_object_surface_state_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
     {
-      "shot_id": "S04_DS020",
-      "timecode": "278.04-288.50",
-      "duration_seconds": 10.46,
-      "scene_id": "S04",
-      "shot_size": "sensory bridge",
-      "camera_intent": "insert or detail",
-      "visual_action": "Ilsa releases/protects it and notices the path or behavior it has been trying to reveal; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
-      "dialogue": "",
-      "sound_design": "object/motif texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
-    },
-    {
-      "shot_id": "S04_DS021",
-      "timecode": "288.50-303.66",
-      "duration_seconds": 15.16,
+      "shot_id": "S04_DS013",
+      "timecode": "109.96-120.20",
+      "duration_seconds": 10.24,
       "scene_id": "S04",
       "shot_size": "evidence reaction",
       "camera_intent": "slow push",
-      "visual_action": "Small acts of care cost time but create direction, trust, and identity.; alternate coverage: alternate angle and detail coverage",
+      "visual_action": "Small acts of care cost time but create direction, trust, and identity.",
       "dialogue": "",
       "sound_design": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
       "generation_lane": "mid",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "relationship_distance_and_eyeline_continuity",
+        "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked red brake-light lens",
+        "proof_object_surface_state_continuity",
+        "body_cost_damage_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
     {
-      "shot_id": "S04_DS022",
-      "timecode": "303.66-330.00",
-      "duration_seconds": 26.34,
+      "shot_id": "S04_DS014",
+      "timecode": "120.20-138.00",
+      "duration_seconds": 17.8,
       "scene_id": "S04",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",
@@ -435,11 +280,10 @@
       "sound_design": "cracked red brake-light lens clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm unresolved",
       "generation_lane": "hero",
       "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
+        "protagonist_identity_costume_body_state",
+        "location_geography_power_map",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "lighting_color_arc_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power"
     }

@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 140,
+  "validator_count": 141,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -969,6 +969,14 @@
       "domain": "survival/world/format",
       "docstring": "Spatial-status grammar intelligence.",
       "craft_rule": ""
+    },
+    {
+      "key": "storyboard_continuity_dependencies",
+      "function": "evaluate_storyboard_continuity_dependencies",
+      "module": "studio/storyboard_continuity_dependency_integrity.py",
+      "domain": "general",
+      "docstring": "Storyboard continuity-dependency specificity and consistency checks.",
+      "craft_rule": "Continuity dependencies must be shot-function-specific: object/proof shots carry material state, closeups carry face/performance, wides carry geography/power maps, dialogue carries eyeline/relationship distance, and recurring assets remain stable without one generic dependency list pasted onto every shot."
     },
     {
       "key": "storyboard_pacing",

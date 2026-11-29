@@ -2,42 +2,52 @@
   {
     "shot_id": "S01_DS001",
     "scene_id": "S01",
-    "timecode": "0.00-18.61",
-    "duration_seconds": 18.61,
+    "timecode": "0.00-21.00",
+    "duration_seconds": 21.0,
     "generation_lane": "hero",
     "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; phones rise while the protagonist steps between a frightened performer and the crowd. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
-    "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
+    "audio_direction": "hold a thin silence inside phone noise when the protective body blocks the camera view",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -51,8 +61,8 @@
   {
     "shot_id": "S01_DS002",
     "scene_id": "S01",
-    "timecode": "18.61-26.98",
-    "duration_seconds": 8.37,
+    "timecode": "21.00-30.46",
+    "duration_seconds": 9.45,
     "generation_lane": "draft",
     "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; phones rise while the protagonist steps between a frightened performer and the crowd; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -61,32 +71,37 @@
     "audio_direction": "object/room texture",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -100,42 +115,47 @@
   {
     "shot_id": "S01_DS003",
     "scene_id": "S01",
-    "timecode": "26.98-38.15",
-    "duration_seconds": 11.17,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from mystery toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
+    "timecode": "30.46-39.91",
+    "duration_seconds": 9.45,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; phones rise while the protagonist steps between a frightened performer and the crowd; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "settle",
+    "camera_intent": "insert drift",
     "dialogue": "",
-    "audio_direction": "breath/room tone",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+    "audio_direction": "object/room texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -149,42 +169,47 @@
   {
     "shot_id": "S01_DS004",
     "scene_id": "S01",
-    "timecode": "38.15-52.88",
-    "duration_seconds": 14.73,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; future-pressure loop hook, public misreading, and protection-wound contract. Emotional action must remain readable before spectacle.",
+    "timecode": "39.91-52.51",
+    "duration_seconds": 12.6,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "lateral track",
+    "camera_intent": "settle",
     "dialogue": "",
-    "audio_direction": "environmental action foley",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
+    "audio_direction": "breath/room tone",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -198,42 +223,47 @@
   {
     "shot_id": "S01_DS005",
     "scene_id": "S01",
-    "timecode": "52.88-60.32",
-    "duration_seconds": 7.44,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from mystery toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "timecode": "52.51-65.12",
+    "duration_seconds": 12.6,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "reaction insert",
+    "camera_intent": "settle",
     "dialogue": "",
-    "audio_direction": "crowd/room response",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
+    "audio_direction": "breath/room tone",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -247,42 +277,37 @@
   {
     "shot_id": "S01_DS006",
     "scene_id": "S01",
-    "timecode": "60.32-77.69",
-    "duration_seconds": 17.37,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation. Emotional action must remain readable before spectacle.",
+    "timecode": "65.12-81.74",
+    "duration_seconds": 16.63,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; future-pressure loop hook, public misreading, and protection-wound contract. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow tightening",
-    "dialogue": "Stop filming her.",
-    "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
+    "camera_intent": "lateral track",
+    "dialogue": "",
+    "audio_direction": "environmental action foley",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -296,42 +321,52 @@
   {
     "shot_id": "S01_DS007",
     "scene_id": "S01",
-    "timecode": "77.69-87.31",
-    "duration_seconds": 9.61,
+    "timecode": "81.74-90.15",
+    "duration_seconds": 8.4,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "macro",
+    "camera_intent": "reaction insert",
     "dialogue": "",
-    "audio_direction": "object/room texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
+    "audio_direction": "crowd/room response",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -345,42 +380,52 @@
   {
     "shot_id": "S01_DS008",
     "scene_id": "S01",
-    "timecode": "87.31-99.40",
-    "duration_seconds": 12.1,
+    "timecode": "90.15-98.55",
+    "duration_seconds": 8.4,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "high or low angle",
+    "camera_intent": "reaction insert",
     "dialogue": "",
-    "audio_direction": "negative space",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
+    "audio_direction": "crowd/room response",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -394,42 +439,57 @@
   {
     "shot_id": "S01_DS009",
     "scene_id": "S01",
-    "timecode": "99.40-115.69",
-    "duration_seconds": 16.28,
+    "timecode": "98.55-118.15",
+    "duration_seconds": 19.6,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; the witness pulls at a sleeve while phones rise. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow lateral drift",
-    "dialogue": "Everyone is filming. We should go.",
-    "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: escape is reasonable because exposure has already become harm",
+    "camera_intent": "slow tightening",
+    "dialogue": "Stop filming her.",
+    "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -443,42 +503,42 @@
   {
     "shot_id": "S01_DS010",
     "scene_id": "S01",
-    "timecode": "115.69-124.68",
-    "duration_seconds": 8.99,
+    "timecode": "118.15-129.00",
+    "duration_seconds": 10.85,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "insert or handheld detail",
+    "camera_intent": "macro",
     "dialogue": "",
-    "audio_direction": "breath/object texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
+    "audio_direction": "object/room texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -492,42 +552,42 @@
   {
     "shot_id": "S01_DS011",
     "scene_id": "S01",
-    "timecode": "124.68-137.40",
-    "duration_seconds": 12.72,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Noa steps between the vulnerable person and the phones. Emotional action must remain readable before spectacle.",
+    "timecode": "129.00-139.86",
+    "duration_seconds": 10.85,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "static intimate",
-    "dialogue": "Don't film her.",
-    "audio_direction": "music drops before decision",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: protection precedes self-protection",
+    "camera_intent": "macro",
+    "dialogue": "",
+    "audio_direction": "object/room texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -541,42 +601,37 @@
   {
     "shot_id": "S01_DS012",
     "scene_id": "S01",
-    "timecode": "137.40-145.77",
-    "duration_seconds": 8.37,
+    "timecode": "139.86-153.51",
+    "duration_seconds": 13.65,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "macro",
+    "camera_intent": "high or low angle",
     "dialogue": "",
-    "audio_direction": "contact/object sound",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
+    "audio_direction": "negative space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -590,42 +645,37 @@
   {
     "shot_id": "S01_DS013",
     "scene_id": "S01",
-    "timecode": "145.77-166.55",
-    "duration_seconds": 20.78,
-    "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation. Emotional action must remain readable before spectacle.",
+    "timecode": "153.51-167.16",
+    "duration_seconds": 13.65,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "reframe",
+    "camera_intent": "high or low angle",
     "dialogue": "",
-    "audio_direction": "sound motif shifts",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "audio_direction": "negative space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -639,42 +689,52 @@
   {
     "shot_id": "S01_DS014",
     "scene_id": "S01",
-    "timecode": "166.55-175.55",
-    "duration_seconds": 8.99,
+    "timecode": "167.16-185.54",
+    "duration_seconds": 18.38,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; the witness pulls at a sleeve while phones rise. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "witness/relationship reaction",
-    "dialogue": "",
-    "audio_direction": "breath/room tone shift",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
+    "camera_intent": "slow lateral drift",
+    "dialogue": "Everyone is filming. We should go.",
+    "audio_direction": "no confidence music yet; phone/crowd pressure must remain social threat before protection lands",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: escape is reasonable because exposure has already become harm",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -688,42 +748,47 @@
   {
     "shot_id": "S01_DS015",
     "scene_id": "S01",
-    "timecode": "175.55-189.81",
-    "duration_seconds": 14.27,
+    "timecode": "185.54-195.70",
+    "duration_seconds": 10.15,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "backward track",
+    "camera_intent": "insert or handheld detail",
     "dialogue": "",
-    "audio_direction": "consequence foley",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "audio_direction": "breath/object texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -737,42 +802,47 @@
   {
     "shot_id": "S01_DS016",
     "scene_id": "S01",
-    "timecode": "189.81-198.34",
-    "duration_seconds": 8.53,
+    "timecode": "195.70-205.85",
+    "duration_seconds": 10.15,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "macro insert",
+    "camera_intent": "insert or handheld detail",
     "dialogue": "",
-    "audio_direction": "material consequence texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "audio_direction": "breath/object texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -786,42 +856,47 @@
   {
     "shot_id": "S01_DS017",
     "scene_id": "S01",
-    "timecode": "198.34-207.34",
-    "duration_seconds": 8.99,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "timecode": "205.85-220.20",
+    "duration_seconds": 14.35,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Noa steps between the vulnerable person and the phones. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "macro evidence detail",
-    "dialogue": "",
-    "audio_direction": "object/motif texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+    "camera_intent": "static intimate",
+    "dialogue": "Don't film her.",
+    "audio_direction": "music drops before decision",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: protection precedes self-protection",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
       }
     ],
     "qa_checks": [
@@ -835,42 +910,47 @@
   {
     "shot_id": "S01_DS018",
     "scene_id": "S01",
-    "timecode": "207.34-216.33",
-    "duration_seconds": 8.99,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "timecode": "220.20-234.55",
+    "duration_seconds": 14.35,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "insert or detail",
+    "camera_intent": "static intimate",
     "dialogue": "",
-    "audio_direction": "object/motif texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "audio_direction": "music drops before decision",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -884,42 +964,62 @@
   {
     "shot_id": "S01_DS019",
     "scene_id": "S01",
-    "timecode": "216.33-229.36",
-    "duration_seconds": 13.03,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Protection is meaningful only when it crosses the gaze boundary at cost.. Emotional action must remain readable before spectacle.",
+    "timecode": "234.55-244.01",
+    "duration_seconds": 9.45,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow push",
+    "camera_intent": "macro",
     "dialogue": "",
-    "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "audio_direction": "contact/object sound",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
@@ -933,42 +1033,745 @@
   {
     "shot_id": "S01_DS020",
     "scene_id": "S01",
-    "timecode": "229.36-252.00",
-    "duration_seconds": 22.64,
+    "timecode": "244.01-267.46",
+    "duration_seconds": 23.46,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reframe",
+    "dialogue": "",
+    "audio_direction": "sound motif shifts",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS021",
+    "scene_id": "S01",
+    "timecode": "267.46-290.92",
+    "duration_seconds": 23.46,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reframe",
+    "dialogue": "",
+    "audio_direction": "sound motif shifts",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS022",
+    "scene_id": "S01",
+    "timecode": "290.92-301.07",
+    "duration_seconds": 10.15,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "witness/relationship reaction",
+    "dialogue": "",
+    "audio_direction": "breath/room tone shift",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS023",
+    "scene_id": "S01",
+    "timecode": "301.07-311.22",
+    "duration_seconds": 10.15,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "witness/relationship reaction",
+    "dialogue": "",
+    "audio_direction": "breath/room tone shift",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS024",
+    "scene_id": "S01",
+    "timecode": "311.22-327.33",
+    "duration_seconds": 16.1,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "backward track",
+    "dialogue": "",
+    "audio_direction": "consequence foley",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS025",
+    "scene_id": "S01",
+    "timecode": "327.33-336.95",
+    "duration_seconds": 9.63,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro insert",
+    "dialogue": "",
+    "audio_direction": "material consequence texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS026",
+    "scene_id": "S01",
+    "timecode": "336.95-346.58",
+    "duration_seconds": 9.63,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro insert",
+    "dialogue": "",
+    "audio_direction": "material consequence texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS027",
+    "scene_id": "S01",
+    "timecode": "346.58-356.73",
+    "duration_seconds": 10.15,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro evidence detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS028",
+    "scene_id": "S01",
+    "timecode": "356.73-366.88",
+    "duration_seconds": 10.15,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS029",
+    "scene_id": "S01",
+    "timecode": "366.88-377.04",
+    "duration_seconds": 10.15,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS030",
+    "scene_id": "S01",
+    "timecode": "377.04-391.74",
+    "duration_seconds": 14.7,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Protection is meaningful only when it crosses the gaze boundary at cost.. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS031",
+    "scene_id": "S01",
+    "timecode": "391.74-406.44",
+    "duration_seconds": 14.7,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Protection is meaningful only when it crosses the gaze boundary at cost.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+      },
+      {
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S01_DS032",
+    "scene_id": "S01",
+    "timecode": "406.44-432.00",
+    "duration_seconds": 25.56,
     "generation_lane": "hero",
     "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; the protagonist lowers the performer's shaking hands and guides her through a side door. Emotional action must remain readable before spectacle.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow pull-back",
     "dialogue": "",
-    "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
+    "audio_direction": "phone clicks, sleeve fabric, crowd breath, and side-door air unresolved",
     "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:scratched rescue whistle",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "continuity reference asset for location_geography_power_map"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:scratched rescue whistle",
+        "asset_prompt": "continuity reference asset for meaning_carrier:scratched rescue whistle"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
       }
     ],
     "qa_checks": [
