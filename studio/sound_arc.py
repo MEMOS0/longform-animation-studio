@@ -28,20 +28,23 @@ def classify_sound_window(row: dict[str, Any], medians: dict[str, float]) -> str
 
     low_words = words <= max(3.0, median_words * 0.35)
     dense_words = words >= max(8.0, median_words * 0.75)
+    loud_or_attack_dense = (median_rms > 0 and rms >= median_rms) or (median_onset > 0 and onset >= median_onset)
 
-    if low_words and (rms >= median_rms or onset >= median_onset):
+    if low_words and loud_or_attack_dense:
         return "action_or_event_dense"
     if dense_words and rms <= median_rms * 1.15:
         return "dialogue_forward"
-    if silence >= median_silence * 1.25 and words <= max(5.0, median_words * 0.8):
+    if median_silence > 0 and silence >= median_silence * 1.25 and words <= max(5.0, median_words * 0.8):
         return "sparse_reconsolidation"
     return "mixed"
 
 
-def summarize_sound_arc(timeline: list[dict[str, Any]]) -> dict[str, Any]:
+def summarize_sound_arc(timeline: list[dict[str, Any]], dialogue_evidence_available: bool | None = None) -> dict[str, Any]:
     rows = [row for row in timeline if "audio_rms_mean" in row]
     if not rows:
-        return {"available": False, "mode_seconds": {}, "segments": [], "onset_peaks": [], "loudness_peaks": [], "quiet_dense_dialogue": []}
+        return {"available": False, "dialogue_evidence_available": False, "mode_seconds": {}, "segments": [], "onset_peaks": [], "loudness_peaks": [], "quiet_dense_dialogue": []}
+    if dialogue_evidence_available is None:
+        dialogue_evidence_available = any(float(row.get("dialogue_word_count", 0.0) or 0.0) > 0 or row.get("dialogue_text") for row in rows)
 
     medians = {
         key: _median(rows, key)
@@ -99,15 +102,26 @@ def summarize_sound_arc(timeline: list[dict[str, Any]]) -> dict[str, Any]:
     onset_peaks = [peak(row) for row in sorted(rows, key=lambda r: float(r.get("audio_onsets_per_second", 0.0) or 0.0), reverse=True)[:5]]
     loudness_peaks = [peak(row) for row in sorted(rows, key=lambda r: float(r.get("audio_rms_mean", 0.0) or 0.0), reverse=True)[:5]]
     dense = [row for row in rows if float(row.get("dialogue_word_count", 0.0) or 0.0) >= max(8.0, medians["dialogue_word_count"] * 0.75)]
-    quiet_dense = [peak(row) for row in sorted(dense, key=lambda r: float(r.get("audio_rms_mean", 999.0) or 999.0))[:5]]
+
+    def quiet_sort_key(row: dict[str, Any]) -> float:
+        value = row.get("audio_rms_mean")
+        return 999.0 if value is None else float(value)
+
+    quiet_dense = [peak(row) for row in sorted(dense, key=quiet_sort_key)[:5]]
+
+    if not dialogue_evidence_available:
+        mode_seconds = {}
+        segments = []
+        quiet_dense = []
 
     return {
         "available": True,
+        "dialogue_evidence_available": bool(dialogue_evidence_available),
         "window_count": len(rows),
         "mode_seconds": mode_seconds,
         "segments": segments,
         "onset_peaks": onset_peaks,
         "loudness_peaks": loudness_peaks,
         "quiet_dense_dialogue": quiet_dense,
-        "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence.",
+        "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence.",
     }
