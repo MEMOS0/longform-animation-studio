@@ -7870,3 +7870,43 @@ def test_backfill_suppresses_low_confidence_machine_dialogue(tmp_path):
     assert summary["dialogue_cues"] == 0
     assert summary["machine_transcript_cues"] == 20
     assert summary["machine_transcript_quality"]["status"] == "low_confidence_machine_transcript"
+
+
+def test_repeated_interjection_cues_are_not_substantive():
+    from studio.transcript_quality import is_low_information_interjection
+
+    assert is_low_information_interjection("Oh, oh, oh.")
+    assert is_low_information_interjection("no no no")
+    assert not is_low_information_interjection("Oh no, she is leaving")
+
+
+def test_chinese_machine_transcript_counts_as_dialogue():
+    from studio.transcript_quality import assess_machine_transcript
+
+    rows = [{"t": i * 2, "end": i * 2 + 1, "text": f"我们今晚必须离开这里 {i}"} for i in range(10)]
+    quality = assess_machine_transcript(rows)
+    assert quality["dialogue_evidence_reliable"] is True
+
+
+def test_missing_dialogue_videos_skips_rejected_existing_transcript(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("missing_sound_skip", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    processed = tmp_path / "processed"
+    processed.mkdir()
+    index = processed / "index.json"
+    index.write_text(json.dumps({"videos": {"rejected": {"mode_seconds": {}}, "usable": {"mode_seconds": {}}}}), encoding="utf-8")
+    media = tmp_path / "media"
+    media.mkdir()
+    (media / "rejected.mp4").write_bytes(b"video")
+    (media / "usable.mp4").write_bytes(b"video")
+    rejected = [{"start": i, "end": i + 1, "text": "Run fast"} for i in range(20)]
+    usable = [{"start": i * 2, "end": i * 2 + 1, "text": f"we found the northern gate before dawn {i}"} for i in range(10)]
+    (processed / "rejected_machine_transcript_segments.jsonl").write_text("".join(json.dumps(r)+chr(10) for r in rejected), encoding="utf-8")
+    (processed / "usable_machine_transcript_segments.jsonl").write_text("".join(json.dumps(r)+chr(10) for r in usable), encoding="utf-8")
+
+    assert module.missing_dialogue_videos(index, media) == ["usable"]

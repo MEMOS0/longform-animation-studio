@@ -9,6 +9,8 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
+from studio.transcript_quality import assess_machine_transcript
+
 
 def missing_dialogue_videos(index_path: Path, media_dir: Path) -> list[str]:
     index = json.loads(index_path.read_text(encoding="utf-8"))
@@ -16,17 +18,26 @@ def missing_dialogue_videos(index_path: Path, media_dir: Path) -> list[str]:
     for video_id, row in index.get("videos", {}).items():
         if row.get("mode_seconds"):
             continue
-        if (media_dir / f"{video_id}.mp4").exists():
-            result.append(video_id)
+        if not (media_dir / f"{video_id}.mp4").exists():
+            continue
+        transcript = index_path.parent / f"{video_id}_machine_transcript_segments.jsonl"
+        if transcript.exists():
+            try:
+                rows = [json.loads(line) for line in transcript.read_text(encoding="utf-8").splitlines() if line.strip()]
+            except json.JSONDecodeError:
+                rows = []
+            if rows and not assess_machine_transcript(rows)["dialogue_evidence_reliable"]:
+                continue
+        result.append(video_id)
     return result
 
 
 def process_one(repo: Path, video_id: str, model: str, beam_size: int, media_dir: Path | None = None) -> dict:
     transcript = repo / "data" / "processed" / f"{video_id}_machine_transcript_segments.jsonl"
-    commands = [
-        [sys.executable, "tools/transcribe_machine.py", "--video-id", video_id, "--model", model, "--beam-size", str(beam_size)] + (["--media-dir", str(media_dir)] if media_dir else []),
-        [sys.executable, "tools/backfill_transcript_timeline.py", "--video-id", video_id, "--transcript", str(transcript)],
-    ]
+    commands = []
+    if not transcript.exists():
+        commands.append([sys.executable, "tools/transcribe_machine.py", "--video-id", video_id, "--model", model, "--beam-size", str(beam_size)] + (["--media-dir", str(media_dir)] if media_dir else []))
+    commands.append([sys.executable, "tools/backfill_transcript_timeline.py", "--video-id", video_id, "--transcript", str(transcript)])
     outputs = []
     for command in commands:
         proc = subprocess.run(command, cwd=repo, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=1800)

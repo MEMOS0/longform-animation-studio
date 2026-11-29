@@ -12,7 +12,17 @@ def is_low_information_interjection(text: str) -> bool:
     normalized = " ".join(str(text).lower().split()).strip(" .!?")
     if normalized in _NON_SPEECH:
         return True
-    return bool(re.fullmatch(r"(a+|o+|h+)[ah]*", normalized))
+    if re.fullmatch(r"(a+|o+|h+)[ah]*", normalized):
+        return True
+    tokens = re.findall(r"[a-z]+", normalized)
+    return bool(tokens) and all(token in _NON_SPEECH for token in tokens)
+
+
+def transcript_tokens(text: str) -> list[str]:
+    value = str(text).lower()
+    latin = re.findall(r"[a-z']+", value)
+    cjk = re.findall(r"[㐀-䶿一-鿿぀-ヿ가-힯]", value)
+    return latin + cjk
 
 
 def substantive_transcript_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -42,7 +52,7 @@ def assess_machine_transcript(rows: list[dict[str, Any]]) -> dict[str, Any]:
         }
 
     texts = [" ".join(str(row.get("text", "")).lower().split()) for row in substantive]
-    tokenized = [re.findall(r"[a-z']+", text) for text in texts]
+    tokenized = [transcript_tokens(text) for text in texts]
     all_words = [word for tokens in tokenized for word in tokens]
     cue_count = len(substantive)
     line_counts = Counter(texts)
