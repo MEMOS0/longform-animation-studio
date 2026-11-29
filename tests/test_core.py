@@ -9676,3 +9676,33 @@ def test_piped_archive_preserves_valid_metadata_when_assets_fail(tmp_path, monke
     assert out['metadata_saved'] is True
     metadata=(tmp_path/'raw/vid.piped.json').read_text(encoding='utf8')
     assert 'Fresh Title' in metadata and '"duration": 123' in metadata
+
+
+
+def test_piped_archive_metadata_save_failure_returns_error_not_raise(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    monkeypatch.setattr(dl,'get_json',lambda url,timeout=45:{'duration':1,'views':2,'subtitles':[],'videoStreams':[]})
+    original=dl.Path.write_text
+    def fail_metadata_write(self,*args,**kwargs):
+        if self.name.endswith('.piped.json'):
+            raise OSError('disk full')
+        return original(self,*args,**kwargs)
+    monkeypatch.setattr(dl.Path,'write_text',fail_metadata_write)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=True,api_bases=['https://one.invalid'])
+    assert out['ok'] is False and out['metadata_saved'] is False
+    assert 'metadata save failed' in out['error']
+
+
+def test_piped_archive_success_cleans_stale_ranged_chunks(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    monkeypatch.setattr(dl,'get_json',lambda url,timeout=45:{'duration':1,'views':2,'subtitles':[],'videoStreams':[{'url':'https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x','videoOnly':False,'contentLength':100}]})
+    def fake_download(url,target,retries=3):
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(b'x'*100)
+        return target
+    monkeypatch.setattr(dl,'download_file',fake_download)
+    media_dir=tmp_path/'media'; media_dir.mkdir()
+    stale=media_dir/'vid.mp4.oldstream.chunks'; stale.mkdir(); (stale/'0-99').write_bytes(b'old')
+    out=dl.fetch_one('vid',media_dir,tmp_path/'raw',skip_media=False,api_bases=['https://one.invalid'])
+    assert out['ok'] is True
+    assert not stale.exists()

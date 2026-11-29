@@ -140,6 +140,12 @@ def download_ranged(url: str, target: Path, content_length: int, workers: int = 
     return target
 
 
+def cleanup_ranged_chunk_dirs(media_path: Path) -> None:
+    for chunk_dir in media_path.parent.glob(media_path.name + "*.chunks"):
+        if chunk_dir.is_dir():
+            shutil.rmtree(chunk_dir, ignore_errors=True)
+
+
 def stream_metadata_error(data: object) -> str:
     if data is None:
         return "null metadata"
@@ -205,6 +211,7 @@ def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = 
                     download_ranged(media_url, media_path, content_length)
                 elif not media_path.exists() or media_path.stat().st_size < 1_000_000:
                     download_file(media_url, media_path)
+                cleanup_ranged_chunk_dirs(media_path)
                 result["media_path"] = str(media_path)
                 result["media_bytes"] = media_path.stat().st_size if media_path.exists() else 0
                 result["chosen_stream"] = {k: chosen.get(k) for k in ("quality", "format", "mimeType", "videoOnly", "bitrate")}
@@ -214,7 +221,11 @@ def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = 
         except Exception as exc:
             errors.append(f"{api_base}: {exc!r}")
     if best_metadata is not None:
-        meta_path.write_text(json.dumps(best_metadata, ensure_ascii=False, indent=2), encoding="utf-8")
+        try:
+            meta_path.write_text(json.dumps(best_metadata, ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception as exc:
+            errors.append(f"metadata save failed: {exc!r}")
+            return {"video_id": video_id, "ok": False, "error": "; ".join(errors), "metadata_saved": False, "api_base": best_api}
         return {
             "video_id": video_id,
             "ok": False,
