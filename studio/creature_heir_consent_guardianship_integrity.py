@@ -39,8 +39,18 @@ def evaluate_creature_heir_consent_guardianship_integrity(
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
     sacrifice_pressure = bool(re.search(r"sacrifice|must die|only.*blood|owe(?:s)? the world|required blood|use the child|weapon|tool|key", full))
-    anti_sacrifice = bool(re.search(r"not a sacrifice|another way|brings everyone home|does not owe|not a weapon|not yours to control|refuse(?:d)? to sacrifice|spare(?:d)? the child", full))
-    heir_free_choice = bool(re.search(r"free choice|consent|choice is yours|(?:heir|child|creature|hatchling|little one)[^.!?]{0,60}(?:freely )?chooses?|let (?:him|her|them|the child) choose", full + " " + ending))
+    non_sacrificial_method = bool(re.search(r"without (?:blood|sacrifice)|bloodless|instead of blood|song|voice|music|freely seals?|seals? the gate without", full + " " + ending))
+    anti_sacrifice = bool(
+        re.search(r"not a sacrifice|another way|brings everyone home|does not owe|not a weapon|not yours to control|refuse(?:d)? to sacrifice|spare(?:d)? the child", full)
+        or non_sacrificial_method
+    )
+    creature_names = set(re.findall(r"(?:dragon child|child|hatchling|creature|baby dragon)(?: named| called)? ([a-z][a-z]+)", full[:4000]))
+    creature_names.update(re.findall(r"([a-z][a-z]+),? (?:a|the) [^.!?]{0,50}(?:dragon child|hatchling|baby dragon|creature)", full[:4000]))
+    creature_names.difference_update({"the", "a", "an", "child", "dragon", "creature", "hatchling", "baby"})
+    heir_terms = "heir|child|creature|hatchling|little one"
+    if creature_names:
+        heir_terms += "|" + "|".join(re.escape(name) for name in sorted(creature_names))
+    heir_free_choice = bool(re.search(r"free choice|consent|choice is yours|(?:" + heir_terms + r")[^.!?]{0,60}(?:freely )?chooses?|let (?:him|her|them|the child) choose", full + " " + ending))
 
     checks = {
         "bond_is_established_before_cosmic_exposition": bool(re.search(r"protect|care|hatch|egg|feed|little one|stay with me|bond|mother|raise|found", full[: max(1200, len(full) // 3)])),
