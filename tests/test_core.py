@@ -9441,6 +9441,18 @@ def test_production_lane_allocation_flags_hero_dialogue_wall():
     assert r['score_0_to_1']<.75 and r['warnings']
 
 
+def test_production_lane_allocation_uses_seconds_not_only_shot_counts():
+    from studio.production_lane_allocation_integrity import evaluate_production_lane_allocation
+    shots=[
+      {'shot_id':'h1','generation_lane':'hero','duration_seconds':40,'visual_action':'creature transformation payoff final image','continuity_dependencies':['a','b','c']},
+      {'shot_id':'m1','generation_lane':'mid','duration_seconds':4,'visual_action':'dialogue coverage','continuity_dependencies':['a']},
+      {'shot_id':'d1','generation_lane':'draft','duration_seconds':4,'visual_action':'blocking','continuity_dependencies':['a']},
+    ]
+    r=evaluate_production_lane_allocation({'S01':{'data':{'shots':shots}}},{})
+    assert r['lane_seconds']['hero']==40
+    assert r['checks']['hero_lane_seconds_are_not_default'] is False
+
+
 def test_export_browser_cookies_netscape_row_redacts_and_formats():
     from tools.export_browser_cookies_cdp import netscape_row
     row=netscape_row({'domain':'.youtube.com','path':'/','secure':True,'expires':-1,'name':'YSC','value':'secret','httpOnly':False})

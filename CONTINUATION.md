@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 lane seconds production-cost intelligence
+
+Latest completed work after When Crowns Bleed: production lane allocation now evaluates planned seconds as well as shot counts, exposing lane_seconds/total_planned_seconds and warning when a few long hero shots exceed the minority budget even if shot counts look acceptable. Tests: 868 passed. Next: commit/push, then continue fresh breakout scan or story/production intelligence. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 When Crowns Bleed assassin-serial evidence
 
 Latest completed work: When Crowns Bleed hit/breakout/counterexample analysis integrated locally pending push. Full-video sampled visual evidence, original captions for II/IV, small.en machine transcript for Pale Rider, package classification, provenance, thumbnail archive/reports, sound methodology, thumbnail intelligence, and skill doctrine included. Full tests: 867 passed. Also patched package classifier to parse VTT content stored as .en.ttml and classify prequel/sequel/chapter packaging as serialized. Key doctrine: serialized assassin action works when quantified institutional escalation attacks attachment anchors; even episodes need concrete unit closure before hooks/meta-outros. No new validator justified; use serial relational-anchor and compressed quest validators. Next: push, then continue fresh breakout scan or production intelligence. If rotation corrupts refs, repair branch refs using latest full SHA.
