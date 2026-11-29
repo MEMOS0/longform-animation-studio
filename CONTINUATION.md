@@ -1,3 +1,7 @@
+# Checkpoint 2026-11-29 — sound-drop aftermath integration
+
+PR #10 branch `devin/1795972143-production-retrieval-deepening` is active. Latest pushed commits include `666532f` (material proof after sound drops) and the follow-up skill update. Full suite was `896 passed`. New evidence: `knowledge/craft/second-pass-hitlow-sound-evidence.md` compares machine-assisted opening/middle/ending audio from VNDL hit `NHAHR3v9La8`, VNDL low `InWnYcbHsSk`, Aethernal `D5XuYx6HY-8`, and Epicverse low `KNqzfxEXVhw`. Key doctrine: negative space is not inherently valuable; drops must expose concrete body/material evidence and emotional consequence. Production integration: generated scenes now carry `sound_design.post_drop_aftermath_proof`; `sound_music_arc` validates `post_drop_aftermath_proof_is_material_and_emotional`; skill updated. Devin Review findings through mutual-trust restoration were triaged and fixed. Fresh candidate media remains access-limited; do not pretend blocked videos were watched. Next: handle any new PR #10 review findings, then continue accessible breakout research or deepen directing/retention validators using existing evidence.
+
 
 
 ## 2026-11-29 sound-drop validation checkpoint
