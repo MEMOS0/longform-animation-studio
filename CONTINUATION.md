@@ -1,5 +1,12 @@
 
 
+## 2026-11-29 sonic-subject validator checkpoint
+
+PR #10 current pushed head `04548f1`; tests `884/884` passed before commit. The Epicverse qualitative sound evidence is now integrated into production scaffolding: generated scenes carry `sonic_subject`, `vulnerable_audibility`, and `post_dynamic_drop_reframe`; `sound_music_arc` warns when sonic perspective, vulnerable sound, or relational reframing is absent. Review hardening is also in place for Piped fallback: bounded media hosts, error-metadata fallback, stream-specific chunks, stale chunk cleanup, and exception-safe metadata preservation.
+
+Next work: continue lawful accessible breakout research or deepen another production craft layer. If review findings arrive, handle them first. Do not claim inaccessible media was watched.
+
+
 ## 2026-11-29 review-resilient evidence fallback + sound doctrine checkpoint
 
 Current branch `devin/1795972143-production-retrieval-deepening`; PR #10 head after pushes is `0402528`. Tests passed at `882/882` immediately before the metadata-preservation commit; the only later production-code change was Piped metadata fallback logic covered by targeted tests (`6 passed -k piped_archive`). Review findings fixed: bounded media URL trust, invalid/error metadata fallback, download fallback, stream-specific ranged chunk caches, and preservation of valid metadata when assets fail. Do not regress these behaviors.
