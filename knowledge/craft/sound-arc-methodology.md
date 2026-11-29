@@ -124,3 +124,38 @@ Evidence tier: sampled audio review plus machine sound summaries, not continuous
 
 Machine 10-second window aggregation only, not audience-response evidence. The Last Assassin II rises from opening/mid loudness rms .041/.050 and motion .082/.096 to late-act rms .061 and motion .118 while dialogue also peaks around 43 words/minute; intensity and information rise together before the circular cliffhanger. The Last Assassin IV is consistently denser verbally (52-87 words/minute through much of the first two-thirds) but its late act drops to 41 words/minute while motion rises, then terminal loudness falls from .085 to .064 for resolution/meta-outro. The Pale Rider has no platform dialogue alignment; machine audio shows quiet pastoral/opening rms .023, late-act escalation rms .052/onsets 5.39/motion .104, then terminal rms .050. This supports the doctrine that professional sound arcs transform intensity and information density rather than merely becoming loud.
 
+
+
+## Epicverse creature-hit vs subterranean-war-low qualitative sound evidence (2026-11-29)
+
+Evidence tier: machine-assisted audio review of extracted opening/ending clips, not continuous full-runtime annotation, verified verbatim transcription, private retention data, or mix measurement. Timestamps are relative to the analyzed clip windows and should be treated as approximate when the source model emitted inconsistent minute/second formatting.
+
+### Hit: `no72LZAVvZQ` creature/maternal-peril lane
+
+Opening clip: no continuous musical score was detected. The sequence instead uses layered footsteps through leaves/twigs, ragged breathing, creature screeches, impacts, and recovery air. A strained maternal plea around 00:27-00:29 (“Please, spare my baby” — machine-assisted wording, not verified verbatim) turns the soundscape from monster action into vulnerable-body testimony. Loud attacks alternate with subdued recovery rather than maintaining one uniform intensity. Negative space around roughly 01:23-01:33 lets exhaustion and threat read; faint infant crying around roughly 02:40-02:56 makes the protected bond audible before spectacle resolves it.
+
+Ending clip: heavy exertion/grappling dominates the early physical struggle, then the mix drops into close, intelligible relational dialogue with breath/fabric/pause negative space. Later crowd/battle commotion returns as an outside-world layer rather than swallowing the intimate scene. The sonic subject changes from body-versus-creature survival to vulnerable recognition and social consequence.
+
+### Low-discovery counterexample: `iIRlJpJE7XM` subterranean-war lane
+
+Opening clip: radio/comm-filtered dialogue sits over sub-bass drones, industrial machinery, metallic scraping, alarms, and explosions. Machine-assisted lines include “Commander, the outer line is gone” around 00:15-00:17, “something's moving below the surface” around 00:35-00:38, “Multiple subterranean contacts...” around 00:56-01:01, and “Too many” around 01:25-01:26. The sound design is technically polished and intelligible, but there is virtually no true silence: low-frequency dread and war machinery remain the dominant sonic subject.
+
+Ending clip: dense combat occupies roughly the first 45 seconds, then an abrupt dynamic drop moves into quieter strings/drones/wind. Machine-assisted lines include “The Sovereign is down...” around 00:50, “Ares, Colossus Seven, report...” around 01:00, and “Mission complete” around 01:20. The ending resolves a military mission and devastation, not a relational belonging/care transformation.
+
+### Comparative doctrine
+
+Do not describe the low film as badly mixed or sonically amateur. It is polished, layered, and intelligible. The difference is what the sound makes audible: the hit repeatedly isolates vulnerable bodies, breath, infant/creature vocalization, and close relational speech; the low film prioritizes systems, machinery, command traffic, and mission status. This is anti-overfit evidence: sonic polish alone does not create attachment, and low discovery does not imply weak craft.
+
+Production rules extracted:
+
+1. Negative space is valuable only when it reveals changed emotional information — breath, crying, cloth/contact, room tone, hesitation, or a voice that could not be heard under pressure.
+2. Dialogue intelligibility is necessary but insufficient; the audience must also know whose vulnerable body or bond the mix is listening to.
+3. Wall-to-wall drones/alarms can sustain panic but flatten hierarchy. Reserve them for system/machine dominance, then break them with human/creature-scale sound when the dramatic object changes.
+4. Dynamic drops after violence should reframe the moral/emotional plane (recognition, care, cost, belonging), not merely signal that combat or mission procedure ended.
+5. Creature vocals, infant cries, breath, footsteps, fabric, water, and environmental material are narrative evidence, not filler. They can carry attachment when dialogue would be too explicit.
+6. Music should enter or transform after behavior proves the change; do not use it to command emotion that the foley/dialogue/negative-space chain has not earned.
+7. In endings, exterior crowd/battle/world noise may remain, but it should become context around the intimate resolution rather than replacing it.
+
+### Scene-direction checklist
+
+For each key scene, specify the sonic subject (whose body/bond/system we are listening to), the vulnerable sound that must remain audible, the exact negative-space job, whether exterior system noise is foreground or context, and what changes after the dynamic drop. A plan that only says “tense drones,” “epic percussion,” or “emotional strings” is not yet directed sound.
