@@ -103,3 +103,25 @@ For original constructive sci-fi serials:
 - use a recurring constructive motif object — flower-through-wreckage, repaired tool, shared meal, workshop light — to maintain franchise identity without copying plot.
 
 This evidence extends but does not replace `knowledge/market/nexora-mechanic-constructive-scifi-deep-dive.md` and `constructive_restoration_integrity`. A dedicated utopian-displacement validator is not yet justified from one mechanism instance; first look for repetition in other constructive/post-scarcity serials.
+
+## Sound-arc evidence
+
+Machine sound-arc modes are descriptive and normalized within each video; they are not audience-response evidence. They nevertheless sharpen the continuation-versus-fragment distinction.
+
+| Video | Mode distribution | Inspection significance |
+|---|---|---|
+| `KcaifB7MhwQ` original feature | 41.9% action/event-dense, 25.3% mixed, 20.4% dialogue-forward, 12.5% sparse reconsolidation | Survival/salvage action dominates; dialogue islands exist inside a high-event mix |
+| `HgK61ikF4YI` Episode 1 | 26.3% action/event-dense, 20.7% mixed, 46.2% dialogue-forward, 6.9% sparse | The continuation shifts toward exposition, mystery, migration ethics, and relational decision-making |
+| `-5YdZLLKMqY` Final Chapter | 22.0% action/event-dense, 31.7% mixed, 37.9% dialogue-forward, 8.5% sparse | The resolution is more dialogue-forward than the original action-heavy feature |
+| `XJcsQxFtAQs` fragment | no dialogue-dependent modes | Archived audio/transcript evidence lacks usable dialogue evidence, so sound-mode classification is correctly suppressed rather than inventing a profile |
+
+Specific peaks align with the editorial reading:
+
+- In the original feature, high-onset windows cluster around the salvage/action sequence at about 53.8–54.2m; loud terminal music also appears near 109–111m.
+- In Episode 1, the loudest/onset peaks occur in the opening anomaly sequence around 2.2–2.8m, while quiet dense dialogue includes captain/location confirmation and assistant/relational scenes.
+- In the Final Chapter, unusually high-onset dialogue windows occur during mutual-learning dialogue near 19.5–20.8m (“There is much we can learn from one another,” “I would like to learn more”), while quiet dense windows include domestic/integration moments such as Kyra's introduction and “Even from other worlds?”
+- The fragment's missing dialogue-dependent profile is a data-integrity result, not evidence that the fragment lacks dialogue.
+
+### Serial sound doctrine addition
+
+A continuation can shift the franchise sound envelope without betraying it: keep high-energy spectacle for anomaly/action peaks, but let new episodes become more dialogue-forward when the dramatic question changes from survival to consent, migration, and social integration. A final chapter should leave sonic room for domestic consequences rather than remaining at the original action density. This is a craft observation, not a retention claim.

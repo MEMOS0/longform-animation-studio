@@ -973,3 +973,8 @@ Separate procedural/moral testimony, forced-cooperation action, and reconsolidat
 ## Sound-arc evidence use
 
 Use `studio/sound_arc.py` output as descriptive inspection evidence, not audience-response proof. Compare windows within the same video first: action/event-dense, dialogue-forward, sparse-reconsolidation, and mixed are relative craft categories. Always pair onset/loudness peaks with subtitle and contact-sheet evidence; treat terminal music, gameplay, ads, and subscribe cards as packaging rather than narrative sound. Methodology: `knowledge/craft/sound-arc-methodology.md`.
+
+
+## Serial sound-envelope evolution doctrine
+
+A franchise continuation may shift from action/event-dense survival sound toward dialogue-forward mystery, consent, migration, or integration sound when the central dramatic question changes. Preserve high-energy peaks for genuine anomaly/action events, but let resolution chapters leave sonic room for domestic and social consequences. Suppress dialogue-dependent sound modes when transcript/dialogue evidence is missing rather than inventing a profile. Evidence: `knowledge/market/nexora-mechanic2-serial-consent-utopia-comparison.md`.
