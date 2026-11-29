@@ -8567,3 +8567,17 @@ def test_review_round_korean_compilation_terminal_resolution_and_grounded_gift_r
 
     grounded={'logline':'An ordinary hotel guest leaves a gift for the concierge and returns home to thank her.'}
     assert evaluate_alien_gift_ecology_integrity(grounded,{},[])['applies'] is False
+
+
+def test_consensual_family_romance_integrity():
+    from studio.consensual_family_romance_integrity import evaluate_consensual_family_romance_integrity as ev
+    good={'logline':'Zoha works in a small shop and lives with her mother. Zain returns again, they talk, tease, exchange messages, and attraction slowly grows. Before an outing she tells her mother and can refuse or leave; he applies no pressure. When grief and hospital trauma emerge he offers care without demanding repayment. His parents arrange an engagement with a business partner daughter, but he explicitly refuses and says he will not marry her because Zoha is his choice.','ending':'His family brings a proposal and asks whether she agrees. At the nikah both say I accept/qabool. The families give blessing, forgive the misunderstanding, and the couple shares ordinary breakfast at home.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.75, out['warnings']
+    bad={'logline':'A man kidnaps an unconscious woman, threatens her family if she refuses, forces a wedding, then cares for her until she falls in love.','ending':'She forgives him because he is kind now.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert 'coercion_or_abduction_is_not_redeemed_by_care_alone' in out['checks']
+    assert not out['checks']['coercion_or_abduction_is_not_redeemed_by_care_alone']
+    assert ev({'logline':'A dragon guards a mountain.'},{},[])['applies'] is False

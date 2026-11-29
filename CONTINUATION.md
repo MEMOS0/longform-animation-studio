@@ -173,3 +173,9 @@ Stellar Cinema hit/target/low comparison is committed through current HEAD. Evid
 ## 2026-11-29 TRU-AI package ladder checkpoint
 
 TRU-AI Cinema hit/medium/low analysis is drafted in `knowledge/market/tru-ai-cinema-duration-package-ladder-comparison.md`: hit `ekKTO7hIDzU` 63k/10d/48min continuous multi-arc sci-fi container; medium `sp7Yc_1rOq0` 7.4k/3wk/16.7min complete compressed hidden-civilization film; low `aP8k6z7G-aA` 3.9k/2mo/5.7min explicit TO BE CONTINUED fragment. Improved package classifier so full-movie claims alone are not compilation evidence and terminal unresolved short uploads become serialized fragments/hooks; tests 790 passed locally before evidence integration. Next: remove wavs, force-add thumbnails/piped evidence, commit/push, handle new review findings, then continue uncovered fresh breakout dedupe.
+
+## 2026-11-29 Asal zindagi consensual-family-romance checkpoint
+- Completed hit/low comparison for `WTi0wlArTVY` (251k/8d/57.5m) and `Ukhv5WLPYPc` (21k/2mo/14.9m), with timestamped Hindi/Urdu subtitle evidence, sampled contact-sheet observations, package caveats, thumbnail comparison, and anti-overfit cautions in `knowledge/market/asal-zindagi-consensual-family-romance-hit-low-comparison.md`.
+- Added and wired `studio/consensual_family_romance_integrity.py`; ordinary family-centered romance now gets creative warnings for missing consent architecture, coercive capture redeemed by care, absent mutual verbal consent, and wedding-only endings.
+- Full tests after integration: 792 passed.
+- Continue next with a fresh low-subscriber breakout lead after dedupe; handle new Devin Review findings first if they arrive.

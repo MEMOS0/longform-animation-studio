@@ -1070,3 +1070,7 @@ Use when alien contact, living planets, planetary colonization, miraculous off-w
 ## Duration/package ladder and fragment discipline
 
 Do not compare a 5-20 minute compressed speculative film, a 45-120 minute continuous multi-arc container, and a to-be-continued fragment as if they were the same product. A compressed film can be complete and high quality; a long hit can chain several crisis loops without exact reused modules; a fragment ending on unresolved dialogue or a visual “TO BE CONTINUED” card must be classified as fragmentary evidence before interpreting performance. `full movie` alone is not compilation proof. Evidence: `knowledge/market/tru-ai-cinema-duration-package-ladder-comparison.md`; tooling: `tools/classify_package_format.py` and `tools/fingerprint_anthology_modules.py`.
+
+## Consensual family-centered ordinary romance
+
+Realistic emotional romances need consent architecture, not just chemistry. Ordinary work/family routines should precede desire; attraction should accumulate through repeated low-stakes encounters; outings should be transparent and revocable; grief care must not become romantic repayment; family-arrangement pressure should be explicitly refused; proposals and marriage require processual mutual consent; coercion/abduction/threats cannot be redeemed by later care alone; endings should restore family blessing and ordinary shared life. Use `knowledge/market/asal-zindagi-consensual-family-romance-hit-low-comparison.md` and `studio/consensual_family_romance_integrity.py`.

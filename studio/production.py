@@ -127,6 +127,7 @@ from .artifact_resource_ecology_integrity import evaluate_artifact_resource_ecol
 from .deep_time_guardian_reciprocity_integrity import evaluate_deep_time_guardian_reciprocity_integrity
 from .criminal_institution_care_legitimacy_integrity import evaluate_criminal_institution_care_legitimacy_integrity
 from .alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+from .consensual_family_romance_integrity import evaluate_consensual_family_romance_integrity
 from .mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity
 from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
@@ -506,6 +507,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "deep_time_guardian_reciprocity_integrity": evaluate_deep_time_guardian_reciprocity_integrity(premise, architecture, scenes),
         "criminal_institution_care_legitimacy_integrity": evaluate_criminal_institution_care_legitimacy_integrity(premise, architecture, scenes),
         "alien_gift_ecology_integrity": evaluate_alien_gift_ecology_integrity(premise, architecture, scenes),
+        "consensual_family_romance_integrity": evaluate_consensual_family_romance_integrity(premise, architecture, scenes),
         "mutual_protection_hidden_kin_integrity": evaluate_mutual_protection_hidden_kin_integrity(premise, architecture, scenes),
         "public_humiliation_repair_autonomy_integrity": evaluate_public_humiliation_repair_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
