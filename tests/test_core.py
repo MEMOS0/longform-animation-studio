@@ -7481,3 +7481,7 @@ def test_tragic_bargain_thumbnail_requires_supernatural_terms_and_reads_logline(
     assert all(c['concept_id']!='tragic_bargain_memory_object' for c in grounded)
     supernatural=generate_concepts({'title':'Hunter of Ashworth','genre':'fantasy drama','emotional_promise':'tragic reversal','logline':'After his family is murdered, he sells his soul for revenge.'})
     assert any(c['concept_id']=='tragic_bargain_memory_object' for c in supernatural)
+    demon_deal=generate_concepts({'title':'The Price','genre':'fantasy drama','emotional_promise':'tragic reversal','logline':'He makes a demon deal for revenge.'})
+    assert any(c['concept_id']=='tragic_bargain_memory_object' for c in demon_deal)
+    investor=generate_concepts({'title':'The Investor','genre':'family drama','emotional_promise':'romantic reversal','logline':'She makes a deal with a devilishly charming investor.'})
+    assert all(c['concept_id']!='tragic_bargain_memory_object' for c in investor)
