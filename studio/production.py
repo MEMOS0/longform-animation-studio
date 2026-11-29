@@ -134,6 +134,9 @@ from .wordless_creature_survival_legibility import evaluate_wordless_creature_su
 from .sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity
 from .surveillance_epistemology_care_protection_integrity import evaluate_surveillance_epistemology_care_protection_integrity
 from .disguised_family_selection_labor_competence_integrity import evaluate_disguised_family_selection_labor_competence_integrity
+from .care_archive_institutional_stewardship_integrity import evaluate_care_archive_institutional_stewardship_integrity
+from .music_mediated_testimony_care_integrity import evaluate_music_mediated_testimony_care_integrity
+from .handwriting_forensics_service_autonomy_integrity import evaluate_handwriting_forensics_service_autonomy_integrity
 from .mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity
 from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
@@ -520,6 +523,9 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "sea_sacrifice_ecological_reciprocity_integrity": evaluate_sea_sacrifice_ecological_reciprocity_integrity(premise, architecture, scenes),
         "surveillance_epistemology_care_protection_integrity": evaluate_surveillance_epistemology_care_protection_integrity(premise, architecture, scenes),
         "disguised_family_selection_labor_competence_integrity": evaluate_disguised_family_selection_labor_competence_integrity(premise, architecture, scenes),
+        "care_archive_institutional_stewardship_integrity": evaluate_care_archive_institutional_stewardship_integrity(premise, architecture, scenes),
+        "music_mediated_testimony_care_integrity": evaluate_music_mediated_testimony_care_integrity(premise, architecture, scenes),
+        "handwriting_forensics_service_autonomy_integrity": evaluate_handwriting_forensics_service_autonomy_integrity(premise, architecture, scenes),
         "mutual_protection_hidden_kin_integrity": evaluate_mutual_protection_hidden_kin_integrity(premise, architecture, scenes),
         "public_humiliation_repair_autonomy_integrity": evaluate_public_humiliation_repair_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},

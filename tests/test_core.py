@@ -8880,3 +8880,27 @@ def test_review_third_round_negation_route_and_force_denials():
     assert not sev(denied,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
     shelter={'logline':'A sea god bride is offered for inheritance. A storm forces her to take shelter, but she volunteers.'}
     assert not sev(shelter,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+
+
+def test_ember_new_validator_scopes_positive_negative():
+    from studio.care_archive_institutional_stewardship_integrity import evaluate_care_archive_institutional_stewardship_integrity as care
+    assert not care({'logline':'A dragon island survival story'}, {}, [])['applies']
+    good={'logline':'A waitress gives her only shoes to a barefoot foster child and is fired. A billionaire investigating his family foundation pretends to be a handyman. The foster home wall records every child name and shoe size while the books say the home receives $6,000 a month. Paper children, copied names, weed lots, bank phone records, receipt ledgers, and grown witnesses expose fraud.','ending':'The foundation owes the house restitution. She becomes director of homes with salary and requires in-person visits every August. He comes to the front door, they count feet on the wall, children return home for pancakes, and he kneels to give shoes.'}
+    out=care(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    assert care({'logline':'A foundation foster home archive fraud exists'}, {}, [])['warnings']
+
+    from studio.music_mediated_testimony_care_integrity import evaluate_music_mediated_testimony_care_integrity as music
+    assert not music({'logline':'A dragon island survival story'}, {}, [])['applies']
+    mg={'logline':'A stroke patient has not said a word but taps on the beat when a caregiver sings at the piano. The caregiver listens longer, asks consent, and finds a jeweler letter hidden under low F strings. A stopped watch, emergency log, witness memory, and photograph corroborate the theft accusation. She refuses to be bought after being sold into marriage.','ending':'The judge hears her answer in a tune. The family member comes home, singing hour includes patients and families, and he asks properly because nobody paid for this smile.'}
+    out=music(mg,{},[])
+    assert out['applies'] and out['score_0_to_1']>.55
+    assert music({'logline':'A stroke patient sings at a piano while theft is accused'}, {}, [])['warnings']
+
+    from studio.handwriting_forensics_service_autonomy_integrity import evaluate_handwriting_forensics_service_autonomy_integrity as hand
+    assert not hand({'logline':'A dragon island survival story'}, {}, [])['applies']
+    hg={'logline':'A father pretends to be a bartender after hearing a groom humiliate service staff. The daughter is an independent lettering artist. A forged deed takes her mother house as loan collateral. Her hidden memorial initial and backward handwriting habit expose that vows and a copied thank-you card share the same hand. A notary journal, thumbprint, public records, witness, and detective corroborate.','ending':'She leads the wedding evidence event. He apologizes for absence and surveillance, asks to her face every day, pays full price for her lettering label, nobody gives her away, and he walks her home.'}
+    out=hand(hg,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    minimal=hand({'logline':'A father bartender sees a forged signature at a wedding'}, {}, [])
+    assert (not minimal['applies']) or minimal['warnings']
