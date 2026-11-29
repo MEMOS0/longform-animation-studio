@@ -72,7 +72,7 @@ def classify_video(video_id: str) -> dict[str, Any]:
     orientation = "unknown"
     if width and height:
         orientation = "portrait" if height > width * 1.15 else "landscape" if width > height * 1.15 else "square"
-    duration = float(summary.get("duration_seconds") or piped.get("duration") or 0)
+    duration = float(summary.get("duration_seconds") or probe.get("duration") or piped.get("duration") or 0)
     title = piped.get("title") or ""
     description = piped.get("description") or ""
     tags = " ".join(str(x) for x in piped.get("tags") or [])

@@ -8117,3 +8117,15 @@ def test_package_format_classifier_portrait_binge_object(tmp_path, monkeypatch):
     out=clf.classify_video('VID')
     assert out['package_type']=='vertical_microdrama_binge_object'
     assert out['orientation']=='portrait'
+
+
+def test_package_format_classifier_uses_probe_duration(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':3700,'width':1280,'height':720}}),encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['duration_seconds']==3700
+    assert out['package_type']=='standalone_longform_candidate'
