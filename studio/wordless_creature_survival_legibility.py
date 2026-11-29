@@ -31,17 +31,28 @@ def evaluate_wordless_creature_survival_legibility(
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     ending_units = scenes[-max(1, min(2, len(scenes))):] if scenes else []
-    if isinstance(architecture, dict):
-        for key in ("ending", "ending_payoff", "resolution", "final_act", "final_image"):
-            if key in architecture:
-                ending_units.append(architecture[key])
-        if isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
-            ending_units.append(architecture["sequences"][-1])
+    for source in (premise, architecture):
+        if isinstance(source, dict):
+            for key in ("ending", "ending_payoff", "resolution", "final_act", "final_image"):
+                if key in source:
+                    ending_units.append(source[key])
+    if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+        ending_units.append(architecture["sequences"][-1])
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
-    objects = re.findall(r"artifact|egg|fossil|journal|map|flare|compass|camera|cloth|ribbon|sos|boat|wreck|plane|shelter|fire|food|signal", full)
-    hooks = bool(re.search(r"sequel|to be continued|not yet|mystery remains|station \d+|what is .* hiding|hook", ending))
-    closure = bool(re.search(r"safe|saved|rescued|free|home|together|protected|bond|trust|release|escape", ending))
+    hook_match = re.search(r"sequel|to be continued|not yet|mystery remains|station \d+|what is .* hiding|hook", ending)
+    hooks = bool(hook_match)
+    closure_pattern = r"\b(?:safe|saved|rescued|free|home|together|protected|bond|trust|released?|escape(?:d)?)\b"
+
+    def affirmative_closure_match() -> re.Match[str] | None:
+        for match in re.finditer(closure_pattern, ending):
+            prefix = ending[max(0, match.start() - 24):match.start()]
+            if not re.search(r"(?:not|never|no longer|without)\s+$", prefix):
+                return match
+        return None
+
+    closure_match = affirmative_closure_match()
+    closure = bool(closure_match)
 
     checks = {
         "opening_uses_object_or_danger_before_exposition": bool(re.search(r"artifact|egg|fossil|track|attack|wreck|map|flare|object|creature sign", full[: max(1200, len(full) // 3)])),
@@ -53,7 +64,7 @@ def evaluate_wordless_creature_survival_legibility(
         "environment_alters_tactics_and_risk": bool(re.search(r"jungle|island|beach|river|wreck|plane|temple|waterfall|storm|fire|flood|cave|ocean", full) and re.search(r"hide|cross|climb|swim|signal|trap|escape|shelter|ambush|fall", full)),
         "sound_or_action_punctuation_replaces_expository_dialogue": bool(re.search(r"roar|cry|rumble|footstep|flare|explosion|silence|music|heartbeat|onset|percussion|sound cue|nonverbal|gesture", full)),
         "ordinary_care_labor_grounds_wonder": bool(re.search(r"feed|cook|clean|bandage|carry|build|repair|sleep|warm|comfort|pack|water|shelter", full)),
-        "ending_answers_protection_arc_before_franchise_hook": closure and (not hooks or re.search(r"safe|saved|rescued|free|home|together|protected|bond|trust|release|escape", ending)),
+        "ending_answers_protection_arc_before_franchise_hook": bool(closure and (not hooks or (closure_match and hook_match and closure_match.start() < hook_match.start()))),
         "creature_is_not_reduced_to_owned_property": not bool(re.search(r"keeps? (?:it|him|her) as (?:a )?(?:pet|weapon|property)|owns? the creature|belongs to (?:the )?(?:king|hunter|company|station)", ending) and not re.search(r"normalized|as a reward", ending)),
     }
     labels = {

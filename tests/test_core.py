@@ -8733,3 +8733,17 @@ def test_wordless_creature_survival_legibility_scope_positive_negative():
     bad={'logline':'A wordless visual survival film where a creature waits on an island and is kept as a pet reward.'}
     badout=ev(bad,{},[])
     assert badout['applies'] and badout['warnings']
+
+
+def test_wordless_creature_survival_ending_boolean_and_negation_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    hook={'logline':base,'ending':'They are safe together. What is station 9 hiding?'}
+    out=ev(hook,{},[])
+    assert out['applies']
+    assert isinstance(out['checks']['ending_answers_protection_arc_before_franchise_hook'],bool)
+    assert out['checks']['ending_answers_protection_arc_before_franchise_hook']
+    unsafe={'logline':base,'ending':'The dinosaur is not safe.'}
+    assert not ev(unsafe,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    hook_first={'logline':base,'ending':'Not yet safe. Later they escape.'}
+    assert not ev(hook_first,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
