@@ -993,3 +993,8 @@ For creature/guardian fantasy, alternate loud rescue/threat spectacle with quiet
 ## Cross-format sound-envelope planning doctrine
 
 Choose a sound envelope from the story's evidence system, not from a generic genre label. Contemporary caregiving/class melodrama can sustain very high dialogue-forward runtime because social revelation and consent are the action. Folk ecological hits may be mostly mixed/dialogue-forward even when mythic imagery is present. Guardian fantasy can support substantial action/event density, but oath, restraint, sacrifice, and aftermath must remain legible as quieter dialogue islands. Constructive sci-fi sequels may deliberately shift from survival/action density toward procedural mystery and social integration. These envelopes are descriptive reference patterns, not retention targets. Evidence: `knowledge/craft/sound-mode-format-archetypes.md`.
+
+
+## Soul-debt sound-cost doctrine
+
+For supernatural revenge bargains, align sonic intensity with irreversible cost rather than generic danger. Combat and creditor spectacle can be loud, but exact bargain terms, moral warnings, voice mimicry, memory echoes, and identity recognition should remain intelligible — often quieter than the action around them. Preserve a quiet sonic pocket for the moment the protagonist understands what the bargain has made him. Evidence: `knowledge/market/veylora-soul-debt-revenge-hit-medium-low-comparison.md`.

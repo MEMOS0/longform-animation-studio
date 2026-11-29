@@ -96,3 +96,23 @@ Use when revenge power is purchased through a supernatural bargain, soul debt, c
 ## Cross-tier interpretation
 
 The hit and low both use soul/debt memory structures, but the hit gives the bargain a full tragic causal chain: childhood wound, mentor warning, exact deal, revenge completion, immediate collection, and memory echo. The medium succeeds through a different mechanism: powerlessness remains a moral/tactical identity rather than a temporary lack waiting for a power-up. The low is a strong compressed proof-of-concept but may be too compressed to build the full warning/bargain/choice/cost chain. These are creative hypotheses, not causal performance claims.
+
+## Sound-arc evidence after full transcript backfill
+
+Machine sound-arc modes are descriptive within-video categories, not audience-response evidence. The hit and low use machine-assisted transcripts; the medium uses platform captions.
+
+| Video | Mode distribution | Interpretation boundary |
+|---|---|---|
+| Hit `EDjgVgD0V5I` | action/event-dense 1,139s, mixed 1,100s, dialogue-forward 1,000s, sparse 370s | Balanced epic revenge envelope: action dominates slightly, but warning, temptation, memory, and relational cost retain substantial dialogue space |
+| Medium `XlqFh7ejQEU` | action/event-dense 806s, mixed 690s, dialogue-forward 350s, sparse 350s | More combat/magic-forward; identity and post-climax meaning survive in quiet dialogue islands |
+| Low `b90gB-DdNjM` | action/event-dense 240s, mixed 160s, sparse 100s, dialogue-forward 40s | Compressed 9m ghost-town piece is event-dense, yet its decisive twist is still quiet dialogue; low discovery is not weak-craft proof |
+
+In the hit, high-onset windows are not empty spectacle: “Never hunt angry” at 11.7m and “A hunter's arms are his second weapon” at 10.3m embed craft doctrine inside action rhythm. Loud windows include tactical instruction such as “Stone doesn't bleed. Find the joint” at 36.3m, while late loudness around 54.8–56.8m supports climax/collection. Quiet dense windows carry the supernatural-psychological cost: “It used her voice. I know. I almost let it take me” at 33.8m, the “most honest lie” recognition at 21.5m, and early wound/identity dialogue.
+
+In the medium, quiet dense windows carry the two lines that prevent the powerless-hero story from becoming a simple power-up: royal bloodline exposition around 17.7m and the post-climax refusal of coronation around 34.8–35.2m (“What I did before. Help people”). Action/loud peaks around 31.7–32.7m remain mostly nonverbal spectacle.
+
+In the low ghost-town comparator, the loudest/onset-dense window around 6.5–6.7m is also exposition: the 1891 train robbery and town massacre. But the crucial identity reversal is quieter: “You were never the one hunting the dead. You were the dead” around 7.3m. This is strong compressed sound design even though discovery was low.
+
+### Soul-debt sound doctrine addition
+
+For supernatural revenge tragedy, do not make the bargain/cost only loud. Action and creditor spectacle can be intense, but moral warnings, voice mimicry, memory echoes, exact-letter terms, and the protagonist's recognition of what he has become should often be quieter and more intelligible than combat. The low ghost-town film shows that even a compressed, event-dense short can reserve a quiet sonic pocket for the decisive identity reversal.
