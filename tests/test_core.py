@@ -9602,3 +9602,39 @@ def test_piped_archive_media_host_validation_is_bounded_to_documented_instance_h
             raise AssertionError('untrusted URL accepted: '+bad)
         except ValueError:
             pass
+
+
+
+def test_piped_archive_invalid_metadata_does_not_stop_fallback(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    payloads=[{'error':'rate limited'}, {'duration':12,'views':3,'subtitles':[],'videoStreams':[]}]
+    calls=[]
+    def fake_get(url, timeout=45):
+        calls.append(url)
+        return payloads[len(calls)-1]
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=True,api_bases=['https://first.invalid','https://second.invalid'])
+    assert out['ok'] is True and out['api_base']=='https://second.invalid'
+    assert len(calls)==2
+    assert 'rate limited' not in (tmp_path/'raw/vid.piped.json').read_text(encoding='utf8')
+
+
+def test_piped_archive_download_failure_tries_later_instance(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    calls=[]
+    def fake_get(url, timeout=45):
+        calls.append(url)
+        host='pipedproxy-bom.kavin.rocks' if len(calls)==1 else 'maxtube-proxy.lawrie.co.nz'
+        return {'duration':12,'views':3,'subtitles':[],'videoStreams':[{'url':'https://'+host+'/videoplayback?id=x','videoOnly':False,'contentLength':100,'quality':'360p'}]}
+    def fake_download(url,target,retries=3):
+        if 'pipedproxy' in url:
+            raise OSError('proxy rejected')
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(b'x'*100)
+        return target
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    monkeypatch.setattr(dl,'download_file',fake_download)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=False,api_bases=['https://first.invalid','https://second.invalid'])
+    assert out['ok'] is True and out['api_base']=='https://second.invalid'
+    assert out['media_bytes']==100
+    assert len(calls)==2

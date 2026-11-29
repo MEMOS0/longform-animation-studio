@@ -138,67 +138,76 @@ def download_ranged(url: str, target: Path, content_length: int, workers: int = 
     return target
 
 
+def stream_metadata_error(data: object) -> str:
+    if data is None:
+        return "null metadata"
+    if not isinstance(data, dict):
+        return f"non-object metadata: {type(data).__name__}"
+    if data.get("error"):
+        return f"API error object: {data.get('error')}"
+    if not any(key in data for key in ("videoStreams", "audioStreams", "duration", "title", "uploader")):
+        return "metadata lacks stream/video fields"
+    return ""
+
+
 def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = False, api_bases: list[str] | None = None) -> dict:
     video_id = safe_filename_component(video_id)
     raw_dir.mkdir(parents=True, exist_ok=True)
     media_dir.mkdir(parents=True, exist_ok=True)
     meta_path = raw_dir / f"{video_id}.piped.json"
-    data = None
-    api_used = ""
     errors = []
+
     for api_base in (api_bases or [API]):
+        api_base = api_base.rstrip('/')
         try:
-            data = get_json(f"{api_base.rstrip('/')}/streams/{video_id}", timeout=12)
-            api_used = api_base.rstrip('/')
-            break
+            data = get_json(f"{api_base}/streams/{video_id}", timeout=12)
+            invalid = stream_metadata_error(data)
+            if invalid:
+                raise ValueError(invalid)
+            result = {"video_id": video_id, "ok": True, "metadata_path": str(meta_path), "duration": data.get("duration"), "views": data.get("views"), "api_base": api_base}
+
+            subtitles = data.get("subtitles") or []
+            if subtitles:
+                def subtitle_rank(item: dict) -> tuple[int, str]:
+                    code = (item.get("code") or "").lower()
+                    name = (item.get("name") or "").lower()
+                    if code == "en" or name == "english":
+                        return (0, code)
+                    if code.startswith("en"):
+                        return (1, code)
+                    return (2, code)
+                chosen_subtitle = sorted(subtitles, key=subtitle_rank)[0]
+                subtitle_url = chosen_subtitle.get("url")
+                if subtitle_url:
+                    suffix = safe_filename_component((chosen_subtitle.get("code") or "unknown").lower())
+                    sub_path = download_file(validate_media_url(subtitle_url), raw_dir / f"{video_id}.{suffix}.ttml")
+                    result["subtitle_path"] = str(sub_path)
+                    result["subtitle_language"] = chosen_subtitle.get("code")
+                    if suffix == "en":
+                        alias = raw_dir / f"{video_id}.en.ttml"
+                        if alias != sub_path:
+                            shutil.copyfile(sub_path, alias)
+
+            streams = data.get("videoStreams") or []
+            progressive = [s for s in streams if not s.get("videoOnly") and s.get("url")]
+            chosen = progressive[-1] if progressive else (streams[-1] if streams else None)
+            if chosen and not skip_media:
+                media_path = media_dir / f"{video_id}.mp4"
+                media_url = validate_media_url(chosen["url"])
+                content_length = int(chosen.get("contentLength") or 0)
+                if content_length > 10_000_000:
+                    download_ranged(media_url, media_path, content_length)
+                elif not media_path.exists() or media_path.stat().st_size < 1_000_000:
+                    download_file(media_url, media_path)
+                result["media_path"] = str(media_path)
+                result["media_bytes"] = media_path.stat().st_size if media_path.exists() else 0
+                result["chosen_stream"] = {k: chosen.get(k) for k in ("quality", "format", "mimeType", "videoOnly", "bitrate")}
+
+            meta_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+            return result
         except Exception as exc:
             errors.append(f"{api_base}: {exc!r}")
-    if data is None:
-        return {"video_id": video_id, "ok": False, "error": "; ".join(errors)}
-    try:
-        meta_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-        result = {"video_id": video_id, "ok": True, "metadata_path": str(meta_path), "duration": data.get("duration"), "views": data.get("views"), "api_base": api_used}
-
-        subtitles = data.get("subtitles") or []
-        if subtitles:
-            def subtitle_rank(item: dict) -> tuple[int, str]:
-                code = (item.get("code") or "").lower()
-                name = (item.get("name") or "").lower()
-                if code == "en" or name == "english":
-                    return (0, code)
-                if code.startswith("en"):
-                    return (1, code)
-                return (2, code)
-            chosen_subtitle = sorted(subtitles, key=subtitle_rank)[0]
-            subtitle_url = chosen_subtitle.get("url")
-            if subtitle_url:
-                suffix = safe_filename_component((chosen_subtitle.get("code") or "unknown").lower())
-                sub_path = download_file(validate_media_url(subtitle_url), raw_dir / f"{video_id}.{suffix}.ttml")
-                result["subtitle_path"] = str(sub_path)
-                result["subtitle_language"] = chosen_subtitle.get("code")
-                # Backward-compatible alias for downstream English-analysis tools.
-                if suffix == "en":
-                    alias = raw_dir / f"{video_id}.en.ttml"
-                    if alias != sub_path:
-                        shutil.copyfile(sub_path, alias)
-
-        streams = data.get("videoStreams") or []
-        progressive = [s for s in streams if not s.get("videoOnly") and s.get("url")]
-        chosen = progressive[-1] if progressive else (streams[-1] if streams else None)
-        if chosen and not skip_media:
-            media_path = media_dir / f"{video_id}.mp4"
-            media_url = validate_media_url(chosen["url"])
-            content_length = int(chosen.get("contentLength") or 0)
-            if content_length > 10_000_000:
-                download_ranged(media_url, media_path, content_length)
-            elif not media_path.exists() or media_path.stat().st_size < 1_000_000:
-                download_file(media_url, media_path)
-            result["media_path"] = str(media_path)
-            result["media_bytes"] = media_path.stat().st_size if media_path.exists() else 0
-            result["chosen_stream"] = {k: chosen.get(k) for k in ("quality", "format", "mimeType", "videoOnly", "bitrate")}
-        return result
-    except Exception as exc:
-        return {"video_id": video_id, "ok": False, "error": repr(exc)}
+    return {"video_id": video_id, "ok": False, "error": "; ".join(errors)}
 
 
 def read_ids(args: argparse.Namespace) -> list[str]:
