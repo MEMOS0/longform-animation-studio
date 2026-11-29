@@ -159,3 +159,8 @@ Production rules extracted:
 ### Scene-direction checklist
 
 For each key scene, specify the sonic subject (whose body/bond/system we are listening to), the vulnerable sound that must remain audible, the exact negative-space job, whether exterior system noise is foreground or context, and what changes after the dynamic drop. A plan that only says “tense drones,” “epic percussion,” or “emotional strings” is not yet directed sound.
+
+
+## Cross-channel hit/low sound evidence index
+
+Detailed machine-assisted qualitative evidence is in `knowledge/craft/second-pass-hitlow-sound-evidence.md`; use it as anti-overfit evidence that polished low-discovery sound can still lack relational sonic-subject transformation.
