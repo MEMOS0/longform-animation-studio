@@ -1028,6 +1028,10 @@ Before interpreting channel-internal performance, verify whether a long upload i
 
 Hidden owner/CEO/chairman/founder workplace reversals are strongest as institutional integrity stories, not wealth-reveal fantasies. Prove competence or principle before status; give at least one status-independent process defender; make the central abuse procedural (vendor fraud, duplicate invoices, conflict of interest, blacklisting, retaliation); do not let the reveal erase misconduct; use independent audit/evidence systems for consequences; repair deception or transactional leverage before romance/trust; and end by converting power into employee dignity, transparent process, appeal/protection, and procedural fairness. Use `hidden_company_institutional_reversal_integrity` as a warning surface; it is not a performance predictor.
 
+## Validator navigation
+
+Before writing or evaluating a premise, consult `knowledge/craft/production-validator-index.md` and `data/processed/validator_index.json`. Choose the one or few mechanism-specific validators that actually apply; these are creative warning systems, not performance predictors. Do not stack all 130 gates onto every story. After research adds a doctrine, wire the validator into `studio/production.py`, regenerate the index with `python tools/build_validator_index.py`, and keep the evidence report linked in the skill.
+
 ## Incapacitated-Awareness and Inner-Audition Intimacy Doctrine
 
 Comatose/paralyzed/unconscious romantic or care partners must remain persons, not bodies or status resources. Care can precede capacity only when framed as hygiene, medical recovery, stimulation, protection, and dignity. Sexual or reproductive use of someone who cannot answer must be marked as a consent violation/moral problem, not romanticized. Child/intimacy/future decisions wait for recovery, capacity, and mutual choice. Inner-thought hearing should produce privacy cost, misjudgment, and moral reversal rather than voyeuristic impunity. Secret consciousness needs a protective/investigative rationale and creates a truth-disclosure debt. Use `incapacitated_awareness_intimacy_integrity` as a warning surface.

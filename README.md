@@ -6,8 +6,9 @@ A reusable evidence-driven production system for planning, writing, directing, p
 
 1. Read `.devin/skills/longform-animation-studio/SKILL.md` first. It is the operating manual for an AI agent acting as a small studio.
 2. Read `CONTINUATION.md` for the latest research state, evidence boundaries, and next actions.
-3. Inspect `examples/stormglass_keepers/` for the current original example project: premise, architecture, scenes, exact storyboards, thumbnail concepts, and machine evaluation.
-4. Run tests and the example evaluation before trusting local changes:
+3. Use `knowledge/craft/production-validator-index.md` / `data/processed/validator_index.json` to choose the mechanism-specific validator instead of blindly stacking all gates.
+4. Inspect `examples/stormglass_keepers/` for the current original example project: premise, architecture, scenes, exact storyboards, thumbnail concepts, and machine evaluation.
+5. Run tests and the example evaluation before trusting local changes:
 
 ```bash
 python -m pytest -q

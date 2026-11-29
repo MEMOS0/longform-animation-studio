@@ -1,0 +1,1046 @@
+{
+  "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
+  "validator_count": 130,
+  "rows": [
+    {
+      "key": "adversarial_coparent_integrity",
+      "function": "evaluate_adversarial_coparent_integrity",
+      "module": "studio/adversarial_coparent_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Adversarial co-parent incognito integrity checks.",
+      "craft_rule": "Adversarial co-parent incognito works when ordinary-labor cover is tested through material care, children catalyze without owning adult consent, institutional conflict is real, concealment becomes named epistemic debt, post-reveal trust turns procedural and joint, children stop carrying secrets, and the ending is an informed adult re-choice that preserves accountability."
+    },
+    {
+      "key": "age_gap_romance_autonomy_integrity",
+      "function": "evaluate_age_gap_romance_autonomy_integrity",
+      "module": "studio/age_gap_romance_autonomy_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Age-gap romance autonomy integrity checks.",
+      "craft_rule": "Adult age-gap romance works when financial/power asymmetry is explicit, the younger partner has independence and refusal rights, family opposition includes real grief/protection, accusations resolve procedurally, behavioral love outweighs spectacle, consent/repair continue after commitment, and the ending preserves identity beyond public approval."
+    },
+    {
+      "key": "agency_intelligence",
+      "function": "evaluate_agency",
+      "module": "studio/agency_intelligence.py",
+      "domain": "general",
+      "docstring": "Protagonist-agency and competence-inversion checks.",
+      "craft_rule": ""
+    },
+    {
+      "key": "alien_gift_ecology_integrity",
+      "function": "evaluate_alien_gift_ecology_integrity",
+      "module": "studio/alien_gift_ecology_integrity.py",
+      "domain": "general",
+      "docstring": "Alien gift/ecology reciprocity integrity checks.",
+      "craft_rule": "An alien gift/ecology story works when contact grows out of reciprocal history, gifts have rules and carriers, allocation creates political economy and inequality, extraction threatens culture/ecology rather than only minerals, intelligence is inferred from repeatable behavior, violence is reframed as misclassification or immune response, and resolution redistributes the gift while preserving local agency and future diplomatic risk."
+    },
+    {
+      "key": "animal_communication_zoo_revival_integrity",
+      "function": "evaluate_animal_communication_zoo_revival_integrity",
+      "module": "studio/animal_communication_zoo_revival_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Animal-communication zoo/institution revival integrity checks.",
+      "craft_rule": "Animal-communication zoo revival works when a concrete institutional crisis precedes the gift, animal speech exposes specific needs and personalities, behavior is solved through understanding rather than domination, animals retain refusal/autonomy, care and safety precede spectacle, recovery is procedurally monetized through visitors/media/investment/contracts, antagonists attack the institution through sabotage or exploitation, and the ending restores both institutional viability and animal wellbeing."
+    },
+    {
+      "key": "animal_guise_consent",
+      "function": "evaluate_animal_guise_consent",
+      "module": "studio/animal_guise_consent.py",
+      "domain": "creature/fantasy",
+      "docstring": "Animal-guise hidden-spouse consent integrity checks.",
+      "craft_rule": "Animal-guise romance is ethical only when care precedes revelation, disguise intimacy is treated as a consent wound, boundaries follow the reveal, agency/property is restored, and the final bond is explicitly re-chosen without force."
+    },
+    {
+      "key": "anonymous_care_economic_dignity_integrity",
+      "function": "evaluate_anonymous_care_economic_dignity_integrity",
+      "module": "studio/anonymous_care_economic_dignity_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Anonymous-care economic-dignity integrity checks.",
+      "craft_rule": "Anonymous-care economic melodrama works when care is inherited through concrete objects/procedures, kindness costs the giver, institutions exploit or misread that kindness, rescue preserves economic agency rather than dependency, proof is procedural, concealment is ethically contested, romance waits for truth, scaling keeps accountability without donor narcissism, and the ending expands the care system beyond the couple."
+    },
+    {
+      "key": "appearance_capital_transformation_integrity",
+      "function": "evaluate_appearance_capital_transformation_integrity",
+      "module": "studio/appearance_capital_transformation_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Appearance-capital transformation integrity checks from EchoDrama evidence.",
+      "craft_rule": "Appearance-capital transformation works when social stigma is answered by durable capability, costly transformation, re-recognition, evidence or witnessed truth, and reciprocal/material justice; it fails when the new face is merely a beauty prize or the story reproduces body-shaming."
+    },
+    {
+      "key": "artifact_resource_ecology_integrity",
+      "function": "evaluate_artifact_resource_ecology_integrity",
+      "module": "studio/artifact_resource_ecology_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Artifact/resource ecology integrity checks.",
+      "craft_rule": "Artifact progression is strongest when the cheat has explicit limits and converts raw abundance into a production chain: learning, failure, time, market prices, security, faction competition, and moral choices. Power should create social danger and dependency inversions, while care must not be purchasable and sexual coercion must never be a reward."
+    },
+    {
+      "key": "attachment_repair_integrity",
+      "function": "evaluate_attachment_repair_integrity",
+      "module": "studio/attachment_repair_integrity.py",
+      "domain": "general",
+      "docstring": "Parentification-free attachment repair integrity checks.",
+      "craft_rule": "Child-reunion grief melodrama works when procedural safeguarding and adult support surround the reunion, reliability is behaviorally repaired, and the child is free to love without being responsible for curing the parent."
+    },
+    {
+      "key": "bl_power_autonomy_romance_integrity",
+      "function": "evaluate_bl_power_autonomy_romance_integrity",
+      "module": "studio/bl_power_autonomy_romance_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "BL power/autonomy romance integrity checks.",
+      "craft_rule": "BL power romance works when the desired man has independent craft or goals, power asymmetry and bodily/species rules are explicit, rescue or payment never becomes ownership, intimacy is negotiated through micro-consent and refusal rights, care and truth remain procedural, romance is rechosen after leverage is questioned, and the ending preserves future agency or explicit commitment terms."
+    },
+    {
+      "key": "bonded_machine_pilot_integrity",
+      "function": "evaluate_bonded_machine_pilot_integrity",
+      "module": "studio/bonded_machine_pilot_integrity.py",
+      "domain": "general",
+      "docstring": "Bonded machine-pilot integrity checks.",
+      "craft_rule": "Bonded-machine science fiction works when an economically ordinary pilot is selected into a mutual machine bond, learns through embodied failure, keeps a civilian relational anchor alive, faces an institution that treats the bonded being as property, shares physical cost, wins through cooperation rather than firepower, and ends by granting identity beyond utility."
+    },
+    {
+      "key": "bounded_magic_livelihood_integrity",
+      "function": "evaluate_bounded_magic_livelihood_integrity",
+      "module": "studio/bounded_magic_livelihood_integrity.py",
+      "domain": "general",
+      "docstring": "Bounded-magic livelihood restoration integrity checks.",
+      "craft_rule": "Bounded-magic livelihood restoration works when magic is explicitly limited, precarity is concrete, magic creates inputs rather than final wealth, labor and operations remain necessary, resource conflicts use rights/evidence/procedure, scaling comes through quality/scarcity/reputation/alliances, restoration benefits dependents/community, accountability uses institutions, and the ending refuses infinite accumulation by proving stewardship or self-sufficiency."
+    },
+    {
+      "key": "capability_inversion_care_integrity",
+      "function": "evaluate_capability_inversion_care_integrity",
+      "module": "studio/capability_inversion_care_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Capability-inversion care-romance integrity checks.",
+      "craft_rule": "Capability-inversion care romance works when stigmatized ability is first costly, protection labor revalues it without making the caregiver a servant, care restores agency rather than infantilizing, the disabled person retains competence/desire/interiority, both people learn across class or gender inversion, and intimacy is renegotiated as consenting choice beyond the job."
+    },
+    {
+      "key": "care_archive_institutional_stewardship_integrity",
+      "function": "evaluate_care_archive_institutional_stewardship_integrity",
+      "module": "studio/care_archive_institutional_stewardship_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Care-archive institutional-stewardship integrity checks.",
+      "craft_rule": "Care-archive stewardship drama works when a costly public care act reveals an exact funding/neglect contradiction, a concrete archive of names and needs becomes the fraud surface, ghost beneficiaries exploit real histories, proof converges across places/records/witnesses, the community embodies the archive, concealment carries consent cost, the accused refuses dependency, and the ending converts vindication into recurring in-person institutional care plus ordinary home life."
+    },
+    {
+      "key": "care_debt_fake_relationship_integrity",
+      "function": "evaluate_care_debt_fake_relationship_integrity",
+      "module": "studio/care_debt_fake_relationship_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Creative warnings for care-debt fake-relationship serial melodrama.",
+      "craft_rule": ""
+    },
+    {
+      "key": "care_first_incognito_integrity",
+      "function": "evaluate_care_first_incognito_integrity",
+      "module": "studio/care_first_incognito_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Care-first incognito integrity checks.",
+      "craft_rule": "Care-first incognito works when a materially urgent protagonist performs visible costly care before status revelation, the reveal recontextualizes that care through dramatic irony, competence repeats beyond rescue, agency is actively tested, wealth/power never replaces consent or repair, class dignity extends beyond status adjacency, and the ending preserves independent life or freely chosen commitment."
+    },
+    {
+      "key": "channel_contract_fit",
+      "function": "evaluate_channel_fit",
+      "module": "studio/channel_contracts.py",
+      "domain": "general",
+      "docstring": "Machine-readable channel/audience contract fit checks.",
+      "craft_rule": ""
+    },
+    {
+      "key": "child_economic_claimant_integrity",
+      "function": "evaluate_child_economic_claimant_integrity",
+      "module": "studio/child_economic_claimant_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Child economic-claimant integrity checks.",
+      "craft_rule": "A child economic claimant works when care labor becomes a concrete claim, child agency is protected but adult-verified, money is restitution rather than absolution, legal accountability lands, and the ending returns the child to ordinary development."
+    },
+    {
+      "key": "child_power_obsolescence",
+      "function": "evaluate_child_power_obsolescence",
+      "module": "studio/child_power_obsolescence.py",
+      "domain": "family/kinship/care",
+      "docstring": "Child-power obsolescence / family-security integrity checks.",
+      "craft_rule": "Child-power family melodrama works when the power is first demonstrated as protection, love forms before proof, identity is procedurally investigated, and the ending makes the power unnecessary by replacing it with reliable ordinary care."
+    },
+    {
+      "key": "chosen_bond_integrity",
+      "function": "evaluate_chosen_bond_integrity",
+      "module": "studio/chosen_bond_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Anti-fate chosen-bond re-choice integrity checks.",
+      "craft_rule": "Chosen-bond fantasy romance works when public betrayal exposes fate as an excuse, the protagonist refuses before any upgrade, sacrificial care collapses the exploiter's system, the alternative bond is patient and consenting, truth is exposed through layered evidence, institutions remove stolen power, and closure rebuilds home through free choice rather than forced forgiveness."
+    },
+    {
+      "key": "civic_procedure_reciprocity_integrity",
+      "function": "evaluate_civic_procedure_reciprocity_integrity",
+      "module": "studio/civic_procedure_reciprocity_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Civic-procedure reciprocity integrity checks.",
+      "craft_rule": "Civic-procedure revenge works when exact rules are contestable, the antagonist weaponizes procedure or public shame, the protagonist answers through procedural literacy rather than violence, evidence converges across independent systems, retaliation is symmetrical/lawful/notice-based, a public forum tests proof, restitution is exactly accounted, abusive governance is reformed, and the ending materially restores shared neighborhood life."
+    },
+    {
+      "key": "class_performance_misread_integrity",
+      "function": "evaluate_class_performance_misread_integrity",
+      "module": "studio/class_performance_misread_integrity.py",
+      "domain": "general",
+      "docstring": "Class-performance misread integrity checks.",
+      "craft_rule": "Class-performance rebirth drama works when performing status has already cost the protagonist materially, rebirth changes behavior rather than supplying a better disguise, others project old-money meaning onto autonomous taste/boundaries/generosity, the audience knows the dynasty is not real, institutions convert the misreading into access, relationships become reciprocal, opportunity stays procedural, and the ending protects ordinary selfhood rather than pedigree."
+    },
+    {
+      "key": "closure_integrity",
+      "function": "evaluate_closure_integrity",
+      "module": "studio/closure_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Closure integrity: sequel hooks must not replace relational/home payoff.",
+      "craft_rule": "A plot sequel hook may remain, but only after the promised recognition, home, belonging, and community consequence have landed."
+    },
+    {
+      "key": "coerced_psychiatric_labeling_integrity",
+      "function": "evaluate_coerced_psychiatric_labeling_integrity",
+      "module": "studio/coerced_psychiatric_labeling_integrity.py",
+      "domain": "general",
+      "docstring": "Coerced psychiatric-labeling integrity checks from Sienna Brooks evidence.",
+      "craft_rule": "A coerced psychiatric-labeling revenge story works when false diagnosis publicly strips legal personhood to seize assets, institutional coercion is specific, the protagonist asserts sanity and counsel, escape uses procedure/counterpower, hidden competence is operationally reclaimed, exposure relies on documentary evidence, consequences are legal/material, and the ending rejects reconciliation while rebuilding self-owned power without treating mental illness itself as violence or comedy."
+    },
+    {
+      "key": "coerced_rechoice_integrity",
+      "function": "evaluate_coerced_rechoice_integrity",
+      "module": "studio/coerced_rechoice_integrity.py",
+      "domain": "general",
+      "docstring": "Coerced-origin hidden-identity free re-choice integrity checks.",
+      "craft_rule": "Coerced hidden-identity romance becomes durable when the original coercion remains a wound, truth is procedurally proven, money does not erase anger, agency/control is restored, transactional intimacy is bounded, rejection does not trigger retaliation, and the ending is a free partnership re-choice rather than rescue absorption."
+    },
+    {
+      "key": "coercive_sacrifice_exit_autonomy_integrity",
+      "function": "evaluate_coercive_sacrifice_exit_autonomy_integrity",
+      "module": "studio/coercive_sacrifice_exit_autonomy_integrity.py",
+      "domain": "general",
+      "docstring": "Coercive-sacrifice exit-autonomy integrity checks.",
+      "craft_rule": "Coercive-sacrifice exit-autonomy drama works when family/institutional pressure demands the protagonist's body, title, or future; the protagonist exits into concrete vocation, the betrayer first misreads the boundary as performance, apology is cross-examined as a pattern, suffering does not purchase forgiveness, and closure centers self-built life rather than romantic possession."
+    },
+    {
+      "key": "competence_cascade_integrity",
+      "function": "evaluate_competence_cascade_integrity",
+      "module": "studio/competence_cascade_integrity.py",
+      "domain": "general",
+      "docstring": "Hidden-mastery competence-cascade integrity checks.",
+      "craft_rule": "Hidden-mastery revenge sustains long runtime when an intimate wound and care anchor lead to early proof, distinct competence domains, rotating institutions, ethical loyalty tests, accountable evidence/procedure, non-owning allies, explicit consent, and closure before any sequel mission hook."
+    },
+    {
+      "key": "compound_expansion_readiness",
+      "function": "evaluate_compound_expansion_readiness",
+      "module": "studio/compound_expansion.py",
+      "domain": "survival/world/format",
+      "docstring": "Compound serial-expansion planning and integrity checks.",
+      "craft_rule": ""
+    },
+    {
+      "key": "compressed_mythic_quest_integrity",
+      "function": "evaluate_compressed_mythic_quest_integrity",
+      "module": "studio/compressed_mythic_quest_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Compressed mythic quest integrity checks.",
+      "craft_rule": "Compressed mythic quests need an immediate concrete objective, complementary companions, escalating obstacles that reveal world/character, spectacle tied to cost or protection, lore with moral/material stakes, an explicit tonal contract, closure of a micro-objective before any series hook, a specific continuation question rather than a generic CTA, and an ending that changes power, knowledge, or relationship state."
+    },
+    {
+      "key": "compressed_survival_integrity",
+      "function": "evaluate_compressed_survival_integrity",
+      "module": "studio/compressed_survival_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Compressed creature-survival doctrine validation.",
+      "craft_rule": "Compressed creature survival should pay a legible role/creature/location contract early, build muted visual objectives, differentiate predator from vulnerable/cooperative life, use occupational competence as climax machinery, convert escape into reciprocal rescue, and close through recognition/contact rather than explosion alone."
+    },
+    {
+      "key": "compressed_wish_integrity",
+      "function": "evaluate_compressed_wish_integrity",
+      "module": "studio/compressed_wish_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Compressed wish/creature-family integrity checks.",
+      "craft_rule": "Compressed wish fantasy works when a bodily belonging wound drives a protagonist-caused pursuit, the magical carrier becomes vulnerable/personlike, possession is ethically reframed, sacrifice precedes reward, adult prejudice is repaired by evidence, and transformation integrates rather than erases identity."
+    },
+    {
+      "key": "consensual_family_romance_integrity",
+      "function": "evaluate_consensual_family_romance_integrity",
+      "module": "studio/consensual_family_romance_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Consensual family-romance integrity checks.",
+      "craft_rule": "An ordinary family-centered romance works when work and household identity precede attraction, repeated low-stakes encounters build feeling, outings are transparent and revocable, care during grief is not romantic repayment, family-arrangement pressure is explicitly refused, proposal and marriage include processual mutual consent, coercion is never redeemed by care alone, and the ending restores family blessing plus ordinary shared life."
+    },
+    {
+      "key": "constructive_restoration_integrity",
+      "function": "evaluate_constructive_restoration_integrity",
+      "module": "studio/constructive_restoration_integrity.py",
+      "domain": "general",
+      "docstring": "Constructive-restoration science-fiction integrity checks.",
+      "craft_rule": "Constructive-restoration sci-fi works when care precedes lore, competence is earned through an escalating object ladder, mentorship preserves learner agency, wealth becomes production capacity, war is answered through restitution, and the finale proves capability through tested infrastructure rather than mere spectacle."
+    },
+    {
+      "key": "cozy_disaster_shelter_integrity",
+      "function": "evaluate_cozy_disaster_shelter_integrity",
+      "module": "studio/cozy_disaster_shelter_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Cozy disaster-shelter integrity checks.",
+      "craft_rule": "Cozy disaster survival works when ordinary labor establishes a specific household, disaster transforms a meaningful shelter, inside/outside contrast is sustained, scarce resources force concrete choices, protection requires meaningful sacrifice, quiet care interrupts threat, children/animals participate, and resolution rebuilds connection rather than merely surviving."
+    },
+    {
+      "key": "creature_birth_cost_protection_chain_integrity",
+      "function": "evaluate_creature_birth_cost_protection_chain_integrity",
+      "module": "studio/creature_birth_cost_protection_chain_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creative warnings for costly creature-birth protection-chain fantasy.",
+      "craft_rule": ""
+    },
+    {
+      "key": "creature_heir_consent_guardianship_integrity",
+      "function": "evaluate_creature_heir_consent_guardianship_integrity",
+      "module": "studio/creature_heir_consent_guardianship_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creature-heir consent guardianship integrity checks.",
+      "craft_rule": "A creature-heir fantasy works when the bond precedes lore, the creature remains a feeling child rather than a power object, caretakers protect without owning destiny, guardianship is distinguished from control, darkness is personalized rather than reduced to evil, seals require free choice instead of child sacrifice, opposing powers are integrated, violence is not the only solution, and the ending gives both community peace and the heir a self-authored future."
+    },
+    {
+      "key": "creature_pacing_integrity",
+      "function": "evaluate_creature_pacing",
+      "module": "studio/creature_pacing.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creature-fantasy pacing integrity from fresh breakout evidence.",
+      "craft_rule": "Creature fantasy may use slow composed shots; the required rhythm is care/material stakes -> staged spectacle -> quiet contact/recognition/home resolution, not uniformly fast cutting."
+    },
+    {
+      "key": "creature_power_inversion",
+      "function": "evaluate_creature_power_inversion",
+      "module": "studio/creature_power_inversion.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creature power-inversion integrity checks.",
+      "craft_rule": "Creature inversion works when material survival stakes precede spectacle, the institution misreads difference as defect, costly care precedes power, and the inverted power protects through recognition plus visible communal consequence."
+    },
+    {
+      "key": "criminal_institution_care_legitimacy_integrity",
+      "function": "evaluate_criminal_institution_care_legitimacy_integrity",
+      "module": "studio/criminal_institution_care_legitimacy_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Criminal-institution care-legitimacy integrity checks.",
+      "craft_rule": "A magical-child criminal-family story works when adoption first answers hunger/cold/safety, care powers solve specific logistical problems without erasing scarcity, criminal power is institutionally concrete but morally costly, the child is shielded from normalized violence, hidden material fraud is exposed, the child contributes legitimate creative competence, and the ending converts coercive power toward legal protection, restitution, and recovered childhood."
+    },
+    {
+      "key": "cross_world_object_exchange_integrity",
+      "function": "evaluate_cross_world_object_exchange_integrity",
+      "module": "studio/cross_world_object_exchange_integrity.py",
+      "domain": "general",
+      "docstring": "Cross-world reciprocal object-exchange integrity checks.",
+      "craft_rule": "Cross-world object-exchange fantasy works when both worlds begin under material pressure, the first transfer is small concrete care, exchange becomes bidirectional, portal rules emerge through object experiments, false divine identity has institutional cost and is corrected, act three reverses the crossing, imported power is ethically constrained, intimacy is bounded rather than worship/utility, and the ending preserves mutual agency across the world boundary."
+    },
+    {
+      "key": "crossdress_identity_survival_integrity",
+      "function": "evaluate_crossdress_identity_survival_integrity",
+      "module": "studio/crossdress_identity_survival_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Creative warnings for cross-dressing identity-survival stories.",
+      "craft_rule": ""
+    },
+    {
+      "key": "curse_cure_intimacy_integrity",
+      "function": "evaluate_curse_cure_intimacy_integrity",
+      "module": "studio/curse_cure_intimacy_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Cursed-touch cure/caregiver romance integrity checks.",
+      "craft_rule": "Cursed-touch cure romance works when the curse has rules and cost, the cure person has independent need or identity, intimacy is paced through consent, control is procedural rather than instant, instrumental origins are confessed and revised, antagonists weaponize curse or intimacy, love survives loss of utility, and the ending builds autonomous shared life beyond the curse."
+    },
+    {
+      "key": "deep_time_guardian_reciprocity_integrity",
+      "function": "evaluate_deep_time_guardian_reciprocity_integrity",
+      "module": "studio/deep_time_guardian_reciprocity_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Deep-time guardian reciprocity integrity checks.",
+      "craft_rule": "A deep-time guardian story works when dormancy has rules and agency, the survivor grieves a lost generation but chooses to protect a living future, cross-species/generational reciprocity is explicit, coercive control has material infrastructure and moral cost, liberation is procedural, scale changes tactics, and wonder is grounded in small/large relationships before any sequel hook."
+    },
+    {
+      "key": "deprioritized_spouse_power_reversal_integrity",
+      "function": "evaluate_deprioritized_spouse_power_reversal_integrity",
+      "module": "studio/deprioritized_spouse_power_reversal_integrity.py",
+      "domain": "general",
+      "docstring": "Deprioritized-spouse power-reversal integrity checks.",
+      "craft_rule": "Deprioritized-spouse power reversal works when the partner repeatedly makes costly choices for a structurally powerful rival, including acute bodily or irreversible costs; the protagonist enacts a decisive boundary, power returns through competence/position/alliance, regret arrives without automatic access, consequences alter institutions/material power, the ending preserves self-rule or chosen family beyond romantic reconciliation, and any new romance remains explicitly deferred, paced, and freely chosen rather than a replacement rescue."
+    },
+    {
+      "key": "dialogue_craft",
+      "function": "evaluate_scenes_dialogue",
+      "module": "studio/dialogue_craft.py",
+      "domain": "general",
+      "docstring": "Dialogue craft heuristics derived from cohort evidence.",
+      "craft_rule": ""
+    },
+    {
+      "key": "dignified_labor_craft_vindication_integrity",
+      "function": "evaluate_dignified_labor_craft_vindication_integrity",
+      "module": "studio/dignified_labor_craft_vindication_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Dignified-labor craft vindication integrity checks.",
+      "craft_rule": "Dignified-labor craft vindication works when a specific public class humiliation is answered through independent moral witness, survival/care stakes, boundaries against pity, repeated vocational expertise, material/provenance evidence, accounting for theft or deception, public correction of the household order, and an ending that transforms the humiliating space into freely chosen dignity rather than mere wealth reversal."
+    },
+    {
+      "key": "disguised_family_selection_labor_competence_integrity",
+      "function": "evaluate_disguised_family_selection_labor_competence_integrity",
+      "module": "studio/disguised_family_selection_labor_competence_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Creative warnings for disguised family-selection labor-competence melodrama.",
+      "craft_rule": "Disguised family-selection melodrama works when poverty performance tests care but is ethically costly, a child's emotional choice does not replace adult safeguarding, the love interest has independent labor competence, care is proved through small objects and routines, family-of-origin extraction is named and escaped, the identity reveal creates epistemic betrayal, worker domain expertise solves the institutional threat, and the ending publicly protects a chosen family while preserving work identity beyond wealth."
+    },
+    {
+      "key": "dual_incognito_workplace_integrity",
+      "function": "evaluate_dual_incognito_workplace_integrity",
+      "module": "studio/dual_incognito_workplace_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Dual-incognito workplace accountability integrity checks.",
+      "craft_rule": "Dual-incognito workplace melodrama works when labor exposes institutional truth, dignity precedes intimacy, concealment creates repairable consent debt, evidence is procedural, and restoration preserves independence while converting harm into transparent worker protection."
+    },
+    {
+      "key": "economic_abandonment_integrity",
+      "function": "evaluate_economic_abandonment_integrity",
+      "module": "studio/economic_abandonment_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Economic-abandonment mutual-aid repair integrity checks.",
+      "craft_rule": "Economic abandonment melodrama works when first repair is mutual-aid labor, competence precedes romantic security, purchased rescue is refused, financial truth is procedural, restitution is measurable, and final love includes the rescuer/chosen family inside a freely chosen belonging structure."
+    },
+    {
+      "key": "education_theft_false_poverty_integrity",
+      "function": "evaluate_education_theft_false_poverty_integrity",
+      "module": "studio/education_theft_false_poverty_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Creative warnings for education-theft and false-poverty family exploitation stories.",
+      "craft_rule": ""
+    },
+    {
+      "key": "elder_remittance_care_integrity",
+      "function": "evaluate_elder_remittance_care_integrity",
+      "module": "studio/elder_remittance_care_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Elder remittance/care-delegation integrity checks from Nightfall evidence.",
+      "craft_rule": "Elder-remittance exploitation works when apparent financial support coexists with material neglect, the elder retains craft/judgment/selfhood, proxy control is material and procedural, the sender confronts money-as-insufficient-care, unannounced witnessing breaks misinformation, capacity attacks use falsified medical/legal documents, ordinary records and witnesses reverse them, the elder speaks for herself, false authority is revoked, and the ending converts money into consented presence plus community dignity."
+    },
+    {
+      "key": "epic_creature_extraction",
+      "function": "evaluate_epic_creature_extraction",
+      "module": "studio/epic_creature_extraction.py",
+      "domain": "creature/fantasy",
+      "docstring": "Epic creature-extraction narrative integrity checks.",
+      "craft_rule": "Epic creature extraction works when scale still preserves operational care: creature society feeds/shelters/heals, extraction has material incentives, power exposes the wielder, investigation proceeds through access/evidence, liberation leaves trauma, system defeat carries moral/infrastructural cost, and peace is maintained by the community after the villain falls."
+    },
+    {
+      "key": "epistemic_intimacy_integrity",
+      "function": "evaluate_epistemic_intimacy_integrity",
+      "module": "studio/epistemic_intimacy_integrity.py",
+      "domain": "general",
+      "docstring": "Epistemic-intimacy integrity checks.",
+      "craft_rule": "Epistemic intimacy works when thought access has rules and uncertainty, exposes the gap between exterior and interior truth, creates privacy/suspicion consequences, coexists with independent competence and behavioral care, addresses consent/disclosure, avoids capture or ownership logic, and ends in chosen proximity plus an independent life."
+    },
+    {
+      "key": "evidentiary_withdrawal_integrity",
+      "function": "evaluate_evidentiary_withdrawal_integrity",
+      "module": "studio/evidentiary_withdrawal_integrity.py",
+      "domain": "general",
+      "docstring": "Evidentiary withdrawal rebirth integrity checks.",
+      "craft_rule": "Evidentiary withdrawal rebirth works when a protagonist destroyed by manipulated information uses the second life to withdraw without consenting, defend a principled boundary, build multi-source proof and witness infrastructure, let antagonists self-expose, refuse obligatory forgiveness, and end with control over access to her own life."
+    },
+    {
+      "key": "family_exit_integrity",
+      "function": "evaluate_family_exit_integrity",
+      "module": "studio/family_exit_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Family-favoritism exit melodrama integrity checks.",
+      "craft_rule": "Family-exit melodrama works when neglect is measurable, exit withdraws access, chosen care is operational, and reconciliation remains bounded rather than a forced reset."
+    },
+    {
+      "key": "fatal_choice_ghost_testimony_integrity",
+      "function": "evaluate_fatal_choice_ghost_testimony_integrity",
+      "module": "studio/fatal_choice_ghost_testimony_integrity.py",
+      "domain": "general",
+      "docstring": "Fatal-choice ghost testimony integrity checks.",
+      "craft_rule": "Fatal-choice ghost testimony works when an irreversible physical choice exposes relational extraction, the victim remains agentic through evidence or boundary-setting, legal and moral guilt are separated, and the ending refuses reconciliation after consent-erasing betrayal."
+    },
+    {
+      "key": "folk_ecological_reciprocity_integrity",
+      "function": "evaluate_folk_ecological_reciprocity_integrity",
+      "module": "studio/folk_ecological_reciprocity_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creative warnings for folk/ecological reciprocity legends.",
+      "craft_rule": ""
+    },
+    {
+      "key": "found_family_guardian_integrity",
+      "function": "evaluate_found_family_guardian_integrity",
+      "module": "studio/found_family_guardian_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Compressed found-family guardian integrity checks.",
+      "craft_rule": "Compressed guardian fantasy works when scale serves care: origin danger transfers a child into nonhuman custody, repeated care and competence build attachment, rupture precedes external rescue, and the climax physically restores custody rather than merely defeating enemies."
+    },
+    {
+      "key": "funeral_fake_death_reversal_integrity",
+      "function": "evaluate_funeral_fake_death_reversal_integrity",
+      "module": "studio/funeral_fake_death_reversal_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for fake-death funeral reversal stories.",
+      "craft_rule": ""
+    },
+    {
+      "key": "handwriting_forensics_service_autonomy_integrity",
+      "function": "evaluate_handwriting_forensics_service_autonomy_integrity",
+      "module": "studio/handwriting_forensics_service_autonomy_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Handwriting-forensics service-autonomy integrity checks.",
+      "craft_rule": "Handwriting-forensics wedding fraud works when service observation exposes character, undercover family deception carries cost, the artisan heroine has independent craft/economic identity, asset theft is concrete, copied handwriting is betrayed by memorial microfeatures, notary/witness/procedure corroborate proof, the victim leads the public evidence event, and family repair converts surveillance into direct asking plus fairly paid craft restoration."
+    },
+    {
+      "key": "hidden_child_cross_class_integrity",
+      "function": "evaluate_hidden_child_cross_class_integrity",
+      "module": "studio/hidden_child_cross_class_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Creative warnings for hidden-child, cross-class family-reunion melodrama.",
+      "craft_rule": ""
+    },
+    {
+      "key": "hidden_company_institutional_reversal_integrity",
+      "function": "evaluate_hidden_company_institutional_reversal_integrity",
+      "module": "studio/hidden_company_institutional_reversal_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Hidden-company institutional reversal integrity checks.",
+      "craft_rule": ""
+    },
+    {
+      "key": "hidden_identity_integrity",
+      "function": "evaluate_hidden_identity_integrity",
+      "module": "studio/hidden_identity_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Transparent hidden-identity melodrama integrity checks.",
+      "craft_rule": ""
+    },
+    {
+      "key": "hidden_supernatural_kinship_integrity",
+      "function": "evaluate_hidden_supernatural_kinship_integrity",
+      "module": "studio/hidden_supernatural_kinship_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Hidden supernatural kinship integrity checks.",
+      "craft_rule": "Hidden supernatural kinship works when children open with a concrete mission, child agency has rules and consequences, kinship revelation escalates progressively, concealment is motivated by credible custody/safety fear, evidence verifies lineage, wealth cannot simply seize children, caregivers retain independent competence, supernatural power has exposure risk, status judgment is answered with material truth, romance/family reunion remains chosen, antagonists face accountability, and the ending restores secure belonging rather than mere status."
+    },
+    {
+      "key": "humble_labor_hidden_power_integrity",
+      "function": "evaluate_humble_labor_hidden_power_integrity",
+      "module": "studio/humble_labor_hidden_power_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Creative warnings for humble-labor hidden-power melodrama.",
+      "craft_rule": ""
+    },
+    {
+      "key": "incapacitated_awareness_intimacy_integrity",
+      "function": "evaluate_incapacitated_awareness_intimacy_integrity",
+      "module": "studio/incapacitated_awareness_intimacy_integrity.py",
+      "domain": "general",
+      "docstring": "Incapacitated-awareness and inner-audition intimacy integrity checks.",
+      "craft_rule": ""
+    },
+    {
+      "key": "incognito_moral_test_integrity",
+      "function": "evaluate_incognito_moral_test_integrity",
+      "module": "studio/incognito_moral_test_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Incognito moral-test integrity checks.",
+      "craft_rule": "Incognito moral-test drama works when hidden power enters a vulnerable low-status role, conduct toward the powerless is tested through costly kindness and material cruelty, the covert test is ethically contested, exposure is procedural, and the ending restores independent dignity rather than merely transferring wealth or romance."
+    },
+    {
+      "key": "institutional_vindication_care_integrity",
+      "function": "evaluate_institutional_vindication_care_integrity",
+      "module": "studio/institutional_vindication_care_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Institutional vindication through caregiving evidence integrity checks.",
+      "craft_rule": "Institutional vindication works when a concrete accusation is answered through caregiving competence, behaviorally earned attachment, procedural suspicion, investigative agency, autonomy boundaries, document/witness evidence, accountable institutional reversal, and restored name/family/agency before status."
+    },
+    {
+      "key": "kin_protection_power_reversal_integrity",
+      "function": "evaluate_kin_protection_power_reversal_integrity",
+      "module": "studio/kin_protection_power_reversal_integrity.py",
+      "domain": "general",
+      "docstring": "Kin-protection power-reversal integrity checks.",
+      "craft_rule": "Kin-protection power reversal works when the protector returns with a specific loss/oath/secret duty, protected kin retain independent competence and reciprocal agency, threats are materially specific, hidden power is verified publicly, violence is bounded by innocence/control rules, evidence and institutions matter alongside force, antagonist networks have traceable motives, taboo family-adjacent intimacy is explicitly bounded, and each ending restores safety or truth before the next revenge hook."
+    },
+    {
+      "key": "labor_romance_power_balance_integrity",
+      "function": "evaluate_labor_romance_power_balance_integrity",
+      "module": "studio/labor_romance_power_balance_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Labor-romance power-balance integrity checks.",
+      "craft_rule": "Concealed-labor romance works when economic necessity makes the job credible, employment never becomes ownership, consent pressure is named and repaired, care is labor/time before wealth, deception is accountable without class stigma, and the ending separates romance from employment/debt dependency."
+    },
+    {
+      "key": "legal_status_care_transaction_integrity",
+      "function": "evaluate_legal_status_care_transaction_integrity",
+      "module": "studio/legal_status_care_transaction_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Creative warnings for legal-status/contract-marriage dependent-care melodrama.",
+      "craft_rule": ""
+    },
+    {
+      "key": "magical_child_communal_restoration_integrity",
+      "function": "evaluate_magical_child_communal_restoration_integrity",
+      "module": "studio/magical_child_communal_restoration_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Creative warnings for magical-child communal restoration melodrama.",
+      "craft_rule": ""
+    },
+    {
+      "key": "maternal_sovereignty_integrity",
+      "function": "evaluate_maternal_sovereignty_integrity",
+      "module": "studio/maternal_sovereignty_integrity.py",
+      "domain": "general",
+      "docstring": "Maternal-professional sovereignty doctrine validation for coercive pregnancy-leverage melodrama.",
+      "craft_rule": "Maternal-professional sovereignty melodrama works when pregnancy/heir leverage creates real institutional stakes, concealment is protective and costly, independent craft outranks hidden status, public proof exposes truth, the partner's trust failure is named, repair requires material sacrifice and release of control, and final re-choice preserves the heroine's sovereignty."
+    },
+    {
+      "key": "meaning_carrier_intelligence",
+      "function": "evaluate_meaning_carrier",
+      "module": "studio/meaning_carrier.py",
+      "domain": "survival/world/format",
+      "docstring": "Meaning-carrier validation: physical objects/spaces should change meaning across the film.",
+      "craft_rule": "A physical object, space, sound-object, or ritual should carry the wound in the opening and return with changed meaning in the payoff."
+    },
+    {
+      "key": "meaning_system_agency_restoration_integrity",
+      "function": "evaluate_meaning_system_agency_restoration_integrity",
+      "module": "studio/meaning_system_agency_restoration_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Meaning-system agency restoration integrity checks.",
+      "craft_rule": "Faith or meaning-system restoration works when transcendent endurance is joined to practical agency: material precarity, costly belief, concrete skill use, countable first work, competence-driven scaling, moral social repair, and a livelihood-protecting ending. Do not let miracle replace action."
+    },
+    {
+      "key": "microenterprise_incognito_romance_integrity",
+      "function": "evaluate_microenterprise_incognito_romance_integrity",
+      "module": "studio/microenterprise_incognito_romance_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Microenterprise incognito-romance integrity checks.",
+      "craft_rule": "Microenterprise incognito romance works when exclusion is material, the hidden-power ally pays cost before reward, the couple builds value through constrained capital and procedural market feedback, wealth concealment is an epistemic love problem, the reveal creates informed-consent conflict, and the ending preserves enterprise rather than replacing competence with luxury."
+    },
+    {
+      "key": "misplaced_family_loyalty_integrity",
+      "function": "evaluate_misplaced_family_loyalty_integrity",
+      "module": "studio/misplaced_family_loyalty_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Misplaced family-loyalty integrity checks.",
+      "craft_rule": "Misplaced-family-loyalty drama works when the rejected kin's care/competence is visible before exile, favoritism is enacted through concrete asymmetric acts, the manipulator exploits information asymmetry, departure is decisive, exposure uses evidence and material consequences, the family names its exact failure, and the ending leaves protection, identity, repair, or moral choice beyond simple annihilation."
+    },
+    {
+      "key": "mpreg_reproductive_autonomy_integrity",
+      "function": "evaluate_mpreg_reproductive_autonomy_integrity",
+      "module": "studio/mpreg_reproductive_autonomy_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for mpreg/reproductive-autonomy fantasy.",
+      "craft_rule": ""
+    },
+    {
+      "key": "music_mediated_testimony_care_integrity",
+      "function": "evaluate_music_mediated_testimony_care_integrity",
+      "module": "studio/music_mediated_testimony_care_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Music-mediated testimony and post-stroke care integrity checks.",
+      "craft_rule": "Music-mediated care testimony works when listening precedes fixing, music access is consensual, alternative communication is behaviorally and professionally validated, patient preference drives decisions, instruments carry independent evidence, exact times/witnesses corroborate nonverbal testimony, purchased care is named as coercion, family moves from payment to presence, and the ending expands into shared care plus explicitly rechosen consent."
+    },
+    {
+      "key": "mutual_protection_hidden_kin_integrity",
+      "function": "evaluate_mutual_protection_hidden_kin_integrity",
+      "module": "studio/mutual_protection_hidden_kin_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Mutual-protection chosen-family hidden-lethality integrity checks.",
+      "craft_rule": "A hidden-lethality chosen-family story works when extraordinary competence is established before humiliation, an ordinary home/care object is threatened, kinship is built through shared childhood and material care, family members have differentiated competencies, protection is reciprocal, the protagonist accepts care, identity is revealed through proof objects and reputation, violence has institutional cost, non-blood sibling bonds are not turned into harem rewards, each kin arc solves a concrete threat, and the immediate family arc closes before any revenge or sequel hook tied to the original injustice."
+    },
+    {
+      "key": "networked_apocalypse_child_interface_integrity",
+      "function": "evaluate_networked_apocalypse_child_interface_integrity",
+      "module": "studio/networked_apocalypse_child_interface_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Sensory-network apocalypse child-interface integrity checks.",
+      "craft_rule": "Sensory-network apocalypse works when spectacle is subordinated to a behavioral sensory rule, the protagonist carries causal competence/guilt, the vulnerable companion is a subject, the child's difference becomes capability, progression is procedural, instrumental control is answered by communication or liberation, and rebuilding keeps visible cost plus uncertainty."
+    },
+    {
+      "key": "object_testimony_integrity",
+      "function": "evaluate_object_testimony_integrity",
+      "module": "studio/object_testimony_integrity.py",
+      "domain": "general",
+      "docstring": "Object-testimony and provenance-restoration integrity checks.",
+      "craft_rule": "Object-testimony fantasy works when objects are limited history-bearers whose voices generate leads, material/procedural verification carries public truth, craft precedes power, ownership and provenance are interrogated, and family or romance cannot absorb the protagonist's chosen identity."
+    },
+    {
+      "key": "patronage_consent_integrity",
+      "function": "evaluate_patronage_consent_integrity",
+      "module": "studio/patronage_consent_integrity.py",
+      "domain": "general",
+      "docstring": "Consent-aware patronage/transformation melodrama integrity checks.",
+      "craft_rule": "Patronage transformation romance works when operational worth precedes beauty, consent design mitigates dependency, control transfers before romance, collapse inverts leverage, justice remains procedural, and success returns as communal consequence."
+    },
+    {
+      "key": "period_autonomy_evidence_romance_integrity",
+      "function": "evaluate_period_autonomy_evidence_romance_integrity",
+      "module": "studio/period_autonomy_evidence_romance_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Period autonomy/evidence romance integrity checks.",
+      "craft_rule": "Period autonomy romance works when social constraint has material cost, the heroine actively refuses objectifying arrangement, independent artistic/intellectual competence drives the bond, powerful men confront their own duty/control, rivals retain agency, deception has consequences before repair, intimacy is consensual and reversible, accusations resolve through evidence/procedure, and the ending restores voice, choice, home, truth, or vocation rather than mere marriage."
+    },
+    {
+      "key": "precognitive_child_kinship_integrity",
+      "function": "evaluate_precognitive_child_kinship_integrity",
+      "module": "studio/precognitive_child_kinship_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Precognitive child kinship integrity checks from Evening Star evidence.",
+      "craft_rule": "Precognitive-child kinship stories work when a concrete preventable death opens the bond, the child has an independent family quest, the power is unstable/costly, kinship survives tampered procedure through independent objects/records/witnesses, adults protect without using or owning the child, conspiracy has material inheritance motives, resolution uses live evidence and police traces, and the ending depowers utility into ordinary family belonging."
+    },
+    {
+      "key": "pregnancy_denial_corporate_control_integrity",
+      "function": "evaluate_pregnancy_denial_corporate_control_integrity",
+      "module": "studio/pregnancy_denial_corporate_control_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for pregnancy-denial/corporate-control melodrama.",
+      "craft_rule": ""
+    },
+    {
+      "key": "progression_system_survival_integrity",
+      "function": "evaluate_progression_system_survival_integrity",
+      "module": "studio/progression_system_survival_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Progression-system survival integrity checks.",
+      "craft_rule": "Progression-system survival works when system power answers a concrete social/survival injustice, rules have quantified limits and costs, water/food/shelter/medicine pressures recur, resources are procedurally gathered or traded, cheat knowledge is bounded, group politics feeds back into survival, power creates obligations, threats escalate ecologically or institutionally, gendered coercion is not rewarded, and each phase closes a local resource/threat/relationship loop before opening the next escalation hook."
+    },
+    {
+      "key": "prohibition_scifi_integrity",
+      "function": "evaluate_prohibition_scifi_integrity",
+      "module": "studio/prohibition_scifi_integrity.py",
+      "domain": "general",
+      "docstring": "Integrity checks for sensory-prohibition post-apocalyptic sci-fi.",
+      "craft_rule": "A sensory prohibition works as a story engine when rehearsed behavior has cost, rescue has a deadline, the feared machine/person is re-evidenced, the false paradise is materially exposed, and the ending visually invert the rule before any sequel hook."
+    },
+    {
+      "key": "protective_kinship_integrity",
+      "function": "evaluate_protective_kinship_integrity",
+      "module": "studio/protective_kinship_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Protective-kinship and instrumental-marriage repair integrity checks.",
+      "craft_rule": "Protective-kinship melodrama works when a false monster reputation is reframed as resistance to abuse, neglect becomes material evidence, the caregiver builds reporting/agency structures, domestic governance proves competence, family rhetoric is tested by material care, authority responds procedurally, instrumental marriage is confessed and repaired through autonomy before intimacy, child power belongs to the child, exploitative blood family is rejected, and closure proves durable chosen-family labor."
+    },
+    {
+      "key": "public_dignity_transgression_integrity",
+      "function": "evaluate_public_dignity_transgression_integrity",
+      "module": "studio/public_dignity_transgression_integrity.py",
+      "domain": "general",
+      "docstring": "Public dignity-transgression integrity checks.",
+      "craft_rule": "A public dignity transgression works when status-based violence is met with verification, victim care and choice, proportionate boundaries, independent evidence, confrontation of enablers, material cost for helpers, and a specific procedural continuation hook after a micro-objective closes."
+    },
+    {
+      "key": "public_humiliation_repair_autonomy_integrity",
+      "function": "evaluate_public_humiliation_repair_autonomy_integrity",
+      "module": "studio/public_humiliation_repair_autonomy_integrity.py",
+      "domain": "general",
+      "docstring": "Public-humiliation repair and autonomy integrity checks.",
+      "craft_rule": "Public-humiliation school romance works when the opening shame has a concrete public mechanism, shame intersects with material life stakes, repair uses verified institutional correction rather than savior violence, the victim controls disclosure, apology does not purchase forgiveness, the protector has trauma and accountability, support is distributed, ambition survives romance, the original stage is replayed with reversed agency, and intimacy becomes explicit choice under boundaries."
+    },
+    {
+      "key": "queer_visibility_autonomy_integrity",
+      "function": "evaluate_queer_visibility_autonomy_integrity",
+      "module": "studio/queer_visibility_autonomy_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for queer visibility, consent, and public-claiming romances.",
+      "craft_rule": ""
+    },
+    {
+      "key": "ranked_conditional_kinship_rejection_integrity",
+      "function": "evaluate_ranked_conditional_kinship_rejection_integrity",
+      "module": "studio/ranked_conditional_kinship_rejection_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Ranked conditional-kinship rejection integrity checks.",
+      "craft_rule": "Ranked conditional-kinship rejection works when love is explicitly conditioned on rank or utility, caregiver sacrifice is material, abandonment has irreversible cost, tests and records expose false claims, late kinship is revealed as instrumental access-seeking, consequences are institutional, the protagonist refuses retroactive love, and the ending converts power into caregiver-honoring communal responsibility."
+    },
+    {
+      "key": "rebirth_chosen_contract_integrity",
+      "function": "evaluate_rebirth_chosen_contract_integrity",
+      "module": "studio/rebirth_chosen_contract_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for rebirth/chosen-contract creature romances.",
+      "craft_rule": ""
+    },
+    {
+      "key": "relational_contract_intelligence",
+      "function": "evaluate_relational_contract",
+      "module": "studio/relational_contract.py",
+      "domain": "survival/world/format",
+      "docstring": "Relational-contract validation for creature romance/protection, social tests, and power-asymmetric bonds.",
+      "craft_rule": "Power-asymmetric relationships are strongest when safety or costly kindness precedes power, and the ending repairs consent/personhood rather than rewarding coercion."
+    },
+    {
+      "key": "relic_expedition_guardian_integrity",
+      "function": "evaluate_relic_expedition_guardian_integrity",
+      "module": "studio/relic_expedition_guardian_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Relic-expedition guardian integrity checks.",
+      "craft_rule": "Relic-expedition guardian adventures work when working-class crews discover ancient dual-use systems through procedural relic logic, antagonists try to weaponize control, community stakes become logistical, the climax calms or communicates rather than conquers, and the ending preserves craft while opening a new horizon."
+    },
+    {
+      "key": "restitution_pact_integrity",
+      "function": "evaluate_restitution_pact_integrity",
+      "module": "studio/restitution_pact_integrity.py",
+      "domain": "general",
+      "docstring": "Restitution-pact accountability integrity checks.",
+      "craft_rule": "Restitution-pact melodrama works when bodily sacrifice creates a conditional moral contract, betrayal restores perception as hidden dramatic irony, caretaker history is inverted into extraction, public choice reveals the betrayers' real hierarchy, consequences visualize the moral ledger, self-preserving repentance fails, and the alternative bond earns trust through care and consent before status."
+    },
+    {
+      "key": "retributive_romance_reversal_integrity",
+      "function": "evaluate_retributive_romance_reversal_integrity",
+      "module": "studio/retributive_romance_reversal_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Retributive romance reversal integrity checks.",
+      "craft_rule": "Retributive romance reversal works when coercive/material betrayal is concrete, the protagonist behaviorally exits, payback uses evidence or institutions, regret or sacrifice does not purchase access, new intimacy is patient and consensual, self-destruction is not romantic justice, and the ending preserves freedom or noncoercive chosen love."
+    },
+    {
+      "key": "revenge_autonomy_integrity",
+      "function": "evaluate_revenge_autonomy_integrity",
+      "module": "studio/revenge_autonomy_integrity.py",
+      "domain": "general",
+      "docstring": "Revenge-autonomy integrity checks for victim-authored revenge melodrama.",
+      "craft_rule": "Victim-authored revenge melodrama works when survival has cost, the victim chooses the rebirth and plan, objects become evidence or leverage, public humiliation is reversed into procedural consequences, and autonomy precedes any deferred nonpossessive romance."
+    },
+    {
+      "key": "romance_deception_integrity",
+      "function": "evaluate_romance_deception_integrity",
+      "module": "studio/romance_deception_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Integrity checks for online-deception, catfish, and fake-dating romance.",
+      "craft_rule": "Shock deception packaging must be morally redirected inside the film: immediate safeguarding, adult accountability, operational consent, non-coercive fake dating, anxiety accommodation, and real-self closure."
+    },
+    {
+      "key": "scale_bridge_stewardship_integrity",
+      "function": "evaluate_scale_bridge_stewardship_integrity",
+      "module": "studio/scale_bridge_stewardship_integrity.py",
+      "domain": "general",
+      "docstring": "Scale-bridge stewardship integrity checks from Drakenhart tiny-kingdom evidence.",
+      "craft_rule": "A scale-bridge story works when size difference creates material ecological/social consequences, the micro-civilization has labor and rules, outsider expertise is limited and reciprocal, both worlds exchange knowledge/objects, power has scale-specific costs, and the ending rebuilds shared infrastructure or ongoing stewardship."
+    },
+    {
+      "key": "scale_community_integrity",
+      "function": "evaluate_scale_community_integrity",
+      "module": "studio/scale_community_integrity.py",
+      "domain": "general",
+      "docstring": "Community/scale-fantasy repair integrity checks.",
+      "craft_rule": ""
+    },
+    {
+      "key": "scripted_fate_villain_alliance_integrity",
+      "function": "evaluate_scripted_fate_villain_alliance_integrity",
+      "module": "studio/scripted_fate_villain_alliance_integrity.py",
+      "domain": "general",
+      "docstring": "Scripted-fate rewrite with villain-alliance integrity checks.",
+      "craft_rule": "Scripted-fate villain-alliance drama works when the original tragic endpoint is dramatized, meta-knowledge is limited to specific canon landmarks, the heroine counterperforms betrayal with evidence and institutional procedure, the villain alliance starts distrustful and transactional, both parties retain independent wounds and competence, canon fate keeps reasserting pressure, and the ending converts reversal into legal/financial consequences before freely chosen romance."
+    },
+    {
+      "key": "sea_sacrifice_ecological_reciprocity_integrity",
+      "function": "evaluate_sea_sacrifice_ecological_reciprocity_integrity",
+      "module": "studio/sea_sacrifice_ecological_reciprocity_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for sea-sacrifice ecological reciprocity fantasy.",
+      "craft_rule": "A sea-sacrifice fantasy works when the sacrifice is material coercion, the victim's involuntariness remains morally visible, the sea power tests rather than instantly claims her, care is risky action, human propaganda is exposed, ecological crisis becomes perceptible, nonhuman allies have independent interests, the victim becomes a diplomatic bridge, and the ending gives her realm/vocation/agency beyond being a queenly reward."
+    },
+    {
+      "key": "self_selected_athlete_romance_integrity",
+      "function": "evaluate_self_selected_athlete_romance_integrity",
+      "module": "studio/self_selected_athlete_romance_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Self-selected athlete/performance romance integrity checks.",
+      "craft_rule": "Athlete/performance romance works when public humiliation creates immediate boundaries, romantic choice is never a trophy or bet, competence is visibly procedural, sabotage and injury carry institutional/medical costs, ambition is not sacrificed for love, partners support without control, rival accountability preserves consequences, and the climax is won through visible skill before self-selected romance."
+    },
+    {
+      "key": "serial_relational_anchor_integrity",
+      "function": "evaluate_serial_relational_anchor_integrity",
+      "module": "studio/serial_relational_anchor_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Serial relational-anchor integrity checks.",
+      "craft_rule": "Serialized action works when missions are anchored in a durable intimate bond, ordinary civilian life has stakes, the opening carries relational consequence, institutional plots threaten that bond, antagonists weaponize attachment, operational exposition has personal cost, and each chapter ends on an active relational or strategic turn."
+    },
+    {
+      "key": "serialized_patronage_art_longing_integrity",
+      "function": "evaluate_serialized_patronage_art_longing_integrity",
+      "module": "studio/serialized_patronage_art_longing_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Serialized patronage/art-longing integrity checks.",
+      "craft_rule": "Serialized patronage art-longing works when a recurring art object carries the intimacy that society refuses to name, patronage is both sincere care and dependence, rank and social form are explicit, intimacy preserves refusal rights, duty has material cost, the artist's body/craft is at risk, episodes close concrete units, and the ending preserves independent home/craft/choice with a specific institutional or creative continuation hook."
+    },
+    {
+      "key": "service_dignity_institutional_repair_integrity",
+      "function": "evaluate_service_dignity_institutional_repair_integrity",
+      "module": "studio/service_dignity_institutional_repair_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Service-dignity institutional-repair integrity checks.",
+      "craft_rule": "Service-dignity payment drama works when public humiliation centers on a concrete payment object, kindness costs the worker before reward, covert testing is ethically contested, worker competence and institutional wage exploitation are procedural, proof uses records, the powerful person pays cost or labors before intimacy, restitution is independent of romance, consent boundaries are explicit, public reframing preserves worker agency, and the ending replays the payment object with reversed agency."
+    },
+    {
+      "key": "shared_resource_exploitation_integrity",
+      "function": "evaluate_shared_resource_exploitation_integrity",
+      "module": "studio/shared_resource_exploitation_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Shared-resource exploitation integrity checks.",
+      "craft_rule": "Shared-resource exploitation works when a concrete home/card/elevator/food system is repeatedly extracted without reciprocity, the protagonist materially controls access or exits, truth is established through records and procedure, consequences carry legal or material weight, and the ending restores secure autonomy or reciprocal use rather than relying on punishment alone."
+    },
+    {
+      "key": "soul_debt_revenge_cost_integrity",
+      "function": "evaluate_soul_debt_revenge_cost_integrity",
+      "module": "studio/soul_debt_revenge_cost_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for soul-debt revenge fantasy.",
+      "craft_rule": ""
+    },
+    {
+      "key": "sound_design_quality",
+      "function": "evaluate_sound_design",
+      "module": "studio/sound_design.py",
+      "domain": "general",
+      "docstring": "Sound-design quality gates for long-form animated films.",
+      "craft_rule": "Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation."
+    },
+    {
+      "key": "spatial_status_intelligence",
+      "function": "evaluate_spatial_status",
+      "module": "studio/spatial_status.py",
+      "domain": "survival/world/format",
+      "docstring": "Spatial-status grammar intelligence.",
+      "craft_rule": ""
+    },
+    {
+      "key": "strategic_romantic_deception_integrity",
+      "function": "evaluate_strategic_romantic_deception_integrity",
+      "module": "studio/strategic_romantic_deception_integrity.py",
+      "domain": "general",
+      "docstring": "Strategic romantic deception integrity checks.",
+      "craft_rule": "Strategic romantic deception works when the deception is materially motivated and professionally legible, bounded by terms or exit, met by partner agency rather than gullibility, intimacy is consented through uncertainty and trust, rejection is not punished through money or institutional power, wrongdoing is resolved through evidence, and the ending replaces pretense with freely chosen commitment or independent truth."
+    },
+    {
+      "key": "supernatural_child_witness",
+      "function": "evaluate_supernatural_child_witness",
+      "module": "studio/supernatural_child_witness.py",
+      "domain": "family/kinship/care",
+      "docstring": "Supernatural child-witness investigation integrity checks.",
+      "craft_rule": "Supernatural child-witness thrillers work when care precedes knowledge, knowledge creates danger, adults test competing explanations, clues become procedure, institutions resist, exposure costs the child, and the ending restores ordinary safety after moral truth."
+    },
+    {
+      "key": "supernatural_consent_rules_integrity",
+      "function": "evaluate_supernatural_consent_rules_integrity",
+      "module": "studio/supernatural_consent_rules_integrity.py",
+      "domain": "general",
+      "docstring": "Creative warnings for supernatural coercive-consent rule stories.",
+      "craft_rule": ""
+    },
+    {
+      "key": "surveillance_epistemology_care_protection_integrity",
+      "function": "evaluate_surveillance_epistemology_care_protection_integrity",
+      "module": "studio/surveillance_epistemology_care_protection_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Creative warnings for surveillance-epistemology care/protection stories.",
+      "craft_rule": "A surveillance-care story works when partial footage first creates a plausible false reading, independent systems reverse it, the accused protector is shown performing repeated costly care, exact times and material objects make proof multi-modal, authority needs admissible evidence, witnesses pay real costs, strategic concealment is morally accounted for, and the ending converts remote watching into embodied presence plus repaired work, school, or community status."
+    },
+    {
+      "key": "swapped_child_identity_integrity",
+      "function": "evaluate_swapped_child_identity_integrity",
+      "module": "studio/swapped_child_identity_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Swapped-child identity/luck melodrama integrity checks.",
+      "craft_rule": "Swapped-child identity melodrama works when the swap has material class motive, luck/blessing has rules and cost, abuse is materially specific, identity has proof objects, the false child is not reduced to evil, birth-family coercion becomes active blackmail, loving parents build reporting/protection structures, truth is procedurally uncovered, antagonists face material consequences, and the ending restores secure belonging beyond rank."
+    },
+    {
+      "key": "systemic_venture_progression_integrity",
+      "function": "evaluate_systemic_venture_progression_integrity",
+      "module": "studio/systemic_venture_progression_integrity.py",
+      "domain": "institution/procedure/economy",
+      "docstring": "Systemic venture/progression integrity checks.",
+      "craft_rule": "Systemic venture progression works when exclusion gives the first concrete reward meaning, the system has explicit constrained rules, escalation turns into ownership/capability/institutional choices, competence or care complements power, social consequences answer success, gendered transaction is not unexamined romance reward, and resolution closes the system arc through self-worth or meaningful choice rather than endless consumption."
+    },
+    {
+      "key": "taboo_family_irony_integrity",
+      "function": "evaluate_taboo_family_irony_integrity",
+      "module": "studio/taboo_family_irony_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Integrity checks for forbidden-family romance driven by dramatic irony.",
+      "craft_rule": "Forbidden-family romance works through audience-superior dramatic irony, protective misdirection, rotating social arenas, and family reclassification; coercion and possessiveness must become repaired flaws, never proof of love."
+    },
+    {
+      "key": "transformation_romance_integrity",
+      "function": "evaluate_transformation_romance_integrity",
+      "module": "studio/transformation_romance_integrity.py",
+      "domain": "identity/status/romance",
+      "docstring": "Transformation-romance doctrine validation.",
+      "craft_rule": "Transformation romance should prove recognition before beauty/status reversal, make protective systems accountable, give transformation behavioral cost, distrust the shallow crowd reversal, open a second performance engine, honor consent, repay reciprocal memory, and close the original public-space wound through chosen visibility."
+    },
+    {
+      "key": "trauma_informed_child_voice_integrity",
+      "function": "evaluate_trauma_informed_child_voice_integrity",
+      "module": "studio/trauma_informed_child_voice_integrity.py",
+      "domain": "family/kinship/care",
+      "docstring": "Trauma-informed child voice/care integrity checks.",
+      "craft_rule": "A trauma-informed child-voice story works when care failure and institutional threat are quantified, care is a specific sensory/cultural routine, the child communicates before speech through multiple channels, adults refuse the broken-child frame, the caregiver has independent economic/community reality, the powerful parent learns practiced presence, antagonism has material motive, false evidence is procedurally exposed, child-chosen communication is pivotal, restitution is material rather than charity, and the ending transforms the household culture."
+    },
+    {
+      "key": "undervalued_craft_leverage_restoration_integrity",
+      "function": "evaluate_undervalued_craft_leverage_restoration_integrity",
+      "module": "studio/undervalued_craft_leverage_restoration_integrity.py",
+      "domain": "general",
+      "docstring": "Undervalued-craft leverage and restoration integrity checks.",
+      "craft_rule": "Undervalued-craft reversal works when labor is visible before the reveal, humiliation targets class/gatekeeping, the protagonist has independent craft lineage, hidden leverage is material and title-bearing, proof uses microfeatures/documents/witnesses, coercion is named, complicit powerholders stand up or pay, and the ending conditions power to protect workers/institutions while transmitting craft rather than merely reversing humiliation."
+    },
+    {
+      "key": "vampire_visibility_oath_coexistence_integrity",
+      "function": "evaluate_vampire_visibility_oath_coexistence_integrity",
+      "module": "studio/vampire_visibility_oath_coexistence_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Vampire visibility, oath, and coexistence integrity checks.",
+      "craft_rule": "Long-form vampire coexistence drama works when perception anomaly precedes lore, blood/oath rules carry material cost, care is procedural and bounded, protection is interrogated as bodily control, antagonist grievance is institutionally valid but not absolution, public exposure becomes civic evidence conflict, and romance resolution expands into legal/social repair plus domestic integration."
+    },
+    {
+      "key": "vehicle_coevolution_survival_integrity",
+      "function": "evaluate_vehicle_coevolution_survival_integrity",
+      "module": "studio/vehicle_coevolution_survival_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Vehicle co-evolution survival integrity checks.",
+      "craft_rule": "Vehicle co-evolution survival works when the vehicle is a mobile home and progression object, upgrades visibly change capabilities, synthesis has material tradeoffs, human/vehicle feedback has costs, comfort creates care obligations, route ecology forces decisions, team roles complement the machine, power creates social consequences, gendered coercion is not rewarded, and each route phase closes locally before the next hook."
+    },
+    {
+      "key": "visual_causality",
+      "function": "evaluate_visual_causality",
+      "module": "studio/visual_causality.py",
+      "domain": "general",
+      "docstring": "Muted-intelligibility and visual causality heuristics.",
+      "craft_rule": ""
+    },
+    {
+      "key": "wordless_creature_survival_legibility",
+      "function": "evaluate_wordless_creature_survival_legibility",
+      "module": "studio/wordless_creature_survival_legibility.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creative warnings for compressed visual creature-survival films.",
+      "craft_rule": "In a visual creature-survival film, objects and hazards must carry orientation: open with artifact/danger, chain concrete spatial tasks, mark trust through recurring tokens and action, give the creature needs and subjectivity, let environment and institutional procedure shape tactics, use sound/action as punctuation, ground wonder in care labor, and resolve protection before any franchise hook."
+    },
+    {
+      "key": "wound_price_revenge_integrity",
+      "function": "evaluate_wound_price_revenge_integrity",
+      "module": "studio/wound_price_revenge_integrity.py",
+      "domain": "general",
+      "docstring": "Wound-and-price dark-fantasy revenge integrity checks.",
+      "craft_rule": "Dark-fantasy revenge works when an intimate wound becomes a portable behavior/object, competence is learned before power, the antagonist weaponizes that wound, supernatural help exacts an irreversible price, and the ending pays the price while transforming the original motif into identity rather than reset spectacle."
+    },
+    {
+      "key": "wrongful_accusation_integrity",
+      "function": "evaluate_wrongful_accusation_integrity",
+      "module": "studio/wrongful_accusation_integrity.py",
+      "domain": "general",
+      "docstring": "Wrongful-accusation restoration integrity checks.",
+      "craft_rule": "Wrongful-accusation melodrama works when practical competence precedes pity, a repeated frame-up exposes the original mechanism, help remains dignified labor, love investigates rather than instant-believes, procedure proves truth, institutions restore the stolen future, and romance closes through present-tense consent."
+    },
+    {
+      "key": "zero_to_hero_integrity",
+      "function": "evaluate_zero_to_hero_integrity",
+      "module": "studio/zero_to_hero_integrity.py",
+      "domain": "general",
+      "docstring": "Zero-to-hero high-fantasy integrity checks.",
+      "craft_rule": "Zero-to-hero works when class gatekeeping adapts systemically, courage precedes power, power has cost/rules/limits, allies exact prices, and the protagonist's strength remains subordinate to rescue/protection."
+    }
+  ]
+}

@@ -8921,3 +8921,14 @@ def test_compressed_craft_and_civic_validator_scopes_positive_negative():
     assert out['applies'] and out['score_0_to_1']>.65
     minimal_civic=civic({'logline':'An HOA debris dumping fine is reversed'}, {}, [])
     assert (not minimal_civic['applies']) or minimal_civic['warnings']
+
+
+def test_validator_index_covers_production_wiring():
+    import json,re
+    prod=open('studio/production.py',encoding='utf8').read()
+    wired=len(dict.fromkeys(re.findall(r'"([a-z0-9_]+)"\s*:\s*(evaluate_[a-z0-9_]+)\(',prod)))
+    idx=json.load(open('data/processed/validator_index.json',encoding='utf8'))
+    assert idx['validator_count']==wired
+    assert len(idx['rows'])==wired
+    assert sum(1 for row in idx['rows'] if row.get('craft_rule'))>=100
+    assert {row['key'] for row in idx['rows']}==set(dict.fromkeys(re.findall(r'"([a-z0-9_]+)"\s*:\s*evaluate_[a-z0-9_]+\(',prod)))
