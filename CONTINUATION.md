@@ -1,5 +1,10 @@
 
 
+## 2026-11-29 sound-drop validation checkpoint
+
+PR #10 pushed head `b933c85`; tests `887/887`. Latest review fixes make dynamic-drop validation evidence-triggered rather than mode-triggered, include dialogue-forward acoustic drops, avoid false requirements when no drop exists, and reject equipment restoration as relational reframing. Next: continue fresh low-subscriber breakout scan using Piped search/channel metadata; do not claim media watched until download+analysis succeeds.
+
+
 ## 2026-11-29 review-round sound/cache checkpoint
 
 PR #10 pushed head `af834b0`; tests `886/886`. Latest fixes: strict ranged-chunk cache cleanup, object/scene-specific sonic direction, no post-drop boilerplate when no dynamic transition, relational-drop validation scoped to mixed/action pressure, and removal of plot-contaminating `mission/system status` boilerplate. Continue with fresh breakout evidence or craft deepening; handle any new PR #10 review findings first.
