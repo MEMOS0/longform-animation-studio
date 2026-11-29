@@ -92,3 +92,19 @@ Latest pushed work before rotation includes `knowledge/market/bibi-vampire-forma
 
 ## Rotation checkpoint — Hellish Marriage anthology packaging completed
 Completed `knowledge/market/hellish-marriage-hidden-company-anthology-comparison.md` for `OrHIALkIwFQ`, `X7LoBQ4Apf0`, `kgTkdSZTKpQ`, `9-mlcnxWyGE`. Critical finding: uploads are anthology compilations, not standalone continuous films; exact subtitle/frame fingerprints show shared opening modules and compressed/repositioned reuse across packages. Next: integrate anthology/module fingerprinting into analysis tooling, update thumbnail/skill doctrine, consider hidden-company institutional-reversal validator if distinct from existing hidden-identity validators, then continue fresh breakout dedupe. PR #9 may have a review running on `2927a9d`; handle findings first.
+
+
+## Rotation checkpoint — anthology tooling and hidden-company validator
+
+Current verified pushed HEAD: `2da7cd3568231e5b5893fbda75c7eb701efd0248`.
+
+Completed after Hellish doctrine:
+- Added `tools/fingerprint_anthology_modules.py`, regression test, reusable skill/README documentation, and `data/processed/hellish_anthology_fingerprint.json`.
+- Fingerprint validation now reproducibly confirms `OrHIALkIwFQ`/`X7LoBQ4Apf0` share 276 long-line instances and a 153-cue opening module, while `X7LoBQ4Apf0`/`kgTkdSZTKpQ` share 95 instances as repositioned/reused module evidence.
+- Added and production-wired `hidden_company_institutional_reversal_integrity`, focused specifically on corporate procedure/audit/evidence/dignity inversion rather than generic hidden identity. Full suite: 754 passed.
+
+Next work:
+1. Handle any new Devin Review findings first; verify reviewed commit before edits.
+2. Continue fresh low-subscriber breakout dedupe/analysis. Before choosing a candidate, grep dedicated reports/validators; inventory mention is not coverage.
+3. Deepen module fingerprinting beyond exact subtitle reuse: frame/audio fingerprints and boundary segmentation are still future tooling.
+4. Continue minute/second/sentence/structure evidence analysis; machine transcript and contact-sheet caveats remain binding.
