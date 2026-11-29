@@ -8457,3 +8457,66 @@ def test_review_round_structural_vehicle_consent_and_hidden_kin_regressions():
     assert out['applies'] is True
     assert out['checks']['sibling_or_nonblood_tease_does_not_become_harem_reward'] is False
     assert out['checks']['protection_is_reciprocal_not_one_way_rescue'] is False
+
+
+def test_alien_gift_ecology_validator_rewards_reciprocal_planetary_economy() -> None:
+    from studio.alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+
+    result = evaluate_alien_gift_ecology_integrity(
+        {"premise": "Thirty years after first contact, alien visitors return your gift to thank the colony. They chose not to strike."},
+        {"ending": "The gift is given back to all of us, everyone shares it, but the foreman leaves the rules unfinished and the aliens will decide before they go home."},
+        [{"scene": "The stone lamp makes a carrier age slowly for forty days, cannot be empty, and the keeper controls tokens."},
+         {"scene": "Workers buy crates with tin tokens; the quartermaster defends the market, ledger, fund, and application gate."},
+         {"scene": "The visitors never eat, only earth plants grow in the crater, white cells clean infection, and they ask for songs, voice, memory, and old stories."},
+         {"scene": "The lantern moves hand to hand as one line, a communal ritual where everyone shares light."}],
+    )
+    assert result["applies"] is True
+    assert result["score_0_to_1"] > 0.75
+
+def test_alien_gift_ecology_validator_flags_generic_alien_resource_attack() -> None:
+    from studio.alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+
+    result = evaluate_alien_gift_ecology_integrity(
+        {"premise": "An alien planet monster attacks miners and soldiers for colony resources."},
+        {"ending": "The hero owns the power after the monsters leave forever."},
+        [{"scene": "A huge alien monster roars and the colony destroys it."}],
+    )
+    assert result["applies"] is True
+    assert result["warnings"]
+
+
+def test_review_round_adjacent_consent_and_vehicle_kin_directionality_regressions():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    from studio.mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity as kin
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+
+    preceding = {
+        'logline': 'A wife cares for her comatose husband. She uses his body to breed an heir. He cannot consent.',
+        'ending': 'They wait for recovery.'
+    }
+    assert incapacity(preceding, {}, [])['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+    deferred = {
+        'logline': 'A wife cares for her comatose husband. The family asks her to have his child. They decide to wait until he is recovered and can consent.',
+        'ending': 'They wait.'
+    }
+    assert incapacity(deferred, {}, [])['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+    one_way = {
+        'logline': 'A secretly deadly bodyguard returns home to his foster sisters. The sisters protect their brother.',
+        'ending': 'They are safe at home.'
+    }
+    assert kin(one_way, {}, [])['checks']['protection_is_reciprocal_not_one_way_rescue'] is False
+
+    reciprocal = {
+        'logline': 'A secretly deadly bodyguard returns home to the foster sisters who raised him. The sisters save him from an ambush and he protects them from eviction.',
+        'ending': 'They are safe at home.'
+    }
+    kin_result = kin(reciprocal, {}, [])
+    assert kin_result['applies'] is True
+    assert kin_result['checks']['protection_is_reciprocal_not_one_way_rescue'] is True
+
+    numbered = {'logline': 'A survival van becomes the crew mobile shelter.', 'middle': 'The van finally reaches level 2 while they cross the wasteland.', 'ending': 'They survive.'}
+    assert vehicle(numbered, {}, [])['applies'] is True
+    aligned = {'logline': 'A survival hoverboard is only transport.', 'middle': 'The hoverboard is level with the truck bed while they cross the wasteland.', 'ending': 'They survive.'}
+    assert vehicle(aligned, {}, [])['applies'] is False
