@@ -14,7 +14,7 @@ from typing import Any
 from .sound_envelope_planning import classify_scene_sound_mode
 
 VULNERABLE_AUDIBILITY_TERMS = re.compile(r"breath|cry|infant|child|creature|whimper|voice|cloth|contact|heartbeat|footstep|object|proof|water|fabric", re.I)
-RELATIONAL_REFRAME_TERMS = re.compile(r"recognition|care|belonging|cost|contact|home|consent|bond|relational|grief|mercy|protection", re.I)
+RELATIONAL_REFRAME_TERMS = re.compile(r"recognition|care|belonging|cost|contact|home|communal|community|restor|consent|bond|relational|grief|mercy|protection", re.I)
 QUIET_RESOLUTION_TERMS = re.compile(r"breath|contact|home|communal|community|environmental|air|consent|recognition|free|return|open|shared|room tone|quiet|silence|sparse", re.I)
 ACTION_SILENCE_TERMS = re.compile(r"silence|pause|click|breath|held|drop|thin|negative space|withhold|quiet", re.I)
 GENERIC_MUSIC_TERMS = re.compile(r"constant music|music wallpaper|generic epic|uplifting throughout|heroic score throughout|triumphant music throughout", re.I)
@@ -85,7 +85,7 @@ def evaluate_sound_music_arc(premise: dict[str, Any], scenes: list[dict[str, Any
         "final_scene_returns_to_relational_or_material_resolution_sound": bool(QUIET_RESOLUTION_TERMS.search(final_text)),
         "sonic_subject_is_explicit_for_every_scene": all(row["sonic_subject"] for row in rows),
         "vulnerable_sound_is_named_beneath_pressure": all(VULNERABLE_AUDIBILITY_TERMS.search(row["sonic_subject"] + chr(10) + row["vulnerable_audibility"] + chr(10) + row["silence"]) for row in rows),
-        "dynamic_drops_reframe_relation_not_only_procedure": all(RELATIONAL_REFRAME_TERMS.search(row["post_dynamic_drop_reframe"] + chr(10) + row["music"] + chr(10) + row["silence"]) for row in rows),
+        "dynamic_drops_reframe_relation_not_only_procedure": all(RELATIONAL_REFRAME_TERMS.search(row["post_dynamic_drop_reframe"] + chr(10) + row["music"] + chr(10) + row["silence"]) for row in rows if row["mode"] in {"action_or_event_dense", "mixed"}),
         "motif_recurs_and_transforms_in_the_ending": bool(motif_values) and motif_recurs and motif_transforms,
     }
     labels = {

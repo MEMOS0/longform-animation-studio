@@ -141,8 +141,9 @@ def download_ranged(url: str, target: Path, content_length: int, workers: int = 
 
 
 def cleanup_ranged_chunk_dirs(media_path: Path) -> None:
+    cache_name = re.compile(r"^" + re.escape(media_path.name) + r"(?:\.[0-9a-f]{16})?\.chunks$")
     for chunk_dir in media_path.parent.glob(media_path.name + "*.chunks"):
-        if chunk_dir.is_dir():
+        if chunk_dir.is_dir() and cache_name.fullmatch(chunk_dir.name):
             shutil.rmtree(chunk_dir, ignore_errors=True)
 
 

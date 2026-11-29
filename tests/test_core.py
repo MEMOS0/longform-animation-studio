@@ -9702,7 +9702,39 @@ def test_piped_archive_success_cleans_stale_ranged_chunks(tmp_path, monkeypatch)
         return target
     monkeypatch.setattr(dl,'download_file',fake_download)
     media_dir=tmp_path/'media'; media_dir.mkdir()
-    stale=media_dir/'vid.mp4.oldstream.chunks'; stale.mkdir(); (stale/'0-99').write_bytes(b'old')
+    stale=media_dir/'vid.mp4.0123456789abcdef.chunks'; stale.mkdir(); (stale/'0-99').write_bytes(b'old')
     out=dl.fetch_one('vid',media_dir,tmp_path/'raw',skip_media=False,api_bases=['https://one.invalid'])
     assert out['ok'] is True
     assert not stale.exists()
+
+
+
+def test_sound_scaffold_omits_post_drop_direction_without_dynamic_drop():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    premise=generate_premises('social_test_melodrama',count=1)[0]
+    architecture=generate_architecture(premise)
+    for seq in architecture['sequences']:
+        seq['sound_design_intent']='continuous alarms and machinery'
+    scenes=generate_scenes(premise,architecture)
+    assert all(not scene['sound_design']['post_dynamic_drop_reframe'] for scene in scenes)
+    assert all('mission/system status' not in str(scene['sound_design']) for scene in scenes)
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    assert 'dynamic_drops_reframe_relation_not_only_procedure' in evaluate_sound_music_arc(premise,scenes)['checks']
+    assert not evaluate_sound_music_arc(premise,scenes)['checks']['dynamic_drops_reframe_relation_not_only_procedure']
+
+
+def test_piped_archive_success_preserves_noncache_chunk_like_directory(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    monkeypatch.setattr(dl,'get_json',lambda url,timeout=45:{'duration':1,'views':2,'subtitles':[],'videoStreams':[{'url':'https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x','videoOnly':False,'contentLength':100}]})
+    def fake_download(url,target,retries=3):
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(b'x'*100)
+        return target
+    monkeypatch.setattr(dl,'download_file',fake_download)
+    media_dir=tmp_path/'media'; media_dir.mkdir()
+    keep=media_dir/'vid.mp4-edit.chunks'; keep.mkdir(); (keep/'notes.txt').write_text('keep')
+    out=dl.fetch_one('vid',media_dir,tmp_path/'raw',skip_media=False,api_bases=['https://one.invalid'])
+    assert out['ok'] is True
+    assert (keep/'notes.txt').read_text()=='keep'

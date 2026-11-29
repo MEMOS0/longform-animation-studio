@@ -336,6 +336,16 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
     ]
     mask_pressure, misbelief_test, defensive_behavior, change_seed = psychology_by_index[index - 1]
 
+    sound_mode_value = (sound_override or {}).get("mode_intent", "")
+    dialogue_value = (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture")
+    music_value = (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension")
+    negative_value = (sound_override or {}).get("silence_or_negative_space", sound)
+    sound_transition_source = " ".join([str(sound), str(negative_value)]).lower()
+    has_dynamic_drop = bool(re.search(r"drop|thin|silence|quiet|pause|room tone|breath|negative space|withhold|sparse", sound_transition_source))
+    default_post_drop = f"after pressure drops, use {sound} to reveal recognition, cost, care, or belonging rather than procedure alone" if has_dynamic_drop else ""
+    default_sonic_subject = f"{sound}; keep the listener with vulnerable bodies/bonds and the narrative object {object_name} beneath the institutional or spectacle layer"
+    default_vulnerable_audibility = f"breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of {object_name} must remain audible rather than being swallowed by machinery, crowd, or score"
+
     return {
         "scene_id": f"S{index:02d}",
         "time_range": sequence.get("time_range", "0-0 minutes"),
@@ -372,9 +382,9 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         },
         "sound_design": {
             "mode_intent": (sound_override or {}).get("mode_intent", ""),
-            "sonic_subject": (sound_override or {}).get("sonic_subject", f"{sound}; listen for the vulnerable body, bond, or proof object beneath institutional/spectacle noise"),
-            "vulnerable_audibility": (sound_override or {}).get("vulnerable_audibility", "breath, cloth/contact, object texture, and small human/creature vocal sounds must remain audible rather than being swallowed by machinery, crowd, or score"),
-            "post_dynamic_drop_reframe": (sound_override or {}).get("post_dynamic_drop_reframe", f"after pressure drops, use {sound} to reveal recognition, cost, care, or belonging rather than only mission/system status"),
+            "sonic_subject": (sound_override or {}).get("sonic_subject", default_sonic_subject),
+            "vulnerable_audibility": (sound_override or {}).get("vulnerable_audibility", default_vulnerable_audibility),
+            "post_dynamic_drop_reframe": (sound_override or {}).get("post_dynamic_drop_reframe", default_post_drop),
             "dialogue_priority": (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture"),
             "music_function": (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension"),
             "silence_or_negative_space": (sound_override or {}).get("silence_or_negative_space", sound),
