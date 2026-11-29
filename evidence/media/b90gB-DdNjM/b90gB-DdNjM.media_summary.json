@@ -1,0 +1,30 @@
+{
+  "video_id": "b90gB-DdNjM",
+  "probe": {
+    "duration": 539.678186,
+    "size": 18438172,
+    "width": 640,
+    "height": 360,
+    "fps": "24000/1001",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\b90gB-DdNjM\\contact_sheets\\contact_000.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\b90gB-DdNjM\\contact_sheets\\contact_001.jpg"
+  ],
+  "seconds_indexed": 540,
+  "shot_count": 18,
+  "shot_length_mean_seconds": 30.0,
+  "shot_length_median_seconds": 11.0,
+  "shot_length_p90_seconds": 71.20000000000005,
+  "visual_motion_mean": 0.07740963999611454,
+  "visual_brightness_mean": 0.2043108917712642,
+  "dialogue_cues": 0,
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": null,
+    "first_care_or_belonging_language": null,
+    "dialogue_words_per_minute": [],
+    "cue_count": 0
+  }
+}

@@ -917,3 +917,8 @@ For a vulnerable magical child entering a powerful family/organization, introduc
 ## Humble-labor hidden-power doctrine
 
 When a low-status worker, husband, cleaner, farmer, servant, or caregiver secretly holds mastery or power, dramatize concrete labor before revelation. The labor must feed, repair, protect, or sustain someone; other characters misread it as uselessness or low status. Reveal power through protection/moral boundary, constrain it by vow/cost/rule, convert exposure into concrete accountability, and end in chosen ordinary home or dignified autonomy rather than automatic coronation. Preserve HiddenCrown `Gbrxi3uM05U` as an anti-overfit counterexample: low discovery can coexist with polished, fast, dialogue-dense procedural craft.
+
+
+## Soul-debt revenge cost doctrine
+
+For supernatural revenge bargains, anchor the wound before the transaction in a concrete person/home, preserve a pre-power survival ritual or object, and state exact bargain terms: price, collection trigger, loophole, and creditor. Give the protagonist a prior moral warning and a living relational tether. Let power erode memory/body/choice before collection, make the creditor exact-letter clever, and end with reckoning rather than consequence-free revenge. Valid endings include tragedy, memory echo, relational grief, partial redemption, or a broken cycle. Preserve Veylora `b90gB-DdNjM` as anti-overfit evidence: compressed strong craft and strong packaging can still have low discovery.

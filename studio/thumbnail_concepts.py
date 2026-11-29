@@ -284,6 +284,18 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify ordinary labor object, one central worker, and one impossible power cue without reading the title",
             "reference_categories_to_study": ["romantic_family_betrayal", "general_emotional_drama"],
         })
+    if any(k in (promise + " " + title.lower() + " " + genre + " " + wound.lower()) for k in ("soul", "revenge", "bargain", "demon deal", "sold his soul", "sold her soul", "vengeance")):
+        concepts.append({
+            "concept_id": "tragic_bargain_memory_object",
+            "category": "dark_fantasy_revenge",
+            "core_mechanic": "revenge power is visually tied to an intimate memory object and an exact supernatural price",
+            "composition": "central hunter/protagonist holds or reaches for one small memory object/weapon while a creditor mark, countdown motif, or exact contract symbol glows on the opposite side; demonic power looms behind but does not erase the domestic wound object",
+            "emotion": "grief, resolve, dread, and tragic inevitability rather than simple power triumph",
+            "palette": "dark desaturated world with one warm domestic memory color and one infernal creditor color in direct opposition",
+            "text_direction": "short sold-soul/revenge promise; avoid explaining the whole bargain in typography",
+            "mobile_test": "at feed size, viewer can identify protagonist, memory object/weapon, and supernatural price cue without reading small text",
+            "reference_categories_to_study": ["dark_creature_threat", "general_emotional_drama"],
+        })
     for concept in concepts:
         concept["source_promise"] = promise
         concept["source_wound"] = wound

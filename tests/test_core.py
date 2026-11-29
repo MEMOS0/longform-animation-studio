@@ -7465,3 +7465,11 @@ def test_soul_debt_revenge_cost_integrity_regressions():
     assert out['applies'] is True
     assert out['checks']['bargain_terms_price_and_deadline_are_explicit'] is True
     assert out['checks']['violence_has_moral_boundary_not_indiscriminate_payback'] is True
+
+
+def test_thumbnail_concepts_include_tragic_bargain_memory_object():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'He sold his soul for revenge','genre':'dark fantasy','emotional_promise':'tragic vengeance bargain'})
+    concept=next(c for c in concepts if c['concept_id']=='tragic_bargain_memory_object')
+    assert 'memory object' in concept['core_mechanic']
+    assert 'creditor mark' in concept['composition']
