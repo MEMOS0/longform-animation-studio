@@ -998,6 +998,14 @@ def test_screenplay_renderer_produces_annotated_professional_draft():
     assert 'EXIT HOOK' in text
 
 
+def test_screenplay_renderer_does_not_repeat_unchanged_room_sound_every_turn():
+    from studio.screenplay_renderer import render_scene
+    turn=lambda speaker,line: {'speaker':speaker,'line':line,'action':'she acts.','delivery':'quiet','room_sound':'cloth, breath, distant bells'}
+    scene={'scene_id':'S01','time_range':'0-5','objective':'test','power_position_start':'low','power_position_end':'high','visual_action':{},'sound_design':{},'edit_hook':{},'dialogue_design':{'spoken_exchange':[turn('A','One.'),turn('B','Two.'),turn('A','Three.')]}}
+    text=render_scene(scene)
+    assert text.count('SOUND — Cloth, breath, distant bells.')==1
+
+
 def test_screenplay_renderer_preserves_default_key_lines_without_spoken_exchange():
     from studio.screenplay_renderer import render_scene
     scene={'scene_id':'S01','time_range':'0-5','objective':'test','power_position_start':'low','power_position_end':'high','visual_action':{},'sound_design':{},'edit_hook':{},'dialogue_design':{'key_lines':['I refuse to vanish.']}}
@@ -9156,7 +9164,7 @@ def test_visual_causality_continuity_generated_contract_scaffolds_pass():
     from studio.premise_generator import generate_premises
     from studio.architecture_generator import generate_architecture
     from studio.scene_generator import generate_scenes
-    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "creature_lineage_melodrama", "compressed_creature_survival", "transformation_romance"]:
         premise = generate_premises(contract, count=1)[0]
         scenes = generate_scenes(premise, generate_architecture(premise))
         evaluation = evaluate_visual_causality_continuity(scenes)

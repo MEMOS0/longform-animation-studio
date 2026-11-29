@@ -217,13 +217,13 @@ def creature_lineage_scene_materials(premise: dict[str, Any], index: int, object
     negative_space, music_function = sound_rows[index - 1]
     visual_rows = [
         (f"the birth cloth hides a trembling creature infant while the culling order is read", f"the protagonist wraps the child and closes a hand around the {object_term}"),
-        ("care baskets and lamps become suspicious objects while the medallion stays hidden inside the feeding cloth", "the creature's hidden movement bends lamplight across the medallion's bronze edge"),
-        ("the interrogation table separates caregiver, authority, and accused protector while the concealed medallion presses into the protagonist's palm", "the protagonist steps forward as the pronoun correction lands, still hiding the medallion"),
-        ("archers draw while the creature panics behind the protector and the medallion hangs beneath the cloth", "the creature flies toward safety carrying the medallion as the protagonist remains inside the weapon line"),
-        (f"years later, old cloth and the surviving {object_term} pass into younger hands", "the grown heir carries the unanswered care debt into the present"),
-        ("weapons rise between the heir and old authority", f"the {object_term} or matching mark stops the combat movement"),
-        ("the rookery threshold remains chained while guilt is spoken and the matched medallion halves rest in open hands", "the creature crosses voluntarily only after the medallion is placed beside the open door"),
-        ("the open rookery frames wind, contact, and the medallion left unclaimed on the threshold", "the creature stays by choice while the medallion and door remain open behind it"),
+        ("care baskets and lamps become suspicious objects while the medallion stays hidden inside the feeding cloth", "the protagonist reaches to shield the smoking lamp as the creature's hidden movement bends light across the medallion"),
+        ("the interrogation table separates caregiver, authority, and accused protector while the concealed medallion presses into the protagonist's palm", "the protagonist steps forward as the pronoun correction lands, one hand still hiding the medallion"),
+        ("archers draw while the creature panics behind the protector and the medallion hangs beneath the cloth", "the creature crosses toward safety carrying the medallion while the protagonist holds her body inside the weapon line"),
+        (f"years later, old cloth and the surviving {object_term} pass into younger hands", "the grown heir carries the old cloth and unanswered care debt into the present"),
+        ("weapons rise between the heir and old authority", f"the protagonist lowers the weapons and holds up the {object_term} or matching mark"),
+        ("the rookery threshold remains chained while guilt is spoken and the matched medallion halves rest in open hands", "the creature crosses voluntarily only after the protagonist places the medallion beside the open door"),
+        ("the open rookery frames wind, contact, and the medallion left unclaimed on the threshold", "the creature crosses back by choice and touches her open hand while the medallion and door remain open behind it"),
     ]
     first_image, final_image = visual_rows[index - 1]
     return {

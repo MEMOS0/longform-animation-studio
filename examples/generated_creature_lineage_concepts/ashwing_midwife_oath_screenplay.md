@@ -39,23 +39,17 @@ THE ELDER MIDWIFE MAREN
 (grave maternal warning)
 Newborn blood is on your hands either way.
 
-SOUND — Birth cloth, rain/room tone, distant bells.
-
 Sira wraps the ashwing infant in cloth.
 
 SIRA
 (barely audible protective choice)
 Then my hands choose differently.
 
-SOUND — Birth cloth, rain/room tone, distant bells.
-
 The infant creature's breath and paired bronze scale-medallion glint become visible.
 
 TOWER WITNESS
 (hushed observation)
 It breathes like a child. Look at the chest.
-
-SOUND — Birth cloth, rain/room tone, distant bells.
 
 FINAL IMAGE — The protagonist wraps the child and closes a hand around the paired bronze scale-medallion.
 
@@ -86,15 +80,11 @@ THE ELDER MIDWIFE MAREN
 (low sensory urgency)
 Milk first. Questions after he stops shaking.
 
-SOUND — Basket slats, lamp smoke, cupboard breath.
-
 Sira hides the ashwing infant beneath the cloth.
 
 SIRA
 (quick practical substitution)
 Take the lamp, not the child.
-
-SOUND — Basket slats, lamp smoke, cupboard breath.
 
 The hidden creature accidentally alters the room's light as visible proof.
 
@@ -102,9 +92,7 @@ TOWER WITNESS
 (startled visual recognition)
 Your lamp is smoking. The creature moved it.
 
-SOUND — Basket slats, lamp smoke, cupboard breath.
-
-FINAL IMAGE — The creature's hidden movement bends lamplight across the medallion's bronze edge.
+FINAL IMAGE — The protagonist reaches to shield the smoking lamp as the creature's hidden movement bends light across the medallion.
 
 SOUND SPACE — Basket slats, lamp smoke, cupboard breath, and soft feeding sounds replace exposition.
 
@@ -133,15 +121,11 @@ THE ELDER MIDWIFE MAREN
 (firm linguistic boundary)
 Alive is not a crime you get to name.
 
-SOUND — Stone interrogation echo, withheld breath.
-
 Sira steps forward before anyone can search.
 
 SIRA
 (controlled pronoun reversal)
 I kept him. I stay with him.
-
-SOUND — Stone interrogation echo, withheld breath.
 
 The pronoun reversal lands as evidence, not speech.
 
@@ -149,9 +133,7 @@ TOWER WITNESS
 (quiet moral realization)
 Him? Then the order was murder.
 
-SOUND — Stone interrogation echo, withheld breath.
-
-FINAL IMAGE — The protagonist steps forward as the pronoun correction lands, still hiding the medallion.
+FINAL IMAGE — The protagonist steps forward as the pronoun correction lands, one hand still hiding the medallion.
 
 SOUND SPACE — Stone interrogation echo drops into withheld breath around the pronoun correction.
 
@@ -180,15 +162,11 @@ THE ELDER MIDWIFE MAREN
 (urgent creature-behavior warning)
 He hears wings before he hears words.
 
-SOUND — Bowstrings, wing panic, cloth, heartbeat.
-
 Sira blocks the line of fire while giving separation purpose.
 
 SIRA
 (compressed protective command)
 Fly. Find the high nest. Now.
-
-SOUND — Bowstrings, wing panic, cloth, heartbeat.
 
 Bodily protection becomes publicly undeniable.
 
@@ -196,9 +174,7 @@ TOWER WITNESS
 (alarmed witness call)
 She is inside the arrow line.
 
-SOUND — Bowstrings, wing panic, cloth, heartbeat.
-
-FINAL IMAGE — The creature flies toward safety carrying the medallion as the protagonist remains inside the weapon line.
+FINAL IMAGE — The creature crosses toward safety carrying the medallion while the protagonist holds her body inside the weapon line.
 
 SOUND SPACE — Bowstrings, wing panic, cloth, and heartbeat compress into one held silence around protective separation.
 
@@ -227,15 +203,11 @@ THE ELDER MIDWIFE MAREN
 (quiet intergenerational memory)
 Years also teach children who stayed.
 
-SOUND — Old papers, fire crackle, generational silence.
-
 Sira chooses protection before explanation.
 
 SIRA
 (protective restraint)
 Tell him the truth after he is safe.
-
-SOUND — Old papers, fire crackle, generational silence.
 
 The medallion marks and aged cloth make the next generation's inherited care debt visible proof.
 
@@ -243,9 +215,7 @@ THE GROWN HEIR
 (hard inherited question)
 Then truth has teeth. Who fed him?
 
-SOUND — Old papers, fire crackle, generational silence.
-
-FINAL IMAGE — The grown heir carries the unanswered care debt into the present.
+FINAL IMAGE — The grown heir carries the old cloth and unanswered care debt into the present.
 
 SOUND SPACE — Old papers, fire crackle, and generational silence carry memory transfer.
 
@@ -274,15 +244,11 @@ THE ROYAL CULLING CAPTAIN
 (sharp evidentiary interruption)
 I commanded the hunt. Strike if blood can undo it.
 
-SOUND — Armor shift, weapon drop, paired-object scrape.
-
 Sira raises the paired bronze scale-medallion instead of a weapon.
 
 SIRA
 (urgent evidence question)
 Wait. Where did that scale-mark come from?
-
-SOUND — Armor shift, weapon drop, paired-object scrape.
 
 The paired paired bronze scale-medallion interrupts the revenge loop.
 
@@ -290,9 +256,7 @@ TOWER WITNESS
 (hushed recognition)
 It matches hers. There were two.
 
-SOUND — Armor shift, weapon drop, paired-object scrape.
-
-FINAL IMAGE — The paired bronze scale-medallion or matching mark stops the combat movement.
+FINAL IMAGE — The protagonist lowers the weapons and holds up the paired bronze scale-medallion or matching mark.
 
 SOUND SPACE — Armor shift, weapon drop, and paired-object scrape interrupt combat rhythm.
 
@@ -321,15 +285,11 @@ THE ELDER MIDWIFE MAREN
 (controlled refusal of absolution)
 No. But you can stop hiding behind it.
 
-SOUND — Door chains opening, wing breath, room tone.
-
 Sira demands restitution as behavior.
 
 SIRA
 (steady restitution demand)
 Open the rookery before asking forgiveness.
-
-SOUND — Door chains opening, wing breath, room tone.
 
 The ashwing infant approaches the opened threshold voluntarily, visible proof that consent replaced coercion.
 
@@ -337,9 +297,7 @@ THE ASHWING INFANT
 (nonverbal voluntary movement)
 He answers with a low cry.
 
-SOUND — Door chains opening, wing breath, room tone.
-
-FINAL IMAGE — The creature crosses voluntarily only after the medallion is placed beside the open door.
+FINAL IMAGE — The creature crosses voluntarily only after the protagonist places the medallion beside the open door.
 
 SOUND SPACE — Door chains opening, wing breath, and room tone make consent acoustically material.
 
@@ -368,15 +326,11 @@ THE ELDER MIDWIFE MAREN
 (calm corrective clarity)
 He could have. He did not.
 
-SOUND — Wind through open threshold, contact breath, distant communal sound.
-
 Sira offers contact without restraint.
 
 SIRA
 (soft contact invitation)
 Easy. I open my hands.
-
-SOUND — Wind through open threshold, contact breath, distant communal sound.
 
 The open door and free movement are visible proof that belonging replaced capture.
 
@@ -384,9 +338,7 @@ TOWER WITNESS
 (quiet verification)
 He stays because the door is open.
 
-SOUND — Wind through open threshold, contact breath, distant communal sound.
-
-FINAL IMAGE — The creature stays by choice while the medallion and door remain open behind it.
+FINAL IMAGE — The creature crosses back by choice and touches her open hand while the medallion and door remain open behind it.
 
 SOUND SPACE — Wind through the open threshold, contact breath, and distant communal sound replace capture/closure.
 

@@ -1906,7 +1906,7 @@
         "kind": "final_image",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the creature's hidden movement bends lamplight across the medallion's bronze edge",
+        "visual_prompt_intent": "the protagonist reaches to shield the smoking lamp as the creature's hidden movement bends light across the medallion",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -1922,7 +1922,7 @@
         "kind": "final_image",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the creature's hidden movement bends lamplight across the medallion's bronze edge",
+        "visual_prompt_intent": "the protagonist reaches to shield the smoking lamp as the creature's hidden movement bends light across the medallion",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -2685,7 +2685,7 @@
         "kind": "final_image",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist steps forward as the pronoun correction lands, still hiding the medallion",
+        "visual_prompt_intent": "the protagonist steps forward as the pronoun correction lands, one hand still hiding the medallion",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -2699,7 +2699,7 @@
         "kind": "final_image",
         "duration_seconds": 3.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist steps forward as the pronoun correction lands, still hiding the medallion",
+        "visual_prompt_intent": "the protagonist steps forward as the pronoun correction lands, one hand still hiding the medallion",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -3589,7 +3589,7 @@
         "kind": "final_image",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the creature flies toward safety carrying the medallion as the protagonist remains inside the weapon line",
+        "visual_prompt_intent": "the creature crosses toward safety carrying the medallion while the protagonist holds her body inside the weapon line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -4480,7 +4480,7 @@
         "kind": "final_image",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the grown heir carries the unanswered care debt into the present",
+        "visual_prompt_intent": "the grown heir carries the old cloth and unanswered care debt into the present",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -4495,7 +4495,7 @@
         "kind": "final_image",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the grown heir carries the unanswered care debt into the present",
+        "visual_prompt_intent": "the grown heir carries the old cloth and unanswered care debt into the present",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -5516,7 +5516,7 @@
         "kind": "final_image",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the paired bronze scale-medallion or matching mark stops the combat movement",
+        "visual_prompt_intent": "the protagonist lowers the weapons and holds up the paired bronze scale-medallion or matching mark",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -5530,7 +5530,7 @@
         "kind": "final_image",
         "duration_seconds": 3.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the paired bronze scale-medallion or matching mark stops the combat movement",
+        "visual_prompt_intent": "the protagonist lowers the weapons and holds up the paired bronze scale-medallion or matching mark",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -6543,7 +6543,7 @@
         "kind": "final_image",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the creature crosses voluntarily only after the medallion is placed beside the open door",
+        "visual_prompt_intent": "the creature crosses voluntarily only after the protagonist places the medallion beside the open door",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -6559,7 +6559,7 @@
         "kind": "final_image",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the creature crosses voluntarily only after the medallion is placed beside the open door",
+        "visual_prompt_intent": "the creature crosses voluntarily only after the protagonist places the medallion beside the open door",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -7426,7 +7426,7 @@
         "kind": "final_image",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the creature stays by choice while the medallion and door remain open behind it",
+        "visual_prompt_intent": "the creature crosses back by choice and touches her open hand while the medallion and door remain open behind it",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -7442,7 +7442,7 @@
         "kind": "final_image",
         "duration_seconds": 3.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the creature stays by choice while the medallion and door remain open behind it",
+        "visual_prompt_intent": "the creature crosses back by choice and touches her open hand while the medallion and door remain open behind it",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -8231,16 +8231,13 @@
   },
   "visual_causality_continuity": {
     "applies": true,
-    "score_0_to_1": 0.75,
-    "warnings": [
-      "final images label a power shift or meaning change instead of showing behavior/proof/space that enacts it",
-      "too few final images contain concrete object, body, proof, or spatial evidence"
-    ],
+    "score_0_to_1": 1.0,
+    "warnings": [],
     "checks": {
       "every_scene_has_distinct_entry_and_exit_images": true,
       "final_images_are_scene_specific_not_repeated": true,
-      "final_images_are_behavioral_not_power-shift_labels": false,
-      "final_images_carry_material_or_spatial_evidence": false,
+      "final_images_are_behavioral_not_power-shift_labels": true,
+      "final_images_carry_material_or_spatial_evidence": true,
       "vertical_compositions_vary_with_power_geography": true,
       "face_reactions_are_visible_and_scene_specific": true,
       "scene_boundaries_preserve_object_space_body_or_consequence_continuity": true,
@@ -9037,7 +9034,7 @@
     "craft_rule": "A plot sequel hook may remain, but only after the promised recognition, home, belonging, and community consequence have landed."
   },
   "visual_causality": {
-    "score_0_to_1": 0.85,
+    "score_0_to_1": 0.9,
     "scene_scores": [
       {
         "scene_id": "S01",
@@ -9049,9 +9046,9 @@
       },
       {
         "scene_id": "S02",
-        "score_0_to_1": 0.8,
+        "score_0_to_1": 1.0,
         "first_action": true,
-        "final_action": false,
+        "final_action": true,
         "concrete_image": true,
         "final_image_changes": true
       },
@@ -9081,9 +9078,9 @@
       },
       {
         "scene_id": "S06",
-        "score_0_to_1": 0.6,
+        "score_0_to_1": 0.8,
         "first_action": false,
-        "final_action": false,
+        "final_action": true,
         "concrete_image": true,
         "final_image_changes": true
       },
@@ -9105,11 +9102,10 @@
       }
     ],
     "warnings": [
-      "S02: exit/consequence image lacks a readable physical action",
       "S03: entry image lacks a readable physical action",
       "S04: entry image lacks a readable physical action",
       "S05: entry image lacks a readable physical action",
-      "S06: entry image lacks a readable physical action; exit/consequence image lacks a readable physical action"
+      "S06: entry image lacks a readable physical action"
     ],
     "doctrine": "Every scene should remain broadly intelligible when muted: visible protector/protected relation, physical action, object/space consequence, and a final image changed by the turn."
   },
@@ -10700,8 +10696,8 @@
     "missing_validator_keys": [],
     "applicable_count": 84,
     "not_applicable_count": 67,
-    "attention_count": 43,
-    "passing_applicable_count": 41,
+    "attention_count": 42,
+    "passing_applicable_count": 42,
     "attention_validators": [
       {
         "key": "protective_kinship_integrity",
@@ -10730,9 +10726,9 @@
         "domain": "general",
         "relevance": "core",
         "premise_overlap_tokens": [],
-        "score_0_to_1": 0.85,
-        "warning_count": 5,
-        "first_warning": "S02: exit/consequence image lacks a readable physical action"
+        "score_0_to_1": 0.9,
+        "warning_count": 4,
+        "first_warning": "S03: entry image lacks a readable physical action"
       },
       {
         "key": "creature_heir_consent_guardianship_integrity",
@@ -10754,15 +10750,6 @@
         "score_0_to_1": 0.83,
         "warning_count": 2,
         "first_warning": "S04: average shot length 12.8s is too slow for action_or_event_dense intent; add reaction/detail/proof coverage or compress"
-      },
-      {
-        "key": "visual_causality_continuity",
-        "domain": "general",
-        "relevance": "core",
-        "premise_overlap_tokens": [],
-        "score_0_to_1": 0.75,
-        "warning_count": 2,
-        "first_warning": "final images label a power shift or meaning change instead of showing behavior/proof/space that enacts it"
       },
       {
         "key": "channel_contract_fit",
@@ -11278,6 +11265,7 @@
       "sound_music_arc",
       "storyboard_continuity_dependencies",
       "time_jump_reorientation",
+      "visual_causality_continuity",
       "visual_sound_export_consistency",
       "wrongful_accusation_integrity",
       "bonded_machine_pilot_integrity",
@@ -11305,7 +11293,6 @@
       "visual_causality",
       "creature_heir_consent_guardianship_integrity",
       "storyboard_pacing",
-      "visual_causality_continuity",
       "channel_contract_fit",
       "creature_birth_cost_protection_chain_integrity",
       "music_mediated_testimony_care_integrity",
@@ -11364,6 +11351,7 @@
       "sound_music_arc",
       "storyboard_continuity_dependencies",
       "time_jump_reorientation",
+      "visual_causality_continuity",
       "visual_sound_export_consistency",
       "wrongful_accusation_integrity",
       "bonded_machine_pilot_integrity",
