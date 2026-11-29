@@ -7988,3 +7988,32 @@ def test_vampire_visibility_oath_coexistence_integrity():
     missing=[k for k,v in out['checks'].items() if not v]
     assert 'antagonist_grievance_is_institutional_without_absolution' not in missing
     assert ev({'logline':'A werewolf bakery rivalry.'},{},[])['applies'] is False
+
+
+def test_vampire_visibility_oath_review_regressions():
+    import json
+    from studio.vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity as ev
+
+    storm=json.load(open('examples/stormglass_project/premise.json',encoding='utf8'))
+    assert ev(storm,{},[])['applies'] is False
+
+    def case(opening, ending='open coexistence law, transparent audit, witness testimony, and a reparative foundation; he meets her parents at a family dinner', extra='', sound='quiet testimony and quiet oath aftermath'):
+        premise={'logline':'A vampire story where only she can see them, with a blood oath and public coexistence. '+sound}
+        arch={'sequences':[{'function':opening},{'function':'later '+extra}], 'ending':ending}
+        return ev(premise,arch,[])
+
+    lore_first=case('Centuries ago the clan history founded the covenant council. Later only she can see them.')
+    assert lore_first['checks']['opening_uses_perception_anomaly_before_lore_dump'] is False
+
+    private=case('Only she can see them at the murder scene.',ending='They reconcile in private and he becomes her boyfriend.')
+    assert private['checks']['ending_converts_romance_into_institutional_repair'] is False
+    assert private['checks']['ending_includes_domestic_or_public_integration_not_only_coupling'] is False
+
+    loud=case('Only she can see them at the murder scene.',sound='the sound plan drowns testimony in drums')
+    assert loud['checks']['sound_plan_reserves_quiet_jurisprudence_and_aftermath'] is False
+
+    costless=case('Only she can see them at the murder scene.',extra='They merely name a blood oath as tradition.')
+    assert costless['checks']['supernatural_law_has_material_cost'] is False
+
+    professor_only=case('Only she can see them at the murder scene.',extra='A professor appears in the school cast.')
+    assert professor_only['checks']['social_proof_complicates_mass_panic'] is False

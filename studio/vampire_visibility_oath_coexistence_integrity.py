@@ -37,11 +37,40 @@ def _ending_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], ful
     return joined or full[-max(1, len(full) // 4):]
 
 
+def _near(text: str, anchor_pattern: str, nearby_pattern: str, radius: int = 160) -> bool:
+    for match in re.finditer(anchor_pattern, text):
+        window = text[max(0, match.start() - radius): match.end() + radius]
+        if re.search(nearby_pattern, window):
+            return True
+    return False
+
+
+def _opening_narrative(premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]) -> str:
+    if scenes:
+        first = scenes[0]
+        if isinstance(first, dict):
+            for key in ("action", "summary", "beat", "description"):
+                if first.get(key):
+                    return str(first[key]).lower()
+        return _text(first).lower()
+    if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+        first = architecture["sequences"][0]
+        if isinstance(first, dict):
+            for key in ("function", "beat", "opening", "summary", "description"):
+                if first.get(key):
+                    return str(first[key]).lower()
+        return _text(first).lower()
+    for key in ("opening", "opening_sequence", "logline", "premise", "summary"):
+        if isinstance(premise, dict) and premise.get(key):
+            return str(premise[key]).lower()
+    return _text(premise).lower()
+
+
 def evaluate_vampire_visibility_oath_coexistence_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    vampire = bool(re.search(r"\bvampires?\b|blood oath|bloodline|fang|coven", full))
+    vampire = bool(re.search(r"\bvampires?\b|\bblood oath\b|\bbloodlines?\b|\bfangs?\b|\bcovens?\b", full))
     visibility_or_oath = bool(
         re.search(r"visibility|visible|invisible|see(?:ing|n)? (?:them|us|vampires?)|only .* can see|glamou?r|public exposure|registry|coexistence|blood oath", full)
     )
@@ -53,17 +82,20 @@ def evaluate_vampire_visibility_oath_coexistence_integrity(
         _text(architecture.get("sequences", [])[:2]) if isinstance(architecture, dict) else "",
         _text(scenes[:2]),
     ]).lower()
+    opening_narrative = _opening_narrative(premise, architecture, scenes)
+    anomaly = re.search(r"only .* can see|can't see|cannot see|invisible|no witnesses|police find nothing|not reacting|why .* no one|sees? (?:them|him|her|us)", opening_narrative)
+    lore = re.search(r"centuries ago|long ago|in the beginning|ancient|clan history|history of|for centuries|founded|council was formed|prologue", opening_narrative)
+    opening_anomaly_first = bool(anomaly) and (not lore or anomaly.start() < lore.start())
     end = _ending_text(architecture, scenes, full)
 
     checks = {
-        "opening_uses_perception_anomaly_before_lore_dump": bool(
-            re.search(r"only .* can see|can't see|cannot see|invisible|visible|no witnesses|police find nothing|not reacting|why .* no one|sees? (?:them|him|her|us)", opening)
-        ) and not opening.strip().startswith(("centuries ago", "in the beginning", "long ago")),
+        "opening_uses_perception_anomaly_before_lore_dump": opening_anomaly_first,
         "visibility_rules_have_social_and_predatory_consequences": bool(
             re.search(r"glamou?r|vanish|secrecy|humans .* (?:fear|hunt|cage|worship)|visibility|see every|public registry|cannot be detected|if humans could see", full)
         ),
         "supernatural_law_has_material_cost": bool(
-            re.search(r"blood oath|blood .*leav|silver|dissolve|beyond resurrection|failed conversion|turning .* low|cannot handle|sunlight|one fang|power .* restrain", full)
+            re.search(r"failed conversion|turning .*low success|cannot handle .*speed|sunlight .*burn|one fang", full)
+            or _near(full, r"blood oath|blood .*leav|silver|conversion|turning", r"dissolve|beyond resurrection|pain|die|death|kill|fatal|cost|price|consequence|burn|lose control|cannot handle|low success")
         ),
         "oath_or_bond_creates_irreversible_coercive_choice": bool(
             re.search(r"swear .*blood oath|obey every|never .*hurt|betray .*dissolve|forced .*oath|blood pact|cannot be separated|if .*can't be controlled.*kill", full)
@@ -83,16 +115,18 @@ def evaluate_vampire_visibility_oath_coexistence_integrity(
             re.search(r"leak|breaking news|classified|registry|public panic|manufactured public panic|security act|witness testimony|audit|council vote|open coexistence", full)
         ),
         "social_proof_complicates_mass_panic": bool(
-            re.search(r"best boss|professor|never heard .*hurt|not all .*dangerous|lived alongside|friends|reasonable|concrete experience|coexisted peacefully", full)
+            re.search(r"not all .*dangerous|never heard .*hurt|coexisted peacefully|lived alongside .*peacefully", full)
+            or _near(full, r"boss|professor|teacher|neighbor|friend", r"best|kind|nice|never .*hurt|peaceful|reasonable|concrete experience", 120)
         ),
         "ending_converts_romance_into_institutional_repair": bool(
-            re.search(r"foundation|audit|transparent|external oversight|new .*convention|coexistence|repair|make amends|second chance|public infrastructure|helps? every", end)
+            re.search(r"foundation|audit|transparent|external oversight|new .*convention|coexistence (?:law|era|agreement|council)|public infrastructure|reparative infrastructure|institutional repair|council vote|witness testimony", end)
         ),
         "ending_includes_domestic_or_public_integration_not_only_coupling": bool(
-            re.search(r"family|parents?|boyfriend|public|open coexistence|holiday|community|foundation|domestic|integration|meet", end)
+            re.search(r"open coexistence|public integration|community integration|foundation|meets? (?:her|his|their) parents?|family dinner|domestic integration|public life|visible together", end)
         ),
         "sound_plan_reserves_quiet_jurisprudence_and_aftermath": bool(
-            re.search(r"quiet|silence|dialogue-forward|sound|sonic|music .*oath|aftermath|testimony|jurisprudence", full)
+            re.search(r"dialogue-forward (?:oath|testimony|consent|aftermath|jurisprudence)|quiet (?:oath|testimony|consent|aftermath|jurisprudence)|sparse (?:oath|testimony|consent|aftermath)|silence .* (?:oath|testimony|consent|aftermath)", full)
+            or _near(full, r"sound plan|sonic", r"quiet|silence|sparse|dialogue-forward", 120)
         ),
     }
     labels = {
