@@ -1003,3 +1003,8 @@ For supernatural revenge bargains, align sonic intensity with irreversible cost 
 ## Near-wordless creature sound doctrine
 
 Do not force dialogue analysis onto near-wordless creature cinema. Machine transcription can hallucinate short exclamation loops over wind, music, creature vocals, and combat noise. Use a transcript-quality gate; if rejected, analyze care/growth/quiet texture, threat/percussive escalation, and return-to-relational-quiet through visual/contact-sheet and acoustic evidence instead. Absence of dialogue-forward sound modes can be correct for the form. Evidence: `knowledge/market/zephyr-dragonveil-fresh-fantasy-breakout-comparison.md` and `knowledge/craft/sound-arc-methodology.md`.
+
+
+## Cozy disaster sound-care doctrine
+
+For cozy disaster survival, use loud/onset-dense sound for weather, structural pressure, and urgent collective labor, but preserve quiet practical speech for inventory, preparation, food, child/animal reassurance, repair, and transmitted competence. The emotional center is not silence alone; it is audible care procedure. Do not treat event-forward sound or low discovery as weak-writing proof. Evidence: `knowledge/market/ghibli-cozy-disaster-shelter-hit-low-comparison.md`.
