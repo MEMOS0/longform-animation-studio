@@ -9532,6 +9532,24 @@ def test_validator_result_triage_prioritizes_applicable_warnings():
     assert out['reading_order'][0]=='creature_civic_reciprocity_integrity'
 
 
+
+
+def test_validator_result_triage_ranks_premise_relevant_mechanisms_first():
+    from studio.validator_result_triage import triage_validator_results
+    result={
+      'maternal_sovereignty_integrity':{'applies':True,'score_0_to_1':.2,'warnings':['maternal leverage missing','birthright chain missing']},
+      'creature_civic_reciprocity_integrity':{'applies':True,'score_0_to_1':.4,'warnings':['civic consequence missing']},
+      'sound_music_arc':{'score_0_to_1':.9,'warnings':['music template repeats']},
+    }
+    premise={'channel_contract':'creature_economic','logline':'a creature caregiver restores civic reciprocity through public care'}
+    out=triage_validator_results(result,premise=premise)
+    rows={row['key']:row for row in out['attention_validators']}
+    assert rows['creature_civic_reciprocity_integrity']['relevance']=='core'
+    assert rows['maternal_sovereignty_integrity']['relevance']=='low_context'
+    assert rows['sound_music_arc']['relevance']=='core'
+    assert out['reading_order'].index('creature_civic_reciprocity_integrity') < out['reading_order'].index('maternal_sovereignty_integrity')
+
+
 def test_production_evaluation_includes_validator_triage():
     import json
     from pathlib import Path

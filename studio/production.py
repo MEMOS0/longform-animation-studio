@@ -579,5 +579,5 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }
-    result["validator_triage"] = triage_validator_results(result)
+    result["validator_triage"] = triage_validator_results(result, premise=premise)
     return result
