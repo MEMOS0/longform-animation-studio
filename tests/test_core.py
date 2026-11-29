@@ -9955,3 +9955,20 @@ def test_creature_lineage_recognition_warns_without_object_recognition_or_transf
     assert out['applies']
     assert not out['checks']['paired_object_or_bodily_mark_mediatizes_recognition']
     assert not out['checks']['generational_transfer_carries_the_bond_forward']
+
+
+
+def test_thumbnail_concepts_include_sensory_proof_reversal():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'Her Family Thought She Was Blind','genre':'family drama','emotional_promise':'evidence reversal','logline':'a woman secretly saw the entire scam and gathered evidence'})
+    row=next(c for c in concepts if c['concept_id']=='sensory_proof_reversal')
+    assert 'documentary proof' in row['core_mechanic']
+    assert 'sensory-reveal object' in row['composition']
+
+
+def test_thumbnail_concepts_include_dignified_domestic_validation():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'The Comeback Mother','genre':'family drama','emotional_promise':'domestic restoration','logline':'a devalued wife becomes the center of chosen family belonging'})
+    row=next(c for c in concepts if c['concept_id']=='domestic_validation_centering')
+    assert 'body-shaming' in row['text_direction']
+    assert 'restored belonging' in row['composition']

@@ -191,6 +191,30 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify protagonist, tools, and the future design/product she controls",
             "reference_categories_to_study": ["transformation_rebirth", "general_emotional_drama"],
         })
+    if any(k in premise_text for k in ("blind", "deaf", "mute", "scam", "fraud", "evidence", "investigation", "secretly saw", "saw it all")):
+        concepts.append({
+            "concept_id": "sensory_proof_reversal",
+            "category": "general_emotional_drama",
+            "core_mechanic": "a supposedly incapacitated or underestimated protagonist controls documentary proof while conspirators realize they were seen",
+            "composition": "protagonist foregrounded with one sensory-reveal object such as sunglasses, hearing device, cane, notebook, phone, folder, or marked document; conspirators or family members react behind her at a readable distance; evidence props must be physically legible rather than decorative papers",
+            "emotion": "controlled knowledge, quiet confidence, and imminent exposure rather than victim helplessness",
+            "palette": "warm interior/status palette with one sharp proof-color accent; keep the protagonist's face and evidence object cleanly separated",
+            "text_direction": "short perception/exposure promise only; do not reveal the whole scam mechanics",
+            "mobile_test": "at feed size, viewer can identify protagonist control, sensory-reveal object, proof object, and shocked opposing witnesses",
+            "reference_categories_to_study": ["general_emotional_drama", "romantic_family_betrayal"],
+        })
+    if any(k in premise_text for k in ("comeback", "family validation", "chosen family", "children", "domestic restoration", "belonging", "wife", "mother")):
+        concepts.append({
+            "concept_id": "domestic_validation_centering",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "the previously devalued protagonist becomes the emotional center of a family or domestic restoration tableau without being visually punished for her body or status",
+            "composition": "protagonist centered and physically relaxed; children, partner, kin, or community members orient toward her with care; use home/status objects such as photographs, meal table, doorway, garden, or workspace to show restored belonging; avoid making wealth clutter the proof of worth",
+            "emotion": "being seen, chosen, and safe after exclusion; warmth with boundaries rather than submission",
+            "palette": "warm domestic palette with one high-status accent separated from darker threat memory; preserve skin/body dignity",
+            "text_direction": "short comeback/belonging/family promise; never use a body-shaming label as the value proposition",
+            "mobile_test": "at feed size, viewer can identify the centered protagonist, at least two orienting family/community figures, and the restored domestic space",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
     contract = (premise.get("channel_contract") or "").lower()
     if contract in {"creature_economic_melodrama", "romantic_creature_sacrifice_epic"}:
         concepts.append({
