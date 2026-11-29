@@ -287,7 +287,7 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
         })
     bargain_text = " ".join(str(value or "") for value in (promise, title, genre, wound, logline)).lower()
     explicit_soul_bargain = bool(re.search(
-        r"(?:(?:sold|sells|traded|trades)\s+(?:his|her|their)\s+soul|soul[-\s](?:debt|bargain|contract|sale)|demon\s+deal|demonic\s+(?:bargain|pact|contract)|cursed\s+(?:contract|pact|bargain)|deal\s+with\s+(?:a\s+|the\s+)?(?:demon|devil)\b|supernatural\s+(?:bargain|contract|pact)|devil'?s\s+bargain\b|arch-demon\b|exact-letter\s+(?:deal|bargain|contract))",
+        r"(?:(?:sold|sells|traded|trades)\s+(?:his|her|their)\s+soul\b|soul[-\s](?:debt|bargain|contract|sale)\b|demon\s+deal\b|demonic\s+(?:bargain|pact|contract)\b|cursed\s+(?:contract|pact|bargain)\b|deal\s+with\s+(?:a\s+|the\s+)?(?:demon|demons|devil|devils)\b|supernatural\s+(?:bargain|contract|pact)\b|devil'?s\s+bargain\b|arch-demon\b|exact-letter\s+(?:deal|bargain|contract)\b)",
         bargain_text,
     ))
     if explicit_soul_bargain:

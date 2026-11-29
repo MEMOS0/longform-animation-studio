@@ -7485,6 +7485,10 @@ def test_tragic_bargain_thumbnail_requires_supernatural_terms_and_reads_logline(
     assert any(c['concept_id']=='tragic_bargain_memory_object' for c in demon_deal)
     investor=generate_concepts({'title':'The Investor','genre':'family drama','emotional_promise':'romantic reversal','logline':'She makes a deal with a devilishly charming investor.'})
     assert all(c['concept_id']!='tragic_bargain_memory_object' for c in investor)
+    plural=generate_concepts({'title':'The Price','genre':'fantasy drama','emotional_promise':'tragic reversal','logline':'He makes a deal with demons for revenge.'})
+    assert any(c['concept_id']=='tragic_bargain_memory_object' for c in plural)
+    contractor=generate_concepts({'title':'The Builder','genre':'family drama','emotional_promise':'reversal','logline':'She hires a cursed contractor and watches a demon dealing cards.'})
+    assert all(c['concept_id']!='tragic_bargain_memory_object' for c in contractor)
 
 
 def test_terminal_static_segment_detects_trailing_filler_candidate():
