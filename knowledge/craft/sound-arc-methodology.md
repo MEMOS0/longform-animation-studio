@@ -110,7 +110,7 @@ Machine sound envelopes only, not causal retention data. Target `pGDIoxXE9EM`: d
 
 ## Sound/music arc integration (2026-11-29)
 
-Sound design is now evaluated as a cross-scene directed arc rather than a per-scene decoration layer. A professional plan should explicitly choose scene sound modes, vary pressure/testimony/action/reconsolidation, make music evolve with power/proof/recognition, assign distinct negative-space jobs, protect dialogue intelligibility in dialogue-forward scenes, use decisive silence or breath/click/pause in action causality, follow the loud peak with quieter consequence space, and transform a recurring sonic motif into the ending's changed relational/material meaning. This is a creative warning system, not a mix-quality or retention predictor. Machine gate: `sound_music_arc` / `studio/sound_music_arc_integrity.py`.
+Sound design is now evaluated as a cross-scene directed arc rather than a per-scene decoration layer. A professional plan should explicitly choose scene sound modes, vary pressure/testimony/action/reconsolidation, make music evolve with power/proof/recognition, assign distinct negative-space jobs, protect dialogue intelligibility in dialogue-forward scenes, use decisive silence or breath/click/pause in action causality, follow the loud peak with quieter consequence space, and transform a recurring sonic motif into the ending's changed relational/material meaning. This is a creative warning system, not a mix-quality or retention predictor. Machine gate: `sound_music_arc` / `studio/sound_music_arc_integrity.py`; generated scene scaffolds now carry explicit sonic subject, vulnerable audibility, and post-dynamic-drop relational reframe fields.
 
 ## Fatebound compressed dragon-cinema sound envelopes (2026-11-29)
 

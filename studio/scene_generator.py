@@ -372,6 +372,9 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         },
         "sound_design": {
             "mode_intent": (sound_override or {}).get("mode_intent", ""),
+            "sonic_subject": (sound_override or {}).get("sonic_subject", f"{sound}; listen for the vulnerable body, bond, or proof object beneath institutional/spectacle noise"),
+            "vulnerable_audibility": (sound_override or {}).get("vulnerable_audibility", "breath, cloth/contact, object texture, and small human/creature vocal sounds must remain audible rather than being swallowed by machinery, crowd, or score"),
+            "post_dynamic_drop_reframe": (sound_override or {}).get("post_dynamic_drop_reframe", f"after pressure drops, use {sound} to reveal recognition, cost, care, or belonging rather than only mission/system status"),
             "dialogue_priority": (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture"),
             "music_function": (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension"),
             "silence_or_negative_space": (sound_override or {}).get("silence_or_negative_space", sound),
