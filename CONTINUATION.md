@@ -1,6 +1,6 @@
 # Continuation checkpoint — current
 
-Latest pushed target after commit: `shot semantic coverage` work; tests `860 passed`. Added `studio/shot_semantic_coverage_integrity.py`, wired into production evaluation, indexed validator, documented skill/craft rule. Next: retry/redirect fresh breakout media access (BingeClip still blocked; do not fake analysis) or deepen production-cost/lane allocation intelligence. Repair branch refs after rotation using latest full SHA.
+Latest pushed commit: `c66c803` — `Add semantic shot coverage intelligence`; tests `860 passed`. Added `studio/shot_semantic_coverage_integrity.py`, wired into production evaluation, indexed validator, documented skill/craft rule. Next: retry/redirect fresh breakout media access (BingeClip still blocked; do not fake analysis) or deepen production-cost/lane allocation intelligence. Repair branch refs after rotation using latest full SHA.
 
 ---
 
