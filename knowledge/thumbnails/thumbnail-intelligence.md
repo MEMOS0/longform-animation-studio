@@ -338,3 +338,8 @@ Observations only; no CTR or causal claim. Archived under `data/raw/thumbnails/g
 - Low `DJTCxmEPxzs`: huge fire-breathing dragon and armies communicate generic destruction/lineage but no specific vulnerable relationship or moral problem.
 
 Observations only; no CTR or causal claim. Archived under `data/raw/thumbnails/dark_age_datacore/dark_age_datacore/`.
+
+## Drama Darling criminal-care packaging observations
+
+Evidence only, not CTR claims. Target `PNhEiu1CtQM` uses a warm luxury family tableau — child drawing on carpet, white tiger beside her, family watching, balloons/carousel/music box — encoding care, animal bond, and luxury rather than overt mafia violence. Hit `HpbAlTCYp7w` foregrounds object-personification clarity: megaphone girl, billionaire family, smiling shoes/vase/diamond, and the explicit impossible hook. Low `VAeFSCzvA2o` is visually rich but uses a dense multi-panel sea-god romance collage with small text. Reusable original criminal-care concept: one mobile-readable child/care/animal tableau with criminal power reduced to background contrast and a visible transformation object; do not copy reference composition.
+

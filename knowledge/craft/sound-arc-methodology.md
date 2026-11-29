@@ -98,3 +98,8 @@ Machine sound segmentation, not audience response: hit `5ZXVo_BsGVM` had 2,840s 
 ## Dark Age Datacore deep-time fantasy envelopes
 
 Machine sound segmentation, not audience response: hit `SXzu-VMzSIc` was dialogue-forward for 1,460s with 760s action/event-dense; target `YtY8xJvu3-k` was action/event-dense for 1,060s with only 738s dialogue-forward; low `DJTCxmEPxzs` sat between at 520/628s. The target's useful rhythm is not constant dialogue but alternation between siege procedure, extraction logistics, sparse awe, and relational scale tableaux.
+
+## Drama Darling criminal-care machine sound envelopes
+
+Machine sound envelopes only, not causal retention data. Target `PNhEiu1CtQM`: mixed 1,760s, dialogue-forward 1,450s, sparse reconsolidation 999s. Hit `HpbAlTCYp7w`: mixed 2,000s, dialogue-forward 1,680s, sparse 993s, action/event-dense 70s. Low `VAeFSCzvA2o`: mixed 1,960s, dialogue-forward 1,230s, sparse 1,202s, action/event-dense 90s. Hit and target allocate more dialogue-forward time than low; low has the most sparse reconsolidation despite coherent spectacle. Treat this as a packaging/rhythm hypothesis requiring within-channel repetition, not proof.
+

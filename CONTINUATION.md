@@ -156,3 +156,8 @@ Next work:
 - Key doctrine: dormant last-of-kind guardians need memory/grief/agency, procedural liberation, reciprocal cross-generational alliances, scale logistics, and future-oriented protection before sequel hooks.
 - Latest review fixes before this work were pushed in `bf3ad0741b557c0e7304c34627d797ba153af289`; a newer review may be running.
 - Next: run full tests, remove audio wavs, force-add thumbnails/piped evidence, commit/push Dark Age integration, handle any new review findings, then continue uncovered fresh breakout dedupe (`j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`) after grep/dedupe.
+
+## 2026-11-29 Drama Darling criminal-care checkpoint
+
+Drama Darling hit/target/low comparison is drafted in `knowledge/market/drama-darling-criminal-care-legitimacy-hit-target-low-comparison.md`. New validator `studio/criminal_institution_care_legitimacy_integrity.py` is wired and tested. Target `PNhEiu1CtQM` evidence: vertical binge object, 100,450 views/3 days, 70:09; hit `HpbAlTCYp7w` 995,852/4 weeks/79:03; low `VAeFSCzvA2o` 989/2 months/74:42. Full media evidence exists under `evidence/media/<id>/`; transcripts under `data/raw/piped/`; thumbnails under `data/raw/thumbnails/drama_darling/`; package/fingerprint artifacts in `data/processed/drama_darling_*`. Next: remove audio wavs, stage force-add raw artifacts, run full tests, commit/push, then continue fresh low-subscriber breakout dedupe (`j3U5JsLvbLg`, `pGDIoxXE9EM`) after grep/dedupe.
+
