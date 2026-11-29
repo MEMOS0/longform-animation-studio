@@ -1008,3 +1008,8 @@ Do not force dialogue analysis onto near-wordless creature cinema. Machine trans
 ## Cozy disaster sound-care doctrine
 
 For cozy disaster survival, use loud/onset-dense sound for weather, structural pressure, and urgent collective labor, but preserve quiet practical speech for inventory, preparation, food, child/animal reassurance, repair, and transmitted competence. The emotional center is not silence alone; it is audible care procedure. Do not treat event-forward sound or low discovery as weak-writing proof. Evidence: `knowledge/market/ghibli-cozy-disaster-shelter-hit-low-comparison.md`.
+
+
+## Anonymous-care economic-dignity doctrine
+
+Care melodrama becomes durable when anonymous kindness protects receivers from performative debt while plot pressure exposes exploitation, misattribution, or underpricing. Prefer dignity-preserving rescue — customers at fair price, salaried care infrastructure, restored work, ownership retention — over miracle charity. Objects should carry labor and memory. Romantic repair must happen only after truth/evidence repair. Evidence: `knowledge/market/prime-movie-anonymous-care-economic-dignity-comparison.md`.

@@ -1,7 +1,7 @@
 {
   "generated_by": "tools/build_sound_arc_index.py",
   "interpretation_warning": "Relative descriptive machine audio evidence only; not retention, emotion, CTR, or audience-response causality.",
-  "video_count": 245,
+  "video_count": 247,
   "videos": {
     "-5YdZLLKMqY": {
       "timeline_path": "evidence/media/-5YdZLLKMqY/-5YdZLLKMqY.timeline.jsonl",
@@ -3241,6 +3241,118 @@
           "silence_ratio": 0.3419,
           "dialogue_word_count": 31,
           "dialogue_excerpt": "Your fee, Finch, doubled as promised, and my eternal gratitude. Speak of this to no one, least of al"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "5ueSuCd0b-o": {
+      "timeline_path": "evidence/media/5ueSuCd0b-o/5ueSuCd0b-o.timeline.jsonl",
+      "title": "Billionaire's Family Mocked a Poor Cook… Then Sick Kids Opened Her Gifts | Christmas Full Movie",
+      "uploader": "Prime Movie Studio",
+      "duration_seconds": 4435,
+      "views": 426393,
+      "likes": 2057,
+      "upload_date": "2026-11-17T06:00:10-08:00",
+      "category": "Entertainment",
+      "window_count": 444,
+      "mode_seconds": {
+        "sparse_reconsolidation": 325,
+        "mixed": 2180,
+        "dialogue_forward": 1710,
+        "action_or_event_dense": 220
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 7.33,
+        "mixed": 49.15,
+        "dialogue_forward": 38.56,
+        "action_or_event_dense": 4.96
+      },
+      "segment_count": 94,
+      "onset_peaks": [
+        {
+          "start": 400,
+          "end": 410,
+          "rms_mean": 0.12228,
+          "onsets_per_second": 8.0,
+          "silence_ratio": 0.1246,
+          "dialogue_word_count": 43,
+          "dialogue_excerpt": "That little Merino comeback last night was cute. Kiara's present had a different card on it last nig"
+        },
+        {
+          "start": 3140,
+          "end": 3150,
+          "rms_mean": 0.07858,
+          "onsets_per_second": 7.3,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "Foundation report. Please call me back. You don't walk into a police station with nothing but the tr"
+        },
+        {
+          "start": 130,
+          "end": 140,
+          "rms_mean": 0.11813,
+          "onsets_per_second": 6.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 22,
+          "dialogue_excerpt": "That present for Kiara under the tree, that's yours. Your brown paper, your red string. And Courtney"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 2160,
+          "end": 2170,
+          "rms_mean": 0.13322,
+          "onsets_per_second": 5.1,
+          "silence_ratio": 0.1661,
+          "dialogue_word_count": 35,
+          "dialogue_excerpt": "A coat, a bus pass, a drum set. Every year there's tags nobody wants. Three years now, everyone came"
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "rms_mean": 0.13,
+          "onsets_per_second": 5.6,
+          "silence_ratio": 0.2045,
+          "dialogue_word_count": 20,
+          "dialogue_excerpt": "Okay, everybody, look at this. Somebody drew Dr. Ellen's name, and is this homemade? Y'all, the rule"
+        },
+        {
+          "start": 400,
+          "end": 410,
+          "rms_mean": 0.12228,
+          "onsets_per_second": 8.0,
+          "silence_ratio": 0.1246,
+          "dialogue_word_count": 43,
+          "dialogue_excerpt": "That little Merino comeback last night was cute. Kiara's present had a different card on it last nig"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1250,
+          "end": 1260,
+          "rms_mean": 0.02305,
+          "onsets_per_second": 3.0,
+          "silence_ratio": 0.6358,
+          "dialogue_word_count": 17,
+          "dialogue_excerpt": "Sir, with respect, I released video to HR, not to the board. That's Dana from the kitchen."
+        },
+        {
+          "start": 3760,
+          "end": 3770,
+          "rms_mean": 0.02732,
+          "onsets_per_second": 1.8,
+          "silence_ratio": 0.655,
+          "dialogue_word_count": 16,
+          "dialogue_excerpt": "Nobody in this room ever saw her put a thing on that tree. I saw her."
+        },
+        {
+          "start": 220,
+          "end": 230,
+          "rms_mean": 0.02942,
+          "onsets_per_second": 2.9,
+          "silence_ratio": 0.4569,
+          "dialogue_word_count": 18,
+          "dialogue_excerpt": "That's Theo, the little one up on four. He wants a dinosaur that roars, not one that beeps."
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -20233,6 +20345,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "rm8C0KsAG8o": {
+      "timeline_path": "evidence/media/rm8C0KsAG8o/rm8C0KsAG8o.timeline.jsonl",
+      "title": "She Helped a Homeless Man on Christmas Eve — And It Changed His Life Forever | Full Christmas Movie",
+      "uploader": "Prime Movie Studio",
+      "duration_seconds": 4748,
+      "views": 105041,
+      "likes": 1138,
+      "upload_date": "2026-11-26T09:00:48-08:00",
+      "category": "Entertainment",
+      "window_count": 475,
+      "mode_seconds": {
+        "action_or_event_dense": 740,
+        "mixed": 2268,
+        "dialogue_forward": 1430,
+        "sparse_reconsolidation": 310
+      },
+      "mode_percent": {
+        "action_or_event_dense": 15.59,
+        "mixed": 47.77,
+        "dialogue_forward": 30.12,
+        "sparse_reconsolidation": 6.53
+      },
+      "segment_count": 104,
+      "onset_peaks": [
+        {
+          "start": 2170,
+          "end": 2180,
+          "rms_mean": 0.11878,
+          "onsets_per_second": 7.5,
+          "silence_ratio": 0.0863,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "Saw a lady pay $28 for my candle today. Smelled it like it was church. [laughter and gasps] Little k"
+        },
+        {
+          "start": 3820,
+          "end": 3830,
+          "rms_mean": 0.1388,
+          "onsets_per_second": 7.3,
+          "silence_ratio": 0.2204,
+          "dialogue_word_count": 44,
+          "dialogue_excerpt": "I told him about mama. I felt like a fool out on that sidewalk. He wanted you walking in there on yo"
+        },
+        {
+          "start": 1840,
+          "end": 1850,
+          "rms_mean": 0.14013,
+          "onsets_per_second": 7.2,
+          "silence_ratio": 0.2204,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "Two, it holds. Yes, ma'am. Mama did all 40 in one sitting. Kitchen table, gospel station on, pie in "
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 130,
+          "end": 140,
+          "rms_mean": 0.17288,
+          "onsets_per_second": 5.3,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": "[singing] [singing] [music]"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "rms_mean": 0.16174,
+          "onsets_per_second": 2.7,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": "[music] [singing] [music]"
+        },
+        {
+          "start": 140,
+          "end": 150,
+          "rms_mean": 0.15965,
+          "onsets_per_second": 3.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": "[music] [music]"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 2250,
+          "end": 2260,
+          "rms_mean": 0.0137,
+          "onsets_per_second": 1.4,
+          "silence_ratio": 0.7827,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "brother D, brother D, where you want these?"
+        },
+        {
+          "start": 3190,
+          "end": 3200,
+          "rms_mean": 0.01944,
+          "onsets_per_second": 0.7,
+          "silence_ratio": 0.8243,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Will you let me? Is it bad? It's true."
+        },
+        {
+          "start": 1610,
+          "end": 1620,
+          "rms_mean": 0.02759,
+          "onsets_per_second": 2.5,
+          "silence_ratio": 0.0895,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "For you. Some lady says she's with Maple Hollow."
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "RPtG2lLlBXI": {
       "timeline_path": "evidence/media/RPtG2lLlBXI/RPtG2lLlBXI.timeline.jsonl",
       "title": "[FULL MOVIE] CODENAME J: SIDE B | HANA STORY — 통합본 #AI드라마 #aidrama",
@@ -27824,6 +28048,25 @@
         "sparse_reconsolidation": 13.93,
         "mixed": 42.22,
         "dialogue_forward": 29.96
+      }
+    },
+    "Prime Movie Studio": {
+      "video_count": 2,
+      "video_ids": [
+        "5ueSuCd0b-o",
+        "rm8C0KsAG8o"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 635,
+        "mixed": 4448,
+        "dialogue_forward": 3140,
+        "action_or_event_dense": 960
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 6.91,
+        "mixed": 48.44,
+        "dialogue_forward": 34.19,
+        "action_or_event_dense": 10.45
       }
     },
     "PrimeFate": {
