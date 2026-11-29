@@ -121,3 +121,16 @@ Next active analysis is Star Anime road-survival vehicle co-evolution:
 Exact subtitle fingerprint output shows hit/season2 are true continuation, not reused module (only incidental 2 long-line overlap); low is independent. Hit language is vehicle/level/sequence dominant; low is trade/coin/water/service-area dominant. Low is witty/economically procedural, not weak craft. Analyze visuals/sound, compare opening/ending/team economics, then decide whether a distinct vehicle-companion/co-evolution validator is warranted beyond existing progression-system validator.
 
 Files/downloads in progress: low media `_A5R61n3R-I` downloaded and media analysis running; season2 `PurOUAP0EXo` downloaded and analysis running; hit `_K4ULtrzNus` still downloading. Remove `audio_16k.wav` before commit.
+
+## Current checkpoint — Legendary systemic-venture integration completed
+
+Latest local work after commit should be verified with `git log -1`. Completed and staged for commit:
+- Star Anime vehicle co-evolution integration was already pushed in `c59f25f`; review fixes through `d501070` are pushed.
+- Legendary Story House hit/medium/low analysis is complete for `Fu-5XeIlHyM`, `ZQW8y-m81uA`, and `uNHfmpFmEd4`: full vertical-video media evidence, thumbnails, exact module fingerprinting, package classification, timestamped report, and new production validator `systemic_venture_progression_integrity`.
+- Critical anti-overfit finding: low-performing `uNHfmpFmEd4` has the strongest ethical/self-worth closure and highest-resolution master; do not treat low discovery as weak writing. Hit advantage is packaging legibility/instant visible object reward, not proven quality.
+- Full tests passed: 769.
+
+Next work:
+1. Commit/push Legendary integration if not yet committed.
+2. Handle new Devin Review findings first.
+3. Continue fresh low-subscriber breakout dedupe. Highest remaining leads included `5ZXVo_BsGVM`, `YtY8xJvu3-k`, `j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`, but grep/dedupe before choosing.

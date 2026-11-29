@@ -86,3 +86,7 @@ QueenDrama hit/fresh/low vertical binge uploads are all dialogue-dense rather th
 ## Star Anime vehicle-survival envelopes
 
 The road-survival hit `_K4ULtrzNus` is 47.8% dialogue-forward, 36.0% mixed, 15.2% sparse, with occasional action/event-dense windows; Season 2 `PurOUAP0EXo` shifts to 55.4% dialogue-forward, 36.7% mixed, 7.2% sparse and higher visual motion; low comparator `_A5R61n3R-I` is 52.2% dialogue-forward, 27.2% mixed, 18.4% sparse. These are within-format descriptive envelopes only. The low film is not sparse or weakly written; it spends more time in conversational commerce/service spaces, while the hit distributes more energy through mixed vehicle-action and synthesis sequences.
+
+## Legendary Story House systemic-venture envelopes
+
+The hit `Fu-5XeIlHyM` uses 33.1% dialogue-forward, 46.0% mixed, 19.9% sparse/reconsolidation, and 1.0% action/event-dense sound windows. The medium `ZQW8y-m81uA` is denser at 41.0% dialogue-forward and 41.6% mixed; the low `uNHfmpFmEd4` sits between them at 34.7% dialogue-forward and 47.5% mixed. This falsifies dialogue density as a simple success predictor inside the systemic-venture lane. The useful pattern is alternation: public confrontation/reward proof, then sparse reaction or visual closure. The low film's final minute drops to about 20 words/minute because the motorcycle/self-acceptance resolution becomes visual rather than expository; that is a useful long-form ending model.

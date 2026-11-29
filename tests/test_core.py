@@ -8252,3 +8252,17 @@ def test_incapacitated_validator_patient_article_and_consensual_recovery_context
     unrelated_violation={'logline':'A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. Elsewhere a copyright violation is exposed.','ending':'They move.'}
     out=ev(unrelated_violation,{},[])
     assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False
+
+
+def test_systemic_venture_progression_integrity():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    good={'logline':'Dumped, broke, and humiliated, a student activates a constrained billionaire system.','rules':'Each mission has a cost, time risk, and visible reward. The first reward is a motorcycle, then skills, a hotel company, and ownership choices.','sequences':[{'summary':'He invests, negotiates, hires a coach, protects friends, pays employee bonuses, faces fraud accusations and rival extortion, and gains professional recognition through his own ability.'}], 'ending':'He declines a buyout that would fire employees, keeps independent control, and the system becomes dormant after genuine affection and self-worth are stable.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A broke man gets a dream girl system where every dollar spent on beautiful women returns tenfold.','ending':'He becomes rich and women reward him.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['gendered_transaction_is_not_unexamined_romance_reward']
+    assert not out['checks']['system_arc_reaches_closure_or_meaningful_choice']
+    assert ev({'logline':'A dragon protects a village.'},{},[])['applies'] is False
