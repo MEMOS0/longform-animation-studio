@@ -134,3 +134,11 @@ Next work:
 1. Commit/push Legendary integration if not yet committed.
 2. Handle new Devin Review findings first.
 3. Continue fresh low-subscriber breakout dedupe. Highest remaining leads included `5ZXVo_BsGVM`, `YtY8xJvu3-k`, `j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`, but grep/dedupe before choosing.
+
+## 2026-11-29 Grand Drama Hub artifact-resource checkpoint
+
+- Completed `knowledge/market/grand-drama-hub-artifact-resource-hit-medium-low-comparison.md` for `5ZXVo_BsGVM`, `lz_nDtdM1-I`, and `yiCvMRbvwco` using full local media, machine subtitles, sampled full-runtime contact sheets, package classification, exact fingerprinting, machine audiovisual metrics, sound arcs, and thumbnail visual inspection.
+- Added `studio/artifact_resource_ecology_integrity.py`, wired in `studio/production.py`; tests passed locally at 778 before final evidence integration.
+- Key doctrine: constrained artifact duplication is strongest when it converts abundance into labor/craft/knowledge/security problems, concrete market prices, faction competition, moral refusal of purchasable loyalty, and dependency inversion; sexual coercion/voyeurism is ethical drag, not reward.
+- Review round on `f4ce366` was triaged; fixes pushed through `d002fb9f409070a2328d70b523842c6d5282c38d`; newer review on that commit may arrive.
+- Next: run full tests, remove `audio_16k.wav`, force-add thumbnails/piped evidence, commit/push Grand integration, handle any new review findings, then continue uncovered fresh breakout dedupe (`YtY8xJvu3-k`, `j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`) only after grep/dedupe.

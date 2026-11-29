@@ -322,3 +322,11 @@ The hidden-owner interview hit uses office humiliation plus the visible `Harriso
 ## Legendary Story House systemic-venture packaging
 
 Hit `Fu-5XeIlHyM` uses a bright campus exterior, foreground blue Bugatti, key held at center, young status rival pair, supportive woman, racing inset, and “Campus King: Billionaire Unlocked.” It compresses youth, campus reversal, vehicle spectacle, and system wealth into one mobile-readable promise. Medium `ZQW8y-m81uA` uses luxury bags/cash, four women around the central man, and an explicit phone panel (“Dream Girl System,” affection +35%, ×10 multiplier, cashback +$1,450,000); it is legible but ethically transactional. Low `uNHfmpFmEd4` is a polished blue-gold before/after mirror composite with system checklist, gold/helicopter/chess/wealth imagery, and “Reborn at 18,” but its promise is broader and less singular. Treat these as packaging observations, not CTR proof: the low film is narratively strong and visually sophisticated.
+
+## Grand Drama Hub cultivation packaging observations
+
+- Hit `5ZXVo_BsGVM`: authority elder pointing at a small poor sweeping boy before rows of disciples and golden temple architecture. It sells judgment/status reversal through a mobile-readable social triangle rather than literal artifact exposition.
+- Medium `lz_nDtdM1-I`: powerful golden sun-god figure plus leaderboard and crowd. Immediate power/status is clear, but underdog vulnerability is weaker.
+- Low `yiCvMRbvwco`: female master applying golden power to a bound/hanging male trainee is striking but relationally ambiguous and can read as eroticized discipline rather than a clear transformation contract.
+
+Observations only; no CTR or causal claim. Archived under `data/raw/thumbnails/grand_drama_hub/grand_drama_hub/`.

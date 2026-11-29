@@ -1,0 +1,149 @@
+{
+  "evidence_tier": 2,
+  "evidence_warning": "Subtitle-derived exact-text packaging evidence; inspect media before treating a package/module split as confirmed.",
+  "videos": [
+    {
+      "video_id": "5ZXVo_BsGVM",
+      "cue_count": 3428
+    },
+    {
+      "video_id": "lz_nDtdM1-I",
+      "cue_count": 1693
+    },
+    {
+      "video_id": "yiCvMRbvwco",
+      "cue_count": 2090
+    }
+  ],
+  "pairs": [
+    {
+      "a": "5ZXVo_BsGVM",
+      "b": "lz_nDtdM1-I",
+      "shared_long_line_instances": 7,
+      "distinct_shared_long_lines": 6,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 1785.4,
+          "a_end": 1786.3,
+          "b_start": 4323.733,
+          "b_end": 4325.0,
+          "time_offset_seconds": 2538.33,
+          "sample_line": "when the time comes"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 3066.266,
+          "a_end": 3067.4,
+          "b_start": 4378.166,
+          "b_end": 4379.3,
+          "time_offset_seconds": 1311.9,
+          "sample_line": "how is that possible"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 4987.966,
+          "a_end": 4988.933,
+          "b_start": 6077.333,
+          "b_end": 6078.3,
+          "time_offset_seconds": 1089.37,
+          "sample_line": "what are you doing"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 7826.766,
+          "a_end": 7827.733,
+          "b_start": 6393.0,
+          "b_end": 6394.2,
+          "time_offset_seconds": -1433.77,
+          "sample_line": "how is that possible"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "5ZXVo_BsGVM",
+      "b": "yiCvMRbvwco",
+      "shared_long_line_instances": 7,
+      "distinct_shared_long_lines": 7,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 1125.466,
+          "a_end": 1126.333,
+          "b_start": 325.966,
+          "b_end": 326.766,
+          "time_offset_seconds": -799.5,
+          "sample_line": "if you have questions"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 1462.266,
+          "a_end": 1463.3,
+          "b_start": 1651.8,
+          "b_end": 1652.7,
+          "time_offset_seconds": 189.53,
+          "sample_line": "leave no one alive"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 1785.4,
+          "a_end": 1786.3,
+          "b_start": 2558.8,
+          "b_end": 2559.966,
+          "time_offset_seconds": 773.4,
+          "sample_line": "when the time comes"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 3382.466,
+          "a_end": 3383.566,
+          "b_start": 3203.133,
+          "b_end": 3204.4,
+          "time_offset_seconds": -179.33,
+          "sample_line": "you are no match for him"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 4987.966,
+          "a_end": 4988.933,
+          "b_start": 4192.8,
+          "b_end": 4193.9,
+          "time_offset_seconds": -795.17,
+          "sample_line": "what are you doing"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "lz_nDtdM1-I",
+      "b": "yiCvMRbvwco",
+      "shared_long_line_instances": 7,
+      "distinct_shared_long_lines": 6,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 1274.4,
+          "a_end": 1275.533,
+          "b_start": 871.066,
+          "b_end": 872.1,
+          "time_offset_seconds": -403.33,
+          "sample_line": "i won t say a word"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 2265.733,
+          "a_end": 2267.6,
+          "b_start": 5148.166,
+          "b_end": 5149.4,
+          "time_offset_seconds": 2882.43,
+          "sample_line": "who exactly are you"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    }
+  ]
+}

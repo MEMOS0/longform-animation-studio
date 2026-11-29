@@ -90,3 +90,7 @@ The road-survival hit `_K4ULtrzNus` is 47.8% dialogue-forward, 36.0% mixed, 15.2
 ## Legendary Story House systemic-venture envelopes
 
 The hit `Fu-5XeIlHyM` uses 33.1% dialogue-forward, 46.0% mixed, 19.9% sparse/reconsolidation, and 1.0% action/event-dense sound windows. The medium `ZQW8y-m81uA` is denser at 41.0% dialogue-forward and 41.6% mixed; the low `uNHfmpFmEd4` sits between them at 34.7% dialogue-forward and 47.5% mixed. This falsifies dialogue density as a simple success predictor inside the systemic-venture lane. The useful pattern is alternation: public confrontation/reward proof, then sparse reaction or visual closure. The low film's final minute drops to about 20 words/minute because the motorcycle/self-acceptance resolution becomes visual rather than expository; that is a useful long-form ending model.
+
+## Grand Drama Hub artifact-economy envelopes
+
+Machine sound segmentation, not audience response: hit `5ZXVo_BsGVM` had 2,840s sparse reconsolidation, 4,220s mixed, 2,979s dialogue-forward, and only 20s action/event-dense; medium had 805/2,450/3,270/450s; low had 1,072/3,290/2,780/210s. This falsifies simple density rules again. The artifact-economy hit alternates procedural bargaining/instruction with quiet spatial and social consequence; action density alone does not explain discovery.
