@@ -299,6 +299,13 @@ def audio_features(video: Path, output_dir: Path, window: int = 10) -> dict[int,
     return result
 
 
+def dialogue_word_count(text: str) -> int:
+    cleaned = re.sub(r"\[[^\]]*\]", " ", text or "")
+    latin_words = re.findall(r"[A-Za-z']+", cleaned)
+    cjk_chars = re.findall(r"[㐀-䶿一-鿿぀-ヿ가-힯]", cleaned)
+    return len(latin_words) + len(cjk_chars)
+
+
 def cue_text_in_window(cues: list[dict[str, Any]], start: float, end: float) -> str:
     texts = [cue["text"] for cue in cues if cue["start"] < end and cue["end"] > start]
     return " ".join(texts)
@@ -347,7 +354,7 @@ def merge_timeline(visual_rows: list[dict[str, Any]], audio: dict[int, dict[str,
                 for key in ("brightness", "saturation", "edge_density", "colorfulness", "motion_mean_abs_diff", "warm_ratio")
             },
             "dialogue_text": cue_text_in_window(cues, start, end),
-            "dialogue_word_count": len(re.findall(r"[A-Za-z']+", cue_text_in_window(cues, start, end))),
+            "dialogue_word_count": dialogue_word_count(cue_text_in_window(cues, start, end)),
         }
         row.update({f"audio_{k}": v for k, v in audio.get(start, {}).items()})
         timeline.append(row)
@@ -482,7 +489,7 @@ def summarize(timeline: list[dict[str, Any]], visual_rows: list[dict[str, Any]],
         "dialogue_cues": len(cues),
         "terminal_static_segment": terminal_static_segment(visual_rows, cues),
         "narrative_markers": narrative_markers(cues),
-        "sound_arc": summarize_sound_arc(timeline),
+        "sound_arc": summarize_sound_arc(timeline, dialogue_evidence_available=bool(cues)),
     }
 
 

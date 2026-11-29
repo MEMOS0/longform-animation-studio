@@ -7561,3 +7561,60 @@ def test_sound_arc_unavailable_without_audio_rows():
     from studio.sound_arc import summarize_sound_arc
 
     assert summarize_sound_arc([{"start": 0, "end": 10}])["available"] is False
+
+
+def test_sound_arc_without_dialogue_evidence_avoids_dialogue_modes():
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": 0,
+        "end": 10,
+        "audio_rms_mean": 0.1,
+        "audio_onsets_per_second": 8.0,
+        "audio_silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+    }]
+    arc = summarize_sound_arc(rows, dialogue_evidence_available=False)
+    assert arc["dialogue_evidence_available"] is False
+    assert arc["mode_seconds"] == {}
+    assert arc["segments"] == []
+    assert arc["onset_peaks"]
+
+
+def test_sound_arc_zero_baselines_do_not_invent_action_or_reconsolidation():
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": index * 10,
+        "end": index * 10 + 10,
+        "audio_rms_mean": 0.0,
+        "audio_onsets_per_second": 0.0,
+        "audio_silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+    } for index in range(4)]
+    arc = summarize_sound_arc(rows, dialogue_evidence_available=True)
+    assert "action_or_event_dense" not in arc["mode_seconds"]
+    assert "sparse_reconsolidation" not in arc["mode_seconds"]
+
+
+def test_dialogue_word_count_excludes_sound_cues_and_counts_cjk():
+    from studio.media_analysis import dialogue_word_count
+
+    assert dialogue_word_count("[music] hello world") == 2
+    assert dialogue_word_count("你好") == 2
+    assert dialogue_word_count("안녕") == 2
+
+
+def test_sound_arc_quiet_dense_zero_rms_ranks_first():
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": index * 10,
+        "end": index * 10 + 10,
+        "audio_rms_mean": 0.0 if index == 0 else 0.05,
+        "audio_onsets_per_second": 2.0,
+        "audio_silence_ratio": 0.1,
+        "dialogue_word_count": 12,
+        "dialogue_text": "dialogue",
+    } for index in range(6)]
+    assert summarize_sound_arc(rows)["quiet_dense_dialogue"][0]["rms_mean"] == 0.0
