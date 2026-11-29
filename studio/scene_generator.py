@@ -154,7 +154,18 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             (resource_texture + " open into communal rhythm while the original public-humiliation sound returns transformed", "the ending motif resolves because home, consent, and shared survival are visible, not because the score insists they are resolved"),
         ]
         negative_space, music_function = creature_sound[index - 1]
+        sound_mode_intents = [
+            "mixed",
+            "dialogue_forward",
+            "mixed",
+            "dialogue_forward",
+            "dialogue_forward",
+            "mixed",
+            "sparse_reconsolidation",
+            "mixed",
+        ]
         sound_override = {
+            "mode_intent": sound_mode_intents[index - 1],
             "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
             "music_function": music_function,
             "silence_or_negative_space": negative_space,
@@ -243,6 +254,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "rewrite_directives": rewrite_directives,
         },
         "sound_design": {
+            "mode_intent": (sound_override or {}).get("mode_intent", ""),
             "dialogue_priority": (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture"),
             "music_function": (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension"),
             "silence_or_negative_space": (sound_override or {}).get("silence_or_negative_space", sound),

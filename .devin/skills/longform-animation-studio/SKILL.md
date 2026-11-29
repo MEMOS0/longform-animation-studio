@@ -1028,6 +1028,10 @@ Before interpreting channel-internal performance, verify whether a long upload i
 
 Hidden owner/CEO/chairman/founder workplace reversals are strongest as institutional integrity stories, not wealth-reveal fantasies. Prove competence or principle before status; give at least one status-independent process defender; make the central abuse procedural (vendor fraud, duplicate invoices, conflict of interest, blacklisting, retaliation); do not let the reveal erase misconduct; use independent audit/evidence systems for consequences; repair deception or transactional leverage before romance/trust; and end by converting power into employee dignity, transparent process, appeal/protection, and procedural fairness. Use `hidden_company_institutional_reversal_integrity` as a warning surface; it is not a performance predictor.
 
+## Sound-Envelope Planning Rule
+
+Before directing a scene plan, choose the sonic contract explicitly: testimony/dialogue, care labor, creature action, ecological procedure, procedural investigation, or serial migration. `studio/sound_envelope_planning.py` now validates whether loud scenes are justified, quiet scenes protect consent/recognition/proof/aftermath, action is followed by reconsolidation, and the ending leaves sonic room for consequence. These are descriptive reference envelopes, never retention targets. For creature-economic scaffolds, preserve explicit `sound_design.mode_intent`; do not infer sonic design only from dialogue count.
+
 ## Cross-Scene Anti-Template Dialogue Rule
 
 Do not accept generated dialogue scaffolds that reuse the same scene rhythm, parenthetical delivery, or acoustic description across an entire film. `dialogue_craft.py` now emits project-level warnings for this. A repeated motif is acceptable only when intentionally varied; exact reuse means the machine is filling slots rather than directing scenes. Creature-economic scenes should move through distinct rhythms: threshold protection, shelter/labor negotiation, bodily bargain, procedural competence test, public shame/proof escape, proof-custody relay, restitution-before-absolution, and communal aftermath.

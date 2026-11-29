@@ -8942,3 +8942,23 @@ def test_dialogue_craft_flags_cross_scene_template_repetition():
     assert any('scene rhythm template' in w for w in out['project_warnings'])
     assert any('room-sound description repeats' in w for w in out['project_warnings'])
     assert any('delivery/parenthetical pattern repeats' in w for w in out['project_warnings'])
+
+
+def test_sound_envelope_planning_flags_monotone_action_and_missing_aftermath():
+    from studio.sound_envelope_planning import evaluate_sound_envelope_plan as ev
+    def scene(i):
+        return {"scene_id":f"S{i:02d}","objective":"battle attack rescue","conflict":"monster fight","visual_action":{"first_image":"army attacks","final_image":"creature crashes"},"sound_design":{"music_function":"loud percussion","silence_or_negative_space":"impact hits"},"dialogue_design":{"spoken_exchange":[]}}
+    out=ev({'channel_contract':'creature_economic_melodrama'},{},[scene(i) for i in range(1,6)])
+    assert any('one inferred sound mode' in w for w in out['warnings'])
+    assert any('more dialogue/mixed sonic space' in w for w in out['warnings'])
+    assert any('aftermath' in w or 'reconsolidation' in w for w in out['warnings'])
+
+
+def test_sound_envelope_planning_accepts_creature_economic_alternation():
+    import json,glob
+    from studio.sound_envelope_planning import evaluate_sound_envelope_plan as ev
+    scenes=[json.load(open(p,encoding='utf8')) for p in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    premise=json.load(open('examples/generated_creature_concepts/emberseed_oven_cart_premise.json',encoding='utf8'))
+    out=ev(premise,{},scenes)
+    assert out['dialogue_or_mixed_ratio']>=.6
+    assert not any('one inferred sound mode' in w for w in out['warnings'])

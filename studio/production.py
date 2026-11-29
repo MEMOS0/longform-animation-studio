@@ -18,6 +18,7 @@ from .title_intelligence import critique_title, generate_title_candidates
 from .dialogue_craft import evaluate_scenes_dialogue
 from .agency_intelligence import evaluate_agency
 from .sound_design import evaluate_sound_design
+from .sound_envelope_planning import evaluate_sound_envelope_plan
 from .meaning_carrier import evaluate_meaning_carrier
 from .relational_contract import evaluate_relational_contract
 from .spatial_status import evaluate_spatial_status
@@ -406,6 +407,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "dialogue_craft": evaluate_scenes_dialogue(scenes),
         "agency_intelligence": evaluate_agency(premise, scenes),
         "sound_design_quality": evaluate_sound_design(scenes),
+        "sound_envelope_planning": evaluate_sound_envelope_plan(premise, architecture, scenes),
         "meaning_carrier_intelligence": evaluate_meaning_carrier(premise, architecture),
         "relational_contract_intelligence": evaluate_relational_contract(premise),
         "spatial_status_intelligence": evaluate_spatial_status(premise, architecture, scenes),

@@ -6465,6 +6465,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6475,6 +6476,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6485,6 +6487,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6495,6 +6498,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6505,6 +6509,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6515,6 +6520,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6525,6 +6531,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6535,6 +6542,7 @@
         "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
+          "mode_intent",
           "motif",
           "music_function",
           "silence_or_negative_space"
@@ -6556,6 +6564,77 @@
       "S08: motif has narrative evolution rather than wallpaper repetition"
     ],
     "craft_rule": "Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation."
+  },
+  "sound_envelope_planning": {
+    "score_0_to_1": 1.0,
+    "contract": "creature_economic_melodrama",
+    "reference_archetype": "creature-care economic melodrama",
+    "planning_rule": "Alternate labor/care dialogue with creature/object texture; keep proof and consent quiet enough to be exact.",
+    "loud_allowed": "commodification threat, rescue, public accusation, infrastructure consequence",
+    "quiet_required": "first touch, fear/trust, consent, proof assembly, non-possessive ending",
+    "scene_modes": [
+      {
+        "scene_id": "S01",
+        "mode": "mixed",
+        "dialogue_turns": 4,
+        "objective": "spatial humiliation, vulnerable alliance, and promise payoff"
+      },
+      {
+        "scene_id": "S02",
+        "mode": "dialogue_forward",
+        "dialogue_turns": 4,
+        "objective": "care network, work identity, and dignity economy"
+      },
+      {
+        "scene_id": "S03",
+        "mode": "mixed",
+        "dialogue_turns": 4,
+        "objective": "bond growth, antagonist retaliation, and object rule"
+      },
+      {
+        "scene_id": "S04",
+        "mode": "dialogue_forward",
+        "dialogue_turns": 4,
+        "objective": "competence deepens while antagonist reaches for irreversible control"
+      },
+      {
+        "scene_id": "S05",
+        "mode": "dialogue_forward",
+        "dialogue_turns": 4,
+        "objective": "midpoint public accusation and maximum shame"
+      },
+      {
+        "scene_id": "S06",
+        "mode": "mixed",
+        "dialogue_turns": 4,
+        "objective": "agency reconstruction and first proof chain movement"
+      },
+      {
+        "scene_id": "S07",
+        "mode": "sparse_reconsolidation",
+        "dialogue_turns": 4,
+        "objective": "proof chain completion and relational repair before public victory"
+      },
+      {
+        "scene_id": "S08",
+        "mode": "mixed",
+        "dialogue_turns": 4,
+        "objective": "same-audience reversal, justice, craft restoration, and circular chosen-space payoff"
+      }
+    ],
+    "mode_counts": {
+      "mixed": 4,
+      "dialogue_forward": 3,
+      "sparse_reconsolidation": 1
+    },
+    "dialogue_or_mixed_ratio": 0.875,
+    "warnings": [],
+    "strengths": [
+      "quiet/reconsolidation space is explicit",
+      "dialogue-forward testimony/negotiation space is explicit",
+      "sound modes alternate across action, dialogue/mixed, and quiet space"
+    ],
+    "evidence_boundary": "Reference envelopes are descriptive within-video craft evidence, not audience-response causality or retention targets. Validate against scene intent and actual generated audio later."
   },
   "meaning_carrier_intelligence": {
     "mode": "explicit",

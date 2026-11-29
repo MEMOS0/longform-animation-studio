@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 130,
+  "validator_count": 131,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -897,6 +897,14 @@
       "domain": "general",
       "docstring": "Sound-design quality gates for long-form animated films.",
       "craft_rule": "Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation."
+    },
+    {
+      "key": "sound_envelope_planning",
+      "function": "evaluate_sound_envelope_plan",
+      "module": "studio/sound_envelope_planning.py",
+      "domain": "general",
+      "docstring": "Evidence-informed sound-envelope planning and validation.",
+      "craft_rule": ""
     },
     {
       "key": "spatial_status_intelligence",

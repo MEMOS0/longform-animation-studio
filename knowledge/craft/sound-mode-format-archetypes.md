@@ -28,3 +28,15 @@ Before writing or directing a scene plan, choose the sonic contract explicitly:
 5. **What evidence is missing?** if subtitles or machine transcripts are absent, suppress dialogue-dependent conclusions rather than inventing a sound profile.
 
 Do not use these percentages as targets. Use them as reference envelopes: the correct distribution follows the story's evidence system and emotional cost.
+
+## Production planning integration (2026-11-29)
+
+`studio/sound_envelope_planning.py` now converts these reference envelopes into advisory project checks. It does not use observed percentages as targets. Instead it asks:
+
+- whether the project explicitly chooses which scenes may be loud;
+- whether consent, recognition, proof, confession, care knowledge, and aftermath receive controlled quiet;
+- whether action/event density is followed by reconsolidation or testimony;
+- whether the final scene leaves sonic room for relational/institutional consequence;
+- whether the mode distribution fits the contract's evidence system.
+
+Creature-economic generated scenes now carry explicit `sound_design.mode_intent` values rather than leaving the machine to infer everything from dialogue count. The current 8-scene envelope is mixed → dialogue-forward → mixed → dialogue-forward → dialogue-forward → mixed → sparse reconsolidation → mixed. This is a planning scaffold, not a universal formula: visual-first survival may legitimately be more action/event-dense, while contemporary caregiving melodrama may be overwhelmingly dialogue-forward.

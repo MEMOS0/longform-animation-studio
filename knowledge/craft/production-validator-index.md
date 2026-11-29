@@ -116,6 +116,7 @@ These validators are creative warning systems, not audience/CTR/retention predic
 | `shared_resource_exploitation_integrity` | institution/procedure/economy | Shared-resource exploitation works when a concrete home/card/elevator/food system is repeatedly extracted without reciprocity, the protagonist materially controls access or exits, truth is established through records and procedure, consequences carry legal… |
 | `soul_debt_revenge_cost_integrity` | general | Creative warnings for soul-debt revenge fantasy. |
 | `sound_design_quality` | general | Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation. |
+| `sound_envelope_planning` | general | Evidence-informed sound-envelope planning and validation. |
 | `spatial_status_intelligence` | survival/world/format | Spatial-status grammar intelligence. |
 | `strategic_romantic_deception_integrity` | general | Strategic romantic deception works when the deception is materially motivated and professionally legible, bounded by terms or exit, met by partner agency rather than gullibility, intimacy is consented through uncertainty and trust, rejection is not punished… |
 | `supernatural_child_witness` | family/kinship/care | Supernatural child-witness thrillers work when care precedes knowledge, knowledge creates danger, adults test competing explanations, clues become procedure, institutions resist, exposure costs the child, and the ending restores ordinary safety after moral… |
