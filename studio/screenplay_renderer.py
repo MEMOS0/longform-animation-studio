@@ -61,6 +61,7 @@ def render_scene(scene: dict[str, Any]) -> str:
         lines.extend(["KEY DIALOGUE", ""])
         for key_line in dialogue.get("key_lines") or []:
             lines.extend([f"- {key_line}", ""])
+    last_room_sound = ""
     for turn in exchange:
         action = sentence(turn.get("action", ""))
         if action:
@@ -71,8 +72,9 @@ def render_scene(scene: dict[str, Any]) -> str:
             lines.append(f"({note})")
         lines.extend([str(turn.get("line", "")).strip(), ""])
         room_sound = sentence(turn.get("room_sound", ""))
-        if room_sound:
+        if room_sound and room_sound != last_room_sound:
             lines.extend(["SOUND — " + room_sound, ""])
+        last_room_sound = room_sound
     final_image = sentence(visual.get("final_image", ""))
     if final_image:
         lines.extend(["FINAL IMAGE — " + final_image, ""])

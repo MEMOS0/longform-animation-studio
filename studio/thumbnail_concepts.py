@@ -165,6 +165,56 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify one central heroine, multiple inward-facing protectors, and the supernatural or identity-proof cue",
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })
+    premise_text = " ".join(str(value or "") for value in (title, genre, promise, wound, logline)).lower()
+    creature_mystery_anchor = bool(creature) or any(k in premise_text for k in ("mermaid", "dragon", "werewolf", "wolf", "monster", "beast", "creature"))
+    if creature_mystery_anchor and any(k in premise_text for k in ("horror", "dark secret", "haunted", "pursuer", "hunted")):
+        concepts.append({
+            "concept_id": "creature_secret_pursuer_mystery",
+            "category": "creature_power_bond",
+            "core_mechanic": "one transformed creature face carries personhood while a distant human threat creates the unanswered secret",
+            "composition": "large wet/scaled/marked creature or hybrid face on one vertical third; small human silhouette, weapon, or searchlight on the opposite third; use environmental water/weather as evidence rather than decorative spectacle",
+            "emotion": "vulnerability, secrecy, dread, and ambiguous personhood rather than simple monster attack",
+            "palette": "dominant cold environmental color with one luminous eye/skin accent and at most one small warm danger counter-accent",
+            "text_direction": "one unresolved secret/witness/debt phrase; do not explain the twist",
+            "mobile_test": "at feed size, viewer can identify transformed face, human threat direction, and mystery without reading small text",
+            "reference_categories_to_study": ["creature_power_bond", "dark_creature_threat"],
+        })
+    if any(k in premise_text for k in ("reborn", "rebirth", "comeback")) and any(k in premise_text for k in ("beauty", "fashion", "designer", "profession", "craft", "boss", "business")):
+        concepts.append({
+            "concept_id": "future_competence_tools",
+            "category": "transformation_rebirth",
+            "core_mechanic": "the reborn professional is shown already commanding the tools and taste-world others have not caught up to",
+            "composition": "protagonist dominant in three-quarter view with one profession-specific tool and one unfinished design/product in hand; luxury/workshop materials form a coherent background rather than random wealth clutter; any romantic figure remains secondary",
+            "emotion": "foresight, authorship, disciplined confidence, and professional vindication rather than empty glamour",
+            "palette": "one controlled luxury pair such as burgundy/gold, teal/brass, or black/ivory with consistent material texture",
+            "text_direction": "short professional rebirth/comeback promise; avoid long vanity claims",
+            "mobile_test": "at feed size, viewer can identify protagonist, tools, and the future design/product she controls",
+            "reference_categories_to_study": ["transformation_rebirth", "general_emotional_drama"],
+        })
+    if any(k in premise_text for k in ("blind", "deaf", "mute", "scam", "fraud", "secretly saw", "saw it all", "perceived blind", "thought she was blind")):
+        concepts.append({
+            "concept_id": "sensory_proof_reversal",
+            "category": "general_emotional_drama",
+            "core_mechanic": "a supposedly incapacitated or underestimated protagonist controls documentary proof while conspirators realize they were seen",
+            "composition": "protagonist foregrounded with one sensory-reveal object such as sunglasses, hearing device, cane, notebook, phone, folder, or marked document; conspirators or family members react behind her at a readable distance; evidence props must be physically legible rather than decorative papers",
+            "emotion": "controlled knowledge, quiet confidence, and imminent exposure rather than victim helplessness",
+            "palette": "warm interior/status palette with one sharp proof-color accent; keep the protagonist's face and evidence object cleanly separated",
+            "text_direction": "short perception/exposure promise only; do not reveal the whole scam mechanics",
+            "mobile_test": "at feed size, viewer can identify protagonist control, sensory-reveal object, proof object, and shocked opposing witnesses",
+            "reference_categories_to_study": ["general_emotional_drama", "romantic_family_betrayal"],
+        })
+    if any(k in premise_text for k in ("comeback", "family validation", "chosen family", "children", "domestic restoration", "devalued wife", "family belonging")):
+        concepts.append({
+            "concept_id": "domestic_validation_centering",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "the previously devalued protagonist becomes the emotional center of a family or domestic restoration tableau without being visually punished for her body or status",
+            "composition": "protagonist centered and physically relaxed; children, partner, kin, or community members orient toward her with care; use home/status objects such as photographs, meal table, doorway, garden, or workspace to show restored belonging; avoid making wealth clutter the proof of worth",
+            "emotion": "being seen, chosen, and safe after exclusion; warmth with boundaries rather than submission",
+            "palette": "warm domestic palette with one high-status accent separated from darker threat memory; preserve skin/body dignity",
+            "text_direction": "short comeback/belonging/family promise; never use a degrading body label as the value proposition",
+            "mobile_test": "at feed size, viewer can identify the centered protagonist, at least two orienting family/community figures, and the restored domestic space",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
     contract = (premise.get("channel_contract") or "").lower()
     if contract in {"creature_economic_melodrama", "romantic_creature_sacrifice_epic"}:
         concepts.append({
@@ -341,6 +391,11 @@ def critique_concept(concept: dict[str, Any]) -> dict[str, Any]:
         risks.append("series, episode, or badge clutter may reduce new-viewer accessibility")
     if any(k in comp for k in ("crowd", "many", "ensemble")):
         risks.append("crowd complexity may reduce mobile readability")
+    if any(k in comp for k in ("neck", "grip", "restraining", "held in place", "possessive hand")) and not any(k in emotion + comp for k in ("consent", "agency", "active choice", "protagonist controls")):
+        risks.append("possessive or restraining body language may read as coercion rather than desire")
+    body_shame_text = " ".join([text, comp, str(concept.get("core_mechanic") or "").lower()])
+    if any(k in body_shame_text for k in ("fat wife", "ugly", "worthless body", "body-shaming")):
+        risks.append("body-shaming shorthand may create cheap spectacle instead of dignified reversal")
     if any(k in emotion for k in ("empty glamour", "generic")):
         risks.append("emotion may not carry story promise")
     score = 0.45 + 0.12 * len(strengths) - 0.09 * len(risks)

@@ -304,6 +304,117 @@ def creature_economic_premise(v: dict[str, str], target_minutes: float = 42) -> 
     }
 
 
+CREATURE_LINEAGE_VARIANTS = [
+    {
+        "id": "ashwing_midwife_oath",
+        "setting": "a mountain refuge city where newborn creatures are inspected and culled by royal order",
+        "protagonist": "Sira, a midwife who once delivered the heir now commanded to destroy the ashwing infant",
+        "creature": "a soot-winged dragon infant whose ember breath answers lullabies",
+        "object": "paired bronze scale-medallion",
+        "opening_object_meaning": "one half is a midwife's birth token dismissed as superstition",
+        "closing_object_meaning": "the paired halves prove two children of the same endangered line survived the culling",
+        "care_network": "the elder midwife Maren offers shelter, milk, and silence before knowing what the infant is",
+        "child_ally": "the ashwing infant, whose trust is earned through feeding, warmth, and protective separation",
+        "power_figure": "the royal culling captain and the king who denies the creature child's personhood",
+        "status_space": "Sira is ordered to carry the newborn creature to the dawn pyre while mothers watch from the birthing stair",
+        "inversion_space": "the sealed rookery reopened as a sanctuary where creature and human children are protected together",
+        "public_wound": "accused of treason, child theft, and hiding a beast marked for destruction",
+        "proof_chain": "paired medallion halves, scale birthmark, cull ledger timing, tower burn marks, and the elder midwife's testimony",
+        "economic_engine": "midwife labor, sanctuary access, rationed warmth, and the cost of hiding a child the state calls contraband",
+        "return_home": "the ashwing remains free to leave or stay in the opened rookery rather than becoming a royal weapon",
+        "bond": "the grown heir moves from inherited revenge to shared guardianship after object-mediated recognition",
+    }
+]
+
+
+def creature_lineage_premise(v: dict[str, str], target_minutes: float = 52) -> dict[str, Any]:
+    """Generate an original non-romantic creature-family lineage premise."""
+    base = creature_economic_premise(v, target_minutes)
+    name = v["protagonist"].split(",", 1)[0]
+    compressed = target_minutes <= 35.5
+    base.update({
+        "title_candidates": [
+            "They Ordered Her to Kill the Newborn Beast — She Raised Him as a Son",
+            "The Midwife Hid the Last Ashwing Child Until the King Demanded Fire",
+            "One Medallion Proved the Monster They Hunted Was Family",
+        ],
+        "logline": f"In {v['setting']}, {v['protagonist']} refuses a culling order and hides {v['creature']}; years later, paired birth objects expose the coercive kinship denial behind the hunt, interrupt inherited revenge, and reopen the sealed rookery as chosen, non-possessive sanctuary.",
+        "audience_promise": "A creature-lineage melodrama combining birth vulnerability, coercive kinship denial, protective separation, generational transfer, object-mediated recognition, interrupted revenge, institutional restitution, and free chosen belonging rather than creature ownership.",
+        "release_format": "compressed_feature" if compressed else "mid_length_feature",
+        "channel_contract": "creature_lineage_melodrama",
+        "lineage_authority": v["power_figure"],
+    })
+    base["emotional_engine"] = {
+        "wound": f"{name} carries the guilt of births she could not protect and the fear that obedience may make her complicit in killing a child.",
+        "want": "hide and protect the creature infant while surviving inspection, accusation, and separation",
+        "need": "learn that protection is not ownership: the child must remain free to leave, choose contact, and inherit truth",
+        "injustice": f"{v['power_figure']} defines the creature as beast/evidence, denies kinship, and converts birth care into treason",
+        "protective_counterforce": f"{v['child_ally']}; {v['care_network']}",
+        "belonging_payoff": f"{v['inversion_space']}; the creature stays by choice rather than being captured, owned, or used as a weapon",
+        "secret_or_power_asymmetry": "state violence and legal objectification against a caregiver, an infant creature, and the next generation's suppressed kinship truth",
+        "cost_of_failure": "the creature is killed or weaponized, the caregiver becomes complicit, and inherited revenge repeats the original violence",
+    }
+    base["protagonist"] = {
+        "identity": v["protagonist"],
+        "vulnerability": "professional exposure, guilt over past births, low institutional power, and the danger of protective custody becoming control",
+        "capability": "midwife sensory knowledge, care under pressure, concealment craft, procedural memory, and non-possessive protection",
+        "agency_first_action": f"she refuses the culling grammar by wrapping, feeding, and hiding {v['creature']} before she knows whether anyone will help",
+        "transformation": "from guilty instrument of the birthing system to guardian who demands restitution while preserving creature freedom",
+    }
+    base["opening_event"] = {
+        "first_10_seconds": v["status_space"],
+        "first_60_seconds": f"the culling command objectifies the newborn as beast while {name} physically takes control of the cloth, breath, and care decision.",
+        "first_5_minutes": f"she hides and feeds {v['creature']}, the elder midwife witnesses vulnerable breath before value or spectacle, and the first half of the {v['object']} is planted.",
+        "dramatic_question": "can protection remain care rather than possession when the state calls the child a beast?",
+    }
+    base["theme_lane"] = {
+        "family_or_heir_hook": "creature child personhood, intergenerational care debt, and recognition through paired birth objects",
+        "romance_hook": v["bond"],
+        "modern_power_hook": "state culling, objectifying language, military targeting, institutional guilt, and restitution",
+    }
+    base["failure_intelligence"] = {
+        "evaluation_path": "pending_generated_evaluation",
+        "nearest_failures": [
+            "creature introduced as spectacle before vulnerable care",
+            "kinship denial replaced by generic villain cruelty",
+            "recognition explained in dialogue without planted object evidence",
+            "ending treats the creature as pet, weapon, reward, or proof of victory",
+        ],
+        "mitigations": [
+            "introduce birth/care vulnerability before scale",
+            "collide care commands with institutional commands",
+            "separate protectively rather than abandoning",
+            "let paired objects interrupt revenge",
+            "end with contact, open door, freedom, grief, cost, or chosen belonging",
+        ],
+        "counterexamples_checked": [
+            "creature spectacle can coexist with strong relational writing",
+            "low discovery does not prove weak creature-family craft",
+            "recognition without behavioral change is not enough",
+        ],
+    }
+    base["packaging"] = {
+        "thumbnail_single_read": f"{name} sheltering {v['creature']} beneath birth cloth while weapons or royal fire remain secondary and the paired medallion catches light",
+        "curiosity_gap": "why is a hunted creature being protected like a child, and what does the paired birth object prove?",
+        "visual_before_after": f"culling/birthing stair becomes {v['inversion_space']}; {v['object']} changes from hidden token into recognition proof",
+        "title_thumbnail_mismatch_risk": "generic dragon spectacle packaging would hide the stronger kinship-denial and care-recognition mechanism",
+    }
+    base["meaning_carrier"] = {
+        "object_or_space": v["object"],
+        "opening_meaning": v["opening_object_meaning"],
+        "closing_reversal": v["closing_object_meaning"],
+        "final_sequence_use": f"the paired object is opened/matched publicly before the creature freely enters or leaves {v['inversion_space']}",
+    }
+    base["relational_contract"] = {
+        "power_asymmetry": "state culling power and military command versus a caregiver and infant creature denied personhood",
+        "safety_or_kindness_before_power": f"{v['care_network']} before status, reward, or legal protection exists",
+        "costly_protagonist_action": f"{name} hides, feeds, and bodily protects {v['creature']} at cost to safety, profession, and public innocence",
+        "consent_or_personhood_repair": "the creature is not owned as a reward; restitution opens the rookery, recognition interrupts revenge, and contact/staying remains freely chosen",
+        "payoff_image": f"{v['inversion_space']}; {v['return_home']}",
+    }
+    return base
+
+
 def attach_character_psychology(premise: dict[str, Any]) -> dict[str, Any]:
     """Attach behavior-generating psychology fields to generated premise packets."""
     if premise.get("character_psychology"):
@@ -347,6 +458,8 @@ def generate_premises(contract: str = "social_test_melodrama", count: int = 3, t
         rows = [social_craft_premise(v, target_minutes) for v in VARIANTS[:count]]
     elif contract == "creature_economic_melodrama":
         rows = [creature_economic_premise(v, target_minutes) for v in CREATURE_ECONOMIC_VARIANTS[:count]]
+    elif contract == "creature_lineage_melodrama":
+        rows = [creature_lineage_premise(v, target_minutes) for v in CREATURE_LINEAGE_VARIANTS[:count]]
     elif contract == "compressed_creature_survival":
         rows = [compressed_survival_premise(v, target_minutes) for v in COMPRESSED_SURVIVAL_VARIANTS[:count]]
     elif contract == "transformation_romance":

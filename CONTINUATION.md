@@ -1,3 +1,37 @@
+# Checkpoint 2026-11-29 — exact Queen Monster evidence and inventory triage
+
+PR #10 branch remains active. Latest pushed work: exact synchronized audiovisual evidence for VNDL hit `NHAHR3v9La8` in `knowledge/market/vndl-queen-monster-timestamped-visual-timeline.md`, including 20-second sampled visual timeline plus exact audio segments archived under `evidence/research/rediscovery_analysis/NHAHR3v9La8/exact_audio_segments/`. Key machine-assisted dialogue chain: concealment (“She did not drown it” / “I kept him” / “He's my son”), creature-as-child address, military command grammar, paired medallion kinship evidence, and aftermath trust lines (“Easy” / “I've got you”). Relational visual motif validator added (`relational_visual_motif_integrity`); generated scenes now include `visual_action.relational_visual_motif_state`; tests reached `902 passed`. Sound aftermath findings fixed and triaged. Fresh channel inventory interpretation added at `knowledge/market/fresh-breakout-channel-inventory-interpretation-2026-11-29.md`; new lawful queue: `xibFBXRxTmE`, `VC-02FL4Ouk`, `TMwEf3qFsKU`, `AZFfdvnaFEo`, `fT-PuKoPufU`, but media remains bot/access blocked and must not be treated as watched. Next: handle any new PR #10 review findings, then either retry lawful media access or deepen production validators using existing exact evidence.
+
+# Checkpoint 2026-11-29 — sound-drop aftermath integration
+
+PR #10 branch `devin/1795972143-production-retrieval-deepening` is active. Latest pushed commits include `666532f` (material proof after sound drops) and the follow-up skill update. Full suite was `896 passed`. New evidence: `knowledge/craft/second-pass-hitlow-sound-evidence.md` compares machine-assisted opening/middle/ending audio from VNDL hit `NHAHR3v9La8`, VNDL low `InWnYcbHsSk`, Aethernal `D5XuYx6HY-8`, and Epicverse low `KNqzfxEXVhw`. Key doctrine: negative space is not inherently valuable; drops must expose concrete body/material evidence and emotional consequence. Production integration: generated scenes now carry `sound_design.post_drop_aftermath_proof`; `sound_music_arc` validates `post_drop_aftermath_proof_is_material_and_emotional`; skill updated. Devin Review findings through mutual-trust restoration were triaged and fixed. Fresh candidate media remains access-limited; do not pretend blocked videos were watched. Next: handle any new PR #10 review findings, then continue accessible breakout research or deepen directing/retention validators using existing evidence.
+
+
+
+## 2026-11-29 sound-drop validation checkpoint
+
+PR #10 pushed head `b933c85`; tests `887/887`. Latest review fixes make dynamic-drop validation evidence-triggered rather than mode-triggered, include dialogue-forward acoustic drops, avoid false requirements when no drop exists, and reject equipment restoration as relational reframing. Next: continue fresh low-subscriber breakout scan using Piped search/channel metadata; do not claim media watched until download+analysis succeeds.
+
+
+## 2026-11-29 review-round sound/cache checkpoint
+
+PR #10 pushed head `af834b0`; tests `886/886`. Latest fixes: strict ranged-chunk cache cleanup, object/scene-specific sonic direction, no post-drop boilerplate when no dynamic transition, relational-drop validation scoped to mixed/action pressure, and removal of plot-contaminating `mission/system status` boilerplate. Continue with fresh breakout evidence or craft deepening; handle any new PR #10 review findings first.
+
+
+## 2026-11-29 sonic-subject validator checkpoint
+
+PR #10 current pushed head `04548f1`; tests `884/884` passed before commit. The Epicverse qualitative sound evidence is now integrated into production scaffolding: generated scenes carry `sonic_subject`, `vulnerable_audibility`, and `post_dynamic_drop_reframe`; `sound_music_arc` warns when sonic perspective, vulnerable sound, or relational reframing is absent. Review hardening is also in place for Piped fallback: bounded media hosts, error-metadata fallback, stream-specific chunks, stale chunk cleanup, and exception-safe metadata preservation.
+
+Next work: continue lawful accessible breakout research or deepen another production craft layer. If review findings arrive, handle them first. Do not claim inaccessible media was watched.
+
+
+## 2026-11-29 review-resilient evidence fallback + sound doctrine checkpoint
+
+Current branch `devin/1795972143-production-retrieval-deepening`; PR #10 head after pushes is `0402528`. Tests passed at `882/882` immediately before the metadata-preservation commit; the only later production-code change was Piped metadata fallback logic covered by targeted tests (`6 passed -k piped_archive`). Review findings fixed: bounded media URL trust, invalid/error metadata fallback, download fallback, stream-specific ranged chunk caches, and preservation of valid metadata when assets fail. Do not regress these behaviors.
+
+New qualitative sonic evidence is in `knowledge/craft/sound-arc-methodology.md` under “Epicverse creature-hit vs subterranean-war-low qualitative sound evidence”: hit `no72LZAVvZQ` uses vulnerable-body/infant/creature/close-dialogue sound and negative space; low `iIRlJpJE7XM` is polished but system/machine/mission-centered. Treat this as anti-overfit evidence and integrate into sound validators/scene directives next.
+
+Immediate next work: strengthen production sound direction around sonic subject, vulnerable audibility, exact negative-space job, and post-drop emotional reframing; then continue lawful accessible breakout research. Do not claim inaccessible videos were watched.
 # Context checkpoint — 2026-11-29 validator triage and knowledge retrieval
 
 Latest pushed production-system work: `evaluate-project` now emits `validator_triage`, separating applicable warnings from non-applicable noise and giving agents a revision order; `tools/search_knowledge.py` provides line-cited retrieval across recursive `knowledge/**/*.md` plus the operating skill. Full local suite passes 875/875. NENASTUDIO was selected as a promising low-subscriber hit/medium/low cohort (inventory committed), but all four videos currently return Piped HTTP 500 and direct YouTube/yt-dlp remains bot-walled even after browser-cookie export; do not fake analysis. If rotation corrupts refs, repair using latest full SHA.
@@ -442,3 +476,21 @@ Completed Ember Rising Stories hit/medium/low analysis: hit `WcRTHVDl1Cg` (296k/
 ## Rotation checkpoint — compressed craft/civic restoration completed
 
 Completed `knowledge/market/compressed-craft-civic-restoration-comparison.md` using pre-existing full local media evidence for `El79AEZDO90`, `Wf7ABZw-AH4`, and `a8kR-u1SilY` after Piped/YouTube stream access began returning bot/500 errors. Added official-caption condensed transcripts, sound-arc backfills, package classification, thumbnail metadata, `undervalued_craft_leverage_restoration_integrity`, and `civic_procedure_reciprocity_integrity`; tests 819 passed. Slay Drama zombie-apocalypse inventory is preserved as a strong fresh lead (`8FQU_jidFxk`, `Zx3cFlWID70`, `qoRieD7msk4`) but media could not be downloaded in this round because both Piped stream endpoints and YouTube player access returned bot/authentication errors; do not pretend those videos were watched. Next: retry download later or choose another genuinely uncovered low-subscriber mechanism; handle new Devin Review findings first.
+
+## 2026-11-29 PR10 relational-motif and creature-lineage checkpoint
+
+Current branch `devin/1795972143-production-retrieval-deepening`; PR #10 is open. Relational visual motif review findings `BUG_pr-review-job-4b689dbcf0d043a9abceb501de2ec375_0003/0004` were fixed and triaged: generated motif states now require the meaning-carrier object to appear in visible staging, and validation requires the same object/motif to recur in both motif text and visible staging across opening/middle/ending phases. Regression tests cover the Foghorn unstaged-key case and switching-prop case. Full tests passed at 904 before the creature-lineage work.
+
+Added `studio/creature_lineage_recognition_integrity.py`, wired into `studio/production.py`, with 906 full tests passing before commit. This validator derives from exact machine-assisted VNDL `NHAHR3v9La8` evidence and checks non-romantic creature-family melodrama for vulnerable creature entry, caregiver personhood claims, coercive kinship denial, protection-motivated separation, bodily protection against institutional violence, generational transfer, paired object/bodily recognition, recognition interrupting revenge, and non-possessive contact/freedom/cost endings. Added `knowledge/craft/queen-monster-dialogue-power-turns.md`, a sentence/mechanism-level analysis of command grammar, pronoun reversal, exposure narrowing, recognition interruption, and aftermath trust dialogue.
+
+Fresh breakout media access remains blocked for `AZFfdvnaFEo`, `xibFBXRxTmE`, `VC-02FL4Ouk`, `TMwEf3qFsKU`, and `fT-PuKoPufU`; do not pretend those videos were watched. However lawful public thumbnails were directly inspected and archived in `evidence/research/fresh_2026_11_29_thumbnails/`; detailed non-causal packaging analysis is in `knowledge/craft/fresh-breakout-thumbnail-direct-inspection-2026-11-29.md` and linked from the skill. Key warnings: Dragon Hollow scale must not replace relational care; Island Game coercion requires agency/restitution repair; She Saw It All promises procedural proof; Fat Wife packaging uses a body-shaming label that must not be copied as normalized humiliation.
+
+Latest push before this checkpoint note: `6a4fce0470883f3a5a06d82d8daea92326b30e3d` plus this note pending commit. A newer Devin Review may be running. Next: handle review findings first if any; otherwise consider adding an original creature-lineage premise generator/example or continue lawful breakout metadata/thumbnail evidence without causal claims.
+
+## 2026-11-29 creature-lineage production scaffold checkpoint
+
+Added the first original creature-lineage production package: `examples/generated_creature_lineage_concepts/ashwing_midwife_oath_*` with premise, architecture, eight scene files, storyboards, production prompts, evaluation, and annotated screenplay draft. New generation path `creature_lineage_melodrama` in `studio/premise_generator.py`; new scene/dialogue scaffold `studio/creature_lineage_dialogue.py`; scene generator now produces command-grammar collisions, pronoun correction, sensory care/institutional voices, object-mediated recognition, lineage-specific negative space, staged medallion motifs, and non-possessive open-door endings. The generated package currently scores 1.0 in direct checks for creature-lineage recognition, sound/music arc, and relational visual motif, and at least .95 before final review refinements for dialogue power turns.
+
+Fixed six review findings in commit `3a9f08ce6f88d8ce2dfcca381eb243b91adac8f6`: generic light no longer counts as a compound lens motif; short `key` carriers can generate motif states; creature-lineage validation strips sound/dialogue production metadata before triggering; threat-only soldier/archer language no longer counts as protection; negated “not my son” no longer counts as a caregiver claim; sensory/domestic thumbnail concepts require relevant story language; anti-body-shaming guidance no longer self-triggers critique. Regression tests added. Full tests: 913 passed. Review triage ended and verdicts posted. A new review/CI round is running on `3a9f08c`; the only CI check remains Devin Review infrastructure with no normal job id/log.
+
+Important quality note: generated screenplay speaker labels and medallion staging were corrected after inspecting the actual draft. The scaffold is still a professional working draft, not a final shooting script. Next: handle any new review findings; otherwise update the skill/README handoff references for creature-lineage generation and continue lawful breakout evidence work.

@@ -316,3 +316,14 @@ Generated social, creature-economic, compressed-survival, and transformation-rom
 ## Screenplay prose integration (2026-11-29)
 
 Generated screenplay drafts are now checked as prose rather than metadata containers. Action lines must be visible behavior, room-sound lines scene-specific, delivery/listening varied, dialogue non-repeated, rhythm distinct across the film, and sparse visual-first scenes protected rather than forced into talk. Machine gate: `screenplay_prose_integrity` / `studio/screenplay_prose_integrity.py`.
+
+## Creature-lineage command-grammar addendum (2026-11-29)
+
+Evidence source: `knowledge/craft/queen-monster-dialogue-power-turns.md`, derived from exact machine-assisted audio segments in VNDL `NHAHR3v9La8` and synchronized sampled visual evidence. Use as mechanism doctrine, not quotation-perfect copying.
+
+1. **Pronouns are plot events.** A shift from “it” to “him/her/child/son/daughter” can dramatize the movement from objecthood to personhood more powerfully than a speech about humanity. Track who uses which pronoun and when.
+2. **Care commands and institutional commands should collide.** Care speech counts, soothes, instructs, and protects (“listen,” “hide,” “fly,” “easy”); institutional speech categorizes, targets, and orders (“move,” “loose,” “bring it down,” “kill it”). Scene tension rises when both grammars fight over the same vulnerable body.
+3. **Exposure should narrow one cost at a time.** Witness, location, duration, kinship, and command should emerge in sequence. A single complete confession wastes the interrogation engine.
+4. **Recognition questions can overpower violence.** “Where did you get this?” / “the same as mine” / “she had two” shows how paired objects can interrupt revenge without exposition. The object must have been visually planted.
+5. **Aftermath lines stay small because danger remains real.** “You could have burned me,” “easy,” and “I've got you” work only after bodily risk, guilt, and recognition have been established. Do not use tender minimalism before the film earns it.
+6. **Music follows behavior.** Score enters after protective action, recognition, or contact changes the relationship; it must not manufacture tenderness that the dialogue/action chain has not proven.

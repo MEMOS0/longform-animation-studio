@@ -12,9 +12,12 @@ from pathlib import Path
 from typing import Any
 
 from .creature_dialogue import creature_dialogue_materials
+from .creature_lineage_dialogue import creature_lineage_scene_materials
 from .social_dialogue import social_test_dialogue_materials
 from .survival_scene import compressed_survival_scene_materials
 from .transformation_scene import transformation_scene_materials
+from .sound_music_arc_integrity import has_dynamic_drop as has_directed_dynamic_drop
+from .relational_visual_motif_integrity import object_meaning_tokens
 
 POWER_START = [
     "socially exposed and institutionally powerless",
@@ -26,6 +29,18 @@ POWER_START = [
     "morally credible and nearly ready to confront power",
     "able to choose the terms of public repair",
 ]
+RELATIONAL_VISUAL_MOTIF_STATES = [
+    "held or positioned close to the vulnerable body/bond as secret protection",
+    "used inside care labor or shelter behavior without becoming an ownership claim",
+    "gripped, hidden, or controlled when extraction pressure threatens the bond",
+    "revealed to one witness as proof of competence, care, or cost",
+    "publicly exposed, seized, or reinterpreted as evidence against the vulnerable bond",
+    "handled jointly during investigation or preparation while the protagonist keeps agency",
+    "offered, placed, or opened only after consent, restitution, or accountable repair",
+    "left, shared, or opened in the communal/final space as transformed chosen bond rather than possession",
+]
+
+
 POWER_END = [
     "protector with a defined relational duty",
     "worker with a first zone of dignity",
@@ -118,6 +133,16 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         {"beat": "protagonist_decision", "voice": "protagonist", "dramatic_job": sequence.get("protagonist_choice", "act despite cost"), "writing_note": "the answer is a choice or refusal, not a theme statement"},
         {"beat": "evidence_or_cost", "voice": "object, proof, or consequence", "dramatic_job": clue, "writing_note": "the scene must leave a visible cost or proof implication"},
     ]
+    if premise.get("channel_contract") == "creature_lineage_melodrama":
+        lineage_materials = creature_lineage_scene_materials(premise, index, object_name)
+        key_lines = lineage_materials["key_lines"]
+        spoken_exchange = lineage_materials["spoken_exchange"]
+        scene_rhythm = lineage_materials["scene_rhythm"]
+        rewrite_directives = lineage_materials["rewrite_directives"]
+        opposition_beats = lineage_materials["opposition_beats"]
+        sound_override = lineage_materials["sound_override"]
+        first_image_override = lineage_materials["first_image_override"]
+        final_image_override = lineage_materials["final_image_override"]
     if premise.get("channel_contract") == "creature_economic_melodrama":
         contract_text = json.dumps(premise, ensure_ascii=False).lower()
         heat_based = any(term in contract_text for term in ["oven", "ember", "fire", "coal", "volcanic"])
@@ -336,6 +361,28 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
     ]
     mask_pressure, misbelief_test, defensive_behavior, change_seed = psychology_by_index[index - 1]
 
+    sound_mode_value = (sound_override or {}).get("mode_intent", "")
+    dialogue_value = (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture")
+    music_value = (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension")
+    negative_value = (sound_override or {}).get("silence_or_negative_space", sound)
+    sound_transition_source = " ".join([str(sound), str(negative_value), str(music_value)]).lower()
+    has_dynamic_drop = has_directed_dynamic_drop(sound_transition_source)
+    default_post_drop = f"after pressure drops, use {sound} to reveal recognition, cost, care, or belonging rather than procedure alone" if has_dynamic_drop else ""
+    default_aftermath_proof = f"first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of {object_name}, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping" if has_dynamic_drop else ""
+    default_sonic_subject = f"{sound}; keep the listener with vulnerable bodies/bonds and the narrative object {object_name} beneath the institutional or spectacle layer"
+    default_vulnerable_audibility = f"breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of {object_name} must remain audible rather than being swallowed by machinery, crowd, or score"
+    object_tokens = object_meaning_tokens(object_name)
+    visible_staging_text = " ".join([
+        str(first_image),
+        str(final_image),
+        str(vertical_override or ""),
+        str(function),
+        str(turn),
+        str(sequence.get("protagonist_choice", "")),
+    ]).lower()
+    object_is_staged = bool(object_tokens) and any(token in visible_staging_text for token in object_tokens)
+    relational_motif_state = f"{object_name} {RELATIONAL_VISUAL_MOTIF_STATES[index - 1]}" if object_is_staged else ""
+
     return {
         "scene_id": f"S{index:02d}",
         "time_range": sequence.get("time_range", "0-0 minutes"),
@@ -358,6 +405,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "face_reaction": face_reaction_override or f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
             "vertical_composition": vertical_override or "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
             "lighting_color_design": lighting_designs,
+            "relational_visual_motif_state": relational_motif_state,
             "final_image": final_image,
         },
         "dialogue_design": {
@@ -372,6 +420,10 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         },
         "sound_design": {
             "mode_intent": (sound_override or {}).get("mode_intent", ""),
+            "sonic_subject": (sound_override or {}).get("sonic_subject", default_sonic_subject),
+            "vulnerable_audibility": (sound_override or {}).get("vulnerable_audibility", default_vulnerable_audibility),
+            "post_dynamic_drop_reframe": (sound_override or {}).get("post_dynamic_drop_reframe", default_post_drop),
+            "post_drop_aftermath_proof": (sound_override or {}).get("post_drop_aftermath_proof", default_aftermath_proof),
             "dialogue_priority": (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture"),
             "music_function": (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension"),
             "silence_or_negative_space": (sound_override or {}).get("silence_or_negative_space", sound),

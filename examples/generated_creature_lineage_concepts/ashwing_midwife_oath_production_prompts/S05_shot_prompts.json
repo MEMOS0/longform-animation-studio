@@ -1,0 +1,1792 @@
+[
+  {
+    "shot_id": "S05_DS001",
+    "scene_id": "S05",
+    "timecode": "0.00-19.84",
+    "duration_seconds": 19.84,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; years later, old cloth and the surviving paired bronze scale-medallion pass into younger hands. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "old papers, fire crackle, and generational silence carry memory transfer; post-drop aftermath proof: first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of paired bronze scale-medallion, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS002",
+    "scene_id": "S05",
+    "timecode": "19.84-28.76",
+    "duration_seconds": 8.93,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; years later, old cloth and the surviving paired bronze scale-medallion pass into younger hands; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert drift",
+    "dialogue": "",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS003",
+    "scene_id": "S05",
+    "timecode": "28.76-37.69",
+    "duration_seconds": 8.93,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; years later, old cloth and the surviving paired bronze scale-medallion pass into younger hands; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert drift",
+    "dialogue": "",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS004",
+    "scene_id": "S05",
+    "timecode": "37.69-49.59",
+    "duration_seconds": 11.9,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her face freezes under accusation or threat, then turns toward the person or creature she can still protect. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "settle",
+    "dialogue": "",
+    "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS005",
+    "scene_id": "S05",
+    "timecode": "49.59-61.50",
+    "duration_seconds": 11.9,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her face freezes under accusation or threat, then turns toward the person or creature she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "settle",
+    "dialogue": "",
+    "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS006",
+    "scene_id": "S05",
+    "timecode": "61.50-77.20",
+    "duration_seconds": 15.71,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; midpoint public accusation and maximum shame. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "lateral track",
+    "dialogue": "",
+    "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS007",
+    "scene_id": "S05",
+    "timecode": "77.20-85.14",
+    "duration_seconds": 7.94,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her face freezes under accusation or threat, then turns toward the person or creature she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reaction insert",
+    "dialogue": "",
+    "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS008",
+    "scene_id": "S05",
+    "timecode": "85.14-93.07",
+    "duration_seconds": 7.94,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her face freezes under accusation or threat, then turns toward the person or creature she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reaction insert",
+    "dialogue": "",
+    "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS009",
+    "scene_id": "S05",
+    "timecode": "93.07-111.59",
+    "duration_seconds": 18.52,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; old concealment returns as political threat. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow tightening",
+    "dialogue": "Years bury treason. They do not erase it.",
+    "audio_direction": "old papers, fire crackle, generational silence; close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: power tries to define the vulnerable body before anyone can know it",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS010",
+    "scene_id": "S05",
+    "timecode": "111.59-121.84",
+    "duration_seconds": 10.25,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro",
+    "dialogue": "",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS011",
+    "scene_id": "S05",
+    "timecode": "121.84-132.09",
+    "duration_seconds": 10.25,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro",
+    "dialogue": "",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS012",
+    "scene_id": "S05",
+    "timecode": "132.09-144.98",
+    "duration_seconds": 12.89,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "high or low angle",
+    "dialogue": "",
+    "audio_direction": "negative space",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS013",
+    "scene_id": "S05",
+    "timecode": "144.98-157.88",
+    "duration_seconds": 12.89,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "high or low angle",
+    "dialogue": "",
+    "audio_direction": "negative space",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS014",
+    "scene_id": "S05",
+    "timecode": "157.88-175.24",
+    "duration_seconds": 17.36,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; the elder midwife Maren carries memory forward instead of absolving power. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow lateral drift",
+    "dialogue": "Years also teach children who stayed.",
+    "audio_direction": "old papers, fire crackle, generational silence; close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the objection comes from concrete sensory or relational knowledge, not abstract virtue",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS015",
+    "scene_id": "S05",
+    "timecode": "175.24-184.82",
+    "duration_seconds": 9.59,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or handheld detail",
+    "dialogue": "",
+    "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS016",
+    "scene_id": "S05",
+    "timecode": "184.82-194.41",
+    "duration_seconds": 9.59,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or handheld detail",
+    "dialogue": "",
+    "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS017",
+    "scene_id": "S05",
+    "timecode": "194.41-207.97",
+    "duration_seconds": 13.56,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Sira chooses protection before explanation. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "static intimate",
+    "dialogue": "Tell him the truth after he is safe.",
+    "audio_direction": "old papers, fire crackle, generational silence; close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist answers pressure by changing what her body or hands do",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS018",
+    "scene_id": "S05",
+    "timecode": "207.97-221.52",
+    "duration_seconds": 13.56,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; defend truth without exposing or endangering the vulnerable ally. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "static intimate",
+    "dialogue": "",
+    "audio_direction": "music drops before decision",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS019",
+    "scene_id": "S05",
+    "timecode": "221.52-230.45",
+    "duration_seconds": 8.93,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; defend truth without exposing or endangering the vulnerable ally; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro",
+    "dialogue": "",
+    "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS020",
+    "scene_id": "S05",
+    "timecode": "230.45-252.60",
+    "duration_seconds": 22.15,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reframe",
+    "dialogue": "",
+    "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS021",
+    "scene_id": "S05",
+    "timecode": "252.60-274.76",
+    "duration_seconds": 22.15,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reframe",
+    "dialogue": "",
+    "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS022",
+    "scene_id": "S05",
+    "timecode": "274.76-284.34",
+    "duration_seconds": 9.59,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "witness/relationship reaction",
+    "dialogue": "",
+    "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS023",
+    "scene_id": "S05",
+    "timecode": "284.34-293.93",
+    "duration_seconds": 9.59,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "witness/relationship reaction",
+    "dialogue": "",
+    "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS024",
+    "scene_id": "S05",
+    "timecode": "293.93-309.14",
+    "duration_seconds": 15.21,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of defend truth without exposing or endangering the vulnerable ally. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "backward track",
+    "dialogue": "",
+    "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS025",
+    "scene_id": "S05",
+    "timecode": "309.14-318.23",
+    "duration_seconds": 9.09,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of defend truth without exposing or endangering the vulnerable ally; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro insert",
+    "dialogue": "",
+    "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS026",
+    "scene_id": "S05",
+    "timecode": "318.23-327.33",
+    "duration_seconds": 9.09,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of defend truth without exposing or endangering the vulnerable ally; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro insert",
+    "dialogue": "",
+    "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS027",
+    "scene_id": "S05",
+    "timecode": "327.33-336.91",
+    "duration_seconds": 9.59,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the grown heir carries the old cloth and unanswered care debt into the present; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro evidence detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS028",
+    "scene_id": "S05",
+    "timecode": "336.91-346.50",
+    "duration_seconds": 9.59,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the grown heir carries the old cloth and unanswered care debt into the present; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS029",
+    "scene_id": "S05",
+    "timecode": "346.50-356.09",
+    "duration_seconds": 9.59,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the grown heir carries the old cloth and unanswered care debt into the present; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS030",
+    "scene_id": "S05",
+    "timecode": "356.09-369.98",
+    "duration_seconds": 13.89,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Public shame is an attack on identity before it is an attack on facts.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS031",
+    "scene_id": "S05",
+    "timecode": "369.98-383.86",
+    "duration_seconds": 13.89,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Public shame is an attack on identity before it is an attack on facts.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S05_DS032",
+    "scene_id": "S05",
+    "timecode": "383.86-408.00",
+    "duration_seconds": 24.14,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; the grown heir carries the old cloth and unanswered care debt into the present. Emotional action must remain readable before spectacle. Lighting/color direction: key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow pull-back",
+    "dialogue": "Then truth has teeth. Who fed him?",
+    "audio_direction": "old papers, fire crackle, generational silence; close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the final turn proves something verbal control can no longer erase",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:paired bronze scale-medallion",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:paired bronze scale-medallion",
+        "asset_prompt": "paired bronze scale-medallion continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  }
+]

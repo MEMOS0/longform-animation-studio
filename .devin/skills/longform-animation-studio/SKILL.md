@@ -206,7 +206,7 @@ Required workflow:
 5. Critique each at actual feed size. Do not copy reference composition, characters, typography, or exact expressive content.
 6. Never claim a design causes CTR improvement without impressions/CTR or test data. Prefer YouTube Test & Compare and judge winners by watch time plus surface-specific CTR, not clicks alone.
 
-Channel-specific mechanisms outrank generic advice. Nov Drama’s luminous vulnerability/protection packaging should not be blindly imposed on horror, sci-fi, or franchise creature cinema.
+Channel-specific mechanisms outrank generic advice. Nov Drama’s luminous vulnerability/protection packaging should not be blindly imposed on horror, sci-fi, or franchise creature cinema. For 2026-11-29 fresh breakout examples, read `knowledge/craft/fresh-breakout-thumbnail-direct-inspection-2026-11-29.md`: it separates information-asymmetry, proof-object, relational-scale, consent-risk, and domestic-validation promises without treating thumbnail quality as CTR proof.
 
 ## Cross-channel and format segmentation protocol
 
@@ -1054,7 +1054,7 @@ Do not accept generated dialogue scaffolds that reuse the same scene rhythm, par
 
 ## Validator navigation
 
-Before writing or evaluating a premise, use `python tools/search_knowledge.py "mechanism or craft question" --limit 8` to locate line-cited doctrine, then consult `knowledge/craft/production-validator-index.md` and `data/processed/validator_index.json`. Choose the one or few mechanism-specific validators that actually apply; these are creative warning systems, not performance predictors. Do not stack every gate onto every story. After `evaluate-project`, read `validator_triage` first: applicable warnings are the revision queue, non-applicable validators are context noise, and passing validators are not audience-response predictions. After research adds a doctrine, wire the validator into `studio/production.py`, regenerate the index with `python tools/build_validator_index.py`, and keep the evidence report linked in the skill.
+Before writing or evaluating a premise, use `python tools/search_knowledge.py "mechanism or craft question" --limit 8` to locate line-cited doctrine, then consult `knowledge/craft/production-validator-index.md` and `data/processed/validator_index.json`. Choose the one or few mechanism-specific validators that actually apply; these are creative warning systems, not performance predictors. Do not stack every gate onto every story. After `evaluate-project`, read `validator_triage`; prioritize core/contextual warnings, and treat low-context warnings as mechanism hypotheses rather than proof first: applicable warnings are the revision queue, non-applicable validators are context noise, and passing validators are not audience-response predictions. After research adds a doctrine, wire the validator into `studio/production.py`, regenerate the index with `python tools/build_validator_index.py`, and keep the evidence report linked in the skill.
 
 ## Incapacitated-Awareness and Inner-Audition Intimacy Doctrine
 
@@ -1141,6 +1141,24 @@ For post-stroke/nonverbal music-care stories, music is testimony infrastructure 
 For compressed horizontal revenge/restoration stories, do not confuse compression with shallow plotting. Every scene should add a rule, object, proof surface, or power condition. Craft must precede leverage: the artisan already possesses visible labor competence before hidden authorship, title, license, deed, or patent leverage appears. Proof should survive obvious copying/interpretation objections through microfeatures, contracts, recordings, timestamps, invoices, witnesses, or institutional records. Reversal is strongest when it becomes governance — no staff entrance, no layoffs, board conditions, employee ownership, or removal of shame systems — rather than only humiliating the villain. Use `undervalued_craft_leverage_restoration_integrity` for craft/inheritance/authorship leverage and `civic_procedure_reciprocity_integrity` for HOA/municipal/procedural revenge. Evidence: `knowledge/market/compressed-craft-civic-restoration-comparison.md`.
 
 ## Sound/Music Arc Rule
+
+
+
+
+
+
+
+## Creature lineage recognition melodrama
+
+For non-romantic creature-family stories, distinguish creature spectacle from lineage recognition. The creature/child should enter as a vulnerable body inside care labor; the caregiver must claim personhood against explicit kinship denial; separation must be protective; institutional violence must collide with bodily protection; generational transfer and paired objects/marks should mediate recognition; endings must return to contact, freedom, grief, cost, or chosen belonging rather than ownership. Machine gate: `creature_lineage_recognition_integrity`. Exact evidence: `knowledge/market/vndl-queen-monster-timestamped-visual-timeline.md`. Dialogue power-turn doctrine: `knowledge/craft/queen-monster-dialogue-power-turns.md`. A working original scaffold is available through `generate_premises(contract="creature_lineage_melodrama")` and the generated example package `examples/generated_creature_lineage_concepts/ashwing_midwife_oath_*`; inspect and rewrite the screenplay draft rather than treating it as final dialogue.
+
+## Relational visual motif transformation
+
+Before storyboard production, define one repeatable relational visual motif (hand/object/body/spatial configuration) and transform it at least three times: vulnerable state, pressured/inverted state, final cost/repair/chosen-bond state. Genre icons, spectacle scale, artifacts, and beautiful silhouettes cannot substitute for this chain. Evidence and anti-overfit comparison: `knowledge/craft/vndl-visual-motif-hitlow-evidence.md`.
+
+## Sound-drop aftermath proof
+
+For every loud peak or dynamic drop, direct the first five seconds after the drop as emotional evidence, not merely reduced loudness. Name concrete material/body sound (breath, footsteps, contact, object, water, metal, room tone, creature/child voice) and what it proves (cost, care, recognition, grief, survival, belonging). Machine gate: `post_drop_aftermath_proof_is_material_and_emotional` inside `sound_music_arc`. Evidence and anti-overfit comparison: `knowledge/craft/second-pass-hitlow-sound-evidence.md`.
 
 Use `sound_music_arc` before production prompting. Do not let music-function, silence, or motif text repeat as slots across scenes. Shape the whole film: explicit modes, evolving music, scene-specific negative space, dialogue intelligibility, decisive action silence, post-peak reconsolidation, and an ending motif transformed into relational/material resolution. Treat warnings as direction problems, never audience-response predictions.
 

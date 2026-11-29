@@ -998,6 +998,14 @@ def test_screenplay_renderer_produces_annotated_professional_draft():
     assert 'EXIT HOOK' in text
 
 
+def test_screenplay_renderer_does_not_repeat_unchanged_room_sound_every_turn():
+    from studio.screenplay_renderer import render_scene
+    turn=lambda speaker,line: {'speaker':speaker,'line':line,'action':'she acts.','delivery':'quiet','room_sound':'cloth, breath, distant bells'}
+    scene={'scene_id':'S01','time_range':'0-5','objective':'test','power_position_start':'low','power_position_end':'high','visual_action':{},'sound_design':{},'edit_hook':{},'dialogue_design':{'spoken_exchange':[turn('A','One.'),turn('B','Two.'),turn('A','Three.')]}}
+    text=render_scene(scene)
+    assert text.count('SOUND — Cloth, breath, distant bells.')==1
+
+
 def test_screenplay_renderer_preserves_default_key_lines_without_spoken_exchange():
     from studio.screenplay_renderer import render_scene
     scene={'scene_id':'S01','time_range':'0-5','objective':'test','power_position_start':'low','power_position_end':'high','visual_action':{},'sound_design':{},'edit_hook':{},'dialogue_design':{'key_lines':['I refuse to vanish.']}}
@@ -9156,7 +9164,7 @@ def test_visual_causality_continuity_generated_contract_scaffolds_pass():
     from studio.premise_generator import generate_premises
     from studio.architecture_generator import generate_architecture
     from studio.scene_generator import generate_scenes
-    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "creature_lineage_melodrama", "compressed_creature_survival", "transformation_romance"]:
         premise = generate_premises(contract, count=1)[0]
         scenes = generate_scenes(premise, generate_architecture(premise))
         evaluation = evaluate_visual_causality_continuity(scenes)
@@ -9532,6 +9540,24 @@ def test_validator_result_triage_prioritizes_applicable_warnings():
     assert out['reading_order'][0]=='creature_civic_reciprocity_integrity'
 
 
+
+
+def test_validator_result_triage_ranks_premise_relevant_mechanisms_first():
+    from studio.validator_result_triage import triage_validator_results
+    result={
+      'maternal_sovereignty_integrity':{'applies':True,'score_0_to_1':.2,'warnings':['maternal leverage missing','birthright chain missing']},
+      'creature_civic_reciprocity_integrity':{'applies':True,'score_0_to_1':.4,'warnings':['civic consequence missing']},
+      'sound_music_arc':{'score_0_to_1':.9,'warnings':['music template repeats']},
+    }
+    premise={'channel_contract':'creature_economic','logline':'a creature caregiver restores civic reciprocity through public care'}
+    out=triage_validator_results(result,premise=premise)
+    rows={row['key']:row for row in out['attention_validators']}
+    assert rows['creature_civic_reciprocity_integrity']['relevance']=='core'
+    assert rows['maternal_sovereignty_integrity']['relevance']=='low_context'
+    assert rows['sound_music_arc']['relevance']=='core'
+    assert out['reading_order'].index('creature_civic_reciprocity_integrity') < out['reading_order'].index('maternal_sovereignty_integrity')
+
+
 def test_production_evaluation_includes_validator_triage():
     import json
     from pathlib import Path
@@ -9560,3 +9586,456 @@ def test_knowledge_search_can_include_generated_validator_index():
     from tools.search_knowledge import search
     rows=search('creature civic reciprocity',limit=8,include_index=True)
     assert any(row['file'].endswith('production-validator-index.md') for row in rows)
+
+
+
+def test_piped_archive_metadata_falls_back_between_instances(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    calls=[]
+    def fake_get(url, timeout=45):
+        calls.append(url)
+        if 'first.invalid' in url:
+            raise OSError('down')
+        return {'duration':12,'views':3,'subtitles':[],'videoStreams':[]}
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=True,api_bases=['https://first.invalid','https://second.invalid'])
+    assert out['ok'] is True
+    assert out['api_base']=='https://second.invalid'
+    assert calls==['https://first.invalid/streams/vid','https://second.invalid/streams/vid']
+
+
+def test_piped_archive_media_host_validation_is_bounded_to_documented_instances():
+    import tools.download_piped_archive as dl
+    assert dl.validate_media_url('https://pipedproxy.adminforge.de/videoplayback?id=x').startswith('https://')
+    assert dl.validate_media_url('https://rr1---sn-example.googlevideo.com/videoplayback?id=x').startswith('https://')
+    for bad in ['http://pipedproxy.adminforge.de/videoplayback','https://evil.example/videoplayback','https://user:pass@pipedproxy.adminforge.de/videoplayback']:
+        try:
+            dl.validate_media_url(bad)
+            raise AssertionError('untrusted URL accepted: '+bad)
+        except ValueError:
+            pass
+
+
+
+def test_piped_archive_media_host_validation_is_bounded_to_documented_instance_hosts():
+    import tools.download_piped_archive as dl
+    assert dl.validate_media_url('https://pipedproxy-bom.kavin.rocks/videoplayback?id=x').startswith('https://')
+    assert dl.validate_media_url('https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x').startswith('https://')
+    assert dl.validate_media_url('https://rr1---sn-example.googlevideo.com/videoplayback?id=x').startswith('https://')
+    for bad in ['http://pipedproxy-bom.kavin.rocks/videoplayback','https://evil.example/videoplayback','https://user:pass@pipedproxy-bom.kavin.rocks/videoplayback','https://unrelated.adminforge.de/videoplayback']:
+        try:
+            dl.validate_media_url(bad)
+            raise AssertionError('untrusted URL accepted: '+bad)
+        except ValueError:
+            pass
+
+
+
+def test_piped_archive_invalid_metadata_does_not_stop_fallback(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    payloads=[{'error':'rate limited'}, {'duration':12,'views':3,'subtitles':[],'videoStreams':[]}]
+    calls=[]
+    def fake_get(url, timeout=45):
+        calls.append(url)
+        return payloads[len(calls)-1]
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=True,api_bases=['https://first.invalid','https://second.invalid'])
+    assert out['ok'] is True and out['api_base']=='https://second.invalid'
+    assert len(calls)==2
+    assert 'rate limited' not in (tmp_path/'raw/vid.piped.json').read_text(encoding='utf8')
+
+
+def test_piped_archive_download_failure_tries_later_instance(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    calls=[]
+    def fake_get(url, timeout=45):
+        calls.append(url)
+        host='pipedproxy-bom.kavin.rocks' if len(calls)==1 else 'maxtube-proxy.lawrie.co.nz'
+        return {'duration':12,'views':3,'subtitles':[],'videoStreams':[{'url':'https://'+host+'/videoplayback?id=x','videoOnly':False,'contentLength':100,'quality':'360p'}]}
+    def fake_download(url,target,retries=3):
+        if 'pipedproxy' in url:
+            raise OSError('proxy rejected')
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(b'x'*100)
+        return target
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    monkeypatch.setattr(dl,'download_file',fake_download)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=False,api_bases=['https://first.invalid','https://second.invalid'])
+    assert out['ok'] is True and out['api_base']=='https://second.invalid'
+    assert out['media_bytes']==100
+    assert len(calls)==2
+
+
+
+def test_piped_ranged_chunk_cache_is_stream_specific(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    class Response:
+        def __init__(self, payload): self.payload=payload
+        def __enter__(self): return self
+        def __exit__(self,*args): return False
+        def read(self): return self.payload
+    def fake_urlopen(req, timeout=0):
+        start,end=[int(x) for x in req.headers['Range'].split('=')[1].split('-')]
+        return Response(b'x'*(end-start+1))
+    monkeypatch.setattr(dl.urllib.request,'urlopen',fake_urlopen)
+    monkeypatch.setattr(type(tmp_path),'rmdir',lambda self: None)
+    target=tmp_path/'vid.mp4'
+    dl.download_ranged('https://maxtube-proxy.lawrie.co.nz/videoplayback?one=1',target,5,workers=1,chunk_size=5)
+    first=sorted(p.name for p in tmp_path.glob('vid.mp4.*.chunks'))
+    target.unlink()
+    dl.download_ranged('https://maxtube-proxy.lawrie.co.nz/videoplayback?two=2',target,5,workers=1,chunk_size=5)
+    second=sorted(p.name for p in tmp_path.glob('vid.mp4.*.chunks'))
+    assert first and second and first[0]!=second[0]
+
+
+
+def test_piped_archive_preserves_valid_metadata_when_assets_fail(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    def fake_get(url, timeout=45):
+        return {'duration':123,'views':456,'title':'Fresh Title','subtitles':[],'videoStreams':[{'url':'https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x','videoOnly':False,'contentLength':100}]}
+    def fail_download(url,target,retries=3):
+        raise OSError('proxy rejected')
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    monkeypatch.setattr(dl,'download_file',fail_download)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=False,api_bases=['https://first.invalid'])
+    assert out['ok'] is False
+    assert out['metadata_saved'] is True
+    metadata=(tmp_path/'raw/vid.piped.json').read_text(encoding='utf8')
+    assert 'Fresh Title' in metadata and '"duration": 123' in metadata
+
+
+
+def test_piped_archive_metadata_save_failure_returns_error_not_raise(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    monkeypatch.setattr(dl,'get_json',lambda url,timeout=45:{'duration':1,'views':2,'subtitles':[],'videoStreams':[]})
+    original=dl.Path.write_text
+    def fail_metadata_write(self,*args,**kwargs):
+        if self.name.endswith('.piped.json'):
+            raise OSError('disk full')
+        return original(self,*args,**kwargs)
+    monkeypatch.setattr(dl.Path,'write_text',fail_metadata_write)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=True,api_bases=['https://one.invalid'])
+    assert out['ok'] is False and out['metadata_saved'] is False
+    assert 'metadata save failed' in out['error']
+
+
+def test_piped_archive_success_cleans_stale_ranged_chunks(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    monkeypatch.setattr(dl,'get_json',lambda url,timeout=45:{'duration':1,'views':2,'subtitles':[],'videoStreams':[{'url':'https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x','videoOnly':False,'contentLength':100}]})
+    def fake_download(url,target,retries=3):
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(b'x'*100)
+        return target
+    monkeypatch.setattr(dl,'download_file',fake_download)
+    media_dir=tmp_path/'media'; media_dir.mkdir()
+    stale=media_dir/'vid.mp4.0123456789abcdef.chunks'; stale.mkdir(); (stale/'0-99').write_bytes(b'old')
+    out=dl.fetch_one('vid',media_dir,tmp_path/'raw',skip_media=False,api_bases=['https://one.invalid'])
+    assert out['ok'] is True
+    assert not stale.exists()
+
+
+
+def test_sound_scaffold_omits_post_drop_direction_without_dynamic_drop():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    premise=generate_premises('social_test_melodrama',count=1)[0]
+    architecture=generate_architecture(premise)
+    for seq in architecture['sequences']:
+        seq['sound_design_intent']='continuous alarms and machinery'
+    scenes=generate_scenes(premise,architecture)
+    assert all(not scene['sound_design']['post_dynamic_drop_reframe'] for scene in scenes)
+    assert all('mission/system status' not in str(scene['sound_design']) for scene in scenes)
+
+
+def test_piped_archive_success_preserves_noncache_chunk_like_directory(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    monkeypatch.setattr(dl,'get_json',lambda url,timeout=45:{'duration':1,'views':2,'subtitles':[],'videoStreams':[{'url':'https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x','videoOnly':False,'contentLength':100}]})
+    def fake_download(url,target,retries=3):
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(b'x'*100)
+        return target
+    monkeypatch.setattr(dl,'download_file',fake_download)
+    media_dir=tmp_path/'media'; media_dir.mkdir()
+    keep=media_dir/'vid.mp4-edit.chunks'; keep.mkdir(); (keep/'notes.txt').write_text('keep')
+    out=dl.fetch_one('vid',media_dir,tmp_path/'raw',skip_media=False,api_bases=['https://one.invalid'])
+    assert out['ok'] is True
+    assert (keep/'notes.txt').read_text()=='keep'
+
+
+
+def test_sound_drop_reframe_applies_by_acoustic_evidence_not_mode_or_equipment_restore():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    scene={'scene_id':'S01','sound_design':{
+      'mode_intent':'dialogue_forward',
+      'music_function':'no score; machinery dominates until the room noise drops',
+      'silence_or_negative_space':'public noise drops when the generator restores power',
+      'post_dynamic_drop_reframe':'the generator restores power',
+      'motif':'generator hum',
+      'dialogue_priority':'dialogue close'
+    }}
+    out=evaluate_sound_music_arc({'channel_contract':'default'},[scene])
+    assert not out['checks']['dynamic_drops_reframe_relation_not_only_procedure']
+
+
+
+def test_thumbnail_concepts_include_horror_mystery_and_professional_rebirth():
+    from studio.thumbnail_concepts import generate_concepts
+    horror=generate_concepts({"title":"The Mermaid's Dark Secret","genre":"horror dark fantasy","emotional_promise":"hunted mermaid mystery","logline":"a pursued mermaid hides a dangerous secret"})
+    assert any(c['concept_id']=='creature_secret_pursuer_mystery' for c in horror)
+    rebirth=generate_concepts({'title':'Beauty Boss Reborn','genre':'professional rebirth drama','emotional_promise':'fashion comeback','logline':'a reborn designer rebuilds her craft business'})
+    assert any(c['concept_id']=='future_competence_tools' for c in rebirth)
+
+
+def test_thumbnail_critique_flags_coercive_grip_and_body_shame():
+    from studio.thumbnail_concepts import critique_concept
+    out=critique_concept({'composition':'a possessive hand on her neck holds the fat wife in place','emotion':'desire','palette':'warm contrast','text_direction':'Fat Wife comeback'})
+    assert any('coercion' in r for r in out['risks'])
+    assert any('body-shaming' in r for r in out['risks'])
+
+
+
+def test_sound_drop_detection_distinguishes_static_silence_transition_and_relational_restore():
+    from studio.sound_music_arc_integrity import has_dynamic_drop, has_relational_reframe
+    assert not has_dynamic_drop('the room stays silent throughout')
+    assert has_dynamic_drop('machine noise falls away into close breathing')
+    assert has_relational_reframe("the silence reveals him restoring a family member's place at the table")
+    assert not has_relational_reframe('the generator restores power')
+
+
+def test_grounded_dark_secret_does_not_generate_creature_thumbnail():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'A Dark Secret at Dinner','genre':'grounded family drama','emotional_promise':'family secret exposed','logline':'a mother hides a family secret'})
+    assert not any(c['concept_id']=='creature_secret_pursuer_mystery' for c in concepts)
+
+
+
+def test_equipment_recovery_near_family_is_not_relational_reframe():
+    from studio.sound_music_arc_integrity import has_relational_reframe
+    assert not has_relational_reframe("the generator restores power to a family's refrigerator")
+    assert has_relational_reframe("she restores family trust")
+
+
+def test_validator_relevance_ignores_research_evidence_notes():
+    import json
+    from studio.validator_result_triage import _flatten_text, _tokens
+    premise=json.load(open('examples/generated_creature_concepts/salt_window_garden_premise.json',encoding='utf8'))
+    tokens=_tokens(_flatten_text(premise))
+    assert 'social' not in tokens or 'test' not in tokens
+    assert 'inspired' not in tokens
+
+
+
+def test_mutual_trust_restore_counts_as_relational_reframe():
+    from studio.sound_music_arc_integrity import has_relational_reframe
+    assert has_relational_reframe('music withdraws as the characters restore mutual trust')
+    assert has_relational_reframe('they restore their mutual trust')
+
+
+
+def test_sound_arc_requires_material_aftermath_after_dynamic_drop():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    base={'scene_id':'S01','sound_design':{
+      'mode_intent':'action_or_event_dense',
+      'music_function':'machinery noise drops',
+      'silence_or_negative_space':'noise drops into close room tone',
+      'post_dynamic_drop_reframe':'the silence reveals recognition and cost',
+      'motif':'generator hum',
+      'dialogue_priority':'dialogue close'
+    }}
+    missing=evaluate_sound_music_arc({},[base])
+    assert 'post_drop_aftermath_proof_is_material_and_emotional' in missing['checks']
+    assert not missing['checks']['post_drop_aftermath_proof_is_material_and_emotional']
+    scene={'scene_id':'S01','sound_design':dict(base['sound_design'],post_drop_aftermath_proof='first five seconds isolate breath, footstep contact, and metal object texture so survival and cost are visible')}
+    proven=evaluate_sound_music_arc({},[scene])
+    assert proven['checks']['post_drop_aftermath_proof_is_material_and_emotional']
+
+
+
+def test_sound_drop_detection_catches_spectacle_pause_not_steady_quiet_labor():
+    from studio.sound_music_arc_integrity import has_dynamic_drop
+    assert has_dynamic_drop('creature mass and machine crescendo build, then the loudest spectacle pauses around the exact release decision')
+    assert not has_dynamic_drop('quiet concentrated labor, location-specific reverberation, and proof-object texture')
+
+
+def test_quiet_investigation_does_not_generate_post_drop_aftermath_cue():
+    from studio.scene_generator import scene_from_sequence
+    premise={'channel_contract':'social_test','meaning_carrier':{'object_or_space':'ledger'},'title':'proof story'}
+    seq={'function':'agency reconstruction and first proof chain movement','turn':'turn','choice':'choice','clue':'clue','ally':'ally','secret':'secret','shift':'shift','visual':'visual','sound':'quiet concentrated labor, location-specific reverberation, and proof-object texture','hook':'hook'}
+    scene=scene_from_sequence(seq,premise,6,seq)
+    assert scene['sound_design']['post_dynamic_drop_reframe']==''
+    assert scene['sound_design']['post_drop_aftermath_proof']==''
+
+
+def test_aftermath_validator_requires_explicit_first_five_second_proof_field():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    scene={'scene_id':'S01','sound_design':{
+      'mode_intent':'action_or_event_dense',
+      'music_function':'machine noise drops into close room tone',
+      'silence_or_negative_space':'noise drops into close room tone',
+      'post_dynamic_drop_reframe':'breath and object contact reveal recognition and cost',
+      'post_drop_aftermath_proof':'',
+      'motif':'generator hum',
+      'dialogue_priority':'dialogue close'
+    }}
+    out=evaluate_sound_music_arc({},[scene])
+    assert not out['checks']['post_drop_aftermath_proof_is_material_and_emotional']
+
+
+def test_seed_board_carries_post_drop_aftermath_to_prompt_sound():
+    from studio.storyboard_seed import build_seed_board
+    proof='first five seconds after pressure drops isolate breath, footstep contact, room tone, and metal object texture so survival and cost are visible'
+    scene={'scene_id':'S01','time_range':'0-1 minutes','objective':'survive','protagonist_decision':'release the creature','consequence':'cost visible','final_image':'creature free','first_image':'cage','sound_design':{'silence_or_negative_space':'noise drops into close room tone','post_drop_aftermath_proof':proof,'music_function':'machine noise drops','dialogue_priority':'dialogue close','motif':'metal hum'}}
+    board=build_seed_board(scene)
+    assert any(proof in shot['sound_design'] for shot in board['shots'])
+
+
+
+def test_relational_visual_motif_transforms_across_generated_scenes():
+    import json
+    from studio.scene_generator import generate_scenes
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    premise=json.load(open('examples/generated_creature_concepts/salt_window_garden_premise.json',encoding='utf8'))
+    arch=json.load(open('examples/generated_creature_concepts/salt_window_garden_architecture.json',encoding='utf8'))
+    scenes=generate_scenes(premise,arch)
+    assert sum(bool((scene.get('visual_action') or {}).get('relational_visual_motif_state')) for scene in scenes) >= 6
+    out=evaluate_relational_visual_motif(premise,scenes)
+    assert out['checks']['early_state_establishes_vulnerable_or_protective_relation']
+    assert out['checks']['middle_state_pressures_exposes_or_reinterprets_the_bond']
+    assert out['checks']['final_state_transforms_into_cost_repair_or_chosen_bond']
+
+
+def test_relational_visual_motif_rejects_missing_transformation():
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    scenes=[{'scene_id':f'S{i:02d}','visual_action':{'relational_visual_motif_state':'the crown looks epic'}} for i in range(1,4)]
+    out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'crown'}},scenes)
+    assert not out['checks']['middle_state_pressures_exposes_or_reinterprets_the_bond']
+    assert not out['checks']['final_state_transforms_into_cost_repair_or_chosen_bond']
+
+
+
+def test_relational_visual_motif_omits_unstaged_survival_object_claims():
+    import json
+    from studio.scene_generator import generate_scenes
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    premise=json.load(open('examples/generated_survival_concepts/foghorn_turtle_keeper_premise.json',encoding='utf8'))
+    arch=json.load(open('examples/generated_survival_concepts/foghorn_turtle_keeper_architecture.json',encoding='utf8'))
+    scenes=generate_scenes(premise,arch)
+    nest=scenes[4]
+    assert 'publicly exposed, seized, or reinterpreted' not in nest['visual_action'].get('relational_visual_motif_state','')
+    out=evaluate_relational_visual_motif(premise,scenes)
+    assert not out['checks']['same_motif_recurs_in_staged_action_across_phases']
+
+
+def test_relational_visual_motif_rejects_switching_props_between_phases():
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    scenes=[
+      {'scene_id':'S01','objective':'hide key','turn':'key threatened','protagonist_decision':'protect key','visual_action':{'first_image':'a brass key held close','final_image':'the brass key hidden','relational_visual_motif_state':'brass key held close as vulnerable protection'}},
+      {'scene_id':'S02','objective':'hide coin','turn':'coin pressured','protagonist_decision':'protect coin','visual_action':{'first_image':'a silver coin controlled','final_image':'the silver coin seized','relational_visual_motif_state':'silver coin controlled under pressure'}},
+      {'scene_id':'S03','objective':'open ring','turn':'ring shared','protagonist_decision':'share ring','visual_action':{'first_image':'a wooden ring opened','final_image':'the wooden ring shared','relational_visual_motif_state':'wooden ring shared as chosen bond'}},
+    ]
+    out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'brass key'}},scenes)
+    assert not out['checks']['same_motif_recurs_in_staged_action_across_phases']
+
+
+
+def test_creature_lineage_recognition_accepts_queen_monster_mechanism():
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    premise={'logline':'A queen hides a baby dragon after the king orders drown it because that is not my son. A midwife delivered the infant child and helps conceal him.'}
+    arch={'sequences':[{'turn':'she feeds and protects the infant creature in a nest'}], 'ending':'years later the adult son meets the dragon; easy, I have got you, contact and free chosen belonging after grief and cost'}
+    scenes=[
+      {'scene_id':'S01','objective':'birth care','turn':'kill it','protagonist_decision':'hide him','visual_action':{'first_image':'blood cloth infant creature','final_image':'she carries him'}},
+      {'scene_id':'S02','objective':'separation','turn':'archers bring it down','protagonist_decision':'she stands between soldiers and says move no he is my son','visual_action':{'first_image':'archers','final_image':'she shields him'}},
+      {'scene_id':'S03','objective':'recognition','turn':'years later fight me then where did you get this medallion same as mine she had two','protagonist_decision':'contact and free belonging','visual_action':{'first_image':'two medallions','final_image':'easy contact rest'}}]
+    out=evaluate_creature_lineage_recognition_integrity(premise,arch,scenes)
+    assert out['applies']
+    assert out['score_0_to_1'] >= 0.9
+    assert out['checks']['paired_object_or_bodily_mark_mediatizes_recognition']
+    assert out['checks']['recognition_interrupts_revenge_or_combat']
+
+
+def test_creature_lineage_recognition_warns_without_object_recognition_or_transfer():
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    premise={'logline':'A mother hides a baby dragon because soldiers will kill it and say it is not her son.'}
+    arch={'ending':'the dragon wins the battle and becomes a royal weapon'}
+    scenes=[{'scene_id':'S01','objective':'hide','turn':'kill it','protagonist_decision':'protect him'}]
+    out=evaluate_creature_lineage_recognition_integrity(premise,arch,scenes)
+    assert out['applies']
+    assert not out['checks']['paired_object_or_bodily_mark_mediatizes_recognition']
+    assert not out['checks']['generational_transfer_carries_the_bond_forward']
+
+
+
+def test_thumbnail_concepts_include_sensory_proof_reversal():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'Her Family Thought She Was Blind','genre':'family drama','emotional_promise':'evidence reversal','logline':'a woman secretly saw the entire scam and gathered evidence'})
+    row=next(c for c in concepts if c['concept_id']=='sensory_proof_reversal')
+    assert 'documentary proof' in row['core_mechanic']
+    assert 'sensory-reveal object' in row['composition']
+
+
+def test_thumbnail_concepts_include_dignified_domestic_validation():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'The Comeback Mother','genre':'family drama','emotional_promise':'domestic restoration','logline':'a devalued wife becomes the center of chosen family belonging'})
+    row=next(c for c in concepts if c['concept_id']=='domestic_validation_centering')
+    assert 'degrading body label' in row['text_direction']
+    assert 'restored belonging' in row['composition']
+
+
+
+def test_creature_lineage_generated_package_has_integrated_power_sound_and_motif():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    premise=generate_premises('creature_lineage_melodrama',1,52)[0]
+    arch=generate_architecture(premise)
+    scenes=generate_scenes(premise,arch)
+    assert len(scenes)==8
+    assert evaluate_creature_lineage_recognition_integrity(premise,arch,scenes)['score_0_to_1']==1.0
+    assert evaluate_dialogue_power_turns(scenes,premise)['score_0_to_1']>=0.95
+    assert evaluate_sound_music_arc(premise,scenes)['score_0_to_1']==1.0
+    assert evaluate_relational_visual_motif(premise,scenes)['score_0_to_1']==1.0
+    assert 'pronoun correction' in scenes[2]['visual_action']['final_image']
+
+def test_meaning_carrier_tokens_do_not_credit_ordinary_light_for_lens():
+    from studio.relational_visual_motif_integrity import object_meaning_tokens,evaluate_relational_visual_motif
+    assert object_meaning_tokens('brake-light lens')==['brake','lens']
+    scene={'scene_id':'S01','objective':'cross the cave in ordinary light','turn':'lamp flickers','protagonist_decision':'walk','visual_action':{'first_image':'ordinary light fills the tunnel','final_image':'the ordinary light fades','relational_visual_motif_state':'brake-light lens held close as vulnerable protection'}}
+    out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'brake-light lens'}},[scene])
+    assert not out['motif_states'][0]['staging_object_hit']
+
+
+def test_short_key_meaning_carrier_can_generate_motif_state():
+    from studio.scene_generator import scene_from_sequence
+    premise={'channel_contract':'social_test','meaning_carrier':{'object_or_space':'key'},'title':'proof story'}
+    seq={'function':'hide key','turn':'key threatened','choice':'protect key','clue':'clue','ally':'ally','secret':'secret','shift':'shift','visual':'the key is hidden in her hand','sound':'quiet room','hook':'hook'}
+    scene=scene_from_sequence(seq,premise,1,seq)
+    assert scene['visual_action']['relational_visual_motif_state'].startswith('key ')
+
+
+def test_creature_lineage_ignores_sound_metadata_and_threat_only_credit():
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    grounded={'protagonist':{'identity':'Mara, daughter of a mother'},'logline':'public exposure tests a grounded romance'}
+    scene={'scene_id':'S01','objective':'romance','visual_action':{},'sound_design':{'vulnerable_audibility':'creature/child breath remains audible'}}
+    assert not evaluate_creature_lineage_recognition_integrity(grounded,{},[scene])['applies']
+    threat={'logline':'A mother hides a baby dragon because soldiers will kill it and say it is not her son.'}
+    out=evaluate_creature_lineage_recognition_integrity(threat,{'ending':'the dragon becomes a weapon'},[{'scene_id':'S01','objective':'hide','turn':'soldiers kill it','protagonist_decision':'wait'}])
+    assert not out['checks']['institutional violence_is_answered_with_bodily_protection']
+    assert not out['checks']['separation_is_framed_as_protection_not_abandonment']
+    assert not out['checks']['caregiver_claims_creature_as_person_or_child']
+
+
+def test_thumbnail_concepts_do_not_invent_sensory_or_domestic_beats():
+    from studio.thumbnail_concepts import generate_concepts,critique_concept
+    salt={'title':'Salt Window Garden','genre':'creature economic melodrama','emotional_promise':'creature care and fabricated debt reversal','logline':'fabricated debt threatens her home'}
+    salt_ids={c['concept_id'] for c in generate_concepts(salt)}
+    assert 'sensory_proof_reversal' not in salt_ids
+    paper={'title':'Paper Lantern Understudy','genre':'grounded romance drama','emotional_promise':'romantic repair','logline':'her mother once worked in the theater'}
+    paper_ids={c['concept_id'] for c in generate_concepts(paper)}
+    assert 'domestic_validation_centering' not in paper_ids
+    domestic=next(c for c in generate_concepts({'title':'The Comeback Mother','genre':'family drama','emotional_promise':'domestic restoration','logline':'a devalued wife becomes the center of chosen family belonging'}) if c['concept_id']=='domestic_validation_centering')
+    assert 'body-shaming shorthand may create cheap spectacle instead of dignified reversal' not in critique_concept(domestic)['risks']
