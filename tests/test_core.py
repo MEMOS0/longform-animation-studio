@@ -9750,3 +9750,19 @@ def test_sound_drop_reframe_applies_by_acoustic_evidence_not_mode_or_equipment_r
     }}
     out=evaluate_sound_music_arc({'channel_contract':'default'},[scene])
     assert not out['checks']['dynamic_drops_reframe_relation_not_only_procedure']
+
+
+
+def test_thumbnail_concepts_include_horror_mystery_and_professional_rebirth():
+    from studio.thumbnail_concepts import generate_concepts
+    horror=generate_concepts({"title":"The Mermaid's Dark Secret","genre":"horror dark fantasy","emotional_promise":"hunted mermaid mystery","logline":"a pursued mermaid hides a dangerous secret"})
+    assert any(c['concept_id']=='creature_secret_pursuer_mystery' for c in horror)
+    rebirth=generate_concepts({'title':'Beauty Boss Reborn','genre':'professional rebirth drama','emotional_promise':'fashion comeback','logline':'a reborn designer rebuilds her craft business'})
+    assert any(c['concept_id']=='future_competence_tools' for c in rebirth)
+
+
+def test_thumbnail_critique_flags_coercive_grip_and_body_shame():
+    from studio.thumbnail_concepts import critique_concept
+    out=critique_concept({'composition':'a possessive hand on her neck holds the fat wife in place','emotion':'desire','palette':'warm contrast','text_direction':'Fat Wife comeback'})
+    assert any('coercion' in r for r in out['risks'])
+    assert any('body-shaming' in r for r in out['risks'])

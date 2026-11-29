@@ -165,6 +165,31 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify one central heroine, multiple inward-facing protectors, and the supernatural or identity-proof cue",
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })
+    premise_text = " ".join(str(value or "") for value in (title, genre, promise, wound, logline)).lower()
+    if any(k in premise_text for k in ("horror", "dark secret", "haunted", "pursuer", "hunted mermaid")):
+        concepts.append({
+            "concept_id": "creature_secret_pursuer_mystery",
+            "category": "creature_power_bond",
+            "core_mechanic": "one transformed creature face carries personhood while a distant human threat creates the unanswered secret",
+            "composition": "large wet/scaled/marked creature or hybrid face on one vertical third; small human silhouette, weapon, or searchlight on the opposite third; use environmental water/weather as evidence rather than decorative spectacle",
+            "emotion": "vulnerability, secrecy, dread, and ambiguous personhood rather than simple monster attack",
+            "palette": "dominant cold environmental color with one luminous eye/skin accent and at most one small warm danger counter-accent",
+            "text_direction": "one unresolved secret/witness/debt phrase; do not explain the twist",
+            "mobile_test": "at feed size, viewer can identify transformed face, human threat direction, and mystery without reading small text",
+            "reference_categories_to_study": ["creature_power_bond", "dark_creature_threat"],
+        })
+    if any(k in premise_text for k in ("reborn", "rebirth", "comeback")) and any(k in premise_text for k in ("beauty", "fashion", "designer", "profession", "craft", "boss", "business")):
+        concepts.append({
+            "concept_id": "future_competence_tools",
+            "category": "transformation_rebirth",
+            "core_mechanic": "the reborn professional is shown already commanding the tools and taste-world others have not caught up to",
+            "composition": "protagonist dominant in three-quarter view with one profession-specific tool and one unfinished design/product in hand; luxury/workshop materials form a coherent background rather than random wealth clutter; any romantic figure remains secondary",
+            "emotion": "foresight, authorship, disciplined confidence, and professional vindication rather than empty glamour",
+            "palette": "one controlled luxury pair such as burgundy/gold, teal/brass, or black/ivory with consistent material texture",
+            "text_direction": "short professional rebirth/comeback promise; avoid long vanity claims",
+            "mobile_test": "at feed size, viewer can identify protagonist, tools, and the future design/product she controls",
+            "reference_categories_to_study": ["transformation_rebirth", "general_emotional_drama"],
+        })
     contract = (premise.get("channel_contract") or "").lower()
     if contract in {"creature_economic_melodrama", "romantic_creature_sacrifice_epic"}:
         concepts.append({
@@ -341,6 +366,11 @@ def critique_concept(concept: dict[str, Any]) -> dict[str, Any]:
         risks.append("series, episode, or badge clutter may reduce new-viewer accessibility")
     if any(k in comp for k in ("crowd", "many", "ensemble")):
         risks.append("crowd complexity may reduce mobile readability")
+    if any(k in comp for k in ("neck", "grip", "restraining", "held in place", "possessive hand")) and not any(k in emotion + comp for k in ("consent", "agency", "active choice", "protagonist controls")):
+        risks.append("possessive or restraining body language may read as coercion rather than desire")
+    body_shame_text = " ".join([text, comp, str(concept.get("core_mechanic") or "").lower()])
+    if any(k in body_shame_text for k in ("fat wife", "ugly", "worthless body", "body-shaming")):
+        risks.append("body-shaming shorthand may create cheap spectacle instead of dignified reversal")
     if any(k in emotion for k in ("empty glamour", "generic")):
         risks.append("emotion may not carry story promise")
     score = 0.45 + 0.12 * len(strengths) - 0.09 * len(risks)
