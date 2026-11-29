@@ -79,7 +79,7 @@
     "motif": "camera/stage/pool machinery, clock ticks, lane/stage impact, and narrow breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the love interest becomes a working partner rather than a rescuer",
+    "entry_hook": "enter on the visible consequence of the prior turn — the same crowd now admires the protagonist without recognizing the person it previously humiliated — while the unanswered question remains: if they knew who she was before, would they still look at her this way?",
     "exit_hook": "can she perform being seen without losing control of herself?"
   },
   "failure_checks": [

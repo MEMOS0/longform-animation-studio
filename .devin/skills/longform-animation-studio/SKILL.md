@@ -1155,3 +1155,7 @@ Use `full_runtime_pacing` before production planning. Do not treat dialogue, act
 ## Lighting/Color Arc Rule
 
 Use `lighting_color_arc` before visual production. Never accept lighting that is merely dark, moody, cinematic, or repeatedly decorative. Tie key light, palette, contrast, and visibility to labor, threat, proof, exposure, consent, and the transformation of the opening power world.
+
+## Edit-Hook Causality Rule
+
+Use `edit_hook_causality` before locking scene order. Do not accept generic "what happens next" exits or entries that restart cleanly. Each boundary should reorient the audience through visible prior consequence plus a specific unresolved trust/proof/power/public question, with eventual development or repayment and closure rather than sequel bait.

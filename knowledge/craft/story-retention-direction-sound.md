@@ -227,3 +227,7 @@ Runtime pacing is now checked at minute-map level: continuous scene ranges, vari
 ## Lighting/color arc integration (2026-11-29)
 
 Lighting is now directed as causal visibility rather than polish. Every scene should have structured key light, palette, contrast, visibility motivation, and final light change; lighting should vary with power arenas, avoid unearned golden resolution, shift exposure/legibility at midpoint, keep proof/reconsolidation readable, and transform the opening lighting motif in the ending. Machine gate: `lighting_color_arc` / `studio/lighting_color_arc_integrity.py`.
+
+## Edit-hook causal-chain integration (2026-11-29)
+
+Edit hooks are now treated as audience reorientation infrastructure. Each scene after the opener should enter on the visible consequence of the prior turn while keeping the previous specific unanswered question legible; exits should create specific trust/proof/power/public questions rather than generic cliffhangers; hooks must later develop or repay; and the final hook should close the central material/relational question without sequel bait. Machine gate: `edit_hook_causality` / `studio/edit_hook_causality_integrity.py`.

@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 139,
+  "validator_count": 140,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -417,6 +417,14 @@
       "domain": "institution/procedure/economy",
       "docstring": "Economic-abandonment mutual-aid repair integrity checks.",
       "craft_rule": "Economic abandonment melodrama works when first repair is mutual-aid labor, competence precedes romantic security, purchased rescue is refused, financial truth is procedural, restitution is measurable, and final love includes the rescuer/chosen family inside a freely chosen belonging structure."
+    },
+    {
+      "key": "edit_hook_causality",
+      "function": "evaluate_edit_hook_causality",
+      "module": "studio/edit_hook_causality_integrity.py",
+      "domain": "general",
+      "docstring": "Edit-hook causal chain integrity.",
+      "craft_rule": "Edit hooks are causal orientation, not random cliffhangers: each scene enters on the visible consequence of the prior turn while keeping a specific unresolved question legible; hooks must later develop or repay, and the final hook must answer the central dramatic/material question without sequel bait."
     },
     {
       "key": "education_theft_false_poverty_integrity",

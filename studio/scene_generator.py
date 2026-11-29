@@ -48,7 +48,7 @@ SUBTEXT = [
 ]
 
 
-def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index: int) -> dict[str, Any]:
+def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index: int, previous_sequence: dict[str, Any] | None = None) -> dict[str, Any]:
     object_name = premise.get("meaning_carrier", {}).get("object_or_space", "inherited object")
     motif = premise.get("meaning_carrier", {}).get("sensory_signature") or f"{object_name} contact, material resonance, and restrained breath"
     visual = sequence.get("visual_setpiece", "a status space under pressure")
@@ -365,7 +365,11 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "motif": (sound_override or {}).get("motif", motif),
         },
         "edit_hook": {
-            "entry_hook": f"enter on the immediate consequence of the previous turn: {relationship}",
+            "entry_hook": (
+                f"enter inside {visual}; establish {object_name}, power geography, and the cost of attention before explanation"
+                if index == 1 or not previous_sequence
+                else f"enter on the visible consequence of the prior turn — {previous_sequence.get('turn', 'the power balance changed')} — while the unanswered question remains: {previous_sequence.get('retention_hook', 'what will this cost?')}"
+            ),
             "exit_hook": hook,
         },
         "failure_checks": [
@@ -378,7 +382,12 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
 
 
 def generate_scenes(premise: dict[str, Any], architecture: dict[str, Any]) -> list[dict[str, Any]]:
-    return [scene_from_sequence(seq, premise, i + 1) for i, seq in enumerate(architecture.get("sequences", []))]
+    scenes = []
+    previous = None
+    for i, seq in enumerate(architecture.get("sequences", [])):
+        scenes.append(scene_from_sequence(seq, premise, i + 1, previous))
+        previous = seq
+    return scenes
 
 
 def write_scenes(premise_path: Path, architecture_path: Path, output_dir: Path) -> list[dict[str, Any]]:

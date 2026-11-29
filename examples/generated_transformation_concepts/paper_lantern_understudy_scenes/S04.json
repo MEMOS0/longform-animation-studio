@@ -107,7 +107,7 @@
     "motif": "phone clicks, staircase/pool-gallery resonance, rail touch, and controlled breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the love interest reacts differently because he already knows who she was before visibility",
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist chooses change through training, craft, speech, movement, certification, or authorship rather than instant cosmetic reward — while the unanswered question remains: will the new self survive re-entry into the same public space?",
     "exit_hook": "if they knew who she was before, would they still look at her this way?"
   },
   "failure_checks": [

@@ -9195,3 +9195,24 @@ def test_lighting_color_arc_flags_decorative_template_lighting():
     evaluation = evaluate_lighting_color_arc([scene])
     assert evaluation["score_0_to_1"] < 0.7
     assert evaluation["warnings"]
+
+
+def test_edit_hook_causality_generated_contract_scaffolds_pass():
+    from studio.edit_hook_causality_integrity import evaluate_edit_hook_causality
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_edit_hook_causality(scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_edit_hook_causality_flags_generic_cliffhangers_and_sequel_bait():
+    from studio.edit_hook_causality_integrity import evaluate_edit_hook_causality
+    scenes = [{"scene_id": f"S{i:02d}", "objective": "continue", "turn": "continue", "visual_action": {"first_image": "room", "final_image": "room"}, "edit_hook": {"entry_hook": "scene starts", "exit_hook": "what happens next?"}} for i in range(1, 8)] + [{"scene_id": "S08", "objective": "end", "turn": "end", "visual_action": {"first_image": "room", "final_image": "room"}, "edit_hook": {"entry_hook": "scene starts", "exit_hook": "to be continued"}}]
+    evaluation = evaluate_edit_hook_causality(scenes)
+    assert evaluation["score_0_to_1"] < 0.65
+    assert evaluation["warnings"]
