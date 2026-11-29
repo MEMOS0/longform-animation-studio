@@ -180,3 +180,7 @@ TRU-AI Cinema hit/medium/low analysis is drafted in `knowledge/market/tru-ai-cin
 - Full tests after integration: 792 passed.
 - Continue next with a fresh low-subscriber breakout lead after dedupe; handle new Devin Review findings first if they arrive.
 - Follow-up craft extraction added `knowledge/craft/ordinary-romance-dialogue-consent-craft.md`, converting the Asal zindagi timestamped evidence into sentence/scene-level dialogue rules for permission, confession, care, refusal, family negotiation, nikah consent, and post-marriage intimacy.
+
+## 2026-11-29 Myztra creature-heir checkpoint
+- Completed `UM-Grzz-cbw` hit versus `yDVpPINiWfE` earlier/low dragon-mother variant comparison in `knowledge/market/myztra-creature-heir-consent-hit-low-comparison.md`, with timestamped evidence, sound/pacing metrics, sampled visual continuity notes, package caveats, and thumbnail comparison.
+- Added/wired `studio/consensual_family_romance_integrity.py` improvements and new `studio/creature_heir_consent_guardianship_integrity.py`; tests 794 passed. Low film is a strong anti-overfit counterexample: morally richer consent/guardianship writing but low discovery, denser lore/dialogue, and visual continuity rupture.

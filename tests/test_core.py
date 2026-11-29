@@ -8581,3 +8581,29 @@ def test_consensual_family_romance_integrity():
     assert 'coercion_or_abduction_is_not_redeemed_by_care_alone' in out['checks']
     assert not out['checks']['coercion_or_abduction_is_not_redeemed_by_care_alone']
     assert ev({'logline':'A dragon guards a mountain.'},{},[])['applies'] is False
+
+
+def test_creature_heir_consent_guardianship_integrity():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    good={'logline':'A woman finds a dragon egg, protects and raises the hatchling as a feeling child before ancient lore arrives. She protects him but says the choice is yours and does not own his destiny. The darkness was abandoned and afraid, not born evil. The seal requires light, shadow, consent, and free choice rather than sacrifice. They separate hunger from soul so both worlds can live in peace.','ending':'The dragon heir chooses a future, humans and dragons live in peace, and he is free to live beyond prophecy.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.75, out['warnings']
+    bad={'logline':'A dragon child is only the key and weapon. The guardian controls his destiny and sacrifices his blood because prophecy requires it. The darkness is evil and must be destroyed.','ending':'The child dies completing the prophecy and the king wins.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    assert ev({'logline':'Two rivals open a restaurant.'},{},[])['applies'] is False
+
+
+def test_consensual_family_romance_review_regressions():
+    from studio.consensual_family_romance_integrity import evaluate_consensual_family_romance_integrity as ev
+    base={'logline':'A couple falls in love with family involvement, work routines, repeated meetings, permission, care without debt, and explicit refusal of arranged pressure.','ending':'The families agree.'}
+    one=dict(base); one['ending']='At the wedding he says I accept.'
+    assert not ev(one,{},[])['checks']['marriage_or_commitment_has_explicit_mutual_verbal_consent']
+    two=dict(base); two['ending']='At the wedding she says I do, and then he says I do.'
+    assert ev(two,{},[])['checks']['marriage_or_commitment_has_explicit_mutual_verbal_consent']
+    captor={'logline':'A man kidnaps a woman and forces marriage despite her family refusal. He apologizes, cares for her, and later offers a choice about intimacy, but she remains his captive wife.','ending':'She accepts her life with him.'}
+    assert not ev(captor,{},[])['checks']['coercion_or_abduction_is_not_redeemed_by_care_alone']
+    fantasy={'logline':'A keeper rescues a dragon egg and protects the creature with love, courage, and care.','ending':'The dragon flies free and the valley is safe.'}
+    assert ev(fantasy,{},[])['applies'] is False

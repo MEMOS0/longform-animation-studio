@@ -1078,3 +1078,7 @@ Realistic emotional romances need consent architecture, not just chemistry. Ordi
 ## Ordinary romance dialogue and consent craft
 
 Use `knowledge/craft/ordinary-romance-dialogue-consent-craft.md` when writing realistic emotional romance. Chemistry must preserve refusals, exits, family transparency, non-transactional care, direct rejection of arranged-pressure plots, audible mutual consent, and post-commitment ordinary intimacy. Coercion is a violation requiring release/accountability/free choice, never a foundation redeemed merely by later gentleness.
+
+## Creature-heir consent guardianship
+
+Use `knowledge/market/myztra-creature-heir-consent-hit-low-comparison.md` and `studio/creature_heir_consent_guardianship_integrity.py` for dragon/creature heir fantasy. Bond before lore; heir as feeling child not power object; caretaker protects without owning destiny; consent/free choice replaces child sacrifice; darkness is personalized; light/shadow integrate; ending gives community peace and heir self-authored future.
