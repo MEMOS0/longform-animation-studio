@@ -8747,3 +8747,16 @@ def test_wordless_creature_survival_ending_boolean_and_negation_regressions():
     assert not ev(unsafe,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
     hook_first={'logline':base,'ending':'Not yet safe. Later they escape.'}
     assert not ev(hook_first,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_wordless_creature_survival_resolution_order_station_location_and_safely():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    arch={'ending':'They rescue the hatchling and reach sanctuary safely.'}
+    teaser_scenes=[{'action':'A final teaser asks what is station 9 hiding next.'}]
+    out=ev({'logline':base},arch,teaser_scenes)
+    assert out['checks']['ending_answers_protection_arc_before_franchise_hook']
+    station_location={'logline':base,'ending':'At Station 9 they rescue the hatchling and escape home together.'}
+    assert ev(station_location,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    sanctuary={'logline':base,'ending':'The hatchling reaches sanctuary safely.'}
+    assert ev(sanctuary,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']

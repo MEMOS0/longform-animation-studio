@@ -30,19 +30,21 @@ def evaluate_wordless_creature_survival_legibility(
     if not (creature and survival and visual_contract):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
-    ending_units = scenes[-max(1, min(2, len(scenes))):] if scenes else []
+    final_scene_units = scenes[-max(1, min(2, len(scenes))):] if scenes else []
+    resolution_units = []
     for source in (premise, architecture):
         if isinstance(source, dict):
             for key in ("ending", "ending_payoff", "resolution", "final_act", "final_image"):
                 if key in source:
-                    ending_units.append(source[key])
+                    resolution_units.append(source[key])
     if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
-        ending_units.append(architecture["sequences"][-1])
+        resolution_units.append(architecture["sequences"][-1])
+    ending_units = resolution_units + final_scene_units
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
-    hook_match = re.search(r"sequel|to be continued|not yet|mystery remains|station \d+|what is .* hiding|hook", ending)
+    hook_match = re.search(r"sequel|to be continued|not yet|mystery remains|what is station \d+ hiding|station \d+ (?:mystery|secret)|what is .* hiding|hook", ending)
     hooks = bool(hook_match)
-    closure_pattern = r"\b(?:safe|saved|rescued|free|home|together|protected|bond|trust|released?|escape(?:d)?)\b"
+    closure_pattern = r"\b(?:safe|safely|saved|rescued|free|home|together|protected|bond|trust|released?|escape(?:d)?|sanctuary)\b"
 
     def affirmative_closure_match() -> re.Match[str] | None:
         for match in re.finditer(closure_pattern, ending):
