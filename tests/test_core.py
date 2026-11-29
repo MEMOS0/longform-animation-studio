@@ -9660,3 +9660,19 @@ def test_piped_ranged_chunk_cache_is_stream_specific(tmp_path, monkeypatch):
     dl.download_ranged('https://maxtube-proxy.lawrie.co.nz/videoplayback?two=2',target,5,workers=1,chunk_size=5)
     second=sorted(p.name for p in tmp_path.glob('vid.mp4.*.chunks'))
     assert first and second and first[0]!=second[0]
+
+
+
+def test_piped_archive_preserves_valid_metadata_when_assets_fail(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    def fake_get(url, timeout=45):
+        return {'duration':123,'views':456,'title':'Fresh Title','subtitles':[],'videoStreams':[{'url':'https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x','videoOnly':False,'contentLength':100}]}
+    def fail_download(url,target,retries=3):
+        raise OSError('proxy rejected')
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    monkeypatch.setattr(dl,'download_file',fail_download)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=False,api_bases=['https://first.invalid'])
+    assert out['ok'] is False
+    assert out['metadata_saved'] is True
+    metadata=(tmp_path/'raw/vid.piped.json').read_text(encoding='utf8')
+    assert 'Fresh Title' in metadata and '"duration": 123' in metadata

@@ -158,6 +158,8 @@ def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = 
     media_dir.mkdir(parents=True, exist_ok=True)
     meta_path = raw_dir / f"{video_id}.piped.json"
     errors = []
+    best_metadata = None
+    best_api = ""
 
     for api_base in (api_bases or [API]):
         api_base = api_base.rstrip('/')
@@ -166,6 +168,8 @@ def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = 
             invalid = stream_metadata_error(data)
             if invalid:
                 raise ValueError(invalid)
+            best_metadata = data
+            best_api = api_base
             result = {"video_id": video_id, "ok": True, "metadata_path": str(meta_path), "duration": data.get("duration"), "views": data.get("views"), "api_base": api_base}
 
             subtitles = data.get("subtitles") or []
@@ -209,6 +213,18 @@ def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = 
             return result
         except Exception as exc:
             errors.append(f"{api_base}: {exc!r}")
+    if best_metadata is not None:
+        meta_path.write_text(json.dumps(best_metadata, ensure_ascii=False, indent=2), encoding="utf-8")
+        return {
+            "video_id": video_id,
+            "ok": False,
+            "error": "; ".join(errors),
+            "metadata_path": str(meta_path),
+            "metadata_saved": True,
+            "duration": best_metadata.get("duration"),
+            "views": best_metadata.get("views"),
+            "api_base": best_api,
+        }
     return {"video_id": video_id, "ok": False, "error": "; ".join(errors)}
 
 
