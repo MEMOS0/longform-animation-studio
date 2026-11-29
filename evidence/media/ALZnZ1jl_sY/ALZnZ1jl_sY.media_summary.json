@@ -20,13 +20,13 @@
   "shot_length_p90_seconds": 84.0,
   "visual_motion_mean": 0.10116897287600962,
   "visual_brightness_mean": 0.20452074538375642,
-  "dialogue_cues": 42,
+  "dialogue_cues": 39,
   "narrative_markers": {
     "first_conflict_language": null,
     "first_power_or_identity_language": null,
     "first_care_or_belonging_language": null,
     "dialogue_words_per_minute": [
-      19,
+      18,
       16,
       19,
       25,
@@ -35,8 +35,8 @@
       13,
       18,
       7,
+      2,
       4,
-      5,
       8,
       5,
       8,
@@ -44,7 +44,7 @@
       14,
       2
     ],
-    "cue_count": 42
+    "cue_count": 39
   },
   "terminal_static_segment": {
     "start_seconds": 981,
@@ -216,7 +216,7 @@
         "end": 560,
         "duration_seconds": 20,
         "mode": "action_or_event_dense",
-        "mean_dialogue_words": 1.0,
+        "mean_dialogue_words": 0.0,
         "mean_rms": 0.03525,
         "mean_onsets_per_second": 4.15,
         "mean_silence_ratio": 0.3978
@@ -337,8 +337,8 @@
         "rms_mean": 0.07071,
         "onsets_per_second": 7.1,
         "silence_ratio": 0.0415,
-        "dialogue_word_count": 3,
-        "dialogue_excerpt": "What's that? No!"
+        "dialogue_word_count": 2,
+        "dialogue_excerpt": "What's that?"
       },
       {
         "start": 260,
@@ -456,5 +456,19 @@
     "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
   },
   "machine_transcript_cues": 42,
-  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim"
+  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
+  "machine_transcript_used_for_dialogue": true,
+  "machine_transcript_quality": {
+    "status": "usable_machine_evidence",
+    "dialogue_evidence_reliable": true,
+    "cue_count": 42,
+    "substantive_cue_count": 39,
+    "cues_per_minute": 2.3423,
+    "words_per_cue": 3.7949,
+    "unique_line_ratio": 0.6923,
+    "top_line_share": 0.1795,
+    "short_cue_ratio": 0.4103,
+    "vocabulary_diversity": 0.6149,
+    "flags": []
+  }
 }

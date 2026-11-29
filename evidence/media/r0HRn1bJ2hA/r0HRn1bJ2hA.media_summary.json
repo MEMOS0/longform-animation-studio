@@ -27,7 +27,7 @@
   "shot_length_p90_seconds": 77.00000000000003,
   "visual_motion_mean": 0.08938044649948523,
   "visual_brightness_mean": 0.30375161198792655,
-  "dialogue_cues": 189,
+  "dialogue_cues": 188,
   "narrative_markers": {
     "first_conflict_language": {
       "time": 2278.0,
@@ -80,8 +80,8 @@
       23,
       15,
       15,
-      19,
-      30,
+      18,
+      29,
       48,
       19,
       40,
@@ -106,7 +106,7 @@
       12,
       6
     ],
-    "cue_count": 189
+    "cue_count": 188
   },
   "machine_transcript_cues": 189,
   "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
@@ -546,7 +546,7 @@
         "end": 2340,
         "duration_seconds": 70,
         "mode": "mixed",
-        "mean_dialogue_words": 10.857,
+        "mean_dialogue_words": 10.714,
         "mean_rms": 0.08916,
         "mean_onsets_per_second": 5.043,
         "mean_silence_ratio": 0.0005
@@ -556,7 +556,7 @@
         "end": 2440,
         "duration_seconds": 90,
         "mode": "dialogue_forward",
-        "mean_dialogue_words": 18.333,
+        "mean_dialogue_words": 18.222,
         "mean_rms": 0.02098,
         "mean_onsets_per_second": 2.867,
         "mean_silence_ratio": 0.3351
@@ -1028,5 +1028,19 @@
     "edge_density_range": 0.07798960246145725,
     "colorfulness_range": 0.2425209879875183,
     "dialogue_evidence_available": true
+  },
+  "machine_transcript_used_for_dialogue": true,
+  "machine_transcript_quality": {
+    "status": "usable_machine_evidence",
+    "dialogue_evidence_reliable": true,
+    "cue_count": 189,
+    "substantive_cue_count": 188,
+    "cues_per_minute": 3.0104,
+    "words_per_cue": 7.9202,
+    "unique_line_ratio": 0.9574,
+    "top_line_share": 0.016,
+    "short_cue_ratio": 0.1277,
+    "vocabulary_diversity": 0.2754,
+    "flags": []
   }
 }

@@ -20,18 +20,18 @@
   "shot_length_p90_seconds": 81.30000000000001,
   "visual_motion_mean": 0.12515351900594607,
   "visual_brightness_mean": 0.3604101024120877,
-  "dialogue_cues": 52,
+  "dialogue_cues": 29,
   "narrative_markers": {
     "first_conflict_language": null,
     "first_power_or_identity_language": null,
     "first_care_or_belonging_language": null,
     "dialogue_words_per_minute": [
-      17,
-      23,
-      20,
+      15,
+      15,
+      12,
       28,
-      13,
-      6,
+      8,
+      5,
       28,
       5,
       11,
@@ -42,7 +42,7 @@
       17,
       21
     ],
-    "cue_count": 52
+    "cue_count": 29
   },
   "terminal_static_segment": {
     "start_seconds": 814,
@@ -64,8 +64,8 @@
     "window_count": 89,
     "mode_seconds": {
       "sparse_reconsolidation": 103,
-      "mixed": 350,
-      "action_or_event_dense": 340,
+      "mixed": 330,
+      "action_or_event_dense": 360,
       "dialogue_forward": 90
     },
     "segments": [
@@ -81,30 +81,40 @@
       },
       {
         "start": 20,
-        "end": 60,
-        "duration_seconds": 40,
+        "end": 50,
+        "duration_seconds": 30,
         "mode": "mixed",
-        "mean_dialogue_words": 7.0,
-        "mean_rms": 0.03889,
-        "mean_onsets_per_second": 4.85,
-        "mean_silence_ratio": 0.0112
+        "mean_dialogue_words": 7.667,
+        "mean_rms": 0.04018,
+        "mean_onsets_per_second": 5.067,
+        "mean_silence_ratio": 0.0
       },
       {
-        "start": 90,
-        "end": 110,
+        "start": 50,
+        "end": 70,
         "duration_seconds": 20,
-        "mode": "mixed",
-        "mean_dialogue_words": 7.5,
-        "mean_rms": 0.02701,
-        "mean_onsets_per_second": 4.75,
-        "mean_silence_ratio": 0.1022
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 1.5,
+        "mean_rms": 0.02569,
+        "mean_onsets_per_second": 5.4,
+        "mean_silence_ratio": 0.1262
+      },
+      {
+        "start": 80,
+        "end": 100,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.01581,
+        "mean_onsets_per_second": 6.45,
+        "mean_silence_ratio": 0.1949
       },
       {
         "start": 140,
         "end": 160,
         "duration_seconds": 20,
         "mode": "action_or_event_dense",
-        "mean_dialogue_words": 0.5,
+        "mean_dialogue_words": 0.0,
         "mean_rms": 0.01357,
         "mean_onsets_per_second": 6.55,
         "mean_silence_ratio": 0.2348
@@ -114,7 +124,7 @@
         "end": 200,
         "duration_seconds": 30,
         "mode": "dialogue_forward",
-        "mean_dialogue_words": 12.667,
+        "mean_dialogue_words": 12.0,
         "mean_rms": 0.01691,
         "mean_onsets_per_second": 3.633,
         "mean_silence_ratio": 0.3898
@@ -134,7 +144,7 @@
         "end": 270,
         "duration_seconds": 50,
         "mode": "action_or_event_dense",
-        "mean_dialogue_words": 1.0,
+        "mean_dialogue_words": 0.0,
         "mean_rms": 0.01489,
         "mean_onsets_per_second": 5.26,
         "mean_silence_ratio": 0.4204
@@ -154,7 +164,7 @@
         "end": 340,
         "duration_seconds": 30,
         "mode": "action_or_event_dense",
-        "mean_dialogue_words": 0.333,
+        "mean_dialogue_words": 0.0,
         "mean_rms": 0.025,
         "mean_onsets_per_second": 2.7,
         "mean_silence_ratio": 0.0298
@@ -351,8 +361,8 @@
         "rms_mean": 0.04288,
         "onsets_per_second": 2.9,
         "silence_ratio": 0.0,
-        "dialogue_word_count": 13,
-        "dialogue_excerpt": "MUSIC Cover your faces! Hold the little one close. I have you, Tiziri."
+        "dialogue_word_count": 12,
+        "dialogue_excerpt": "Cover your faces! Hold the little one close. I have you, Tiziri."
       },
       {
         "start": 590,
@@ -380,8 +390,8 @@
         "rms_mean": 0.01496,
         "onsets_per_second": 6.3,
         "silence_ratio": 0.1917,
-        "dialogue_word_count": 9,
-        "dialogue_excerpt": "Eat, child. You are safe with us now. Aaaah!"
+        "dialogue_word_count": 8,
+        "dialogue_excerpt": "Eat, child. You are safe with us now."
       },
       {
         "start": 620,
@@ -407,12 +417,26 @@
         "rms_mean": 0.01753,
         "onsets_per_second": 6.4,
         "silence_ratio": 0.0447,
-        "dialogue_word_count": 12,
-        "dialogue_excerpt": "At Tazroot Market, Father's tray will feed us for weeks. Aaaah! Aaaah!"
+        "dialogue_word_count": 10,
+        "dialogue_excerpt": "At Tazroot Market, Father's tray will feed us for weeks."
       }
     ],
     "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
   },
   "machine_transcript_cues": 52,
-  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim"
+  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
+  "machine_transcript_used_for_dialogue": true,
+  "machine_transcript_quality": {
+    "status": "usable_machine_evidence",
+    "dialogue_evidence_reliable": true,
+    "cue_count": 52,
+    "substantive_cue_count": 29,
+    "cues_per_minute": 1.9706,
+    "words_per_cue": 6.1034,
+    "unique_line_ratio": 0.8276,
+    "top_line_share": 0.1724,
+    "short_cue_ratio": 0.069,
+    "vocabulary_diversity": 0.6158,
+    "flags": []
+  }
 }

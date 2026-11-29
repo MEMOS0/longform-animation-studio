@@ -739,5 +739,19 @@
     "edge_density_range": 0.02686190401436761,
     "colorfulness_range": 0.13511571008712053,
     "dialogue_evidence_available": true
+  },
+  "machine_transcript_used_for_dialogue": true,
+  "machine_transcript_quality": {
+    "status": "usable_machine_evidence",
+    "dialogue_evidence_reliable": true,
+    "cue_count": 82,
+    "substantive_cue_count": 82,
+    "cues_per_minute": 2.5854,
+    "words_per_cue": 5.9146,
+    "unique_line_ratio": 0.8171,
+    "top_line_share": 0.061,
+    "short_cue_ratio": 0.0244,
+    "vocabulary_diversity": 0.3979,
+    "flags": []
   }
 }

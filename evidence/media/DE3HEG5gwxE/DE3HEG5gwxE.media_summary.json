@@ -653,5 +653,19 @@
     "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
   },
   "machine_transcript_cues": 124,
-  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim"
+  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
+  "machine_transcript_used_for_dialogue": true,
+  "machine_transcript_quality": {
+    "status": "usable_machine_evidence",
+    "dialogue_evidence_reliable": true,
+    "cue_count": 124,
+    "substantive_cue_count": 124,
+    "cues_per_minute": 3.7863,
+    "words_per_cue": 5.75,
+    "unique_line_ratio": 0.9516,
+    "top_line_share": 0.0323,
+    "short_cue_ratio": 0.1532,
+    "vocabulary_diversity": 0.453,
+    "flags": []
+  }
 }

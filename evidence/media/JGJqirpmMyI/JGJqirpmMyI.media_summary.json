@@ -22,7 +22,7 @@
   "shot_length_p90_seconds": 78.19999999999999,
   "visual_motion_mean": 0.0764402338210631,
   "visual_brightness_mean": 0.20325007175311818,
-  "dialogue_cues": 118,
+  "dialogue_cues": 116,
   "narrative_markers": {
     "first_conflict_language": null,
     "first_power_or_identity_language": {
@@ -54,8 +54,8 @@
       13,
       29,
       26,
-      10,
-      24,
+      9,
+      22,
       23,
       27,
       37,
@@ -63,7 +63,7 @@
       22,
       3
     ],
-    "cue_count": 118
+    "cue_count": 116
   },
   "machine_transcript_cues": 118,
   "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
@@ -353,7 +353,7 @@
         "end": 1270,
         "duration_seconds": 20,
         "mode": "action_or_event_dense",
-        "mean_dialogue_words": 1.5,
+        "mean_dialogue_words": 0.0,
         "mean_rms": 0.16492,
         "mean_onsets_per_second": 5.45,
         "mean_silence_ratio": 0.1677
@@ -363,7 +363,7 @@
         "end": 1310,
         "duration_seconds": 40,
         "mode": "mixed",
-        "mean_dialogue_words": 8.5,
+        "mean_dialogue_words": 8.25,
         "mean_rms": 0.16662,
         "mean_onsets_per_second": 6.325,
         "mean_silence_ratio": 0.0016
@@ -456,8 +456,8 @@
         "rms_mean": 0.18867,
         "onsets_per_second": 8.2,
         "silence_ratio": 0.0,
-        "dialogue_word_count": 6,
-        "dialogue_excerpt": "No! No, you shouldn't have come."
+        "dialogue_word_count": 5,
+        "dialogue_excerpt": "No, you shouldn't have come."
       },
       {
         "start": 1660,
@@ -605,5 +605,19 @@
     "edge_density_range": 0.02364856363965373,
     "colorfulness_range": 0.18135866516968235,
     "dialogue_evidence_available": true
+  },
+  "machine_transcript_used_for_dialogue": true,
+  "machine_transcript_quality": {
+    "status": "usable_machine_evidence",
+    "dialogue_evidence_reliable": true,
+    "cue_count": 118,
+    "substantive_cue_count": 116,
+    "cues_per_minute": 4.2084,
+    "words_per_cue": 4.6293,
+    "unique_line_ratio": 0.8793,
+    "top_line_share": 0.0517,
+    "short_cue_ratio": 0.25,
+    "vocabulary_diversity": 0.4432,
+    "flags": []
   }
 }

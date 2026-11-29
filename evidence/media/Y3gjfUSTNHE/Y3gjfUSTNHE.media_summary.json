@@ -21,7 +21,7 @@
   "shot_length_p90_seconds": 67.60000000000002,
   "visual_motion_mean": 0.09970654377623603,
   "visual_brightness_mean": 0.27898293932887913,
-  "dialogue_cues": 175,
+  "dialogue_cues": 173,
   "narrative_markers": {
     "first_conflict_language": {
       "time": 420.59999999999997,
@@ -57,11 +57,11 @@
       36,
       46,
       13,
-      14,
+      12,
       34,
       21
     ],
-    "cue_count": 175
+    "cue_count": 173
   },
   "terminal_static_segment": {
     "start_seconds": 1446,
@@ -82,9 +82,9 @@
     "dialogue_evidence_available": true,
     "window_count": 145,
     "mode_seconds": {
-      "action_or_event_dense": 360,
+      "action_or_event_dense": 370,
       "dialogue_forward": 460,
-      "mixed": 520,
+      "mixed": 510,
       "sparse_reconsolidation": 110
     },
     "segments": [
@@ -370,21 +370,21 @@
       },
       {
         "start": 1270,
-        "end": 1300,
-        "duration_seconds": 30,
+        "end": 1290,
+        "duration_seconds": 20,
         "mode": "mixed",
-        "mean_dialogue_words": 6.0,
-        "mean_rms": 0.06184,
-        "mean_onsets_per_second": 4.933,
-        "mean_silence_ratio": 0.0043
+        "mean_dialogue_words": 7.0,
+        "mean_rms": 0.05497,
+        "mean_onsets_per_second": 4.95,
+        "mean_silence_ratio": 0.0064
       },
       {
-        "start": 1300,
+        "start": 1290,
         "end": 1320,
-        "duration_seconds": 20,
+        "duration_seconds": 30,
         "mode": "action_or_event_dense",
-        "mean_dialogue_words": 1.5,
-        "mean_rms": 0.05225,
+        "mean_dialogue_words": 1.0,
+        "mean_rms": 0.06003,
         "mean_onsets_per_second": 4.9,
         "mean_silence_ratio": 0.0
       },
@@ -443,8 +443,8 @@
         "rms_mean": 0.03776,
         "onsets_per_second": 6.5,
         "silence_ratio": 0.0,
-        "dialogue_word_count": 2,
-        "dialogue_excerpt": "No! Ahh!"
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
       },
       {
         "start": 160,
@@ -472,8 +472,8 @@
         "rms_mean": 0.07559,
         "onsets_per_second": 4.9,
         "silence_ratio": 0.0,
-        "dialogue_word_count": 4,
-        "dialogue_excerpt": "Just cloth, sir. No!"
+        "dialogue_word_count": 3,
+        "dialogue_excerpt": "Just cloth, sir."
       },
       {
         "start": 1300,
@@ -481,8 +481,8 @@
         "rms_mean": 0.06675,
         "onsets_per_second": 3.3,
         "silence_ratio": 0.0,
-        "dialogue_word_count": 1,
-        "dialogue_excerpt": "No!"
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
       },
       {
         "start": 1270,
@@ -553,5 +553,19 @@
     "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
   },
   "machine_transcript_cues": 175,
-  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim"
+  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
+  "machine_transcript_used_for_dialogue": true,
+  "machine_transcript_quality": {
+    "status": "usable_machine_evidence",
+    "dialogue_evidence_reliable": true,
+    "cue_count": 175,
+    "substantive_cue_count": 173,
+    "cues_per_minute": 7.2419,
+    "words_per_cue": 4.2832,
+    "unique_line_ratio": 0.9191,
+    "top_line_share": 0.0173,
+    "short_cue_ratio": 0.2717,
+    "vocabulary_diversity": 0.4359,
+    "flags": []
+  }
 }
