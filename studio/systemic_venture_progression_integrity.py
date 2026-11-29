@@ -19,13 +19,23 @@ def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _opening_evidence(value: Any) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return "\n".join(_opening_evidence(v) for k, v in value.items() if "question" not in str(k).lower())
+    if isinstance(value, list):
+        return "\n".join(_opening_evidence(v) for v in value)
+    return "" if value is None else str(value)
+
+
 def evaluate_systemic_venture_progression_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     system = bool(
         re.search(
-            r"\b(?:billionaire|dream girl|youth reboot|life reversal|reboot|buffet|cultivation|venture)\s+system\b|\bsystem\s+(?:activated|host|linked|reward|rule|detected)\b|cashback received|system multiplies",
+            r"\b(?:billionaire|dream girl|youth reboot|life reversal|reboot|buffet|cultivation|venture|upgrade)\s+system\b|\bsystem\s+(?:activated|host|linked|reward|rule|detected)\b|cashback received|system multiplies",
             full,
         )
         or any(
@@ -41,13 +51,14 @@ def evaluate_systemic_venture_progression_integrity(
     opening_units = scenes[: max(1, min(3, len(scenes)))] if scenes else []
     if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
         opening_units.extend(architecture["sequences"][:2])
+    premise_opening = ""
     if isinstance(premise, dict):
-        opening_units.extend(
-            premise[key]
+        premise_opening = "\n".join(
+            _opening_evidence(premise[key])
             for key in ("opening_event", "opening", "first_10_seconds", "first_60_seconds", "first_5_minutes")
             if key in premise
         )
-    opening = (_text(opening_units) or full[: max(1, len(full) // 4)]).lower()
+    opening = ("\n".join(part for part in [_text(opening_units), premise_opening] if part) or full[: max(1, len(full) // 4)]).lower()
     ending_units = scenes[-max(1, min(3, len(scenes))):] if scenes else []
     if isinstance(architecture, dict):
         for key in ("ending", "ending_payoff", "resolution", "final_act"):

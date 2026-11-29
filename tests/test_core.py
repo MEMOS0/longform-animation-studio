@@ -8339,3 +8339,16 @@ def test_incapacitated_validator_rejects_negated_or_unrelated_violation_language
     for suffix in ['There is no violation of his bodily autonomy.','Someone calls about an unrelated copyright violation.']:
       out=ev({'logline':base+suffix,'ending':'They move.'},{},[])
       assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False, suffix
+
+
+def test_systemic_venture_upgrade_system_dramatic_question_and_affection_regressions():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    upgrade={'logline':'An upgrade system grants company shares for deliveries.','opening_event':{'first_60_seconds':'Dumped and broke, he completes a delivery mission and unlocks a visible company share reward.','dramatic_question':'Will he be fired and lose the car reward?'},'ending':'He chooses genuine affection above fortune and independent ownership; the system becomes dormant.'}
+    out=ev(upgrade,{},[])
+    assert out['applies'] is True
+    assert out['checks']['opening_establishes_exclusion_before_system_reward'] is True
+    assert out['checks']['resolution_answers_self_worth_beyond_money'] is True
+    question_only={'logline':'An upgrade system grants company shares.','opening_event':{'dramatic_question':'Will he be fired and receive a car reward?'},'ending':'He wins.'}
+    out=ev(question_only,{},[])
+    assert not out['checks']['opening_establishes_exclusion_before_system_reward']
+    assert not out['checks']['first_reward_is_visible_concrete_and_fast']

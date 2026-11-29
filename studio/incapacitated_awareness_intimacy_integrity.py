@@ -61,10 +61,10 @@ def _reproductive_event_contexts(text: str, reproductive_pattern: str) -> list[s
 
 
 def _has_consent_condemnation(context: str) -> bool:
-    direct = r"cannot consent|can't consent|without consent|violation of consent|violation of (?:his|her|their|bodily)|bodily autonomy|that(?:'s| is) a violation|this is a violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet"
+    direct = r"cannot consent|can't consent|without consent|violation of consent|violation of (?:his|her|their|bodily)|that(?:'s| is) a violation|this is a violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet"
     for match in re.finditer(direct, context):
         prefix = context[max(0, match.start() - 12):match.start()]
-        if re.search(r"no\s+$", prefix):
+        if re.search(r"\bno\s+$", prefix):
             continue
         return True
     return bool(
