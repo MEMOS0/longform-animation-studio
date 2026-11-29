@@ -874,3 +874,22 @@ Veylora integration completed and pushed in `9975b8c`: `knowledge/market/veylora
 Bills Films integration completed and pushed in `84b333d`: `knowledge/market/billsfilms-serialized-vertical-compilation-hit-medium-low-comparison.md`, all three platform subtitle JSONLs, full derived media evidence, thumbnails, channel archive, and skill doctrine. Full tests 722 passed before integration commit. Critical format finding: all three are vertical 202x360 serialized/microdrama compilations with exactly 225 seconds of terminal static subscribe filler. Raw container runtimes are inflated: hit `urn7J81yp_Q` 116.2m container / about 112.4m narrative; medium `XZpkPT9JoaI` 58.7m / 54.9m; low `QvWbWBous34` 69.4m / 65.7m. `studio.media_analysis.terminal_static_segment` now detects trailing same-shot low-dialogue terminal segments, with tests. Do not compare raw runtime or treat filler as story/ending craft.
 
 Review status: repeated thumbnail-regex rounds were fixed through `cdaf312`; review may now be running on `84b333d`. Handle it first if a notification exists. Then continue fresh low-subscriber breakout scanning. Exploratory uncommitted channel archives `data/processed/danush_channel_videos.json` and `data/processed/lennard_channel_videos.json` may remain; Lennard is tutorial/creator channel, not ideal fiction corpus. Do not treat inventory mention as coverage. User instruction remains continue without stopping.
+
+## 2026-11-29 Odin packaging experiment checkpoint
+
+Latest pushed commit: `834bd60436bb05d85cc5ab2731be8493b50991d5` on `devin/1795869000-drama-spotlight-exit-autonomy`. Tests: 723 passed. PR #9 remains open; do not merge unless instructed.
+
+Completed since Veylora/Bills checkpoint:
+- Odin Drama channel archive collected: `data/processed/odindrama_channel_videos.json`.
+- Dragon-daughter natural experiment documented in `knowledge/market/odindrama-dragon-daughter-packaging-natural-experiment.md`.
+- Hit repackage `-CmUqMydh5E` (72k/5d) and earlier low duplicate `I0_5F2mvMXs` (1.3k/11d) verified as near-identical copies: same duration/frame count, 0.927 subtitle sequence similarity, visually matching sampled frames. Therefore performance difference is packaging/distribution evidence, not story-quality evidence.
+- Hit thumbnail foregrounds father/daughter recognition (“Dad, I'm Your Dragon Daughter!”), while low duplicate foregrounds appetite spectacle (“She Ate All the Dragons' Food”). This is evidence for kinship-recognition packaging, not proof of CTR causality.
+- Hit/medium videos analyzed end-to-end with sampled contact sheets, second-resolution machine profiles, platform subtitles, thumbnails, duplicate-frame comparison, and report archived. Medium `Czvjo6yZwLg` has strong trial/sister restoration craft but more generic adult power/romance packaging.
+- Skill updated with “Kinship-recognition packaging doctrine”.
+- Terminal-static detector hardened twice: static suffix after fades, and no filler classification without caption/dialogue evidence. Review findings triaged through commit `70ee97c`; a newer review may be running on `834bd60` or later.
+
+Immediate next work:
+1. Handle any Devin Review findings for latest PR head first.
+2. Continue fresh low-subscriber breakout scan/dedupe. Prior scan still leaves `-5YdZLLKMqY` as an apparently uncovered strong lead; verify exact coverage before analyzing.
+3. Consider whether kinship-recognition packaging should be encoded into `studio/thumbnail_concepts.py`; do not regex-patch unless the mechanism can be represented cleanly.
+4. Uncommitted scan refreshes and unrelated `danush_channel_videos.json`/`lennard_channel_videos.json` files may exist in worktree; inspect before committing.
