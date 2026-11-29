@@ -1194,7 +1194,7 @@ Check shot function, not only shot length: dialogue requires reaction/listening 
 
 ### Production lane allocation
 
-Use cost lanes deliberately: draft/mid for blocking and ordinary dialogue/reaction coverage, hero only for spectacle, proof-critical inserts, payoff images, complex motion, or continuity-critical transformation. Validate lane allocation before any generation; this is planning intelligence, never permission to spend.
+Use cost lanes deliberately: draft/mid for blocking and ordinary dialogue/reaction coverage, hero only for spectacle, proof-critical inserts, payoff images, complex motion, or continuity-critical transformation. Validate both shot count and planned seconds before any generation: a few long hero shots can consume more budget than many short ones. This is planning intelligence, never permission to spend.
 
 ### BingeClip child-truth melodrama evidence
 

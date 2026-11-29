@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 lane-seconds skill documentation
+
+Latest small production-system update: skill documentation now explicitly says lane allocation must validate both shot count and planned seconds, because a few long hero shots can consume more budget than many short shots. Targeted production-lane tests pass. Dreamy love life remains blocked; do not fake analysis. Next: commit/push this documentation, then continue production intelligence or another access path after context rotation. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 Dreamy access retry failed
 
 Dreamy love life remains unanalyzed. Chrome was relaunched with the persistent browser profile and `tools/export_browser_cookies_cdp.py` successfully exported cookies (`cookie_rows_written: 7`, no secret values printed), but yt-dlp still returns “Sign in to confirm you’re not a bot” for `BHPmjysCdQE`; Piped already returned HTTP 500 for all three selected videos. Do not fake analysis. Next best use of context: either try a different lawful access path later or continue production-system work / choose another uncovered candidate after dedupe. Latest pushed commit before this checkpoint will include this note. If rotation corrupts refs, repair using latest full SHA.
