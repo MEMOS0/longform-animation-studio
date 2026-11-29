@@ -8331,3 +8331,11 @@ def test_vehicle_validator_ignores_cable_car_transformation_romance():
     from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
     premise=json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json',encoding='utf8'))
     assert ev(premise,{},[])['applies'] is False
+
+
+def test_incapacitated_validator_rejects_negated_or_unrelated_violation_language():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. '
+    for suffix in ['There is no violation of his bodily autonomy.','Someone calls about an unrelated copyright violation.']:
+      out=ev({'logline':base+suffix,'ending':'They move.'},{},[])
+      assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False, suffix

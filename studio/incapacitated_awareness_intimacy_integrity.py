@@ -60,6 +60,21 @@ def _reproductive_event_contexts(text: str, reproductive_pattern: str) -> list[s
     return contexts
 
 
+def _has_consent_condemnation(context: str) -> bool:
+    direct = r"cannot consent|can't consent|without consent|violation of consent|violation of (?:his|her|their|bodily)|bodily autonomy|that(?:'s| is) a violation|this is a violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet"
+    for match in re.finditer(direct, context):
+        prefix = context[max(0, match.start() - 12):match.start()]
+        if re.search(r"no\s+$", prefix):
+            continue
+        return True
+    return bool(
+        re.search(
+            r"calls?\s+(?:her|his|their|this|that|the)?\s*(?:plan|use|using|breeding|coercion|exploitation).{0,50}violation",
+            context,
+        )
+    )
+
+
 def _ending_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], full: str) -> str:
     parts: list[str] = []
 
@@ -123,13 +138,7 @@ def evaluate_incapacitated_awareness_intimacy_integrity(
         ),
         "nonconsensual_intimate_or_reproductive_use_is_marked_as_violation": (
             not reproductive_or_intimate_use
-            or all(
-                re.search(
-                    r"cannot consent|can't consent|without consent|that(?:'s| is) a violation|this is a violation|violation of consent|violation of (?:his|her|their|bodily)|bodily autonomy|calls?.{0,50}violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet",
-                    context,
-                )
-                for context in active_reproductive_contexts
-            )
+            or all(_has_consent_condemnation(context) for context in active_reproductive_contexts)
         ),
         "intimacy_or_reproduction_waits_for_capacity_and_mutual_choice": bool(
             _object_linked_choice(
