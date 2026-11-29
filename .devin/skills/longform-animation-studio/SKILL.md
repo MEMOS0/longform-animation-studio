@@ -988,3 +988,8 @@ For contemporary contract/caregiving melodrama, sound intensity should track soc
 ## Guardian-bond sound alternation doctrine
 
 For creature/guardian fantasy, alternate loud rescue/threat spectacle with quiet motive, consent, home-stakes, and kinship scenes. Loudness can sell scale, but quiet dialogue must supply why the creature matters. If action/event density consumes every scene, protection becomes spectacle without stakes; if every scene stays quiet, the creature/world promise disappears. Evaluate machine sound arcs only after accounting for missing or machine-generated dialogue evidence. Evidence: `knowledge/market/artilleon-guardian-bond-consent-rules-hit-low-comparison.md`.
+
+
+## Cross-format sound-envelope planning doctrine
+
+Choose a sound envelope from the story's evidence system, not from a generic genre label. Contemporary caregiving/class melodrama can sustain very high dialogue-forward runtime because social revelation and consent are the action. Folk ecological hits may be mostly mixed/dialogue-forward even when mythic imagery is present. Guardian fantasy can support substantial action/event density, but oath, restraint, sacrifice, and aftermath must remain legible as quieter dialogue islands. Constructive sci-fi sequels may deliberately shift from survival/action density toward procedural mystery and social integration. These envelopes are descriptive reference patterns, not retention targets. Evidence: `knowledge/craft/sound-mode-format-archetypes.md`.
