@@ -29,6 +29,12 @@ INVENTORY_FILES = {
     "fresh-breakout-scan.json",
     "fresh_breakout_scan.json",
 }
+INVENTORY_NAME_PARTS = ("candidate", "scan", "queue", "dedupe", "inventory")
+
+
+def is_inventory_file(path: Path) -> bool:
+    name = path.name.lower()
+    return path.name in INVENTORY_FILES or any(part in name for part in INVENTORY_NAME_PARTS)
 
 LOW_TARGET_PATTERNS = re.compile(
     r"hollywood english full hd|full action thriller movie in english|free movie|movie library|lifetime|"
@@ -74,8 +80,8 @@ def _display_path(path: Path) -> str:
 def coverage_index(knowledge_dir: Path, video_ids: list[str]) -> dict[str, list[str]]:
     wanted = set(video_ids)
     coverage = {vid: [] for vid in video_ids}
-    for path in sorted(knowledge_dir.glob("*.md")) + sorted(knowledge_dir.glob("*.json")):
-        if path.name in INVENTORY_FILES:
+    for path in sorted(knowledge_dir.rglob("*.md")) + sorted(knowledge_dir.rglob("*.json")):
+        if is_inventory_file(path):
             continue
         try:
             text = path.read_text(encoding="utf-8", errors="ignore")
@@ -84,6 +90,22 @@ def coverage_index(knowledge_dir: Path, video_ids: list[str]) -> dict[str, list[
         for vid in wanted:
             if vid in text:
                 coverage[vid].append(_display_path(path))
+    return coverage
+
+
+def channel_coverage_index(knowledge_dir: Path, channels: list[str]) -> dict[str, list[str]]:
+    wanted = {c for c in channels if c and len(c.strip()) > 5}
+    coverage = {c: [] for c in wanted}
+    for path in sorted(knowledge_dir.rglob("*.md")) + sorted(knowledge_dir.rglob("*.json")):
+        if is_inventory_file(path):
+            continue
+        try:
+            text = path.read_text(encoding="utf-8", errors="ignore").lower()
+        except OSError:
+            continue
+        for channel in wanted:
+            if channel.lower() in text:
+                coverage[channel].append(_display_path(path))
     return coverage
 
 
@@ -121,12 +143,25 @@ def dedupe(candidates_path: Path, knowledge_dir: Path) -> dict[str, Any]:
     rows = load_candidates(candidates_path)
     ids = [row["video_id"] for row in rows]
     coverage = coverage_index(knowledge_dir, ids)
+    channel_coverage = channel_coverage_index(knowledge_dir, [str(row.get("channel") or "") for row in rows])
     output_rows = []
     for row in rows:
         vid = row["video_id"]
         paths = coverage.get(vid, [])
         media_evidence = (ROOT / "evidence" / "media" / vid / f"{vid}.media_summary.json").exists()
-        level = "dedicated_or_comparative_report" if paths else "partial_media_evidence_only" if media_evidence else "uncovered"
+        channel = str(row.get("channel") or "")
+        channel_paths = channel_coverage.get(channel, [])
+        if paths:
+            level = "dedicated_or_comparative_report"
+        elif media_evidence:
+            level = "partial_media_evidence_only"
+        elif channel_paths:
+            level = "channel_covered_exact_video_uncovered"
+        else:
+            level = "uncovered"
+        classified = classify(row)
+        if level == "channel_covered_exact_video_uncovered":
+            classified["priority_score"] = round(classified["priority_score"] - 8.0, 1)
         record = {
             "video_id": vid,
             "title": row.get("exact_title") or row.get("search_title"),
@@ -140,7 +175,8 @@ def dedupe(candidates_path: Path, knowledge_dir: Path) -> dict[str, Any]:
             "candidate_strength": row.get("candidate_strength"),
             "coverage_level": level,
             "coverage_paths": paths,
-            **classify(row),
+            "channel_coverage_paths": channel_paths[:8],
+            **classified,
         }
         output_rows.append(record)
     output_rows.sort(key=lambda row: (-row["priority_score"], -(row.get("views_per_day_estimate") or 0)))
@@ -182,6 +218,12 @@ def write_markdown(report: dict[str, Any], path: Path) -> None:
             f"{row.get('views_per_day_estimate') or 0:.0f} | {duration:.0f}m | {row['novelty_heuristic_0_to_6']:.1f} | "
             f"{', '.join(row['saturated_mechanisms']) or '—'} | {title} |"
         )
+    channel_covered = [row for row in report["rows"] if row["coverage_level"] == "channel_covered_exact_video_uncovered"]
+    if channel_covered:
+        lines.extend(["", "## Exact-video uncovered, channel already covered", "", "These are not clean uncovered mechanisms. They may still be useful as within-channel comparators, but they should not outrank genuinely new channels/mechanisms.", "", "| priority | video | channel | views/day | title |", "|---:|---|---|---:|---|"])
+        for row in channel_covered[:30]:
+            title = str(row.get("title") or "").replace("|", "/")
+            lines.append(f"| {row['priority_score']:.1f} | `{row['video_id']}` | {row.get('channel') or ''} | {row.get('views_per_day_estimate') or 0:.0f} | {title} |")
     lines.extend(["", "## Coverage counts", "", "| level | count |", "|---|---:|"])
     counts = {}
     for row in report["rows"]:
