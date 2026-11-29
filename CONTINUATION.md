@@ -2,6 +2,32 @@
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
 Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit before this checkpoint: `3f2c81b` — `Update pushed continuation checkpoint`  
+Latest verified tests: `856 passed`
+
+## Current research state
+
+1. **36 Dark Fairy Tales work is complete and pushed** through `3f2c81b`: full hit/low audiovisual evidence, dedicated market report, dedicated thumbnail report, and `creature_civic_reciprocity_integrity` validator.
+2. **Next fresh lead selected:** BingeClip hit/medium/low comparison:
+   - hit `xbbiNGbW0zI` — 63min, 293k views/1 day at collection, billionaire + 3-year-old daughter;
+   - medium `qebK_VIonw0` — 78min, 11k views/8 days, newborn mind-reading exposes father;
+   - low `crPkVDrg_4w` — 72min, 559 views/7 days, framed family/lost baby revenge.
+3. **BingeClip thumbnails downloaded and indexed** in `data/processed/bingeclip_thumbnail_reference_index.json`; do not re-download. Initial visual reading: hit thumbnail combines child vulnerability, proof object/map, weather/jeopardy, caregiver reach, and background rival; medium is polished public-shock spectacle; low is a static polished family tableau with less immediate causal question. This is not CTR causality.
+4. **Media access currently blocked, not analyzed:** direct yt-dlp returned YouTube `Sign in to confirm you’re not a bot`; configured Piped returned HTTP 500 for all three IDs. Do not pretend these videos were watched. Retry later or choose another uncovered candidate after checking dedupe.
+
+## Immediate next work
+
+1. Commit/push this checkpoint if not already done.
+2. If continuing market research, either retry BingeClip later or choose a different genuinely uncovered candidate from `data/processed/fresh_breakout_dedupe_report.json` after coverage/saturation checks.
+3. Alternatively implement the next production-system gap: minute-level audience reorientation after time jumps, or shot-level reaction/insert/proof semantic coverage beyond current pacing checks.
+4. If rotation corrupts git refs, resolve latest short SHA and write the full SHA into `.git/refs/heads/devin/1795869000-drama-spotlight-exit-autonomy` and matching origin ref.
+
+---
+
+# Continuation checkpoint — post-rotation current
+
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
 Latest verified pushed commit: `4b59c35` — `Checkpoint creature civic continuation`  
 Latest verified tests: `856 passed`
 
