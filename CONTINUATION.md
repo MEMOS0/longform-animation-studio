@@ -77,7 +77,7 @@ Committed in `d984302b9a1fe30dfd53a2f30190072c2912b023`: SeoulFate procedural-ev
 
 ## Additional priority after SeoulFate
 
-Latest verified pushed commit is now `e15a62f07d9ff9b1ddea96c07428a8b8509f6153` (`Add cinematic sound mode evidence`). After rotation, Windows loose refs for the branch and remote branch were zero-filled again; both were repaired non-destructively to `d984302b9a1fe30dfd53a2f30190072c2912b023` before committing. Always verify with `git cat-file` and rewrite broken refs non-destructively.
+Latest verified pushed commit is pending after sound-arc tooling commit; check `git log -1` after push. After rotation, Windows loose refs for the branch and remote branch were zero-filled again; both were repaired non-destructively to `d984302b9a1fe30dfd53a2f30190072c2912b023` before committing. Always verify with `git cat-file` and rewrite broken refs non-destructively.
 
 Next high-value research direction: deepen sound-design and audiovisual rhythm analysis. Current media profiles cover visual/contact-sheet/dialogue evidence, but the user explicitly asked for exceptional depth in sound design and retention. Prioritize building or extending audio-event analysis: music presence/energy shifts, silence, dialogue density, emotional transitions, loudness contour, and synchronization with reveals/reversals. Use already-downloaded hit/low pairs before downloading more videos.
 
@@ -86,3 +86,6 @@ Sound-design integration completed in `95e5c5e`: SeoulFate report now includes m
 
 
 Additional sound integration in `e15a62f`: Lennard report now distinguishes testimony/action/reconsolidation sonic modes; skill has cinematic fantasy sound-mode doctrine. Next: generalize sound-arc extraction/reporting across existing hit/low pairs before further downloads.
+
+
+Sound-arc tooling implemented locally: `studio/sound_arc.py` summarizes relative action/event-dense, dialogue-forward, sparse-reconsolidation, mixed modes plus onset/loudness/quiet-dense peaks; integrated into `media_analysis` summaries and covered by tests. Validate/commit before continuing.

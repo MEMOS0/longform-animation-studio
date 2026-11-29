@@ -7533,3 +7533,31 @@ def test_terminal_static_segment_requires_dialogue_evidence():
     no_caption_evidence=terminal_static_segment(rows,[])
     assert no_caption_evidence['candidate_terminal_static_segment'] is False
     assert no_caption_evidence['dialogue_evidence_available'] is False
+
+
+def test_sound_arc_modes_and_peaks():
+    from studio.sound_arc import summarize_sound_arc
+
+    timeline = []
+    for index in range(8):
+        timeline.append({
+            "start": index * 10,
+            "end": index * 10 + 10,
+            "audio_rms_mean": 0.08 if index < 3 else 0.04,
+            "audio_onsets_per_second": 7.0 if index < 3 else 3.0,
+            "audio_silence_ratio": 0.05 if index < 3 else 0.2,
+            "dialogue_word_count": 1 if index < 3 else 18,
+            "dialogue_text": "testimony" if index >= 3 else "",
+        })
+    arc = summarize_sound_arc(timeline)
+    assert arc["available"] is True
+    assert arc["mode_seconds"]["action_or_event_dense"] == 30
+    assert arc["mode_seconds"]["dialogue_forward"] == 50
+    assert arc["onset_peaks"][0]["start"] == 0
+    assert arc["quiet_dense_dialogue"]
+
+
+def test_sound_arc_unavailable_without_audio_rows():
+    from studio.sound_arc import summarize_sound_arc
+
+    assert summarize_sound_arc([{"start": 0, "end": 10}])["available"] is False

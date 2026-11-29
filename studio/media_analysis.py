@@ -23,6 +23,11 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 try:
+    from .sound_arc import summarize_sound_arc
+except ImportError:  # direct script execution
+    from studio.sound_arc import summarize_sound_arc
+
+try:
     import librosa
 except Exception:  # pragma: no cover - optional at runtime
     librosa = None
@@ -477,6 +482,7 @@ def summarize(timeline: list[dict[str, Any]], visual_rows: list[dict[str, Any]],
         "dialogue_cues": len(cues),
         "terminal_static_segment": terminal_static_segment(visual_rows, cues),
         "narrative_markers": narrative_markers(cues),
+        "sound_arc": summarize_sound_arc(timeline),
     }
 
 
