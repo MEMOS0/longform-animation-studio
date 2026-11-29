@@ -8281,3 +8281,17 @@ def test_systemic_venture_genuine_score_does_not_excuse_transaction():
     out=ev(premise,{},[])
     assert out['applies'] is True
     assert out['checks']['gendered_transaction_is_not_unexamined_romance_reward'] is False
+
+
+def test_systemic_venture_premise_opening_event_is_not_truncated():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    premise={
+      'logline':'A student activates a constrained billionaire system that unlocks wealth and company ownership.',
+      'filler':'worldbuilding detail '*200,
+      'opening_event':{'first_60_seconds':'Dumped, broke, and humiliated on the bus, he completes a mission and unlocks a visible motorcycle reward.'},
+      'ending':'The system becomes dormant after stable independent ownership.'
+    }
+    out=ev(premise,{},[])
+    assert out['applies'] is True
+    assert out['checks']['opening_establishes_exclusion_before_system_reward'] is True
+    assert out['checks']['first_reward_is_visible_concrete_and_fast'] is True

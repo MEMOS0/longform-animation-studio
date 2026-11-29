@@ -41,6 +41,12 @@ def evaluate_systemic_venture_progression_integrity(
     opening_units = scenes[: max(1, min(3, len(scenes)))] if scenes else []
     if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
         opening_units.extend(architecture["sequences"][:2])
+    if isinstance(premise, dict):
+        opening_units.extend(
+            premise[key]
+            for key in ("opening_event", "opening", "first_10_seconds", "first_60_seconds", "first_5_minutes")
+            if key in premise
+        )
     opening = (_text(opening_units) or full[: max(1, len(full) // 4)]).lower()
     ending_units = scenes[-max(1, min(3, len(scenes))):] if scenes else []
     if isinstance(architecture, dict):
