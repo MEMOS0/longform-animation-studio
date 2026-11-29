@@ -343,6 +343,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
     sound_transition_source = " ".join([str(sound), str(negative_value)]).lower()
     has_dynamic_drop = bool(re.search(r"drop|thin|silence|quiet|pause|room tone|breath|negative space|withhold|sparse", sound_transition_source))
     default_post_drop = f"after pressure drops, use {sound} to reveal recognition, cost, care, or belonging rather than procedure alone" if has_dynamic_drop else ""
+    default_aftermath_proof = f"first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of {object_name}, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping" if has_dynamic_drop else ""
     default_sonic_subject = f"{sound}; keep the listener with vulnerable bodies/bonds and the narrative object {object_name} beneath the institutional or spectacle layer"
     default_vulnerable_audibility = f"breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of {object_name} must remain audible rather than being swallowed by machinery, crowd, or score"
 
@@ -385,6 +386,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "sonic_subject": (sound_override or {}).get("sonic_subject", default_sonic_subject),
             "vulnerable_audibility": (sound_override or {}).get("vulnerable_audibility", default_vulnerable_audibility),
             "post_dynamic_drop_reframe": (sound_override or {}).get("post_dynamic_drop_reframe", default_post_drop),
+            "post_drop_aftermath_proof": (sound_override or {}).get("post_drop_aftermath_proof", default_aftermath_proof),
             "dialogue_priority": (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture"),
             "music_function": (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension"),
             "silence_or_negative_space": (sound_override or {}).get("silence_or_negative_space", sound),

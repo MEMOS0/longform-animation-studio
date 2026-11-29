@@ -31,6 +31,8 @@ def has_relational_reframe(text: str) -> bool:
     return bool(RELATIONAL_REFRAME_TERMS.search(text) or RELATIONAL_RESTORATION_TERMS.search(text))
 QUIET_RESOLUTION_TERMS = re.compile(r"breath|contact|home|communal|community|environmental|air|consent|recognition|free|return|open|shared|room tone|quiet|silence|sparse", re.I)
 ACTION_SILENCE_TERMS = re.compile(r"silence|pause|click|breath|held|drop|thin|negative space|withhold|quiet", re.I)
+AFTERMATH_MATERIAL_TERMS = re.compile(r"breath|footstep|contact|object|cloth|water|metal|room tone|voice|cry|injury|hand|repair|gravel|fabric|creature|child|infant", re.I)
+AFTERMATH_PROOF_TERMS = re.compile(r"cost|care|recognition|belonging|grief|survival|injury|protection|aftermath|consequence|home|trust", re.I)
 GENERIC_MUSIC_TERMS = re.compile(r"constant music|music wallpaper|generic epic|uplifting throughout|heroic score throughout|triumphant music throughout", re.I)
 EARLY_EMOTION_COMMAND = re.compile(r"triumphant|heroic|uplifting|victorious|soaring", re.I)
 NEGATION_NEAR = re.compile(r"\b(?:no|not|without|withhold|must not|does not|never)\b[^.]{0,80}$", re.I)
@@ -57,6 +59,7 @@ def evaluate_sound_music_arc(premise: dict[str, Any], scenes: list[dict[str, Any
             "sonic_subject": _norm(sound.get("sonic_subject")),
             "vulnerable_audibility": _norm(sound.get("vulnerable_audibility")),
             "post_dynamic_drop_reframe": _norm(sound.get("post_dynamic_drop_reframe")),
+            "post_drop_aftermath_proof": _norm(sound.get("post_drop_aftermath_proof")),
         })
 
     music_values = [row["music"] for row in rows if row["music"]]
@@ -99,6 +102,11 @@ def evaluate_sound_music_arc(premise: dict[str, Any], scenes: list[dict[str, Any
         "final_scene_returns_to_relational_or_material_resolution_sound": bool(QUIET_RESOLUTION_TERMS.search(final_text)),
         "sonic_subject_is_explicit_for_every_scene": all(row["sonic_subject"] for row in rows),
         "vulnerable_sound_is_named_beneath_pressure": all(VULNERABLE_AUDIBILITY_TERMS.search(row["sonic_subject"] + chr(10) + row["vulnerable_audibility"] + chr(10) + row["silence"]) for row in rows),
+        "post_drop_aftermath_proof_is_material_and_emotional": all(
+            (not has_dynamic_drop(row["music"] + chr(10) + row["silence"]))
+            or (AFTERMATH_MATERIAL_TERMS.search(row["post_drop_aftermath_proof"] + chr(10) + row["post_dynamic_drop_reframe"]) and AFTERMATH_PROOF_TERMS.search(row["post_drop_aftermath_proof"] + chr(10) + row["post_dynamic_drop_reframe"]))
+            for row in rows
+        ),
         "dynamic_drops_reframe_relation_not_only_procedure": all(
             has_relational_reframe(row["post_dynamic_drop_reframe"] + chr(10) + row["music"] + chr(10) + row["silence"])
             for row in rows
@@ -119,6 +127,7 @@ def evaluate_sound_music_arc(premise: dict[str, Any], scenes: list[dict[str, Any
         "final_scene_returns_to_relational_or_material_resolution_sound": "final sound design does not return to breath/contact/home/community/environmental resolution",
         "sonic_subject_is_explicit_for_every_scene": "each scene must state whether the mix is listening to a vulnerable body/bond, proof object, crowd/system, or machine rather than only naming a mood",
         "vulnerable_sound_is_named_beneath_pressure": "breath, voice, cry, contact, object, creature/child, or material evidence must remain audible beneath pressure instead of being swallowed by spectacle",
+        "post_drop_aftermath_proof_is_material_and_emotional": "the first seconds after a dynamic drop must name concrete material/body evidence and what emotional consequence it proves, not merely the end of danger",
         "dynamic_drops_reframe_relation_not_only_procedure": "post-pressure dynamic drops must reveal recognition, cost, care, or belonging rather than merely marking mission/system completion",
         "motif_recurs_and_transforms_in_the_ending": "the sonic motif does not recur early and transform into the ending's changed meaning",
     }

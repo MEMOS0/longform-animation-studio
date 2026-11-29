@@ -9822,3 +9822,22 @@ def test_mutual_trust_restore_counts_as_relational_reframe():
     from studio.sound_music_arc_integrity import has_relational_reframe
     assert has_relational_reframe('music withdraws as the characters restore mutual trust')
     assert has_relational_reframe('they restore their mutual trust')
+
+
+
+def test_sound_arc_requires_material_aftermath_after_dynamic_drop():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    base={'scene_id':'S01','sound_design':{
+      'mode_intent':'action_or_event_dense',
+      'music_function':'machinery noise drops',
+      'silence_or_negative_space':'noise drops into close room tone',
+      'post_dynamic_drop_reframe':'the silence reveals recognition and cost',
+      'motif':'generator hum',
+      'dialogue_priority':'dialogue close'
+    }}
+    missing=evaluate_sound_music_arc({},[base])
+    assert 'post_drop_aftermath_proof_is_material_and_emotional' in missing['checks']
+    assert not missing['checks']['post_drop_aftermath_proof_is_material_and_emotional']
+    scene={'scene_id':'S01','sound_design':dict(base['sound_design'],post_drop_aftermath_proof='first five seconds isolate breath, footstep contact, and metal object texture so survival and cost are visible')}
+    proven=evaluate_sound_music_arc({},[scene])
+    assert proven['checks']['post_drop_aftermath_proof_is_material_and_emotional']
