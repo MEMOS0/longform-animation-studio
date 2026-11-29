@@ -52,7 +52,7 @@ def evaluate_systemic_venture_progression_integrity(
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
     objectification = bool(re.search(r"spend .*(?:money|dollar).*beautiful women|dream girl system|win her heart|affection score|take your pick of .*women|women .*reward", full))
-    objectification_problematic = bool(re.search(r"objectif|transactional|cannot buy|can't buy|coerci|consent|wrong|problematic|not love|genuine affection|personhood", full))
+    objectification_problematic = bool(re.search(r"objectif|transactional|cannot buy|can't buy|coerci|consent|wrong|problematic|not love|personhood", full))
 
     checks = {
         "opening_establishes_exclusion_before_system_reward": bool(re.search(r"dumped|broke|betray|divorce|poor|debt|humiliat|mock|excluded|fired|rejected|killed", opening)),
@@ -63,7 +63,7 @@ def evaluate_systemic_venture_progression_integrity(
         "competence_or_care_complements_power": bool(re.search(r"professional recognition|own ability|skill|research|translation|training|protect|care|help|save|teach|mentor|employees|family|children", full)),
         "system_power_has_social_cost_or_accountability": bool(re.search(r"jealous|envy|accus|extort|fraud|scam|police|debt|risk|time left|backlash|public|rival|enemy|responsib", full)),
         "gendered_transaction_is_not_unexamined_romance_reward": (not objectification) or objectification_problematic,
-        "resolution_answers_self_worth_beyond_money": bool(re.search(r"live for yourself|genuine affection|own ability|employees|family|children|self[- ]worth|not.*money|happy the way|choose|independent|stable|permanent", ending)),
+        "resolution_answers_self_worth_beyond_money": bool(re.search(r"live for yourself|own ability|employees|family|children|self[- ]worth|not.*money|happy the way|choose|independent|stable|permanent", ending)),
         "system_arc_reaches_closure_or_meaningful_choice": bool(re.search(r"dormant|permanent|milestone complete|reward saved|choose|decline|turn.*down|no longer need|stable|complete|independent", ending)),
     }
     labels = {

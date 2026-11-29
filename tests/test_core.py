@@ -8273,3 +8273,11 @@ def test_systemic_venture_validator_ignores_institutional_wealth_romance():
     from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
     premise=json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json',encoding='utf8'))
     assert ev(premise,{},[])['applies'] is False
+
+
+def test_systemic_venture_genuine_score_does_not_excuse_transaction():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    premise={'logline':'A broke man activates a billionaire system. Every purchase for a woman raises her genuine affection score and gives cashback.','ending':'He becomes rich.'}
+    out=ev(premise,{},[])
+    assert out['applies'] is True
+    assert out['checks']['gendered_transaction_is_not_unexamined_romance_reward'] is False
