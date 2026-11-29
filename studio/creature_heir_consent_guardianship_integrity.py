@@ -53,7 +53,7 @@ def evaluate_creature_heir_consent_guardianship_integrity(
         if re.search(r"sacrifice|must die|owe(?:s)? the world|use the child|weapon|tool|key", sentence):
             sacrifice_pressure = True
         if "blood" in sentence and re.search(ritual, sentence) and re.search(
-            r"child'?s blood|(?:his|her|their) blood|blood of the (?:heir|child)|with [^.!?]*blood|using [^.!?]*blood|requires?|demands?|needs?|costs?|price|must be spilled",
+            r"child'?s blood|(?:his|her|their) blood|heir blood|blood ritual|blood of the (?:heir|child)|(?:with|using) [^.!?]*(?:child'?s|his|her|their|heir) blood|requires?|demands?|needs?|costs?|price|must be spilled",
             sentence,
         ):
             sacrifice_pressure = True
@@ -65,13 +65,18 @@ def evaluate_creature_heir_consent_guardianship_integrity(
     )
 
     coercion_words = r"unwillingly|forced|ordered|under orders|coerced|against (?:his|her|their) will|compelled"
+    voluntary_words = r"free|freely|voluntar|of (?:his|her|their) own accord"
     heir_free_choice = False
     for sentence in sentences:
-        if re.search(coercion_words, sentence):
+        if re.search(coercion_words, sentence) and not re.search(voluntary_words, sentence):
             continue
         if re.search(r"free choice|informed consent|freely consent|choice is yours", sentence):
             heir_free_choice = True
         if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:[a-z]+ly\s+){0,2}chooses?\b", sentence):
+            heir_free_choice = True
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:[a-z]+ly\s+){0,2}consents?\b", sentence):
+            heir_free_choice = True
+        if re.search(r"(?:^|)(?:the\s+)?(?:" + heir_terms + r")\s+freely\s+(?:sing|sings|seal|seals|give|gives|offer|offers|step|steps|act|acts|help|helps)", sentence):
             heir_free_choice = True
         if re.search(r"let (?:him|her|them|the child) choose", sentence):
             heir_free_choice = True

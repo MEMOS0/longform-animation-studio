@@ -8655,3 +8655,15 @@ def test_creature_heir_structural_sacrifice_semantics_regressions():
     assert ev(mother,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
     routine={'logline':'A dragon child guardian protects a gate. A healer needs the child\'s blood for a routine test. The gate later closes peacefully.','ending':'The child survives and the kingdom is at peace.'}
     assert ev(routine,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_consent_direct_and_blood_light_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    heir_blood={'logline':'A dragon heir appears. Only heir blood can seal the gate. The queen draws blood from the heir against his will.','ending':'The heir survives but never agrees.'}
+    assert not ev(heir_blood,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    defied={'logline':'A dragon child faces required blood for the ritual. The guardians use a song instead of blood. Defying orders, the child freely chooses to sing.','ending':'The gate closes without blood and the child survives.'}
+    assert ev(defied,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    direct={'logline':'A dragon child faces required blood for the ritual. The guardians use a song instead of blood.','ending':'The child consents to sing, closes the gate without blood, and survives.'}
+    assert ev(direct,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    light={'logline':'A dragon child protects the kingdom with ancient magic. The gate glows with blood-red light as dawn returns.','ending':'The child survives and the kingdom is at peace.'}
+    assert ev(light,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
