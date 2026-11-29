@@ -8066,3 +8066,40 @@ def test_hidden_company_institutional_reversal_integrity():
 
     neutral={'logline':'A hidden dragon cares for a forest community.'}
     assert ev(neutral,{},[])['applies'] is False
+
+
+def test_breakout_dedupe_inventory_is_not_coverage(tmp_path):
+    from tools.dedupe_breakout_candidates import dedupe
+    candidates=tmp_path/'candidates.json'
+    candidates.write_text('{"candidates":[{"video_id":"abc123xyz89","exact_title":"The Reborn Moon Goddess Married a Comatose Alpha — He Could Hear Every Thought","channel":"QueenDrama-us","subscriber_count":3260,"duration_seconds":4434,"views_per_day_estimate":17301,"candidate_strength":"strong_lead"}],"carryover_candidates":[]}',encoding='utf8')
+    knowledge=tmp_path/'knowledge'
+    knowledge.mkdir()
+    (knowledge/'recent-breakout-candidates.md').write_text('abc123xyz89 inventory only',encoding='utf8')
+    report=dedupe(candidates,knowledge)
+    row=report['rows'][0]
+    assert row['coverage_level']=='uncovered'
+    assert row['unusual_premise_marker'] is True
+    assert row['priority_score']>60
+
+
+def test_incapacitated_awareness_intimacy_integrity():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    good={
+      'logline':'A woman marries a comatose alpha husband who can hear her inner thoughts but cannot move.',
+      'care':'She gives him a sponge bath, fresh clothes, audio stimulation and medical care because he is still a person, not a body. When she thinks about having his child as an heir claim, his inner voice says she is planning a baby with a guy who cannot even answer and that is a problem.',
+      'investigation':'He is secretly awake after regaining consciousness but pretends to be in a coma because the attacker would bury evidence and kill him. When it is safe he must tell her the truth and owes the truth for hiding it.',
+      'ending':'After recovery they decide together whether to have a child; the rest can wait until both choose with consent. Hearing her thoughts makes him misjudge her, then revise his judgment when care contradicts his suspicion.'
+    }
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert all(out['checks'].values()), out['warnings']
+
+    bad={'logline':'A wife uses her comatose husband to breed an heir and the romance treats access to his body as love.','ending':'She gets pregnant and wins the estate.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['incapacitated_personhood_is_explicit']
+    assert not out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert not out['checks']['resolution_makes_future_or_child_a_mutual_choice']
+
+    neutral={'logline':'A dragon protects a mountain village.'}
+    assert ev(neutral,{},[])['applies'] is False

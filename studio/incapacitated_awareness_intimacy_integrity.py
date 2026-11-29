@@ -1,0 +1,128 @@
+"""Incapacitated-awareness and inner-audition intimacy integrity checks.
+
+Derived from the QueenDrama-us comparison. These checks are creative warnings for
+stories involving comatose, paralyzed, unconscious, or otherwise incapacitated
+romantic/care partners—especially when one character can hear thoughts or is
+secretly conscious. They are not performance predictions.
+"""
+from __future__ import annotations
+
+import re
+from typing import Any
+
+
+def _text(value: Any) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return "\n".join(_text(v) for v in value.values())
+    if isinstance(value, list):
+        return "\n".join(_text(v) for v in value)
+    return "" if value is None else str(value)
+
+
+def _near(text: str, anchor_pattern: str, nearby_pattern: str, radius: int = 180) -> bool:
+    for match in re.finditer(anchor_pattern, text):
+        window = text[max(0, match.start() - radius): match.end() + radius]
+        if re.search(nearby_pattern, window):
+            return True
+    return False
+
+
+def _ending_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], full: str) -> str:
+    parts: list[str] = []
+
+    def walk(value: Any, key: str = "") -> None:
+        if re.search(r"ending|finale|final|resolution|epilogue|closing", key.lower()):
+            parts.append(_text(value))
+        if isinstance(value, dict):
+            for child_key, child in value.items():
+                walk(child, str(child_key))
+
+    walk(architecture)
+    if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+        parts.append(_text(architecture["sequences"][-1]))
+    parts.append(_text(scenes[-2:]))
+    joined = "\n".join(parts).strip().lower()
+    return joined or full[-max(1400, len(full) // 3):]
+
+
+def evaluate_incapacitated_awareness_intimacy_integrity(
+    premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
+) -> dict[str, Any]:
+    full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
+    incapacity = bool(
+        re.search(
+            r"\bcoma\b|comatose|unconscious|cannot move|can't move|could not move|paralyz|incapacitated|sleeping (?:alpha|bride|husband|wife)|unable to (?:move|speak|answer)",
+            full,
+        )
+    )
+    intimate_care_stakes = bool(
+        re.search(r"husband|wife|bride|groom|marry|marriage|romance|mate|spouse|child|heir|baby|intimacy|caregiver|care for|sponge bath", full)
+    )
+    if not (incapacity and intimate_care_stakes):
+        return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
+
+    thought_hearing = bool(
+        re.search(r"hear(?:s|ing)? (?:her|his|their|every|inner)? ?thoughts?|inner thoughts?|mind[- ]reading|read(?:s|ing)? (?:her|his|their)? ?mind|hear you.*can(?:not|'t) move", full)
+    )
+    reproductive_or_intimate_use = bool(
+        re.search(r"have (?:his|her|their) child|child .*claim|heir .*claim|schedule a baby|father a child|sex with|use (?:his|her) body|reproductive|breed", full)
+    )
+    hidden_consciousness = bool(
+        re.search(r"secretly (?:awake|conscious)|regained consciousness|pretend(?:s|ing)? (?:to be|he is|she is)? ?(?:coma|asleep|unconscious)|keep .*thinking .*out cold|hides? (?:his|her) awakening", full)
+    )
+    end = _ending_text(architecture, scenes, full)
+
+    checks = {
+        "incapacitated_personhood_is_explicit": bool(
+            re.search(r"still a person|personhood|dignity|cannot consent|can't consent|cannot answer|can't answer|can't ask for it|cannot ask for it|not a body|not an object", full)
+        ),
+        "care_is_person_centered_not_access": bool(
+            re.search(r"sponge bath|fresh clothes|audio stimulation|hygiene|medical care|recovery|rehabilitation|checking (?:his|her) responses|take care of|look after|protect|comfort", full)
+            and not _near(full, r"sponge bath|care of you|look after", r"own you|you belong to me|access to (?:his|her) body|mine to use", 100)
+        ),
+        "nonconsensual_intimate_or_reproductive_use_is_marked_as_violation": (
+            not reproductive_or_intimate_use
+            or bool(
+                re.search(r"can't even answer|cannot consent|can't consent|without consent|violation|that's a problem|this is wrong|not romantic|cannot agree|unable to answer", full)
+                or _near(full, r"child|heir|baby|intimacy|sex", r"can't answer|cannot answer|consent|problem|wrong|violation|wait|recover first|not yet", 180)
+            )
+        ),
+        "intimacy_or_reproduction_waits_for_capacity_and_mutual_choice": bool(
+            re.search(r"recover first|the rest can wait|decide together|we will decide|we'll decide|mutual choice|both choose|when (?:he|she|they) can consent|after recovery|until (?:he|she|they) (?:can|could) answer", full)
+        ),
+        "thought_hearing_produces_moral_reversal_not_voyeuristic_impunity": (
+            not thought_hearing
+            or bool(
+                re.search(r"misjudg|wrong about|not what (?:he|she|they) thought|she means this|he means this|honest about what|revises? (?:his|her) judgment|complicated|unpredictable|contradict", full)
+                or _near(full, r"thoughts?|mind", r"shame|intrusion|privacy|wrong to listen|cannot trust only|misread|misjudg", 180)
+            )
+        ),
+        "hidden_consciousness_has_protective_reason_and_disclosure_debt": (
+            not hidden_consciousness
+            or bool(
+                re.search(r"bury .*evidence|protect|stay alive|investigat|expose|assassin|kill|evidence|threat", full)
+                and re.search(r"tell (?:her|him|them) the truth|disclos|when it is safe|owes? the truth|truth debt|eventually tells?|must tell", full)
+            )
+        ),
+        "resolution_makes_future_or_child_a_mutual_choice": bool(
+            re.search(r"decide together|we will decide|we'll decide|both choose|mutual choice|choose .*himself|choose .*herself|with consent|informed choice|ask (?:him|her|them) first", end)
+        ),
+    }
+    labels = {
+        "incapacitated_personhood_is_explicit": "incapacitated partner is not explicitly framed as a person with dignity rather than a body/resource",
+        "care_is_person_centered_not_access": "caregiving is not clearly person-centered hygiene/recovery/protection and risks reading as access or ownership",
+        "nonconsensual_intimate_or_reproductive_use_is_marked_as_violation": "sexual/reproductive use of someone who cannot answer is not clearly marked as a consent violation or moral problem",
+        "intimacy_or_reproduction_waits_for_capacity_and_mutual_choice": "intimate/reproductive decisions are not postponed until capacity, recovery, and mutual choice",
+        "thought_hearing_produces_moral_reversal_not_voyeuristic_impunity": "thought-hearing is only a surveillance advantage and lacks privacy cost, misjudgment, or moral reversal",
+        "hidden_consciousness_has_protective_reason_and_disclosure_debt": "hidden consciousness lacks both a protective/investigative rationale and an eventual truth/disclosure debt",
+        "resolution_makes_future_or_child_a_mutual_choice": "resolution does not make child/future/relationship decisions explicitly mutual",
+    }
+    warnings = [label for key, label in labels.items() if not checks[key]]
+    return {
+        "applies": True,
+        "score_0_to_1": round(sum(checks.values()) / len(checks), 3),
+        "warnings": warnings,
+        "checks": checks,
+    }

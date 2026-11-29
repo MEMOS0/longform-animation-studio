@@ -1,7 +1,7 @@
 {
   "generated_by": "tools/build_sound_arc_index.py",
   "interpretation_warning": "Relative descriptive machine audio evidence only; not retention, emotion, CTR, or audience-response causality.",
-  "video_count": 247,
+  "video_count": 258,
   "videos": {
     "-5YdZLLKMqY": {
       "timeline_path": "evidence/media/-5YdZLLKMqY/-5YdZLLKMqY.timeline.jsonl",
@@ -5331,6 +5331,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "9-mlcnxWyGE": {
+      "timeline_path": "evidence/media/9-mlcnxWyGE/9-mlcnxWyGE.timeline.jsonl",
+      "title": "She Betrayed Her Husband for a Rich CEO—Unaware He Was a Secret Billionaire!",
+      "uploader": "Hellish Marriage",
+      "duration_seconds": 1722,
+      "views": 9699,
+      "likes": 1099,
+      "upload_date": "2026-11-08T08:14:08-08:00",
+      "category": "Entertainment",
+      "window_count": 173,
+      "mode_seconds": {
+        "dialogue_forward": 770,
+        "mixed": 642,
+        "sparse_reconsolidation": 280,
+        "action_or_event_dense": 30
+      },
+      "mode_percent": {
+        "dialogue_forward": 44.72,
+        "mixed": 37.28,
+        "sparse_reconsolidation": 16.26,
+        "action_or_event_dense": 1.74
+      },
+      "segment_count": 43,
+      "onset_peaks": [
+        {
+          "start": 800,
+          "end": 810,
+          "rms_mean": 0.07445,
+          "onsets_per_second": 10.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 27,
+          "dialogue_excerpt": "No, impossible. You're the chairman of LT Group? Harry Osborn? That's me. But it seems not many peop"
+        },
+        {
+          "start": 840,
+          "end": 850,
+          "rms_mean": 0.06838,
+          "onsets_per_second": 10.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 30,
+          "dialogue_excerpt": "Please, give me one more chance. And you, Dean, I'm pressing charges for fabricating evidence. I was"
+        },
+        {
+          "start": 750,
+          "end": 760,
+          "rms_mean": 0.09497,
+          "onsets_per_second": 9.5,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 35,
+          "dialogue_excerpt": "Fabricating evidence is a serious crime. [music] Just wait here. Director, why are you here in the m"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 750,
+          "end": 760,
+          "rms_mean": 0.09497,
+          "onsets_per_second": 9.5,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 35,
+          "dialogue_excerpt": "Fabricating evidence is a serious crime. [music] Just wait here. Director, why are you here in the m"
+        },
+        {
+          "start": 1000,
+          "end": 1010,
+          "rms_mean": 0.09082,
+          "onsets_per_second": 5.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 300,
+          "end": 310,
+          "rms_mean": 0.08841,
+          "onsets_per_second": 7.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 35,
+          "dialogue_excerpt": "Chairman Ethan, I didn't know. Personal matters shouldn't [music] affect a business decision. You ju"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1480,
+          "end": 1490,
+          "rms_mean": 0.01303,
+          "onsets_per_second": 4.6,
+          "silence_ratio": 0.77,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "I'm tired of being the one who leaves. Then we'll go together. Mr. Coleman, thank you for seeing us."
+        },
+        {
+          "start": 1650,
+          "end": 1660,
+          "rms_mean": 0.02013,
+          "onsets_per_second": 3.4,
+          "silence_ratio": 0.7093,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "account. We need to speak with you. Keep your hands visible. Our counsel can help you get back into "
+        },
+        {
+          "start": 1290,
+          "end": 1300,
+          "rms_mean": 0.023,
+          "onsets_per_second": 3.9,
+          "silence_ratio": 0.6006,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "skyline. They still need their invoices checked. They'll ask why I left my last job. Tell them, then"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "9PB2M2UwASM": {
       "timeline_path": "evidence/media/9PB2M2UwASM/9PB2M2UwASM.timeline.jsonl",
       "title": "THE DUKE'S ARIA | ORIGINAL FULL MOVIE | 4K Period drama (Complete Story)",
@@ -7671,6 +7783,116 @@
           "silence_ratio": 0.6134,
           "dialogue_word_count": 27,
           "dialogue_excerpt": "You're just finally watching me choose for myself. Keep dancing. What Ethan said wasn't completely w"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "buWgk4uZvvs": {
+      "timeline_path": "evidence/media/buWgk4uZvvs/buWgk4uZvvs.timeline.jsonl",
+      "title": "The Reborn Moon Goddess Married a Comatose Alpha 💍 — He Could Hear Every Thought! 🐺 #drama",
+      "uploader": "QueenDrama-us",
+      "duration_seconds": 4434,
+      "views": 211901,
+      "likes": 4074,
+      "upload_date": "2026-11-17T07:53:32-08:00",
+      "category": "Film & Animation",
+      "window_count": 444,
+      "mode_seconds": {
+        "mixed": 1650,
+        "dialogue_forward": 2330,
+        "sparse_reconsolidation": 454
+      },
+      "mode_percent": {
+        "mixed": 37.21,
+        "dialogue_forward": 52.55,
+        "sparse_reconsolidation": 10.24
+      },
+      "segment_count": 107,
+      "onset_peaks": [
+        {
+          "start": 1950,
+          "end": 1960,
+          "rms_mean": 0.16373,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.0447,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "Now that you're a thorn, Raven, you should develop more refined tastes. [music] A private club brunc"
+        },
+        {
+          "start": 1550,
+          "end": 1560,
+          "rms_mean": 0.15023,
+          "onsets_per_second": 8.8,
+          "silence_ratio": 0.0767,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "It's my first morning here, and I already missed breakfast with your parents. My parents ran a diner"
+        },
+        {
+          "start": 3280,
+          "end": 3290,
+          "rms_mean": 0.1565,
+          "onsets_per_second": 8.6,
+          "silence_ratio": 0.0288,
+          "dialogue_word_count": 51,
+          "dialogue_excerpt": "ICU. I smashed the monitors and acted delirious. I needed them to think I wasn't a threat. Then one "
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 4290,
+          "end": 4300,
+          "rms_mean": 0.26418,
+          "onsets_per_second": 3.1,
+          "silence_ratio": 0.0703,
+          "dialogue_word_count": 18,
+          "dialogue_excerpt": "They sent that man to approach me, chose the angles, [music] and paid the photographer. They set me "
+        },
+        {
+          "start": 4190,
+          "end": 4200,
+          "rms_mean": 0.23846,
+          "onsets_per_second": 7.4,
+          "silence_ratio": 0.0799,
+          "dialogue_word_count": 45,
+          "dialogue_excerpt": "for his money. We met in college. I was working three jobs. I had no idea his family was rich. Chloe"
+        },
+        {
+          "start": 4180,
+          "end": 4190,
+          "rms_mean": 0.23786,
+          "onsets_per_second": 7.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 48,
+          "dialogue_excerpt": "Can I rub your shoulders? You can touch my shoulders. That's it. [music] Not seeing her on this tour"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 600,
+          "end": 610,
+          "rms_mean": 0.03845,
+          "onsets_per_second": 3.1,
+          "silence_ratio": 0.6294,
+          "dialogue_word_count": 29,
+          "dialogue_excerpt": "rid of me. These two are worried about me. You don't have to worry. I'm staying. I'll look after Luc"
+        },
+        {
+          "start": 930,
+          "end": 940,
+          "rms_mean": 0.05559,
+          "onsets_per_second": 5.8,
+          "silence_ratio": 0.3834,
+          "dialogue_word_count": 38,
+          "dialogue_excerpt": "If they were alive, they wouldn't let you treat me like this. You're the adults. You can't play favo"
+        },
+        {
+          "start": 2320,
+          "end": 2330,
+          "rms_mean": 0.0565,
+          "onsets_per_second": 4.1,
+          "silence_ratio": 0.5016,
+          "dialogue_word_count": 30,
+          "dialogue_excerpt": "already fighting our battles. I should have been the one protecting you. You were trying to be kind."
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -12445,6 +12667,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "GtDaQQFbrKA": {
+      "timeline_path": "evidence/media/GtDaQQFbrKA/GtDaQQFbrKA.timeline.jsonl",
+      "title": "Kiss The Rival | Vampire Short Full Movie | Dark Romance Story",
+      "uploader": "Bibi ai Drama’s shorts",
+      "duration_seconds": 1697,
+      "views": 1208,
+      "likes": 76,
+      "upload_date": "2026-11-27T21:00:00-08:00",
+      "category": "Film & Animation",
+      "window_count": 170,
+      "mode_seconds": {
+        "mixed": 630,
+        "sparse_reconsolidation": 237,
+        "dialogue_forward": 660,
+        "action_or_event_dense": 170
+      },
+      "mode_percent": {
+        "mixed": 37.12,
+        "sparse_reconsolidation": 13.97,
+        "dialogue_forward": 38.89,
+        "action_or_event_dense": 10.02
+      },
+      "segment_count": 44,
+      "onset_peaks": [
+        {
+          "start": 690,
+          "end": 700,
+          "rms_mean": 0.06479,
+          "onsets_per_second": 9.2,
+          "silence_ratio": 0.0543,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": "You're hurt. Aaron, match isn't over. Since when do you go easy on vampires? And Lucian never lets S"
+        },
+        {
+          "start": 700,
+          "end": 710,
+          "rms_mean": 0.12505,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 900,
+          "end": 910,
+          "rms_mean": 0.11636,
+          "onsets_per_second": 8.8,
+          "silence_ratio": 0.1502,
+          "dialogue_word_count": 44,
+          "dialogue_excerpt": "Exchanged by soul. That sounds a lot less like a drunken kiss and a lot more like old magic. Can old"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 1290,
+          "end": 1300,
+          "rms_mean": 0.21294,
+          "onsets_per_second": 7.0,
+          "silence_ratio": 0.0383,
+          "dialogue_word_count": 6,
+          "dialogue_excerpt": "[music] Can what? Apparently [music] that. Oh hell."
+        },
+        {
+          "start": 1280,
+          "end": 1290,
+          "rms_mean": 0.18928,
+          "onsets_per_second": 5.5,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "That feels deliberately misleading. Why do you shower in freezing water? Because hot water can [musi"
+        },
+        {
+          "start": 1550,
+          "end": 1560,
+          "rms_mean": 0.17316,
+          "onsets_per_second": 7.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": "Look at me. [music] Erin. I can't control it. Yes you [music] can. You don't know what I am. I know "
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 250,
+          "end": 260,
+          "rms_mean": 0.01329,
+          "onsets_per_second": 5.7,
+          "silence_ratio": 0.8978,
+          "dialogue_word_count": 14,
+          "dialogue_excerpt": "Are you out of your mind? Do it if you want to stay alive."
+        },
+        {
+          "start": 270,
+          "end": 280,
+          "rms_mean": 0.04017,
+          "onsets_per_second": 5.0,
+          "silence_ratio": 0.4473,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "They're checking fangs first. You've only got one fang. How are we"
+        },
+        {
+          "start": 1630,
+          "end": 1640,
+          "rms_mean": 0.04386,
+          "onsets_per_second": 4.5,
+          "silence_ratio": 0.4281,
+          "dialogue_word_count": 14,
+          "dialogue_excerpt": "You could have changed everything. [music] I did. I chose who I wanted to be."
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "gw1SsVcha0Y": {
       "timeline_path": "evidence/media/gw1SsVcha0Y/gw1SsVcha0Y.timeline.jsonl",
       "title": "A BILLIONAIRE LOST EVERYTHING AND TOOK A Hotel JOB— UNAWARE THE GIRL HE MET WAS A SECRET BILLIONAIRE",
@@ -15423,6 +15757,118 @@
           "silence_ratio": 0.6581,
           "dialogue_word_count": 27,
           "dialogue_excerpt": "Impossible. Only a fire phoenix can take human form while still young. Could you be a fire phoenix? "
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "kgTkdSZTKpQ": {
+      "timeline_path": "evidence/media/kgTkdSZTKpQ/kgTkdSZTKpQ.timeline.jsonl",
+      "title": "“I’m the Owner’s Wife!” She Screamed at a Black Doorman for a VIP Table—Unaware HE Owned It!",
+      "uploader": "Hellish Marriage",
+      "duration_seconds": 1976,
+      "views": 14327,
+      "likes": 1199,
+      "upload_date": "2026-11-14T05:48:29-08:00",
+      "category": "Entertainment",
+      "window_count": 198,
+      "mode_seconds": {
+        "dialogue_forward": 950,
+        "mixed": 846,
+        "sparse_reconsolidation": 160,
+        "action_or_event_dense": 20
+      },
+      "mode_percent": {
+        "dialogue_forward": 48.08,
+        "mixed": 42.81,
+        "sparse_reconsolidation": 8.1,
+        "action_or_event_dense": 1.01
+      },
+      "segment_count": 42,
+      "onset_peaks": [
+        {
+          "start": 900,
+          "end": 910,
+          "rms_mean": 0.09901,
+          "onsets_per_second": 9.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 35,
+          "dialogue_excerpt": "If we'd known your dad was the chairman, we wouldn't have dared. So if my dad weren't the chairman, "
+        },
+        {
+          "start": 1380,
+          "end": 1390,
+          "rms_mean": 0.07322,
+          "onsets_per_second": 9.2,
+          "silence_ratio": 0.1406,
+          "dialogue_word_count": 34,
+          "dialogue_excerpt": "I'm Lois's husband. And this morning [music] I'm scheduled to sign off on the investment in your pro"
+        },
+        {
+          "start": 1490,
+          "end": 1500,
+          "rms_mean": 0.05343,
+          "onsets_per_second": 9.2,
+          "silence_ratio": 0.0096,
+          "dialogue_word_count": 34,
+          "dialogue_excerpt": "Grandma, why didn't you call me? I could have helped you. I wanted you both to see for yourselves. N"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 240,
+          "end": 250,
+          "rms_mean": 0.10748,
+          "onsets_per_second": 7.1,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 45,
+          "dialogue_excerpt": "Honey, she tried to kick me out. She let that guy block my way. I asked her to stop bothering the gu"
+        },
+        {
+          "start": 740,
+          "end": 750,
+          "rms_mean": 0.10737,
+          "onsets_per_second": 6.4,
+          "silence_ratio": 0.0958,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "When I got back, they'd torn down our building. Our landlord made us move out right away. Mom [music"
+        },
+        {
+          "start": 160,
+          "end": 170,
+          "rms_mean": 0.10591,
+          "onsets_per_second": 6.6,
+          "silence_ratio": 0.0735,
+          "dialogue_word_count": 44,
+          "dialogue_excerpt": "I heard you. You have no right to make other guests leave. [music] Do you know who I am? I know you'"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1780,
+          "end": 1790,
+          "rms_mean": 0.02436,
+          "onsets_per_second": 5.5,
+          "silence_ratio": 0.6006,
+          "dialogue_word_count": 30,
+          "dialogue_excerpt": "You barely looked at me when I walked in. I heard you. I understand. Sit here in the sun, Mom. I'll "
+        },
+        {
+          "start": 1140,
+          "end": 1150,
+          "rms_mean": 0.03108,
+          "onsets_per_second": 5.3,
+          "silence_ratio": 0.4345,
+          "dialogue_word_count": 37,
+          "dialogue_excerpt": "Do what you want during the day, but no more begging. Here, live like a normal person. Thanks, honey"
+        },
+        {
+          "start": 1800,
+          "end": 1810,
+          "rms_mean": 0.03175,
+          "onsets_per_second": 4.4,
+          "silence_ratio": 0.5112,
+          "dialogue_word_count": 24,
+          "dialogue_excerpt": "see her. Come in. The door's unlocked. Hello, Mrs. Packer. I'm James Potter. Oh, so you're Mr. [musi"
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -18441,6 +18887,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "OrHIALkIwFQ": {
+      "timeline_path": "evidence/media/OrHIALkIwFQ/OrHIALkIwFQ.timeline.jsonl",
+      "title": "His Ex Mocked Him During His Job Interview—Unaware He Owned the $2 BILLION Company She Worked For!",
+      "uploader": "Hellish Marriage",
+      "duration_seconds": 2276,
+      "views": 367693,
+      "likes": 2240,
+      "upload_date": "2026-11-25T01:25:02-08:00",
+      "category": "Entertainment",
+      "window_count": 228,
+      "mode_seconds": {
+        "mixed": 766,
+        "dialogue_forward": 1290,
+        "sparse_reconsolidation": 200,
+        "action_or_event_dense": 20
+      },
+      "mode_percent": {
+        "mixed": 33.66,
+        "dialogue_forward": 56.68,
+        "sparse_reconsolidation": 8.79,
+        "action_or_event_dense": 0.88
+      },
+      "segment_count": 47,
+      "onset_peaks": [
+        {
+          "start": 1070,
+          "end": 1080,
+          "rms_mean": 0.05702,
+          "onsets_per_second": 7.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 22,
+          "dialogue_excerpt": "At work, I still get to disagree with you. You seem very comfortable doing that. And we handle this "
+        },
+        {
+          "start": 330,
+          "end": 340,
+          "rms_mean": 0.01897,
+          "onsets_per_second": 7.3,
+          "silence_ratio": 0.377,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "Put the job-related reasons in writing. Diana, let it go. Not with these scores."
+        },
+        {
+          "start": 710,
+          "end": 720,
+          "rms_mean": 0.07152,
+          "onsets_per_second": 6.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 32,
+          "dialogue_excerpt": "We made a poor first [music] impression. You tried to stop someone reporting your behavior. That goe"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 730,
+          "end": 740,
+          "rms_mean": 0.07262,
+          "onsets_per_second": 6.6,
+          "silence_ratio": 0.0192,
+          "dialogue_word_count": 26,
+          "dialogue_excerpt": "And threats, [music] interference, and previous rejected applications. Previous? Preserve recruitmen"
+        },
+        {
+          "start": 650,
+          "end": 660,
+          "rms_mean": 0.07204,
+          "onsets_per_second": 5.2,
+          "silence_ratio": 0.1821,
+          "dialogue_word_count": 18,
+          "dialogue_excerpt": "His grandson, Jame Harrison, is now the controlling owner of Harrison Group. The board has appointed"
+        },
+        {
+          "start": 710,
+          "end": 720,
+          "rms_mean": 0.07152,
+          "onsets_per_second": 6.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 32,
+          "dialogue_excerpt": "We made a poor first [music] impression. You tried to stop someone reporting your behavior. That goe"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 950,
+          "end": 960,
+          "rms_mean": 0.02144,
+          "onsets_per_second": 2.5,
+          "silence_ratio": 0.2939,
+          "dialogue_word_count": 16,
+          "dialogue_excerpt": "You involved me in everything. You accepted the benefits. And now we're both dealing with this."
+        },
+        {
+          "start": 1450,
+          "end": 1460,
+          "rms_mean": 0.02648,
+          "onsets_per_second": 6.0,
+          "silence_ratio": 0.4058,
+          "dialogue_word_count": 16,
+          "dialogue_excerpt": "Why did you pick it up? Because he wanted a fight he could blame on us."
+        },
+        {
+          "start": 2000,
+          "end": 2010,
+          "rms_mean": 0.0275,
+          "onsets_per_second": 5.0,
+          "silence_ratio": 0.3738,
+          "dialogue_word_count": 27,
+          "dialogue_excerpt": "before everything. [music] The audit is yours to use whether you ever speak to me again. Claire will"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "oU-1fJN7HlA": {
       "timeline_path": "evidence/media/oU-1fJN7HlA/oU-1fJN7HlA.timeline.jsonl",
       "title": "No magic, no father's love—he saved his family from destruction and became the hero they all mocked",
@@ -18549,6 +19107,116 @@
           "silence_ratio": 0.7859,
           "dialogue_word_count": 11,
           "dialogue_excerpt": "brings. For that is my duty. I suppose that's a start."
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "oXECw-SVPF0": {
+      "timeline_path": "evidence/media/oXECw-SVPF0/oXECw-SVPF0.timeline.jsonl",
+      "title": "Blood Oath | Full Vampire Ai Movie |",
+      "uploader": "Bibi ai Drama’s shorts",
+      "duration_seconds": 8579,
+      "views": 305131,
+      "likes": 3850,
+      "upload_date": "2026-11-20T09:00:37-08:00",
+      "category": "Film & Animation",
+      "window_count": 858,
+      "mode_seconds": {
+        "dialogue_forward": 3140,
+        "mixed": 5089,
+        "action_or_event_dense": 350
+      },
+      "mode_percent": {
+        "dialogue_forward": 36.6,
+        "mixed": 59.32,
+        "action_or_event_dense": 4.08
+      },
+      "segment_count": 173,
+      "onset_peaks": [
+        {
+          "start": 7560,
+          "end": 7570,
+          "rms_mean": 0.23875,
+          "onsets_per_second": 10.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "indistinguishable from us in public, making them almost impossible to identify. The full public regi"
+        },
+        {
+          "start": 5040,
+          "end": 5050,
+          "rms_mean": 0.20404,
+          "onsets_per_second": 9.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 29,
+          "dialogue_excerpt": "attacked. He's in hospital right now. [music] He's stable. Thank fuck. But people are dropping like "
+        },
+        {
+          "start": 7720,
+          "end": 7730,
+          "rms_mean": 0.22323,
+          "onsets_per_second": 9.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "Now, hang on. [music] Linked to suspect doesn't mean proven. After all, there are always people who "
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 6860,
+          "end": 6870,
+          "rms_mean": 0.36731,
+          "onsets_per_second": 8.3,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 18,
+          "dialogue_excerpt": "[music] Wait a second. Is that a human in there? Oh, fuck. She saw me. She fucking noticed me. [musi"
+        },
+        {
+          "start": 2470,
+          "end": 2480,
+          "rms_mean": 0.36334,
+          "onsets_per_second": 5.5,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": "[music] [music]"
+        },
+        {
+          "start": 5900,
+          "end": 5910,
+          "rms_mean": 0.36051,
+          "onsets_per_second": 6.7,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 39,
+          "dialogue_excerpt": "Kindness. What the fuck has kindness ever gotten any of you? It's your kindness that led me right to"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 6720,
+          "end": 6730,
+          "rms_mean": 0.03251,
+          "onsets_per_second": 2.0,
+          "silence_ratio": 0.7891,
+          "dialogue_word_count": 20,
+          "dialogue_excerpt": "You cast yourself as a reluctant rebel. But your revenge was never only for your real enemies. [musi"
+        },
+        {
+          "start": 520,
+          "end": 530,
+          "rms_mean": 0.04097,
+          "onsets_per_second": 5.6,
+          "silence_ratio": 0.4569,
+          "dialogue_word_count": 39,
+          "dialogue_excerpt": "don't believe it happens without a great house behind them. I still don't understand. They know what"
+        },
+        {
+          "start": 460,
+          "end": 470,
+          "rms_mean": 0.04278,
+          "onsets_per_second": 2.7,
+          "silence_ratio": 0.6901,
+          "dialogue_word_count": 22,
+          "dialogue_excerpt": "you drew your own blood and sold it with a price to other houses. Why are you doing this? Please spa"
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -20233,6 +20901,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "rAOQMLIZqeA": {
+      "timeline_path": "evidence/media/rAOQMLIZqeA/rAOQMLIZqeA.timeline.jsonl",
+      "title": "Cold King Fell Madly for a Shy Maid, unaware She Came to Take His Throne! Insane! 👑🔥 #dramapendek",
+      "uploader": "QueenDrama-us",
+      "duration_seconds": 4807,
+      "views": 812,
+      "likes": 41,
+      "upload_date": "2026-11-15T17:58:27-08:00",
+      "category": "Film & Animation",
+      "window_count": 481,
+      "mode_seconds": {
+        "mixed": 1380,
+        "sparse_reconsolidation": 570,
+        "dialogue_forward": 2650,
+        "action_or_event_dense": 207
+      },
+      "mode_percent": {
+        "mixed": 28.71,
+        "sparse_reconsolidation": 11.86,
+        "dialogue_forward": 55.13,
+        "action_or_event_dense": 4.31
+      },
+      "segment_count": 106,
+      "onset_peaks": [
+        {
+          "start": 2960,
+          "end": 2970,
+          "rms_mean": 0.16988,
+          "onsets_per_second": 8.9,
+          "silence_ratio": 0.1981,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "been looking for him everywhere. Easy. Tell me what happened. Someone saw him brought into the palac"
+        },
+        {
+          "start": 980,
+          "end": 990,
+          "rms_mean": 0.21219,
+          "onsets_per_second": 8.7,
+          "silence_ratio": 0.1086,
+          "dialogue_word_count": 43,
+          "dialogue_excerpt": "You opened the sluice on them. Here, in my palace. Have you lost your mind? You never asked before. "
+        },
+        {
+          "start": 2980,
+          "end": 2990,
+          "rms_mean": 0.19928,
+          "onsets_per_second": 8.7,
+          "silence_ratio": 0.0351,
+          "dialogue_word_count": 52,
+          "dialogue_excerpt": "He answered every question I asked. Why am I only hearing about this now? He's my son. I was trying "
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 3980,
+          "end": 3990,
+          "rms_mean": 0.297,
+          "onsets_per_second": 4.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": "[panting]"
+        },
+        {
+          "start": 4410,
+          "end": 4420,
+          "rms_mean": 0.24381,
+          "onsets_per_second": 4.4,
+          "silence_ratio": 0.0288,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "He's begun another life. When he grows to adulthood, you may go to him. Evan?"
+        },
+        {
+          "start": 4550,
+          "end": 4560,
+          "rms_mean": 0.23928,
+          "onsets_per_second": 3.7,
+          "silence_ratio": 0.0319,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": "[music]"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 2260,
+          "end": 2270,
+          "rms_mean": 0.04523,
+          "onsets_per_second": 2.7,
+          "silence_ratio": 0.7796,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": "to kill you? I wish I knew. How could I know what she was thinking? She's had you to herself for yea"
+        },
+        {
+          "start": 1440,
+          "end": 1450,
+          "rms_mean": 0.07979,
+          "onsets_per_second": 3.5,
+          "silence_ratio": 0.5495,
+          "dialogue_word_count": 30,
+          "dialogue_excerpt": "Viola gave up so much for me. I can't cast her aside if this is what you want. I'll have a carriage "
+        },
+        {
+          "start": 4010,
+          "end": 4020,
+          "rms_mean": 0.08253,
+          "onsets_per_second": 6.3,
+          "silence_ratio": 0.262,
+          "dialogue_word_count": 29,
+          "dialogue_excerpt": "If you hadn't kept choosing her over me, none of this would have happened. You did this TO US! YOU V"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "RkbntGOHSNU": {
       "timeline_path": "evidence/media/RkbntGOHSNU/RkbntGOHSNU.timeline.jsonl",
       "title": "TAGALOG FULL AI DRAMA | WHEN TIME BRINGS YOU BACK #aigenerated  #fullmovie #tagalogdrama",
@@ -21461,6 +22241,118 @@
           "silence_ratio": 0.6645,
           "dialogue_word_count": 16,
           "dialogue_excerpt": "It never fit me. He said he'd have it resized. I guess he [music] never did."
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "SOLC47csXeQ": {
+      "timeline_path": "evidence/media/SOLC47csXeQ/SOLC47csXeQ.timeline.jsonl",
+      "title": "\"Crimson and the Edict\" | Episode 1-6 Collection | Vampire Full Ai Drama |",
+      "uploader": "Bibi ai Drama’s shorts",
+      "duration_seconds": 1398,
+      "views": 1898,
+      "likes": 27,
+      "upload_date": "2026-11-20T21:00:28-08:00",
+      "category": "Film & Animation",
+      "window_count": 140,
+      "mode_seconds": {
+        "mixed": 440,
+        "action_or_event_dense": 258,
+        "sparse_reconsolidation": 210,
+        "dialogue_forward": 490
+      },
+      "mode_percent": {
+        "mixed": 31.47,
+        "action_or_event_dense": 18.45,
+        "sparse_reconsolidation": 15.02,
+        "dialogue_forward": 35.05
+      },
+      "segment_count": 39,
+      "onset_peaks": [
+        {
+          "start": 20,
+          "end": 30,
+          "rms_mean": 0.05496,
+          "onsets_per_second": 9.2,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 32,
+          "dialogue_excerpt": "built a school on top of it. 200 [music] years passed, humans took over and those things learned to "
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "rms_mean": 0.0654,
+          "onsets_per_second": 8.7,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 35,
+          "dialogue_excerpt": "It doesn't kill people directly, it makes them go mad. Later, vampires, [music] wood wolves, merfish"
+        },
+        {
+          "start": 1160,
+          "end": 1170,
+          "rms_mean": 0.08386,
+          "onsets_per_second": 8.6,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "[music] Too many. Can't kill them all. Locate the core."
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 1170,
+          "end": 1180,
+          "rms_mean": 0.10015,
+          "onsets_per_second": 6.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 1150,
+          "end": 1160,
+          "rms_mean": 0.09443,
+          "onsets_per_second": 6.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "Kill her first, argue later."
+        },
+        {
+          "start": 1160,
+          "end": 1170,
+          "rms_mean": 0.08386,
+          "onsets_per_second": 8.6,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "[music] Too many. Can't kill them all. Locate the core."
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 280,
+          "end": 290,
+          "rms_mean": 0.01191,
+          "onsets_per_second": 2.4,
+          "silence_ratio": 0.722,
+          "dialogue_word_count": 20,
+          "dialogue_excerpt": "I really am here on serious business. What did you say? Nothing. Hi, Ting Lele, my roommate. Hey, Ti"
+        },
+        {
+          "start": 470,
+          "end": 480,
+          "rms_mean": 0.01201,
+          "onsets_per_second": 3.2,
+          "silence_ratio": 0.6709,
+          "dialogue_word_count": 13,
+          "dialogue_excerpt": "You okay? I'm fine. Take him inside. Don't tell me what to do."
+        },
+        {
+          "start": 770,
+          "end": 780,
+          "rms_mean": 0.01305,
+          "onsets_per_second": 3.6,
+          "silence_ratio": 0.5974,
+          "dialogue_word_count": 18,
+          "dialogue_excerpt": "See? [music] You're learning. What? Okay, that's annoying because I spent 40 minutes on this and you"
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -23697,6 +24589,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "VNM1hFkfCgg": {
+      "timeline_path": "evidence/media/VNM1hFkfCgg/VNM1hFkfCgg.timeline.jsonl",
+      "title": "The Rich Elite Threw Her Away 💔 — Reborn, She Used Her Future Knowledge to Rise! 🔥 #drama",
+      "uploader": "QueenDrama-us",
+      "duration_seconds": 6472,
+      "views": 106813,
+      "likes": 2635,
+      "upload_date": "2026-11-24T07:38:52-08:00",
+      "category": "Film & Animation",
+      "window_count": 648,
+      "mode_seconds": {
+        "mixed": 2882,
+        "action_or_event_dense": 110,
+        "dialogue_forward": 2740,
+        "sparse_reconsolidation": 740
+      },
+      "mode_percent": {
+        "mixed": 44.53,
+        "action_or_event_dense": 1.7,
+        "dialogue_forward": 42.34,
+        "sparse_reconsolidation": 11.43
+      },
+      "segment_count": 145,
+      "onset_peaks": [
+        {
+          "start": 6470,
+          "end": 6472,
+          "rms_mean": 0.24646,
+          "onsets_per_second": 12.164,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "tables. I built a company. I finished school. And I get to decide what comes"
+        },
+        {
+          "start": 3810,
+          "end": 3820,
+          "rms_mean": 0.17986,
+          "onsets_per_second": 9.2,
+          "silence_ratio": 0.1342,
+          "dialogue_word_count": 45,
+          "dialogue_excerpt": "account of this meeting. She didn't make you say those things. No, she didn't. I'm sorry. You can't "
+        },
+        {
+          "start": 6360,
+          "end": 6370,
+          "rms_mean": 0.20239,
+          "onsets_per_second": 9.0,
+          "silence_ratio": 0.1086,
+          "dialogue_word_count": 43,
+          "dialogue_excerpt": "Ladies, I need you to clear this area. A VIP group wants the pool to themselves. We were told it was"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 510,
+          "end": 520,
+          "rms_mean": 0.2924,
+          "onsets_per_second": 4.1,
+          "silence_ratio": 0.0096,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "The money isn't mine until the games are over. And the tickets checked. Where am I sleeping tonight?"
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "rms_mean": 0.28928,
+          "onsets_per_second": 5.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 19,
+          "dialogue_excerpt": "Then I worked bottle service at a nightclub. Eventually, I became an influencer by pretending I came"
+        },
+        {
+          "start": 3660,
+          "end": 3670,
+          "rms_mean": 0.28151,
+          "onsets_per_second": 5.7,
+          "silence_ratio": 0.1086,
+          "dialogue_word_count": 57,
+          "dialogue_excerpt": "I brought them one last chance. They brought a lock. They locked the door and took my main phone. I "
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 2160,
+          "end": 2170,
+          "rms_mean": 0.05592,
+          "onsets_per_second": 3.2,
+          "silence_ratio": 0.3482,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "My dad would have ordered the most expensive one and called it research. She knows what she wants. O"
+        },
+        {
+          "start": 4000,
+          "end": 4010,
+          "rms_mean": 0.05832,
+          "onsets_per_second": 4.0,
+          "silence_ratio": 0.3482,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "allegations include drunk driving and leaving the scene. The person he hit is still being treated. D"
+        },
+        {
+          "start": 3870,
+          "end": 3880,
+          "rms_mean": 0.06017,
+          "onsets_per_second": 5.3,
+          "silence_ratio": 0.5879,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "a house. You arranged all this. Why didn't you tell us? We need to call Dylan. He needs to hear this"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "vnSVXshL2aQ": {
       "timeline_path": "evidence/media/vnSVXshL2aQ/vnSVXshL2aQ.timeline.jsonl",
       "title": "【BL】A Vampire Paid $3M to Save a Werewolf. The Man He Kissed Was the Wolf King 🐺#bl #bldrama",
@@ -24029,6 +25033,118 @@
           "silence_ratio": 0.5815,
           "dialogue_word_count": 25,
           "dialogue_excerpt": "Stop right there. You keep Louis company here. I'm going to change. The auction is about to start. W"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "vQAm1kU2DZk": {
+      "timeline_path": "evidence/media/vQAm1kU2DZk/vQAm1kU2DZk.timeline.jsonl",
+      "title": "Blood Oath Dawn | Ai Dark Fantasy Vampire Drama | Ep 2",
+      "uploader": "Bibi ai Drama’s shorts",
+      "duration_seconds": 320,
+      "views": 5635,
+      "likes": 72,
+      "upload_date": "2026-11-22T21:00:23-08:00",
+      "category": "Film & Animation",
+      "window_count": 32,
+      "mode_seconds": {
+        "dialogue_forward": 180,
+        "mixed": 70,
+        "sparse_reconsolidation": 50,
+        "action_or_event_dense": 20
+      },
+      "mode_percent": {
+        "dialogue_forward": 56.25,
+        "mixed": 21.88,
+        "sparse_reconsolidation": 15.62,
+        "action_or_event_dense": 6.25
+      },
+      "segment_count": 9,
+      "onset_peaks": [
+        {
+          "start": 150,
+          "end": 160,
+          "rms_mean": 0.36674,
+          "onsets_per_second": 9.3,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "Maybe. I'll see. You should. It'll be fun."
+        },
+        {
+          "start": 110,
+          "end": 120,
+          "rms_mean": 0.3495,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "Hey, tough guy. [music] Not having a good day? Your little wolf boss won't help you, but I can. That"
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "rms_mean": 0.31975,
+          "onsets_per_second": 8.9,
+          "silence_ratio": 0.0415,
+          "dialogue_word_count": 37,
+          "dialogue_excerpt": "Through a blood pact, my father chose Jace as my destined partner. No matter what happens, we'll alw"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 20,
+          "end": 30,
+          "rms_mean": 0.40618,
+          "onsets_per_second": 7.6,
+          "silence_ratio": 0.0096,
+          "dialogue_word_count": 32,
+          "dialogue_excerpt": "On the surface, he looks like a cute little rag doll cat, but underneath he's an unawakened beast. O"
+        },
+        {
+          "start": 300,
+          "end": 310,
+          "rms_mean": 0.39287,
+          "onsets_per_second": 6.2,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Jace. [music] [singing] [music] Now that he's awakened, if he can't be"
+        },
+        {
+          "start": 40,
+          "end": 50,
+          "rms_mean": 0.38089,
+          "onsets_per_second": 7.4,
+          "silence_ratio": 0.0064,
+          "dialogue_word_count": 14,
+          "dialogue_excerpt": "witch. What are you smiling at? [music] What are you two doing? Get ready for"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 60,
+          "end": 70,
+          "rms_mean": 0.15053,
+          "onsets_per_second": 6.8,
+          "silence_ratio": 0.5783,
+          "dialogue_word_count": 22,
+          "dialogue_excerpt": "To keep an eye on you and make sure you don't get a girlfriend. [music] I made you breakfast. I made"
+        },
+        {
+          "start": 70,
+          "end": 80,
+          "rms_mean": 0.15305,
+          "onsets_per_second": 4.6,
+          "silence_ratio": 0.6613,
+          "dialogue_word_count": 17,
+          "dialogue_excerpt": "I made you breakfast. I made it myself. [music] I've already eaten. Thanks. What's wrong with you to"
+        },
+        {
+          "start": 260,
+          "end": 270,
+          "rms_mean": 0.23103,
+          "onsets_per_second": 5.9,
+          "silence_ratio": 0.4121,
+          "dialogue_word_count": 16,
+          "dialogue_excerpt": "What? No, no, no, no. She she did that. Baby, calm down. Calm down. I'm here."
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -25261,6 +26377,118 @@
           "silence_ratio": 0.6294,
           "dialogue_word_count": 20,
           "dialogue_excerpt": "will be torn apart by elven magic. Come out with me. I'll show you why I can stand against Silus."
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "X7LoBQ4Apf0": {
+      "timeline_path": "evidence/media/X7LoBQ4Apf0/X7LoBQ4Apf0.timeline.jsonl",
+      "title": "His Ex Mocked Him During His Job Interview—Unaware He Owned the $2 BILLION Company She Worked For!",
+      "uploader": "Hellish Marriage",
+      "duration_seconds": 2647,
+      "views": 10520,
+      "likes": 1061,
+      "upload_date": "2026-11-28T00:14:05-08:00",
+      "category": "Entertainment",
+      "window_count": 265,
+      "mode_seconds": {
+        "mixed": 1037,
+        "dialogue_forward": 1340,
+        "sparse_reconsolidation": 230,
+        "action_or_event_dense": 40
+      },
+      "mode_percent": {
+        "mixed": 39.18,
+        "dialogue_forward": 50.62,
+        "sparse_reconsolidation": 8.69,
+        "action_or_event_dense": 1.51
+      },
+      "segment_count": 56,
+      "onset_peaks": [
+        {
+          "start": 1310,
+          "end": 1320,
+          "rms_mean": 0.04128,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.0415,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "protect you anymore. Are you threatening me? I'm giving you a way out. I didn't transfer that money."
+        },
+        {
+          "start": 2610,
+          "end": 2620,
+          "rms_mean": 0.05171,
+          "onsets_per_second": 9.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 39,
+          "dialogue_excerpt": "Today I walked out here all by myself. Grandma, why didn't you call me? I could have helped [music] "
+        },
+        {
+          "start": 2620,
+          "end": 2630,
+          "rms_mean": 0.04946,
+          "onsets_per_second": 9.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 37,
+          "dialogue_excerpt": "wedding once I felt better. I remember. Grandma's getting better. If you want to end the contract, I"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 1290,
+          "end": 1300,
+          "rms_mean": 0.0954,
+          "onsets_per_second": 7.1,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 26,
+          "dialogue_excerpt": "Your conduct is under review. Don't shift the blame. Resigning would limit the damage. I want an ind"
+        },
+        {
+          "start": 1420,
+          "end": 1430,
+          "rms_mean": 0.09387,
+          "onsets_per_second": 3.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 3,
+          "dialogue_excerpt": "Get in. Go."
+        },
+        {
+          "start": 1900,
+          "end": 1910,
+          "rms_mean": 0.09367,
+          "onsets_per_second": 4.9,
+          "silence_ratio": 0.0511,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "You walked out last time. Today, we're settling this. I agree. [music] The audit results are in. An "
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1150,
+          "end": 1160,
+          "rms_mean": 0.02125,
+          "onsets_per_second": 7.2,
+          "silence_ratio": 0.6262,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "My mother's buried in the cemetery, Dad. Victoria is your wife. Let him go. Take some money, Sir. It"
+        },
+        {
+          "start": 1590,
+          "end": 1600,
+          "rms_mean": 0.02215,
+          "onsets_per_second": 4.8,
+          "silence_ratio": 0.492,
+          "dialogue_word_count": 27,
+          "dialogue_excerpt": "Does she treat you badly? She wants me [music] gone, And my father believes her. My brother wants me"
+        },
+        {
+          "start": 2110,
+          "end": 2120,
+          "rms_mean": 0.02389,
+          "onsets_per_second": 5.8,
+          "silence_ratio": 0.6198,
+          "dialogue_word_count": 24,
+          "dialogue_excerpt": "the stolen money. We'll cooperate fully. You don't have to sign that anymore. I never intended [musi"
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -27949,23 +29177,26 @@
       }
     },
     "QueenDrama-us": {
-      "video_count": 3,
+      "video_count": 6,
       "video_ids": [
         "4embgTAi0eA",
         "6n96h6UzZ-w",
-        "MwGUl0hgmfY"
+        "buWgk4uZvvs",
+        "MwGUl0hgmfY",
+        "rAOQMLIZqeA",
+        "VNM1hFkfCgg"
       ],
       "mode_seconds": {
-        "mixed": 4759,
-        "sparse_reconsolidation": 1370,
-        "dialogue_forward": 6150,
-        "action_or_event_dense": 45
+        "mixed": 10671,
+        "sparse_reconsolidation": 3134,
+        "dialogue_forward": 13870,
+        "action_or_event_dense": 362
       },
       "mode_percent": {
-        "mixed": 38.62,
-        "sparse_reconsolidation": 11.12,
-        "dialogue_forward": 49.9,
-        "action_or_event_dense": 0.37
+        "mixed": 38.06,
+        "sparse_reconsolidation": 11.18,
+        "dialogue_forward": 49.47,
+        "action_or_event_dense": 1.29
       }
     },
     "Hushfall Drama": {
@@ -28346,6 +29577,27 @@
         "dialogue_forward": 36.59,
         "sparse_reconsolidation": 11.09,
         "action_or_event_dense": 20.18
+      }
+    },
+    "Hellish Marriage": {
+      "video_count": 4,
+      "video_ids": [
+        "9-mlcnxWyGE",
+        "kgTkdSZTKpQ",
+        "OrHIALkIwFQ",
+        "X7LoBQ4Apf0"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 4350,
+        "mixed": 3291,
+        "sparse_reconsolidation": 870,
+        "action_or_event_dense": 110
+      },
+      "mode_percent": {
+        "dialogue_forward": 50.46,
+        "mixed": 38.17,
+        "sparse_reconsolidation": 10.09,
+        "action_or_event_dense": 1.28
       }
     },
     "MoistenAI": {
@@ -28860,6 +30112,27 @@
         "dialogue_forward": 37.5,
         "mixed": 41.48,
         "action_or_event_dense": 2.06
+      }
+    },
+    "Bibi ai Drama’s shorts": {
+      "video_count": 4,
+      "video_ids": [
+        "GtDaQQFbrKA",
+        "oXECw-SVPF0",
+        "SOLC47csXeQ",
+        "vQAm1kU2DZk"
+      ],
+      "mode_seconds": {
+        "mixed": 6229,
+        "sparse_reconsolidation": 497,
+        "dialogue_forward": 4470,
+        "action_or_event_dense": 798
+      },
+      "mode_percent": {
+        "mixed": 51.93,
+        "sparse_reconsolidation": 4.14,
+        "dialogue_forward": 37.27,
+        "action_or_event_dense": 6.65
       }
     },
     "AI Drama Tales": {

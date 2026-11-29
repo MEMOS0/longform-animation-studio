@@ -76,3 +76,8 @@ Do not silently mix platform-subtitle and machine-transcript evidence. Platform 
 Machine transcription can hallucinate dense short exclamations over near-wordless action, wind, music, creature vocals, or combat noise. Never merge machine transcripts into dialogue timelines solely because a file exists. The pipeline now removes pure non-speech/interjection rows from dialogue consideration, computes repetition/diversity/substance metrics, and suppresses low-confidence transcripts from `dialogue_text`, narrative markers, and dialogue-dependent sound modes.
 
 This means an empty dialogue-dependent sound mode can be the correct result for a genuinely near-wordless film. Preserve the transcript as an inspection artifact, but do not treat hallucinated “oh/no/ha/run” loops as screenplay evidence. When a transcript is suppressed, use contact sheets, visual objects, action rhythm, and any reliable manual review instead.
+
+
+## QueenDrama-us vertical microdrama envelopes
+
+QueenDrama hit/fresh/low vertical binge uploads are all dialogue-dense rather than quiet cinematic films: hit `buWgk4uZvvs` is 52.5% dialogue-forward/37.2% mixed/10.2% sparse; fresh `VNM1hFkfCgg` is 42.3% dialogue-forward/44.5% mixed; low `rAOQMLIZqeA` is 55.1% dialogue-forward with the highest motion/action share. These are within-format reference envelopes only. The low upload is not sparse or underwritten; discovery differences cannot be reduced to dialogue density or craft weakness.

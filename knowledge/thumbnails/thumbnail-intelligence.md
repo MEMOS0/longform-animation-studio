@@ -304,3 +304,10 @@ The hit thumbnail physically dramatizes education theft: a parent tugs textbooks
 ### Hellish Marriage institutional-artifact packaging
 
 The hidden-owner interview hit uses office humiliation plus the visible `Harrison Group` institutional logo, making the reversal mechanism legible. The fresh same-title compilation uses similar office mockery without the institutional artifact; it is too fresh and structurally different for CTR comparison. The low doorman thumbnail is highly legible — OWNER arrow, racialized service confrontation, juice assault, VIP reservation book, witnesses — so low discovery cannot be reduced to unreadability. Reuse: hidden-company inversion thumbnails should show the institution or evidence artifact being reversed, not only wealth/humiliation. Evidence: `data/processed/hellish_hidden_company_thumbnail_reference_index.json` and `knowledge/market/hellish-marriage-hidden-company-anthology-comparison.md`.
+
+
+## QueenDrama-us vertical microdrama packaging
+
+- Hit `buWgk4uZvvs`: central heroine touching the comatose alpha's face, wolf/moon/castle/family hierarchy behind them. The image compresses care + incapacity + supernatural romance in one readable triangle; title and content align.
+- Fresh high-velocity `VNM1hFkfCgg`: calm central woman in a gold chair surrounded by reacting elites, documents, flowers, clock/chart/city cues. The image sells future-knowledge entrepreneurial rise through social pressure and institutional props.
+- Low `rAOQMLIZqeA`: bright pink/gold fox/crown/palace image with many competing faces/tails/ornaments. More importantly, the public “Cold King / shy maid / take his throne / Insane!” packaging mismatches the actual fox-widow revenge, water-infrastructure, civic repair story. Treat this as a packaging-trust hypothesis, not CTR proof.
