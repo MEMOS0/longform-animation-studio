@@ -359,6 +359,17 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
     default_aftermath_proof = f"first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of {object_name}, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping" if has_dynamic_drop else ""
     default_sonic_subject = f"{sound}; keep the listener with vulnerable bodies/bonds and the narrative object {object_name} beneath the institutional or spectacle layer"
     default_vulnerable_audibility = f"breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of {object_name} must remain audible rather than being swallowed by machinery, crowd, or score"
+    object_tokens = [token for token in re.findall(r"[a-z0-9]+", object_name.lower()) if len(token) >= 4]
+    visible_staging_text = " ".join([
+        str(first_image),
+        str(final_image),
+        str(vertical_override or ""),
+        str(function),
+        str(turn),
+        str(sequence.get("protagonist_choice", "")),
+    ]).lower()
+    object_is_staged = bool(object_tokens) and any(token in visible_staging_text for token in object_tokens)
+    relational_motif_state = f"{object_name} {RELATIONAL_VISUAL_MOTIF_STATES[index - 1]}" if object_is_staged else ""
 
     return {
         "scene_id": f"S{index:02d}",
@@ -382,7 +393,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "face_reaction": face_reaction_override or f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
             "vertical_composition": vertical_override or "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
             "lighting_color_design": lighting_designs,
-            "relational_visual_motif_state": f"{object_name} {RELATIONAL_VISUAL_MOTIF_STATES[index - 1]}",
+            "relational_visual_motif_state": relational_motif_state,
             "final_image": final_image,
         },
         "dialogue_design": {

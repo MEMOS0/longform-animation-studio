@@ -9890,7 +9890,7 @@ def test_relational_visual_motif_transforms_across_generated_scenes():
     premise=json.load(open('examples/generated_creature_concepts/salt_window_garden_premise.json',encoding='utf8'))
     arch=json.load(open('examples/generated_creature_concepts/salt_window_garden_architecture.json',encoding='utf8'))
     scenes=generate_scenes(premise,arch)
-    assert all('relational_visual_motif_state' in (scene.get('visual_action') or {}) for scene in scenes)
+    assert sum(bool((scene.get('visual_action') or {}).get('relational_visual_motif_state')) for scene in scenes) >= 6
     out=evaluate_relational_visual_motif(premise,scenes)
     assert out['checks']['early_state_establishes_vulnerable_or_protective_relation']
     assert out['checks']['middle_state_pressures_exposes_or_reinterprets_the_bond']
@@ -9903,3 +9903,28 @@ def test_relational_visual_motif_rejects_missing_transformation():
     out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'crown'}},scenes)
     assert not out['checks']['middle_state_pressures_exposes_or_reinterprets_the_bond']
     assert not out['checks']['final_state_transforms_into_cost_repair_or_chosen_bond']
+
+
+
+def test_relational_visual_motif_omits_unstaged_survival_object_claims():
+    import json
+    from studio.scene_generator import generate_scenes
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    premise=json.load(open('examples/generated_survival_concepts/foghorn_turtle_keeper_premise.json',encoding='utf8'))
+    arch=json.load(open('examples/generated_survival_concepts/foghorn_turtle_keeper_architecture.json',encoding='utf8'))
+    scenes=generate_scenes(premise,arch)
+    nest=scenes[4]
+    assert 'publicly exposed, seized, or reinterpreted' not in nest['visual_action'].get('relational_visual_motif_state','')
+    out=evaluate_relational_visual_motif(premise,scenes)
+    assert not out['checks']['same_motif_recurs_in_staged_action_across_phases']
+
+
+def test_relational_visual_motif_rejects_switching_props_between_phases():
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    scenes=[
+      {'scene_id':'S01','objective':'hide key','turn':'key threatened','protagonist_decision':'protect key','visual_action':{'first_image':'a brass key held close','final_image':'the brass key hidden','relational_visual_motif_state':'brass key held close as vulnerable protection'}},
+      {'scene_id':'S02','objective':'hide coin','turn':'coin pressured','protagonist_decision':'protect coin','visual_action':{'first_image':'a silver coin controlled','final_image':'the silver coin seized','relational_visual_motif_state':'silver coin controlled under pressure'}},
+      {'scene_id':'S03','objective':'open ring','turn':'ring shared','protagonist_decision':'share ring','visual_action':{'first_image':'a wooden ring opened','final_image':'the wooden ring shared','relational_visual_motif_state':'wooden ring shared as chosen bond'}},
+    ]
+    out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'brass key'}},scenes)
+    assert not out['checks']['same_motif_recurs_in_staged_action_across_phases']
