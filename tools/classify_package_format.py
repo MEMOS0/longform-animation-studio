@@ -26,7 +26,7 @@ def text_terms(text: str) -> dict[str, bool]:
     low = text.lower()
     return {
         "season_or_part": bool(re.search(r"(?<![A-Za-z0-9_])season\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])part\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])episode\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])ep\.?\s*\d+(?![A-Za-z0-9_])", low)),
-        "compilation_claim": bool(re.search(r"complete series|all episodes?|collection|compilation|marathon|binge|merged|combined", low)),
+        "compilation_claim": bool(re.search(r"complete series|all episodes?|collection|compilation|marathon|binge|merged|combined|통합본", low)),
         "full_movie_claim": bool(re.search(r"full movie", low)),
         "microdrama_terms": bool(re.search(r"short drama|mini drama|micro drama|short series|vertical drama", low)),
         "anime_terms": bool(re.search(r"#anime\b|\banime\b|\bdub\b", low)),
@@ -64,7 +64,7 @@ def cue_stats(ttml_path: Path) -> dict[str, Any]:
             r"to be continued|continued in part|next episode|next part|what s inside|what is inside|what was that|who are you|did you see that",
             terminal_text,
         )
-        and not re.search(r"(?:safe|saved|free|home|future|ends?|over|resolved|together)", terminal_text)
+        and not re.search(r"\b(?:safe|saved|free|home|future|ends?|over|resolved|together)\b", terminal_text)
     )
     return {
         "cue_count": total,
