@@ -1163,3 +1163,7 @@ Use `edit_hook_causality` before locking scene order. Do not accept generic "wha
 ## Storyboard Dependency Rule
 
 Use `storyboard_continuity_dependencies` before prompt export. Reject generic dependency lists pasted across shots. Object/proof inserts need material continuity, closeups need face/performance continuity, wides need geography/power maps, and dialogue needs eyeline/relationship-distance continuity.
+
+## Board-to-Prompt Dependency Rule
+
+Use `board_prompt_dependency_integrity` before any paid generation planning. Prompt dependency lists must match storyboard shots exactly, orphan/missing prompts are failures, and every continuity dependency needs a usable reference-sheet brief. Generic “continuity reference asset for X” placeholders are not production-ready.

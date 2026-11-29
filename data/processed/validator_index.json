@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 141,
+  "validator_count": 142,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -89,6 +89,14 @@
       "domain": "identity/status/romance",
       "docstring": "BL power/autonomy romance integrity checks.",
       "craft_rule": "BL power romance works when the desired man has independent craft or goals, power asymmetry and bodily/species rules are explicit, rescue or payment never becomes ownership, intimacy is negotiated through micro-consent and refusal rights, care and truth remain procedural, romance is rechosen after leverage is questioned, and the ending preserves future agency or explicit commitment terms."
+    },
+    {
+      "key": "board_prompt_dependency_integrity",
+      "function": "evaluate_board_prompt_dependency_integrity",
+      "module": "studio/board_prompt_dependency_integrity.py",
+      "domain": "general",
+      "docstring": "Board-to-production-prompt continuity dependency consistency.",
+      "craft_rule": "Production prompts must preserve the storyboard dependency contract exactly, and every dependency needs a usable reference-sheet brief—especially named meaning-carrier object/space continuity—rather than a generic placeholder."
     },
     {
       "key": "bonded_machine_pilot_integrity",

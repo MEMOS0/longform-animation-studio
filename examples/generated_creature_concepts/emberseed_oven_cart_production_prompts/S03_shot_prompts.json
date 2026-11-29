@@ -23,31 +23,31 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -81,27 +81,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -135,27 +135,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -189,27 +189,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -242,23 +242,23 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -295,39 +295,39 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -364,39 +364,39 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -433,39 +433,39 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -499,27 +499,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -552,23 +552,23 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -601,23 +601,23 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -651,27 +651,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -706,31 +706,31 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -763,23 +763,23 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -811,19 +811,19 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -858,31 +858,31 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "body_cost_damage_continuity",
-        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -916,27 +916,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -970,27 +970,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -1024,27 +1024,27 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -1076,19 +1076,19 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "body_cost_damage_continuity",
-        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -1119,15 +1119,15 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "body_cost_damage_continuity",
-        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -1158,15 +1158,15 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "body_cost_damage_continuity",
-        "asset_prompt": "continuity reference asset for body_cost_damage_continuity"
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -1199,23 +1199,23 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -1248,23 +1248,23 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -1302,43 +1302,43 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -1376,43 +1376,43 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
         "dependency": "spatial_status_power_position_continuity",
-        "asset_prompt": "continuity reference asset for spatial_status_power_position_continuity"
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -1449,39 +1449,39 @@
     "required_reference_assets": [
       {
         "dependency": "protagonist_identity_costume_body_state",
-        "asset_prompt": "continuity reference asset for protagonist_identity_costume_body_state"
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
         "dependency": "location_geography_power_map",
-        "asset_prompt": "continuity reference asset for location_geography_power_map"
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
         "dependency": "relationship_distance_and_eyeline_continuity",
-        "asset_prompt": "continuity reference asset for relationship_distance_and_eyeline_continuity"
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
         "dependency": "face_microexpression_performance_continuity",
-        "asset_prompt": "continuity reference asset for face_microexpression_performance_continuity"
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
         "dependency": "meaning_carrier:blackened brass oven key",
-        "asset_prompt": "continuity reference asset for meaning_carrier:blackened brass oven key"
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
         "dependency": "proof_object_surface_state_continuity",
-        "asset_prompt": "continuity reference asset for proof_object_surface_state_continuity"
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
-        "asset_prompt": "continuity reference asset for vulnerable_anchor_identity_behavior_continuity"
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_and_room_tone_continuity"
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
-        "asset_prompt": "continuity reference asset for lighting_color_arc_continuity"
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [

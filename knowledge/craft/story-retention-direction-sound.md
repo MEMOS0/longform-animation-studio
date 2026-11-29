@@ -235,3 +235,7 @@ Edit hooks are now treated as audience reorientation infrastructure. Each scene 
 ## Storyboard continuity-dependency integration (2026-11-29)
 
 Director-seed continuity dependencies are now inferred per shot function rather than pasted as a generic list. Object/proof shots must carry meaning-carrier and material-surface state; closeups/reactions carry face/performance; wides/action carry geography/power maps; dialogue carries eyeline/relationship distance; lighting and sound arcs remain explicit continuity assets. Machine gate: `storyboard_continuity_dependencies` / `studio/storyboard_continuity_dependency_integrity.py`.
+
+## Board-to-prompt dependency consistency integration (2026-11-29)
+
+Production prompt manifests now convert continuity dependencies into usable reference-sheet briefs rather than generic placeholders: protagonist identity/body state, geography/power maps, relationship eyelines, face/performance states, named meaning-carrier prop sheets, proof surfaces, body-cost progression, vulnerable-anchor behavior, sound motifs, lighting arcs, and spatial status continuity. Machine gate: `board_prompt_dependency_integrity` / `studio/board_prompt_dependency_integrity.py`.

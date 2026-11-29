@@ -9239,3 +9239,27 @@ def test_storyboard_continuity_dependencies_flags_generic_paste_list():
     evaluation = evaluate_storyboard_continuity_dependencies({"S01": {"data": {"shots": shots}}})
     assert evaluation["score_0_to_1"] < 0.8
     assert evaluation["warnings"]
+
+
+def test_board_prompt_dependency_integrity_generated_examples_pass():
+    from pathlib import Path
+    from studio.production import load_storyboards
+    from studio.board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity, load_prompt_shots
+    for root in [Path("examples/generated_concepts"), Path("examples/generated_creature_concepts"), Path("examples/generated_survival_concepts"), Path("examples/generated_transformation_concepts")]:
+        boards_dir = sorted(root.glob("*_storyboards"))[0]
+        stem = boards_dir.name.replace("_storyboards", "")
+        boards = load_storyboards(boards_dir)
+        prompts = load_prompt_shots(root / f"{stem}_production_prompts")
+        evaluation = evaluate_board_prompt_dependency_integrity(boards, prompts)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_board_prompt_dependency_integrity_flags_generic_asset_prompts():
+    from studio.board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity
+    dep = "meaning_carrier:blue cup"
+    boards = {"S01": {"data": {"shots": [{"shot_id": "x", "continuity_dependencies": [dep]}]}}}
+    prompts = {"x": {"shot_id": "x", "continuity_dependencies": [dep], "required_reference_assets": [{"dependency": dep, "asset_prompt": "continuity reference asset for meaning_carrier:blue cup"}], "qa_checks": ["a", "b", "c", "d"]}}
+    evaluation = evaluate_board_prompt_dependency_integrity(boards, prompts)
+    assert evaluation["score_0_to_1"] < 0.9
+    assert evaluation["warnings"]

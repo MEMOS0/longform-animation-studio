@@ -25,6 +25,7 @@ from .full_runtime_pacing_integrity import evaluate_full_runtime_pacing
 from .lighting_color_arc_integrity import evaluate_lighting_color_arc
 from .edit_hook_causality_integrity import evaluate_edit_hook_causality
 from .storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
+from .board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity, load_prompt_shots
 from .character_psychology_integrity import evaluate_character_psychology_integrity
 from .emotional_retention_loops_integrity import evaluate_emotional_retention_loops
 from .dialogue_power_turn_integrity import evaluate_dialogue_power_turns
@@ -396,6 +397,11 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         storyboards_path = candidate_board_dir if candidate_board_dir.exists() else None
     boards = load_storyboards(storyboards_path)
     board_report = storyboard_coverage(scenes, boards)
+    prompt_dir = None
+    if scenes_path is not None and scenes_path.is_dir():
+        candidate_prompt_dir = scenes_path.parent / f"{premise.get('premise_id')}_production_prompts"
+        prompt_dir = candidate_prompt_dir if candidate_prompt_dir.exists() else None
+    prompt_shots = load_prompt_shots(prompt_dir)
     shot_pipeline = build_shot_plan(scenes, premise.get("target_minutes")) if scenes else {"shot_count": 0, "warnings": ["no scenes supplied"]}
     if board_report["complete_exact_coverage"]:
         shot_pipeline["warnings"] = ["exact continuous storyboards cover the scaffold; validate generated frames, continuity assets, and edit timing before paid production"]
@@ -416,6 +422,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "storyboard_coverage": board_report,
         "storyboard_pacing": evaluate_storyboard_pacing(scenes, boards),
         "storyboard_continuity_dependencies": evaluate_storyboard_continuity_dependencies(boards),
+        "board_prompt_dependency_integrity": evaluate_board_prompt_dependency_integrity(boards, prompt_shots),
         "dialogue_craft": evaluate_scenes_dialogue(scenes),
         "agency_intelligence": evaluate_agency(premise, scenes),
         "sound_design_quality": evaluate_sound_design(scenes),
