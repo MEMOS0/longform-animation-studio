@@ -7944,3 +7944,15 @@ def test_missing_sound_model_upgrade_includes_rejected_transcript(tmp_path):
 
     assert module.missing_dialogue_videos(index, media, model="tiny.en", beam_size=1) == []
     assert module.missing_dialogue_videos(index, media, model="base.en", beam_size=1) == ["vid"]
+
+
+def test_anonymous_care_economic_dignity_integrity():
+    from studio.anonymous_care_economic_dignity_integrity import evaluate_anonymous_care_economic_dignity_integrity as ev
+
+    premise = {"logline": "A night cook secretly buys Angel Tree gifts with rent money while a foundation misattributes them for photo credit."}
+    architecture = {"ending": "After the report is unfounded she reads every line, takes a salaried job running a care table in every hospital with monthly receipts, and the pink robe and peppermint return as the extra plate is set tonight."}
+    scenes = [{"action": "She works the kitchen night shift with a loan deadline and rent due. Her mother received an unsigned pink robe and cornbread from the night cook. Courtney uses edited camera tape and Holt invoices for fraud. Witnesses, receipts, green ink handwriting, exact gift counts, and price records prove the truth. The hidden identity is contested: she was the last one to know and asks him to tell the truth. He apologizes, the rescue is a salaried job and fair ownership rather than a favor or plaque."}]
+    out = ev(premise, architecture, scenes)
+    assert out["applies"] is True
+    assert out["score_0_to_1"] >= 0.75
+    assert ev({"logline": "A dragon princess wins a magic tournament."}, {}, [])["applies"] is False
