@@ -69,6 +69,16 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         ["I choose the room, the witnesses, and the questions.", "If you want forgiveness, change what you do before you ask for trust.", "Give me back the proof and I will show you the truth."],
         ["This floor is not punishment anymore. Everyone sits by choice.", "I refuse revenge without repair.", "We save the legacy by opening the doors, not by becoming the cage."],
     ]
+    lighting_designs = [
+        {"key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable", "color_temperature": "cold/neutral public light with one small warm or saturated object glint", "contrast": "hard vertical contrast", "visibility_motivation": "status spectacle and exposure", "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"},
+        {"key_light": "lower practical/work light moves closer to hand, body, shelter, or care labor", "color_temperature": "cold edges warmed only by chosen labor or protection", "contrast": "softening horizontal contrast", "visibility_motivation": "work and care must remain practically visible", "final_light_change": "object/body contact becomes easier to read without romanticizing scarcity"},
+        {"key_light": "institutional, mechanical, or territorial light cuts across the previous warmth", "color_temperature": "cool institutional or hostile tones interrupted by the object's/material's identifying color", "contrast": "broken contrast and interrupted sightlines", "visibility_motivation": "control systems trying to make competence illegible", "final_light_change": "the identifying mark or material trace becomes readable through a narrow beam"},
+        {"key_light": "task lighting follows hands, tools, movement, or creature response rather than heroic faces", "color_temperature": "mixed work colors, neither glamorous nor uniformly dark", "contrast": "competence pools against door/lock/predator/authority shadow", "visibility_motivation": "procedure and risk must be spatially legible", "final_light_change": "a completed action or proof detail remains visible as control interrupts the space"},
+        {"key_light": "harsh public/exposure light flattens the accused or protective body", "color_temperature": "overbright public color against shadowed witness or vulnerable anchor", "contrast": "maximum public contrast", "visibility_motivation": "humiliation, attack, accusation, or exposure", "final_light_change": "the decisive proof/object/vulnerable body stays visible at low or marginalized level"},
+        {"key_light": "forensic side light rakes across objects, records, terrain, mechanisms, or witnesses", "color_temperature": "alternating cool evidence light and warmer care/craft practicals", "contrast": "layered investigative contrast", "visibility_motivation": "proof assembly and causal linkage", "final_light_change": "independent proof elements align in one readable visual path"},
+        {"key_light": "controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable", "color_temperature": "restrained near-monochrome with one recurring warm/cold motif color", "contrast": "quiet narrowed contrast", "visibility_motivation": "reconsolidation and irreversible choice", "final_light_change": "the decisive object/proof/relationship remains visible without triumph lighting"},
+        {"key_light": "the opening hostile public light returns but is reorganized by shared action and open access", "color_temperature": "the original cold/public palette transformed by warm communal, free, or environmental light", "contrast": "horizontal shared contrast replaces vertical spectacle", "visibility_motivation": "restoration, return, consent, or communal consequence", "final_light_change": "the opening shadow/glare becomes shared visibility rather than erasing the cost"},
+    ][index - 1]
     key_lines = line_options[index - 1]
     first_image_override = None
     final_image_override = None
@@ -334,6 +344,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "first_image": first_image,
             "face_reaction": face_reaction_override or f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
             "vertical_composition": vertical_override or "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+            "lighting_color_design": lighting_designs,
             "final_image": final_image,
         },
         "dialogue_design": {

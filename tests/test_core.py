@@ -9174,3 +9174,24 @@ def test_full_runtime_pacing_flags_flat_monotone_minute_map():
     evaluation = evaluate_full_runtime_pacing({}, scenes)
     assert evaluation["score_0_to_1"] < 0.7
     assert evaluation["warnings"]
+
+
+def test_lighting_color_arc_generated_contract_scaffolds_pass():
+    from studio.lighting_color_arc_integrity import evaluate_lighting_color_arc
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_lighting_color_arc(scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_lighting_color_arc_flags_decorative_template_lighting():
+    from studio.lighting_color_arc_integrity import evaluate_lighting_color_arc
+    scene = {"scene_id": "S00", "visual_action": {"lighting_color_design": {"key_light": "dark", "color_temperature": "moody", "contrast": "dramatic", "visibility_motivation": "style", "final_light_change": "nice colors"}}}
+    evaluation = evaluate_lighting_color_arc([scene])
+    assert evaluation["score_0_to_1"] < 0.7
+    assert evaluation["warnings"]

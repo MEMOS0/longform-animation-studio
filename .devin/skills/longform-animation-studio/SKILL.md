@@ -1151,3 +1151,7 @@ Use `visual_causality_continuity` before storyboard/prompt export. Do not accept
 ## Full-Runtime Pacing Rule
 
 Use `full_runtime_pacing` before production planning. Do not treat dialogue, action, or silence density as fixed percentage targets. Check continuous minute coverage, varied scene durations, midpoint inversion, post-pressure reconsolidation, no late unbroken action wall, and consequence-led endings.
+
+## Lighting/Color Arc Rule
+
+Use `lighting_color_arc` before visual production. Never accept lighting that is merely dark, moody, cinematic, or repeatedly decorative. Tie key light, palette, contrast, and visibility to labor, threat, proof, exposure, consent, and the transformation of the opening power world.

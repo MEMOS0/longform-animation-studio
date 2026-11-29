@@ -223,3 +223,7 @@ Scene visuals are now checked as cross-scene causal direction, not decorative sh
 ## Full-runtime pacing integration (2026-11-29)
 
 Runtime pacing is now checked at minute-map level: continuous scene ranges, varied durations, alternating dialogue/action/proof/quiet registers, a legible midpoint inversion, post-midpoint reconsolidation, no unbroken late action wall, and consequence-led endings. Machine gate: `full_runtime_pacing` / `studio/full_runtime_pacing_integrity.py`. These are craft warnings, not retention predictions.
+
+## Lighting/color arc integration (2026-11-29)
+
+Lighting is now directed as causal visibility rather than polish. Every scene should have structured key light, palette, contrast, visibility motivation, and final light change; lighting should vary with power arenas, avoid unearned golden resolution, shift exposure/legibility at midpoint, keep proof/reconsolidation readable, and transform the opening lighting motif in the ending. Machine gate: `lighting_color_arc` / `studio/lighting_color_arc_integrity.py`.

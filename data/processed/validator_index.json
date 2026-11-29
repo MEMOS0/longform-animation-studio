@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 138,
+  "validator_count": 139,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -609,6 +609,14 @@
       "domain": "family/kinship/care",
       "docstring": "Creative warnings for legal-status/contract-marriage dependent-care melodrama.",
       "craft_rule": ""
+    },
+    {
+      "key": "lighting_color_arc",
+      "function": "evaluate_lighting_color_arc",
+      "module": "studio/lighting_color_arc_integrity.py",
+      "domain": "general",
+      "docstring": "Cross-scene lighting/color arc integrity.",
+      "craft_rule": "Lighting/color is causal direction: motivated visibility, changing power arenas, midpoint exposure shifts, readable proof/reconsolidation, and an ending that transforms the opening lighting motif rather than simply becoming brighter."
     },
     {
       "key": "magical_child_communal_restoration_integrity",
