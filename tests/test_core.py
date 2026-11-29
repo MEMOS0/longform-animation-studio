@@ -7660,3 +7660,34 @@ def test_sound_index_uses_existing_metadata_fallback(tmp_path):
     result = module.build_index(tmp_path, metadata_fallback={"vid1": {"title": "Title", "uploader": "Channel", "views": 10}})
     assert result["videos"]["vid1"]["title"] == "Title"
     assert result["metadata_missing"] == []
+
+
+def test_backfill_transcript_timeline_rebuilds_dialogue_and_sound_arc(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    old = {"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}
+    (media / "vid.timeline.jsonl").write_text(json.dumps(old) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid"}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text(json.dumps({"t": 0, "end": 1.5, "text": "hello proof"}) + "\n", encoding="utf-8")
+
+    result = module.backfill("vid", tmp_path, transcript)
+    assert result["machine_transcript_cues"] == 1
+    rows = [json.loads(line) for line in (media / "vid.timeline.jsonl").open(encoding="utf-8")]
+    assert rows[0]["dialogue_text"] == "hello proof"
+    assert rows[0]["dialogue_word_count"] == 2
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["machine_transcript_cues"] == 1
+    assert summary["sound_arc"]["dialogue_evidence_available"] is True

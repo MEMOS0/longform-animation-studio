@@ -103,3 +103,22 @@ Again, these are packaging observations, not CTR conclusions.
 ## Integration decision
 
 No new validator is justified yet because existing doctrines already cover substantial overlap: care-first incognito, labor romance power balance, dignified labor craft vindication, and exit autonomy. The new reusable addition should be integrated as a doctrine note rather than a duplicate validator: **reversible domestic labor under consent**. If more hit/low evidence repeats this mechanism independently, then consider a dedicated validator.
+
+## Sound-arc evidence
+
+Machine sound-arc modes are descriptive and normalized within each video; they are not retention or audience-emotion evidence. They nevertheless confirm that Hushfall's long-form melodrama is overwhelmingly dialogue-driven rather than action-driven.
+
+| Video | Mode distribution | Interpretation boundary |
+|---|---|---|
+| Hit `4m3u8UMUgDg` | 66.8% dialogue-forward, 29.6% mixed, 3.6% sparse reconsolidation, 0% action/event-dense | Social negotiation and revelation are carried almost entirely through speech |
+| Lower comparator `Hv8PNJrmsgA` | 64.0% dialogue-forward, 28.1% mixed, 8.0% sparse, 0% action/event-dense | Same sound grammar; lower discovery is not explained by weak or empty audio craft |
+| Short hit comparator `bdRJZ2669ks` | 57.8% dialogue-forward, 38.2% mixed, 4.0% sparse | Sports/practice sequences add event energy but remain speech-led |
+| Short low comparator `JuqUukcOJBY` | 82.1% dialogue-forward, 14.9% mixed, 2.5% sparse, 0.5% action/event-dense | Extreme dialogue-forward chamber drama; low discovery again does not imply weak writing |
+
+In the 4.36m hit, high-onset windows are still dialogue-dense: family/status exposure at 3.3m, breakup/status reversal at 4.5m, and public founder/ghost anticipation at 25.5m. Quiet dense windows carry consent and recognition: the marriage question around 22m, contract inspection around 21.5m, and the “I didn't know it was you / that's the point” recognition around 38.7m.
+
+In the caregiving-autonomy comparator, loud/onset peaks are social rather than physical: Preston's public/status intrusion at 15.7m, the child's apology/pancake attachment at 22.5m, and the house/staff confrontation at 52.5m. Quiet dense windows carry care knowledge and ethical instruction, including Finn's lighthouse counting and the critique of money-as-rightness.
+
+### Sound doctrine addition
+
+For contemporary caregiving melodrama, sound intensity should track social exposure and relational consequence, not physical action. Public humiliation, family revelation, contract inspection, and child attachment can be onset-dense while remaining dialogue-forward. Consent and recognition often benefit from quieter, denser speech. A low-view chamber piece can be even more dialogue-forward than a hit; do not use sonic austerity or view count alone as failure evidence.

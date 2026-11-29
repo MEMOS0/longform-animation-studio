@@ -77,3 +77,20 @@ Again, packaging clarity is not CTR proof. The Shaman thumbnail is polished yet 
 10. Low discovery does not imply weak writing. The Shaman film is a positive craft model despite low views.
 
 Implemented validator: `studio/supernatural_consent_rules_integrity.py` / `supernatural_consent_rules_integrity`.
+
+## Sound-arc evidence
+
+Machine sound-arc modes are descriptive and normalized within each video; they are not audience-response evidence.
+
+| Video | Mode distribution | Interpretation boundary |
+|---|---|---|
+| Home Guardian hit `QaHCJFg8HLs` | 44.3% action/event-dense, 25.6% dialogue-forward, 18.9% mixed, 11.2% sparse | Creature/action spectacle dominates, but the emotional turns survive as quiet dialogue islands |
+| Shaman low comparator `1olqdVhhRWk` | 33.4% action/event-dense, 29.0% dialogue-forward, 27.1% mixed, 10.5% sparse | Still action-heavy, but more balanced toward dialogue; low discovery is not weak-craft evidence |
+
+In the Home Guardian hit, onset peaks cluster around action/endangerment at 7.7m and 12.2–12.3m. Quiet dense dialogue carries the actual moral architecture: “Don't get yourself killed for a roof / used to call it home” around 22.8m, Adrian's anti-begging wound around 48.3m, and the brotherhood accusation/return wound around 39.3m. Loudness supplies spectacle; quiet dialogue supplies stakes.
+
+In the shaman low comparator, loud/action peaks around 10.2m and 17.7–18.2m support supernatural threat, but quiet dense dialogue carries the autonomy mechanism: the princess's “No one's ever asked which way I'd like to [go]” around 14.0m and the village/elders negotiation around 3.3m. This strengthens the report's anti-overfit conclusion: weak discovery does not mean weak scene writing.
+
+### Sound doctrine addition
+
+For guardian-bond fantasy, action/event density should be punctured by quiet, information-dense relational scenes. If everything stays loud, protection becomes spectacle without stakes; if everything stays quiet, the creature/world promise disappears. The strongest structure alternates sonic modes: loud rescue/threat, quiet motive/consent, then louder morally meaningful confrontation.
