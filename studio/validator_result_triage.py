@@ -19,6 +19,17 @@ GENERIC_VALIDATOR_TOKENS = {
     "protection", "labor", "reversal", "humiliation", "extraction", "compressed", "dignity", "economic", "craft", "vindication", "testimony", "survival", "system",
 }
 PREMISE_SKIP_KEYS = {"schema_version", "generated_at", "premise_id"}
+PREMISE_SKIP_KEY_FRAGMENTS = ("evidence", "research", "reference", "provenance", "source", "citation", "failure_intelligence", "doctrine")
+
+
+STOPWORD_TOKENS = {
+    "about", "after", "again", "against", "before", "being", "because", "becomes", "between", "cannot", "choice", "could",
+    "does", "each", "either", "every", "exact", "final", "first", "from", "have", "into", "just", "make", "making", "more",
+    "must", "never", "only", "rather", "requires", "same", "should", "than", "that", "their", "them", "then", "there", "these",
+    "they", "this", "through", "when", "where", "while", "with", "without", "work", "works", "would",
+}
+
+
 
 
 BROAD_CRAFT_KEYS = {
@@ -64,14 +75,18 @@ def _is_applicable(value: dict[str, Any]) -> bool:
 
 def _flatten_text(value: Any) -> str:
     if isinstance(value, dict):
-        return " ".join(_flatten_text(v) for k, v in value.items() if k not in PREMISE_SKIP_KEYS)
+        return " ".join(
+            _flatten_text(v)
+            for k, v in value.items()
+            if k not in PREMISE_SKIP_KEYS and not any(fragment in str(k).lower() for fragment in PREMISE_SKIP_KEY_FRAGMENTS)
+        )
     if isinstance(value, list):
         return " ".join(_flatten_text(item) for item in value)
     return str(value or "")
 
 
 def _tokens(text: str) -> set[str]:
-    return {token for token in TOKEN_RE.findall(text.lower()) if len(token) >= 4}
+    return {token for token in TOKEN_RE.findall(text.lower()) if len(token) >= 4 and token not in STOPWORD_TOKENS}
 
 
 def _corpus_token_df(rows: list[dict[str, Any]]) -> dict[str, int]:

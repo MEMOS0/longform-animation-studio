@@ -9799,3 +9799,19 @@ def test_grounded_dark_secret_does_not_generate_creature_thumbnail():
     from studio.thumbnail_concepts import generate_concepts
     concepts=generate_concepts({'title':'A Dark Secret at Dinner','genre':'grounded family drama','emotional_promise':'family secret exposed','logline':'a mother hides a family secret'})
     assert not any(c['concept_id']=='creature_secret_pursuer_mystery' for c in concepts)
+
+
+
+def test_equipment_recovery_near_family_is_not_relational_reframe():
+    from studio.sound_music_arc_integrity import has_relational_reframe
+    assert not has_relational_reframe("the generator restores power to a family's refrigerator")
+    assert has_relational_reframe("she restores family trust")
+
+
+def test_validator_relevance_ignores_research_evidence_notes():
+    import json
+    from studio.validator_result_triage import _flatten_text, _tokens
+    premise=json.load(open('examples/generated_creature_concepts/salt_window_garden_premise.json',encoding='utf8'))
+    tokens=_tokens(_flatten_text(premise))
+    assert 'social' not in tokens or 'test' not in tokens
+    assert 'inspired' not in tokens
