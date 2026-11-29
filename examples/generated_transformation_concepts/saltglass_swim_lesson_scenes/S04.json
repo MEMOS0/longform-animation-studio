@@ -1,6 +1,6 @@
 {
   "scene_id": "S04",
-  "time_range": "13.4-18.9 minutes",
+  "time_range": "23-32.4 minutes",
   "objective": "gaze inversion and morally suspect attention",
   "conflict": "the same crowd now admires the protagonist without recognizing the person it previously humiliated",
   "power_position_start": "object of shallow attention",
@@ -95,9 +95,9 @@
   "sound_design": {
     "mode_intent": "mixed",
     "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
-    "music_function": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
-    "silence_or_negative_space": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
-    "motif": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound"
+    "music_function": "crowd hush and phone noise become suspense around whether attention is recognition or consumption",
+    "silence_or_negative_space": "hold the staircase/pool-gallery hush long enough to expose shallow attention",
+    "motif": "phone clicks, staircase/pool-gallery resonance, rail touch, and controlled breath"
   },
   "edit_hook": {
     "entry_hook": "enter on the immediate consequence of the previous turn: the love interest reacts differently because he already knows who she was before visibility",

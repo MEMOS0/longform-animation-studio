@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 135,
+  "validator_count": 136,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -929,6 +929,14 @@
       "domain": "general",
       "docstring": "Evidence-informed sound-envelope planning and validation.",
       "craft_rule": ""
+    },
+    {
+      "key": "sound_music_arc",
+      "function": "evaluate_sound_music_arc",
+      "module": "studio/sound_music_arc_integrity.py",
+      "domain": "general",
+      "docstring": "Cross-scene sound/music arc integrity.",
+      "craft_rule": "A professional sound arc is shaped, not merely loud. Music must evolve with power/proof/recognition, negative space must have scene-specific jobs, action needs decisive silence, dialogue-forward scenes need protected intelligibility, and the ending must transform the recurring motif into relational/material resolution."
     },
     {
       "key": "spatial_status_intelligence",

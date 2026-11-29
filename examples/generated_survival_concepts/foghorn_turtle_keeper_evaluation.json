@@ -151,7 +151,7 @@
     "causal_boundary": "This is pattern-matching against public outcomes and extracted creative signals; it is not a causal predictor of CTR, retention, or audience response."
   },
   "format_strategy": {
-    "format_class": "mid_length_feature",
+    "format_class": "short_feature",
     "inferred_flags": {
       "episodic": false,
       "compilation": false,
@@ -160,9 +160,11 @@
       "continuation_hook": false
     },
     "recommendations": [
-      "Open with embodied stakes before world scale or mythology.",
-      "Use 8-12 minute escalation blocks; each block must change capability, alliance, secret pressure, or cost.",
-      "Deliver a major promise payoff before the midpoint and a deeper relational payoff near the end."
+      "Create legible injustice or danger within the first 90 seconds.",
+      "Pay the title/thumbnail fantasy visually by minute 5.",
+      "Treat compression as a completeness constraint: every scene should advance danger, bond, cost, or reversal in at least two ways.",
+      "Keep lore subordinate to a visible victim/protector relationship.",
+      "End with emotional belonging or safety, not only procedural victory, unless the asset is explicitly a serialized act with a next-problem hook."
     ],
     "warnings": [],
     "causal_boundary": "Duration/format guidance is observational and channel-dependent; it is not proof of retention or CTR causality."

@@ -19,6 +19,7 @@ from .dialogue_craft import evaluate_scenes_dialogue
 from .agency_intelligence import evaluate_agency
 from .sound_design import evaluate_sound_design
 from .sound_envelope_planning import evaluate_sound_envelope_plan
+from .sound_music_arc_integrity import evaluate_sound_music_arc
 from .character_psychology_integrity import evaluate_character_psychology_integrity
 from .emotional_retention_loops_integrity import evaluate_emotional_retention_loops
 from .dialogue_power_turn_integrity import evaluate_dialogue_power_turns
@@ -413,6 +414,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "agency_intelligence": evaluate_agency(premise, scenes),
         "sound_design_quality": evaluate_sound_design(scenes),
         "sound_envelope_planning": evaluate_sound_envelope_plan(premise, architecture, scenes),
+        "sound_music_arc": evaluate_sound_music_arc(premise, scenes),
         "character_psychology_integrity": evaluate_character_psychology_integrity(premise, architecture, scenes),
         "emotional_retention_loops": evaluate_emotional_retention_loops(premise, architecture, scenes),
         "dialogue_power_turns": evaluate_dialogue_power_turns(scenes, premise),

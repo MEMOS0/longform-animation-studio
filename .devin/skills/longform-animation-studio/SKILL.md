@@ -1139,3 +1139,7 @@ For post-stroke/nonverbal music-care stories, music is testimony infrastructure 
 
 ### Compressed craft/civic restoration doctrine
 For compressed horizontal revenge/restoration stories, do not confuse compression with shallow plotting. Every scene should add a rule, object, proof surface, or power condition. Craft must precede leverage: the artisan already possesses visible labor competence before hidden authorship, title, license, deed, or patent leverage appears. Proof should survive obvious copying/interpretation objections through microfeatures, contracts, recordings, timestamps, invoices, witnesses, or institutional records. Reversal is strongest when it becomes governance — no staff entrance, no layoffs, board conditions, employee ownership, or removal of shame systems — rather than only humiliating the villain. Use `undervalued_craft_leverage_restoration_integrity` for craft/inheritance/authorship leverage and `civic_procedure_reciprocity_integrity` for HOA/municipal/procedural revenge. Evidence: `knowledge/market/compressed-craft-civic-restoration-comparison.md`.
+
+## Sound/Music Arc Rule
+
+Use `sound_music_arc` before production prompting. Do not let music-function, silence, or motif text repeat as slots across scenes. Shape the whole film: explicit modes, evolving music, scene-specific negative space, dialogue intelligibility, decisive action silence, post-peak reconsolidation, and an ending motif transformed into relational/material resolution. Treat warnings as direction problems, never audience-response predictions.

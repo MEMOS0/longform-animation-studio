@@ -50,7 +50,7 @@ SUBTEXT = [
 
 def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index: int) -> dict[str, Any]:
     object_name = premise.get("meaning_carrier", {}).get("object_or_space", "inherited object")
-    motif = premise.get("meaning_carrier", {}).get("sensory_signature", "a restrained tactile sound motif")
+    motif = premise.get("meaning_carrier", {}).get("sensory_signature") or f"{object_name} contact, material resonance, and restrained breath"
     visual = sequence.get("visual_setpiece", "a status space under pressure")
     turn = sequence.get("turn", "the power balance changes")
     clue = sequence.get("new_capability_or_clue", "a new clue or capability appears")
@@ -197,6 +197,24 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         spoken_exchange = social_materials["spoken_exchange"]
         scene_rhythm = social_materials["scene_rhythm"]
         rewrite_directives = social_materials["rewrite_directives"]
+        social_modes = ["dialogue_forward", "dialogue_forward", "dialogue_forward", "mixed", "dialogue_forward", "mixed", "sparse_reconsolidation", "mixed"]
+        social_music = [
+            "no heroic score yet; public laughter and room geometry must expose the status ritual before music comments",
+            "a small labor rhythm may form only after shelter becomes work rather than charity",
+            "institutional murmur and license language interrupt craft texture; music stays restrained",
+            "a competent work pulse is interrupted by doors, locks, and institutional silence rather than becoming montage wallpaper",
+            "music withholds resolution during accusation so public shame remains bodily and spatial",
+            "investigation rhythm is tactile and procedural; paper, measurement, witness movement, and object contact replace battle scoring",
+            "a restrained care motif may answer earlier kindness but must not become triumph before restitution",
+            "the original humiliation rhythm returns transformed into communal labor/meal rhythm because access and conduct have changed",
+        ]
+        sound_override = {
+            "mode_intent": social_modes[index - 1],
+            "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+            "music_function": social_music[index - 1],
+            "silence_or_negative_space": sound,
+            "motif": motif,
+        }
     if transformation_materials:
         key_lines = transformation_materials["key_lines"]
         spoken_exchange = transformation_materials["spoken_exchange"]

@@ -107,3 +107,7 @@ Machine sound envelopes only, not causal retention data. Target `PNhEiu1CtQM`: m
 
 Machine sound envelopes only, not causal retention data. Target `pGDIoxXE9EM`: dialogue-forward 2,770s, mixed 2,005s, sparse reconsolidation 560s, action/event-dense 150s. Hit `MqW7_BOUahk`: dialogue-forward 1,410s, mixed 2,130s, sparse 1,117s, action/event-dense 40s. Low `L7GW5P2heVw`: dialogue-forward 710s, mixed 2,170s, sparse 1,300s, action/event-dense 150s. Target is unusually dialogue-forward and rarely sparse; hit is more mixed/fast-cut; low has much less dialogue-forward time despite polished action. Treat as rhythm/package evidence only.
 
+
+## Sound/music arc integration (2026-11-29)
+
+Sound design is now evaluated as a cross-scene directed arc rather than a per-scene decoration layer. A professional plan should explicitly choose scene sound modes, vary pressure/testimony/action/reconsolidation, make music evolve with power/proof/recognition, assign distinct negative-space jobs, protect dialogue intelligibility in dialogue-forward scenes, use decisive silence or breath/click/pause in action causality, follow the loud peak with quieter consequence space, and transform a recurring sonic motif into the ending's changed relational/material meaning. This is a creative warning system, not a mix-quality or retention predictor. Machine gate: `sound_music_arc` / `studio/sound_music_arc_integrity.py`.

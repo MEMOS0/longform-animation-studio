@@ -120,6 +120,7 @@ These validators are creative warning systems, not audience/CTR/retention predic
 | `soul_debt_revenge_cost_integrity` | general | Creative warnings for soul-debt revenge fantasy. |
 | `sound_design_quality` | general | Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation. |
 | `sound_envelope_planning` | general | Evidence-informed sound-envelope planning and validation. |
+| `sound_music_arc` | general | A professional sound arc is shaped, not merely loud. Music must evolve with power/proof/recognition, negative space must have scene-specific jobs, action needs decisive silence, dialogue-forward scenes need protected intelligibility, and the ending must tra… |
 | `spatial_status_intelligence` | survival/world/format | Spatial-status grammar intelligence. |
 | `storyboard_pacing` | general | Director-seed pacing should be intentionally varied: dialogue/power turns need reaction and insert coverage, action needs shorter kinetic shots, sparse scenes may hold longer only when new information or emotional reconsolidation is visible. |
 | `strategic_romantic_deception_integrity` | general | Strategic romantic deception works when the deception is materially motivated and professionally legible, bounded by terms or exit, met by partner agency rather than gullibility, intimacy is consented through uncertainty and trust, rejection is not punished… |

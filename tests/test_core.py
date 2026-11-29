@@ -9102,3 +9102,33 @@ def test_dialogue_power_turns_generated_contract_scaffolds_pass():
       scenes=[json.load(open(path,encoding='utf8')) for path in sorted(glob.glob(f'examples/{directory}/{stem}_scenes/*.json'))]
       out=ev(scenes,premise)
       assert out['score_0_to_1']==1.0,(directory,out['warnings_by_scene'],out['project_warnings'])
+
+
+def test_sound_music_arc_generated_contract_scaffolds_pass():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    premise = generate_premises("social_test_melodrama", count=1)[0]
+    architecture = generate_architecture(premise)
+    scenes = generate_scenes(premise, architecture)
+    evaluation = evaluate_sound_music_arc(premise, scenes)
+    assert evaluation["score_0_to_1"] >= 0.95
+    assert evaluation["warnings"] == []
+    assert evaluation["checks"]["motif_recurs_and_transforms_in_the_ending"]
+
+    for contract in ["compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        architecture = generate_architecture(premise)
+        scenes = generate_scenes(premise, architecture)
+        evaluation = evaluate_sound_music_arc(premise, scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_sound_music_arc_flags_template_wallpaper_and_no_resolution():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    scene = {"scene_id": "S00", "sound_design": {"mode_intent": "mixed", "music_function": "triumphant music throughout", "silence_or_negative_space": "epic sound", "motif": "generic motif", "dialogue_priority": "music", "objective": "test", "conflict": "test", "turn": "test", "visual_action": {"first_image": "", "final_image": ""}}}
+    evaluation = evaluate_sound_music_arc({"channel_contract": "default"}, [scene])
+    assert evaluation["score_0_to_1"] < 0.55
+    assert evaluation["warnings"]

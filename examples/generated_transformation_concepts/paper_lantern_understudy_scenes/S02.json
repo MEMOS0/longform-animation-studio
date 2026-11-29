@@ -1,6 +1,6 @@
 {
   "scene_id": "S02",
-  "time_range": "4.2-8.4 minutes",
+  "time_range": "7.2-14.4 minutes",
   "objective": "false rescue, social annihilation, and family accountability",
   "conflict": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged",
   "power_position_start": "self-erasing inside a protective family system",
@@ -96,9 +96,9 @@
   "sound_design": {
     "mode_intent": "dialogue_forward",
     "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
-    "music_function": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
-    "silence_or_negative_space": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
-    "motif": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound"
+    "music_function": "mirror-room music withdraws so hiding, fear, and the first act of naming remain exact",
+    "silence_or_negative_space": "let the mirror/garment room drop to breath before the protagonist names the hiding system",
+    "motif": "mirror glass, garment zipper/cloth, held breath, and room tone"
   },
   "edit_hook": {
     "entry_hook": "enter on the immediate consequence of the previous turn: a caregiver admits that protective control caused harm instead of only comforting the victim",
