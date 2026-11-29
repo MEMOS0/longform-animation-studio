@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 validator triage and knowledge retrieval
+
+Latest pushed production-system work: `evaluate-project` now emits `validator_triage`, separating applicable warnings from non-applicable noise and giving agents a revision order; `tools/search_knowledge.py` provides line-cited retrieval across recursive `knowledge/**/*.md` plus the operating skill. Full local suite passes 875/875. NENASTUDIO was selected as a promising low-subscriber hit/medium/low cohort (inventory committed), but all four videos currently return Piped HTTP 500 and direct YouTube/yt-dlp remains bot-walled even after browser-cookie export; do not fake analysis. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 test suite restored after VTT literal breakage
 
 `fef78eb` left `tests/test_core.py` with a collection-blocking unterminated string in the VTT fixture. `feb4fa2` repaired the fixture using newline joins instead of escaped string literals; full local suite now passes 871/871. Dreamy love life remains access-blocked; do not fake analysis. Next: choose another genuinely uncovered accessible candidate after dedupe or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.

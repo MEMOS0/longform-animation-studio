@@ -33,9 +33,7 @@ def tokens(text: str) -> list[str]:
 
 def knowledge_files(root: Path = ROOT, include_index: bool = False) -> list[Path]:
     patterns = [
-        "knowledge/market/*.md",
-        "knowledge/craft/*.md",
-        "knowledge/thumbnails/*.md",
+        "knowledge/**/*.md",
         ".devin/skills/longform-animation-studio/SKILL.md",
     ]
     files: list[Path] = []
