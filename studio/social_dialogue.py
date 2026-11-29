@@ -279,12 +279,23 @@ def social_test_dialogue_materials(premise: dict[str, Any], index: int) -> dict[
             return voice_profiles["witness"]
         return voice_profiles["care"]
 
+    acoustic_layers = [
+        "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat",
+        "oven fire, dough contact, knife work, door hinges, coins counted fairly, and night-kitchen quiet replace dining-room laughter",
+        "institution bells, furnace-metal ticks, crowd repositioning, object scratches, and a witness's held breath sharpen the punishment lesson",
+        "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control",
+        "public chairs scrape, fabric tears, accusation echoes, object impact, witness breath, and then the room drops into thin close silence",
+        "ledger paper, measurement scratches, archive dust, witness footsteps, window light noise, and repeated object contact build the proof chain",
+        "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution",
+        "shared work surfaces, meal sounds, open-door air, communal steps, tool rhythm, and the transformed opening-room texture resolve access",
+    ]
     enriched_exchange = []
     for beat, (speaker, line, action), subtext in zip(beat_names, exchanges, subtexts):
         craft = dict(craft_by_beat[beat])
         craft["power_move"] = power_move_focus[beat][index - 1] + "; " + craft["power_move"]
         craft["listening_response"] = listening_focus[beat][index - 1] + "; " + craft["listening_response"]
         craft["status_shift"] = status_focus[beat][index - 1] + "; " + craft["status_shift"]
+        craft["room_sound"] = acoustic_layers[index - 1] + "; " + craft["room_sound"]
         enriched_exchange.append({
             "beat": beat,
             "speaker": speaker,

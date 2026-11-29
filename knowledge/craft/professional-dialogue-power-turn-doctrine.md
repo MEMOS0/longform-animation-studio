@@ -312,3 +312,7 @@ Every spoken turn should carry voice signature, withheld need, power move, liste
 Important anti-overfit rule: visual-first contracts must not be forced into four spoken beats per scene. In compressed creature-survival and transformation-romance packages, sparse or absent dialogue can be correct when opposition beats and visual action carry the same pressure/objection/decision/proof structure. The validator therefore distinguishes dialogue-forward scenes from visual-first scenes: absent speech is not automatically weak, but any speech that exists must remain short, practical, non-expository, and subordinate to visible action.
 
 Generated social, creature-economic, compressed-survival, and transformation-romance examples now pass this gate after scene-specific power-move/listening/status enrichment. Passing means the scaffold has the required dramatic mechanics; it does not prove final screenplay brilliance, acting quality, or audience retention.
+
+## Screenplay prose integration (2026-11-29)
+
+Generated screenplay drafts are now checked as prose rather than metadata containers. Action lines must be visible behavior, room-sound lines scene-specific, delivery/listening varied, dialogue non-repeated, rhythm distinct across the film, and sparse visual-first scenes protected rather than forced into talk. Machine gate: `screenplay_prose_integrity` / `studio/screenplay_prose_integrity.py`.

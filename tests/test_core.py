@@ -9263,3 +9263,25 @@ def test_board_prompt_dependency_integrity_flags_generic_asset_prompts():
     evaluation = evaluate_board_prompt_dependency_integrity(boards, prompts)
     assert evaluation["score_0_to_1"] < 0.9
     assert evaluation["warnings"]
+
+
+def test_screenplay_prose_integrity_generated_contract_scaffolds_pass():
+    from studio.screenplay_prose_integrity import evaluate_screenplay_prose_integrity
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_screenplay_prose_integrity(premise, scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_screenplay_prose_integrity_flags_template_sound_and_action():
+    from studio.screenplay_prose_integrity import evaluate_screenplay_prose_integrity
+    turn = {"beat": "external_pressure", "speaker": "Authority", "line": "Do it.", "action": "power shifts meaningfully", "subtext": "x", "voice_signature": "x", "withheld_need": "x", "power_move": "x", "listening_response": "x", "delivery": "flat", "status_shift": "x", "room_sound": "generic room tone"}
+    scenes = [{"scene_id": f"S{i:02d}", "time_range": "0-1 minutes", "objective": "x", "power_position_start": "a", "power_position_end": "b", "subtext": "x", "visual_action": {"first_image": "x", "final_image": "y"}, "sound_design": {"silence_or_negative_space": "quiet"}, "edit_hook": {"exit_hook": "specific proof question"}, "dialogue_design": {"scene_rhythm": "same rhythm", "spoken_exchange": [turn]}} for i in range(1, 9)]
+    evaluation = evaluate_screenplay_prose_integrity({"title_candidates": ["Test"], "premise_id": "test"}, scenes)
+    assert evaluation["score_0_to_1"] < 0.75
+    assert evaluation["warnings"]

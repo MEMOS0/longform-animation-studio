@@ -80,7 +80,7 @@
         "listening_response": "the survivor's question listens to impact, dust, injury, and missing orientation rather than backstory",
         "delivery": "fractured, breathless",
         "status_shift": "surviving bodies become evidence that the wreck is still dangerous and inhabited",
-        "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
+        "room_sound": "impact metal, settling debris, distant alarm remnants, animal distress, and the survivor's uneven breath remain beneath the sparse line"
       },
       {
         "beat": "protagonist_decision",
@@ -94,10 +94,10 @@
         "listening_response": "answers the survivor's disorientation with immediate positioning rather than explanation",
         "delivery": "low, immediate",
         "status_shift": "the protagonist becomes protector before she has knowledge or safety",
-        "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
+        "room_sound": "impact metal, settling debris, distant alarm remnants, animal distress, and the survivor's uneven breath remain beneath the sparse line"
       }
     ],
-    "scene_rhythm": "visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
+    "scene_rhythm": "enter inside the status/threat procedure before exposition and let protection become spatial; visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
     "rewrite_directives": [
       "write objectives that remain understandable with sound off",
       "use creature behavior, terrain, tools, animal reaction, and occupational action instead of exposition",

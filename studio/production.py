@@ -26,6 +26,7 @@ from .lighting_color_arc_integrity import evaluate_lighting_color_arc
 from .edit_hook_causality_integrity import evaluate_edit_hook_causality
 from .storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
 from .board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity, load_prompt_shots
+from .screenplay_prose_integrity import evaluate_screenplay_prose_integrity
 from .character_psychology_integrity import evaluate_character_psychology_integrity
 from .emotional_retention_loops_integrity import evaluate_emotional_retention_loops
 from .dialogue_power_turn_integrity import evaluate_dialogue_power_turns
@@ -435,6 +436,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "character_psychology_integrity": evaluate_character_psychology_integrity(premise, architecture, scenes),
         "emotional_retention_loops": evaluate_emotional_retention_loops(premise, architecture, scenes),
         "dialogue_power_turns": evaluate_dialogue_power_turns(scenes, premise),
+        "screenplay_prose_integrity": evaluate_screenplay_prose_integrity(premise, scenes),
         "meaning_carrier_intelligence": evaluate_meaning_carrier(premise, architecture),
         "relational_contract_intelligence": evaluate_relational_contract(premise),
         "spatial_status_intelligence": evaluate_spatial_status(premise, architecture, scenes),

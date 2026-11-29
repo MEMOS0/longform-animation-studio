@@ -312,6 +312,18 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         power_end = transformation_materials["power_end"]
         subtext = transformation_materials["subtext"]
 
+    rhythm_prefixes = [
+        "enter inside the status/threat procedure before exposition and let protection become spatial",
+        "compress care into repeatable labor or shelter behavior rather than gratitude speeches",
+        "let retaliation interrupt the bond rhythm and force proof/object rules into action",
+        "alternate competence procedure with institutional obstruction so skill becomes dangerous visibly",
+        "slow the public rupture enough for shame/exposure to become bodily, then cut on protective choice",
+        "shift into investigation/preparation rhythm where each proof or tool layer changes capability",
+        "thin the pace into reconsolidation and consent before the public reversal",
+        "return to the opening arena with transformed spacing, communal consequence, and no sequel-bait tail",
+    ]
+    scene_rhythm = rhythm_prefixes[index - 1] + "; " + scene_rhythm
+
     psychology_by_index = [
         ("public competence mask is pressured by humiliation", "accepting help feels like surrendering control", "hides danger and solves the first threat alone", "protects before knowing whether protection is safe"),
         ("self-reliance is tested by shelter/work", "help appears possible but is misread as debt or control", "tries to pay immediately or refuse care", "accepts work/boundary without surrendering dignity"),

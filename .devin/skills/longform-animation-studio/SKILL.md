@@ -1167,3 +1167,7 @@ Use `storyboard_continuity_dependencies` before prompt export. Reject generic de
 ## Board-to-Prompt Dependency Rule
 
 Use `board_prompt_dependency_integrity` before any paid generation planning. Prompt dependency lists must match storyboard shots exactly, orphan/missing prompts are failures, and every continuity dependency needs a usable reference-sheet brief. Generic “continuity reference asset for X” placeholders are not production-ready.
+
+## Screenplay Prose Rule
+
+Use `screenplay_prose_integrity` before treating a generated screenplay as a working draft. Reject repeated action prose, repeated acoustic lines, identical scene rhythm, template parentheticals, or metadata-only pages. Sparse visual-first scenes may stay sparse, but every designed spoken turn must render as readable action/speaker/line prose.

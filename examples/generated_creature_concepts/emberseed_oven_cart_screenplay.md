@@ -21,7 +21,7 @@ GLOBAL REWRITE RULES: keep turns interruptible; answer concrete pressure rather 
 OBJECTIVE: spatial humiliation, vulnerable alliance, and promise payoff
 POWER SHIFT: socially exposed and institutionally powerless → protector with a defined relational duty
 SCENE SUBTEXT: Care is meaningful only when it crosses a social boundary at cost.
-RHYTHM: threshold pressure first; hide/protect before explanation; end with creature response turning private care into public evidence
+RHYTHM: enter inside the status/threat procedure before exposition and let protection become spatial; threshold pressure first; hide/protect before explanation; end with creature response turning private care into public evidence
 
 The crowd watches the protagonist being barred from the public oven as the emberseed bird child crosses toward her.
 
@@ -68,7 +68,7 @@ EXIT HOOK: why does a valuable creature trust the person the coal guild calls wo
 OBJECTIVE: care network, work identity, and dignity economy
 POWER SHIFT: dependent on care but beginning to act → worker with a first zone of dignity
 SCENE SUBTEXT: Help becomes dignity when it creates work rather than dependence.
-RHYTHM: shelter negotiation; labor boundary before comfort; end with the object separating access from ownership
+RHYTHM: compress care into repeatable labor or shelter behavior rather than gratitude speeches; shelter negotiation; labor boundary before comfort; end with the object separating access from ownership
 
 A flour miller carries food into the shelter while the protagonist refuses payment for pain.
 
@@ -115,7 +115,7 @@ EXIT HOOK: can kindness survive once the creature's fire becomes profitable?
 OBJECTIVE: bond growth, antagonist retaliation, and object rule
 POWER SHIFT: emotionally bonded but economically vulnerable → threatened but visibly competent
 SCENE SUBTEXT: Love and trust are shown through repeated protection, not declared as feelings.
-RHYTHM: bargain pressure tightens around bodily pain; refusal is immediate and embodied; end with commodification cost
+RHYTHM: let retaliation interrupt the bond rhythm and force proof/object rules into action; bargain pressure tightens around bodily pain; refusal is immediate and embodied; end with commodification cost
 
 The antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist.
 
@@ -162,7 +162,7 @@ EXIT HOOK: how much suffering is the system willing to monetize before witnesses
 OBJECTIVE: competence deepens while antagonist reaches for irreversible control
 POWER SHIFT: competent but not yet publicly believed → dangerous enough to provoke the antagonist
 SCENE SUBTEXT: Competence threatens people whose power depends on others remaining illegible.
-RHYTHM: procedural challenge; competence is tested through work and witness verification; end with infrastructure contradicting the ledger
+RHYTHM: alternate competence procedure with institutional obstruction so skill becomes dangerous visibly; procedural challenge; competence is tested through work and witness verification; end with infrastructure contradicting the ledger
 
 The protagonist repairs a small oven fault while guild/customer witnesses watch.
 
@@ -209,7 +209,7 @@ EXIT HOOK: will the audience see the trap before the protagonist does?
 OBJECTIVE: midpoint public accusation and maximum shame
 POWER SHIFT: publicly accused and close to maximum powerlessness → stripped of status but in possession of the decisive question
 SCENE SUBTEXT: Public shame is an attack on identity before it is an attack on facts.
-RHYTHM: public shame compresses time; the safer betrayal sounds reasonable; protection outranks reputation; end with proof escaping control
+RHYTHM: slow the public rupture enough for shame/exposure to become bodily, then cut on protective choice; public shame compresses time; the safer betrayal sounds reasonable; protection outranks reputation; end with proof escaping control
 
 Guards force the protagonist before the public oven as the accusation lands.
 
@@ -256,7 +256,7 @@ EXIT HOOK: who planted the proof, and can the victim author the reversal?
 OBJECTIVE: agency reconstruction and first proof chain movement
 POWER SHIFT: no longer passive but still outmatched → active investigator with an accountable alliance
 SCENE SUBTEXT: Agency means accepting help without surrendering authorship of the proof.
-RHYTHM: relay/investigation rhythm; speed contests custody of proof; end with aligned times, marks, and witnesses
+RHYTHM: shift into investigation/preparation rhythm where each proof or tool layer changes capability; relay/investigation rhythm; speed contests custody of proof; end with aligned times, marks, and witnesses
 
 The protagonist lifts the blackened brass oven key over the work surface and reads pressure, timing, and witness geometry.
 
@@ -303,7 +303,7 @@ EXIT HOOK: which small detail will collapse the antagonist's timeline?
 OBJECTIVE: proof chain completion and relational repair before public victory
 POWER SHIFT: morally credible and nearly ready to confront power → author of the coming public reversal
 SCENE SUBTEXT: Forgiveness is not owed before conduct changes.
-RHYTHM: restitution before absolution; legal rescue slows until consent becomes materially possible; end with voluntary approach
+RHYTHM: thin the pace into reconsolidation and consent before the public reversal; restitution before absolution; legal rescue slows until consent becomes materially possible; end with voluntary approach
 
 The protagonist lays ledger, heat trace, witness statement, and blackened brass oven key in one line.
 
@@ -350,7 +350,7 @@ EXIT HOOK: will public proof repair social shame or only expose guilt?
 OBJECTIVE: same-audience reversal, justice, craft restoration, and circular chosen-space payoff
 POWER SHIFT: able to choose the terms of public repair → secure in agency, work, truth, and chosen belonging
 SCENE SUBTEXT: Belonging is chosen when the wound-space becomes reversible and shared.
-RHYTHM: aftermath/community rhythm; revenge temptation is interrupted by survival needs; end with transformed shared infrastructure
+RHYTHM: return to the opening arena with transformed spacing, communal consequence, and no sequel-bait tail; aftermath/community rhythm; revenge temptation is interrupted by survival needs; end with transformed shared infrastructure
 
 Neighbors carry shared fire into the transformed oven space.
 

@@ -126,7 +126,16 @@ def compressed_survival_scene_materials(premise: dict[str, Any], index: int) -> 
             "listening_response": craft.get("listening_response", "the next action answers the immediate bodily danger rather than explaining theme"),
             "delivery": delivery,
             "status_shift": craft.get("status_shift", "the speaker converts fear or doubt into a concrete survival obligation"),
-            "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line",
+            "room_sound": [
+                "impact metal, settling debris, distant alarm remnants, animal distress, and the survivor's uneven breath remain beneath the sparse line",
+                "predator clicks, shell scraping, low air pressure, loose material ticks, and held breath frame the warning",
+                "wing/skin movement, exhausted breath, water or wind tone, and reduced predator rhythm carry the fragile alliance",
+                "tiny animal vocalization, cloth/wire texture, dripping or wind, and time-loss silence sit beneath the care line",
+                "muffled bodies, web/cave resonance, distant predator rhythm, and the protagonist's stopped breath carry recognition",
+                "mechanical clicks, electrical charge, tool rhythm, cloth movement, and creature responsiveness structure the rescue plan",
+                "machine crescendo, impact debris, alarm hum, creature mass, and the exact pause around release carry the decision",
+                "falling machine noise, open environmental air, creature contact, freed movement, and communal breath resolve the sparse exchange",
+            ][index - 1],
         })
     pressure_objection_decision_cost = [
         (

@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 142,
+  "validator_count": 143,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -881,6 +881,14 @@
       "domain": "general",
       "docstring": "Community/scale-fantasy repair integrity checks.",
       "craft_rule": ""
+    },
+    {
+      "key": "screenplay_prose_integrity",
+      "function": "evaluate_screenplay_prose_integrity",
+      "module": "studio/screenplay_prose_integrity.py",
+      "domain": "general",
+      "docstring": "Screenplay prose/readability integrity for generated working drafts.",
+      "craft_rule": "A generated screenplay draft must read as scene prose, not metadata slots: visible behavior, scene-specific acoustics, varied delivery/listening, non-repeated dialogue, distinct rhythm, and clear image/sound/hook consequences."
     },
     {
       "key": "scripted_fate_villain_alliance_integrity",

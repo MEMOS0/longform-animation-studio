@@ -166,7 +166,16 @@ def transformation_scene_materials(premise: dict[str, Any], index: int) -> dict[
             "listening_response": craft.get("listening_response", "the next behavior answers the concrete boundary rather than explaining confidence"),
             "delivery": delivery,
             "status_shift": craft.get("status_shift", "the speaker converts spectatorship or arranged visibility into chosen agency"),
-            "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line",
+            "room_sound": [
+                "phone clicks, crowd murmur, sleeve fabric, side-door air, and the protected performer's shaking breath remain beneath the line",
+                "mirror-room tone, garment zipper/cloth, held breath, and distant family noise make hiding acoustically exact",
+                "practice-room impact, repeated breath, object contact, corridor silence, and the door reopening carry failure as labor",
+                "phone clicks, staircase/pool-gallery resonance, rail touch, crowd hush, and controlled breath expose shallow attention",
+                "camera/stage/pool machinery, clock ticks, water or stage impact, rival movement, and narrowed breath frame the chosen work",
+                "pen click, consent-form paper, machinery pause, institutional hum, and threshold silence make consent audible",
+                "memory-object contact, rehearsal-room tone, sparse shared breath, and hands moving out of pose carry recognition",
+                "opening phone/crowd texture transformed into open doorway air, object resonance, communal steps, and forward movement",
+            ][index - 1],
         })
     mode_intent = [
         "dialogue_forward",
