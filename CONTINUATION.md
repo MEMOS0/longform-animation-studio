@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 fresh scan and Dreamy love life selection
+
+Latest completed work: refreshed `recent_breakout_candidates.json` with a 4-query Piped scan and rebuilt `fresh_breakout_dedupe_report.json` / markdown. Selected next genuinely uncovered lead: Dreamy love life `BHPmjysCdQE` — Tamil AI romantic drama, 67m, ~15k views/2d at collection, 2.8k subscribers. Channel inventory collected: hit long compile/movie `BHPmjysCdQE` 67m; medium/older Part 2 `dL99HeFI2AI` 23m/42k/14d; older Part 1 `1Xdou1lULbk` 24m/72k/28d; short episode compilations lower. Important format warning: likely serialized/compound compilation, not standalone long feature; classify before interpreting. Next: download hit/part1/part2 or hit/medium/low appropriate package-aware triad, inspect full audiovisual evidence and thumbnails, compare ordinary non-English romance mechanics without copying. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 sound-inferred director-seed pacing
 
 Latest completed work after lane-seconds: `build_seed_board` now infers scene sound mode through `classify_scene_sound_mode` when `mode_intent` is absent, so action scenes compress shot pacing, dialogue scenes protect longer coverage, and sparse/reconsolidation scenes can breathe. Tests: 869 passed. Next: commit/push, then continue fresh breakout scan or production intelligence. If rotation corrupts refs, repair using latest full SHA.
