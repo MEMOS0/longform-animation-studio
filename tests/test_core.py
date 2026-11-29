@@ -8418,3 +8418,16 @@ def test_review_round_vehicle_numbered_levels_and_split_consent_condemnation():
     base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. Alice calls it anything but a violation. Bob calls it a violation.'
     out=incapacity({'logline':base,'ending':'They move.'},{},[])
     assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+
+def test_mutual_protection_hidden_kin_integrity():
+    from studio.mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity as ev
+    good={'logline':'Opening at Black Reef maximum-security prison: Ethan, secretly the teenage warden and true head of Ghost, comes home after vanishing for years. He grew up in a children\'s home with seven non-blood sisters.','middle':'When an excavator threatens the orphanage land, the sisters protect him socially while he protects them covertly. Olivia is a CEO, Grace runs a hospital, Savannah is a concert streamer, and Scarlett is an assassin under a Bloodwolf contract. A birthmark, black VIP card, warden reputation, orders, and payment records reveal his identity procedurally. He accepts hospital rest and lets them take care of him; they say it is their turn to take care. Violence has contracts, rules, clients, retaliation, and institutional costs.','ending':'Scarlett leaves Bloodwolf, is free and safe, and comes home for an ordinary life before Ethan reveals that his parents and little sister were murdered 15 years ago by the Reed family. The sisters choose to go together as the revenge hook begins.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A secretly deadly man returns home to seven non-blood sisters who are really his harem.','middle':'He beats everyone while the sisters only praise him.','ending':'He leaves for a bigger war because he is bored.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.65
+    assert ev({'logline':'A baker returns to his village.'},{},[])['applies'] is False

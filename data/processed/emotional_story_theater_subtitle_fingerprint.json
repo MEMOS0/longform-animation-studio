@@ -1,0 +1,66 @@
+{
+  "evidence_tier": 2,
+  "evidence_warning": "Subtitle-derived exact-text packaging evidence; inspect media before treating a package/module split as confirmed.",
+  "videos": [
+    {
+      "video_id": "pGDIoxXE9EM",
+      "cue_count": 1617
+    },
+    {
+      "video_id": "MqW7_BOUahk",
+      "cue_count": 1180
+    },
+    {
+      "video_id": "L7GW5P2heVw",
+      "cue_count": 706
+    }
+  ],
+  "pairs": [
+    {
+      "a": "pGDIoxXE9EM",
+      "b": "MqW7_BOUahk",
+      "shared_long_line_instances": 4,
+      "distinct_shared_long_lines": 3,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 1403.006,
+          "a_end": 1408.706,
+          "b_start": 1253.745,
+          "b_end": 1258.025,
+          "time_offset_seconds": -149.26,
+          "sample_line": "dad what are you waiting for give the"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 2291.316,
+          "a_end": 2296.516,
+          "b_start": 4507.62,
+          "b_end": 4511.62,
+          "time_offset_seconds": 2216.3,
+          "sample_line": "who the hell are you"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "pGDIoxXE9EM",
+      "b": "L7GW5P2heVw",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "MqW7_BOUahk",
+      "b": "L7GW5P2heVw",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    }
+  ]
+}

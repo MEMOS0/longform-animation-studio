@@ -103,3 +103,7 @@ Machine sound segmentation, not audience response: hit `SXzu-VMzSIc` was dialogu
 
 Machine sound envelopes only, not causal retention data. Target `PNhEiu1CtQM`: mixed 1,760s, dialogue-forward 1,450s, sparse reconsolidation 999s. Hit `HpbAlTCYp7w`: mixed 2,000s, dialogue-forward 1,680s, sparse 993s, action/event-dense 70s. Low `VAeFSCzvA2o`: mixed 1,960s, dialogue-forward 1,230s, sparse 1,202s, action/event-dense 90s. Hit and target allocate more dialogue-forward time than low; low has the most sparse reconsolidation despite coherent spectacle. Treat this as a packaging/rhythm hypothesis requiring within-channel repetition, not proof.
 
+## Emotional Story Theater hidden-kin machine sound envelopes
+
+Machine sound envelopes only, not causal retention data. Target `pGDIoxXE9EM`: dialogue-forward 2,770s, mixed 2,005s, sparse reconsolidation 560s, action/event-dense 150s. Hit `MqW7_BOUahk`: dialogue-forward 1,410s, mixed 2,130s, sparse 1,117s, action/event-dense 40s. Low `L7GW5P2heVw`: dialogue-forward 710s, mixed 2,170s, sparse 1,300s, action/event-dense 150s. Target is unusually dialogue-forward and rarely sparse; hit is more mixed/fast-cut; low has much less dialogue-forward time despite polished action. Treat as rhythm/package evidence only.
+
