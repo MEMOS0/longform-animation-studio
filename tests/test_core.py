@@ -8204,3 +8204,13 @@ def test_package_format_probe_only_is_unclassified_not_standalone(tmp_path, monk
     (root/'evidence/media/VID').mkdir(parents=True)
     (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':5400,'width':1280,'height':720}}),encoding='utf8')
     assert clf.classify_video('VID')['package_type']=='unclassified_longform_video'
+
+
+def test_breakout_dedupe_cli_relative_paths_resolve_from_cwd(tmp_path):
+    from pathlib import Path
+    from tools.dedupe_breakout_candidates import resolve_cli_path
+    cwd=tmp_path/'tools'
+    cwd.mkdir()
+    target=tmp_path/'knowledge'/'market'
+    target.mkdir(parents=True)
+    assert resolve_cli_path(Path('../knowledge/market'),cwd)==target.resolve()

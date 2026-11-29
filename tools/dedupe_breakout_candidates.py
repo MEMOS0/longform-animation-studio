@@ -153,6 +153,13 @@ def dedupe(candidates_path: Path, knowledge_dir: Path) -> dict[str, Any]:
     }
 
 
+def resolve_cli_path(path: Path, cwd: Path | None = None) -> Path:
+    if path.is_absolute():
+        return path
+    base = cwd or Path.cwd()
+    return (base / path).resolve()
+
+
 def write_markdown(report: dict[str, Any], path: Path) -> None:
     lines = [
         "# Fresh breakout dedupe report",
@@ -191,7 +198,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=ROOT / "data/processed/fresh_breakout_dedupe_report.json")
     parser.add_argument("--markdown", type=Path, default=ROOT / "knowledge/market/fresh-breakout-dedupe-report.md")
     args = parser.parse_args()
-    knowledge_dir = args.knowledge_dir if args.knowledge_dir.is_absolute() else (ROOT / args.knowledge_dir)
+    knowledge_dir = resolve_cli_path(args.knowledge_dir)
     report = dedupe(args.candidates, knowledge_dir)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     write_markdown(report, args.markdown)
