@@ -2,6 +2,30 @@
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
 Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `e062e51` — `Add dialogue power-turn intelligence`  
+Latest verified tests: `834 passed`
+
+## Just completed after previous rotation
+
+1. **Emotional polarity/retention-loop intelligence** — new `studio/emotional_retention_loops_integrity.py`; generated social, creature-economic, compressed-survival, and transformation-romance architectures pass. Commit `57a6dc2`.
+2. **Dialogue power-turn/listening intelligence** — new `studio/dialogue_power_turn_integrity.py`; validates external pressure, concrete witness objection, behavioral protagonist decision, sensory proof/cost, voice differentiation, listening specificity, power-position change, and cross-scene template repetition.
+3. **Sparse-dialogue anti-overfit rule** — visual-first survival/transformation scenes are not forced into four spoken beats. Opposition beats plus visual action may carry pressure/objection/decision/proof; sparse speech must remain short, practical, and non-expository.
+4. **Scene-specific dialogue enrichment** — social, creature, survival, and transformation scaffolds now have differentiated power moves/listening responses/status shifts, voice signatures, withheld needs, and explicit sound mode intents. Generated examples score 1.0 under the new validator.
+5. **Regression lesson** — do not change speaker identity merely to satisfy a validator. The shelter-pressure line remains with the caregiver; validator was corrected instead because two voices can be sufficient in a two-person scene.
+
+## Immediate next work
+
+1. Handle real Devin Review findings if a completed review notification arrives; current reviews often report `skipped` or no actionable findings.
+2. Continue production-system deepening. Strong next gaps: scene-level visual causality/continuity intelligence, dialogue-vs-action density over full runtime, music/silence arc validation across scenes, or minute-level audience reorientation after time jumps.
+3. Retry Slay Drama zombie access later; Piped/YouTube still returns bot/500. Do not pretend those videos were watched.
+4. Use `fresh-breakout-dedupe-report.md` carefully before choosing another market-analysis candidate.
+
+---
+
+# Continuation checkpoint — post-rotation current
+
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
 Latest verified pushed commit: `119ddcf` — `Add character psychology behavior intelligence`  
 Latest verified tests: `828 passed`
 
