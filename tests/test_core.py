@@ -8547,3 +8547,23 @@ def test_package_format_classifier_terminal_hook_short_is_fragment(tmp_path, mon
     out=clf.classify_video('VID')
     assert out['package_type']=='serialized_fragment_or_hook'
     assert out['subtitle_repetition']['terminal_hook_like'] is True
+
+
+def test_review_round_korean_compilation_terminal_resolution_and_grounded_gift_regressions(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    from studio.alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+
+    assert clf.text_terms('CODENAME J Season 2 통합본')['compilation_claim'] is True
+
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'A short survival film','duration':700}),encoding='utf8')
+    (root/'data/raw/piped/VID.en.ttml').write_text('<tt><body><div><p begin="00:10:00.000" end="00:10:02.000">What was that?</p><p begin="00:10:03.000" end="00:10:05.000">We are safe.</p></div></body></tt>',encoding='utf8')
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':700,'width':640,'height':360}}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='compressed_standalone_or_special'
+
+    grounded={'logline':'An ordinary hotel guest leaves a gift for the concierge and returns home to thank her.'}
+    assert evaluate_alien_gift_ecology_integrity(grounded,{},[])['applies'] is False
