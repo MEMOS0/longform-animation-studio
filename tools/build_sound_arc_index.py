@@ -36,7 +36,7 @@ def build_index(evidence_root: Path) -> dict:
                 continue
             total = sum(arc.get("mode_seconds", {}).values()) or 1
             videos[video_id] = {
-                "timeline_path": str(timeline_path),
+                "timeline_path": timeline_path.as_posix(),
                 "window_count": arc.get("window_count"),
                 "mode_seconds": arc.get("mode_seconds", {}),
                 "mode_percent": {key: round(value * 100 / total, 2) for key, value in arc.get("mode_seconds", {}).items()},
