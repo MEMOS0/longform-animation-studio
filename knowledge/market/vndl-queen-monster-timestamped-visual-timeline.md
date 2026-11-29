@@ -88,6 +88,59 @@ Evidence tier: direct visual inspection of archived 20-second-interval contact s
 - **23:40** — dragon wings spread between bare trees like a monumental silhouette. Mythic scale peaks.
 - **24:00** — young man leans/rests against stone or creature body in the final sampled frame. Ending returns from spectacle to bodily exhaustion/contact/aftermath.
 
+
+## Synchronized exact audio evidence
+
+Additional machine-assisted audio review covers four exact segments extracted from the local full media into `evidence/research/rediscovery_analysis/NHAHR3v9La8/exact_audio_segments/`. Transcription is machine-assisted and not independently verified verbatim, but the clear lines align tightly with the sampled visual chain. Times below are absolute film times converted from clip-relative timestamps.
+
+### 07:00–09:10 — concealment exposed and first fire pressure
+
+- **07:01–07:02:** “You delivered my son, Hilde.”
+- **07:06–07:12:** “Your daughter is with child, I hear.” / “And who will deliver her child?”
+- **07:20–07:29:** “She did not drown it.” / “Where?” / “The old tower... across the river.”
+- **07:40–07:48:** “Look at you. You can't hide here much longer.” / “Once, before light...” / “Fly.”
+- **08:01–08:05:** “One, two... both breathing.”
+- **08:20–08:37:** “You kept it.” / “I kept him.” / “A year.” / “You lied to my face.” / “A year he's been your son.” / “That is not my son.” / “Kill it.”
+- **08:40–08:47:** uncertain but emotionally clear restraint line around “No fire... look at me, no fire,” followed by “Good boy. Good boy.”
+- **09:06–09:09:** “The tower is burning!” / “Mira.”
+
+This confirms that the visual concealment/creature-care chain is also a dialogue-power chain: kinship, midwifery, concealment, betrayal, ownership of the child, and a kill command all arrive before the major fire escalation. The creature is addressed as a child/person (“him,” “son,” “good boy”), not only a monster asset.
+
+### 09:30–12:20 — separation command, archers, and maternal blockage
+
+- **09:30–09:36:** “No, no.” / “Listen. Listen to me.”
+- **09:44–09:53:** counting “1... 2...” then “Find your brother.”
+- **10:02–10:16:** “Now fly.” / “Fly! Go! Please!”
+- **10:24:** “Go!”
+- **10:53:** “Good boy.”
+- **11:06–11:08:** “Archers! Bring it down!”
+- **11:19–12:03:** “You will not...” / “Move.” / “No.” / uncertain “Mira.” / “Move.” / “He's my son.” / “Loose.”
+- **12:05–12:09:** “No. No, fire. Fly, my love.”
+
+The sound design makes the power turn acoustic: intimate counting and instructions alternate with military command grammar. The drop after “Loose” isolates projectile flight/impact and breath rather than covering the cost with score. This is the clearest example of relational dialogue, creature restraint, and institutional violence occupying the same scene.
+
+### 17:00–19:30 — generational confrontation becomes recognition through objects
+
+- **17:20–17:22:** “You killed my mother.”
+- **17:31–17:43:** repeated “Fight me!”
+- **18:51–18:53:** “Where did you get this?”
+- **19:03–19:05:** “The same as mine.”
+- **19:10–19:12:** “She had two.”
+- **19:17–19:29:** uncertain fragments around arrows/wing/winters.
+
+The exact audio supports the visual medallion inference: paired objects become kinship/proof evidence. The fight drops from rage and physical impact into exhausted recognition dialogue; the sound arc changes the moral plane rather than merely ending combat.
+
+### 21:00–24:00 — coercive history, trust test, and cathartic scale
+
+- **21:04–21:06:** “You could have burned me.”
+- **21:10–21:11:** “Now.”
+- **21:37–21:40:** “I should have drowned it myself.”
+- **22:26–22:29:** “Easy. Easy.”
+- **22:37–22:39:** “I've got you.”
+- **22:48 onward:** sweeping orchestral brass/strings enter and build toward the climax.
+
+The ending does not erase the violent history: the line “I should have drowned it myself” keeps the original institutional cruelty inside the climax. Yet the tactile reassurance chain (“Easy,” “I've got you”) reframes creature/human contact as trust rather than domination. Music swells only after behavioral risk and contact have been established.
+
 ## Retention/directing mechanisms visible in the timeline
 
 1. **Early vulnerable specificity:** the opening does not start with generic dragon spectacle. It starts with bloodied cloth, infant/caregiver, command, concealment, feeding, and touch.
