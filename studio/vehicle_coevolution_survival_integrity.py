@@ -26,16 +26,18 @@ def evaluate_vehicle_coevolution_survival_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     vehicle = bool(re.search(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full))
     strong_progression = bool(re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|mobile fortress|vehicle symbiosis", full))
-    leveling_progression = False
+    vehicle_terms = r"(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle)"
+    vehicle_leveling = False
     for sentence in re.split(r"(?<=[.!?])\s+|\n+", full):
-        if not re.search(r"levels?|leveling", sentence):
-            continue
-        if re.search(r"gains?\s+(?:a\s+)?levels?|levels?\s+up|unlock\w*\s+(?:a\s+)?levels?|(?:vehicle|van|rv|motorcycle|bike|car|truck|fortress)\s+(?:reaches?|hits?|gains?|unlocks?).{0,30}levels?|levels?\s+\d+\s+(?:vehicle|van|rv|motorcycle|bike|car|truck|fortress)", sentence):
-            leveling_progression = True
+        if re.search(
+            rf"\b{vehicle_terms}\b[^.!?]{{0,40}}\b(?:is|was|reaches?|hits?|gains?|unlocks?|upgrades?|evolves?)\b[^.!?]{{0,30}}\blevels?\b|\blevels?\s+\d+\s+{vehicle_terms}\b|\b{vehicle_terms}\s+levels?\s+up\b",
+            sentence,
+        ):
+            vehicle_leveling = True
             break
-    progression = strong_progression or leveling_progression
-    vehicle_progression = any(
-        re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|levels?|leveling|mobile fortress|vehicle symbiosis", full[max(0, match.start() - 240): match.end() + 240])
+    progression = strong_progression or vehicle_leveling
+    vehicle_progression = vehicle_leveling or any(
+        re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|mobile fortress|vehicle symbiosis", full[max(0, match.start() - 120): match.end() + 120])
         for match in re.finditer(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full)
     )
     survival = bool(re.search(r"\b(?:survival|survive|sandstorm|apocalypse|wasteland|road|highway|service area|supplies|water|fuel|monster|safe zone)\b", full))

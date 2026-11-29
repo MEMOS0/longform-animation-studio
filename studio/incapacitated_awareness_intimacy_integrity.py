@@ -56,7 +56,7 @@ def _reproductive_event_contexts(text: str, reproductive_pattern: str) -> list[s
     contexts: list[str] = []
     for index, sentence in enumerate(sentences):
         if re.search(reproductive_pattern, sentence):
-            contexts.append(" ".join(sentences[max(0, index - 1): index + 2]))
+            contexts.append(" ".join(sentences[max(0, index - 1): index + 3]))
     return contexts
 
 
@@ -64,10 +64,10 @@ def _has_consent_condemnation(context: str) -> bool:
     direct = r"cannot consent|can't consent|without consent|violation of consent|violation of (?:his|her|their|bodily)|that(?:'s| is) a violation|this is a violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet"
     for match in re.finditer(direct, context):
         prefix = context[max(0, match.start() - 12):match.start()]
-        if re.search(r"\bno\s+$", prefix):
+        if re.search(r"\b(?:no|not|never|anything but(?: a)?)\s+$", prefix):
             continue
         return True
-    indirect = r"calls?\s+(?:her|his|their|this|that|the)?\s*(?:it|plan|use|using|breeding|coercion|exploitation).{0,50}violation"
+    indirect = r"calls?\s+(?:her|his|their|this|that|the)?\s*(?:it|plan|use|using|breeding|coercion|exploitation)[^.!?]{0,50}violation"
     for match in re.finditer(indirect, context):
         local_violation = re.search(r"violation", match.group(0))
         if not local_violation:

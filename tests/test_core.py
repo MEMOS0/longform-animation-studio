@@ -8406,3 +8406,15 @@ def test_review_round_magic_ring_denial_and_gauge_level_regressions():
     base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. The nurse calls it anything but a violation.'
     out=incapacity({'logline':base,'ending':'They move.'},{},[])
     assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False
+
+
+def test_review_round_vehicle_numbered_levels_and_split_consent_condemnation():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    numbered={'logline':'A survival van becomes the crew mobile shelter.','middle':'After the first upgrade, the van is at level 2 while they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(numbered,{},[])['applies'] is True
+    courier={'logline':'A courier drives an ordinary van across a dangerous road.','middle':'The courier levels up as a healer, but the van never changes.','ending':'They survive.'}
+    assert vehicle(courier,{},[])['applies'] is False
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. Alice calls it anything but a violation. Bob calls it a violation.'
+    out=incapacity({'logline':base,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
