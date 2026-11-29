@@ -31,7 +31,7 @@ def evaluate_vehicle_coevolution_survival_integrity(
         for match in re.finditer(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full)
     )
     survival = bool(re.search(r"\b(?:survival|survive|sandstorm|apocalypse|wasteland|road|highway|service area|supplies|water|fuel|monster|safe zone)\b", full))
-    if not (vehicle and progression and vehicle_progression and survival):
+    if not (vehicle and progression and survival):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     ending_units = scenes[-max(1, min(4, len(scenes))):] if scenes else []

@@ -8295,3 +8295,9 @@ def test_systemic_venture_premise_opening_event_is_not_truncated():
     assert out['applies'] is True
     assert out['checks']['opening_establishes_exclusion_before_system_reward'] is True
     assert out['checks']['first_reward_is_visible_concrete_and_fast'] is True
+
+
+def test_vehicle_validator_separated_pronoun_upgrade_still_applies():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    premise={'logline':'A van is the crew shelter in a monster wasteland. ' + ('Route details and survival pressure expand. '*30) + 'It evolves through upgrade modules that cost fuel and parts.'}
+    assert ev(premise,{},[])['applies'] is True
