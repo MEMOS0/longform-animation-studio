@@ -3020,8 +3020,10 @@
       "views": 74845,
       "views_per_day_estimate": 14566.3,
       "candidate_strength": "strong_lead",
-      "coverage_level": "uncovered",
-      "coverage_paths": [],
+      "coverage_level": "dedicated_or_comparative_report",
+      "coverage_paths": [
+        "knowledge/market/myztra-creature-heir-consent-hit-low-comparison.md"
+      ],
       "target_fit": "unclear_or_ai_animation",
       "saturated_mechanisms": [
         "creature_caregiving"
