@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 sound-inferred director-seed pacing
+
+Latest completed work after lane-seconds: `build_seed_board` now infers scene sound mode through `classify_scene_sound_mode` when `mode_intent` is absent, so action scenes compress shot pacing, dialogue scenes protect longer coverage, and sparse/reconsolidation scenes can breathe. Tests: 869 passed. Next: commit/push, then continue fresh breakout scan or production intelligence. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 lane seconds production-cost intelligence
 
 Latest completed work after When Crowns Bleed: production lane allocation now evaluates planned seconds as well as shot counts, exposing lane_seconds/total_planned_seconds and warning when a few long hero shots exceed the minority budget even if shot counts look acceptable. Tests: 868 passed. Next: commit/push, then continue fresh breakout scan or story/production intelligence. If rotation corrupts refs, repair using latest full SHA.

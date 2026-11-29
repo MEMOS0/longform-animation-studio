@@ -117,7 +117,15 @@ def scene_value(scene: dict[str, Any], key: str) -> str:
 def build_seed_board(scene: dict[str, Any], continuity_dependencies: list[str] | None = None) -> dict[str, Any]:
     start, end = minutes_range(str(scene.get("time_range", "")))
     duration = round((end - start) * 60.0, 2)
-    mode_intent = str((scene.get("sound_design") or {}).get("mode_intent") or "mixed")
+    explicit_mode_intent = str((scene.get("sound_design") or {}).get("mode_intent") or "")
+    if explicit_mode_intent in {"action_or_event_dense", "mixed", "dialogue_forward", "sparse_reconsolidation"}:
+        mode_intent = explicit_mode_intent
+    else:
+        try:
+            from .sound_envelope_planning import classify_scene_sound_mode
+            mode_intent = classify_scene_sound_mode(scene)
+        except Exception:
+            mode_intent = "mixed"
     average_shot_seconds = {
         "action_or_event_dense": 8.5,
         "mixed": 11.0,

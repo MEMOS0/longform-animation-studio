@@ -9489,3 +9489,14 @@ def test_material_proof_chain_integrity_positive_negative_and_neutral():
     assert out['score_0_to_1'] < .6
     neutral={'logline':'Two astronomers race a comet to save an observatory using orbital calculations.'}
     assert ev(neutral,{},[])['applies'] is False
+
+
+def test_seed_board_infers_sound_mode_for_pacing():
+    from studio.storyboard_seed import build_seed_board
+    base={'scene_id':'S99','time_range':'0:00-3:20','objective':'survive','conflict':'fight battle chase attack','turn':'escape','visual_action':{},'sound_design':{}}
+    action=build_seed_board(dict(base))
+    dialogue_scene=dict(base)
+    dialogue_scene['conflict']='negotiate the evidence'
+    dialogue_scene['dialogue_design']={'spoken_exchange':[{'beat':'a','line':'one'},{'beat':'b','line':'two'},{'beat':'c','line':'three'}]}
+    dialogue=build_seed_board(dialogue_scene)
+    assert len(action['shots'])>len(dialogue['shots'])
