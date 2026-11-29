@@ -1074,3 +1074,7 @@ Do not compare a 5-20 minute compressed speculative film, a 45-120 minute contin
 ## Consensual family-centered ordinary romance
 
 Realistic emotional romances need consent architecture, not just chemistry. Ordinary work/family routines should precede desire; attraction should accumulate through repeated low-stakes encounters; outings should be transparent and revocable; grief care must not become romantic repayment; family-arrangement pressure should be explicitly refused; proposals and marriage require processual mutual consent; coercion/abduction/threats cannot be redeemed by later care alone; endings should restore family blessing and ordinary shared life. Use `knowledge/market/asal-zindagi-consensual-family-romance-hit-low-comparison.md` and `studio/consensual_family_romance_integrity.py`.
+
+## Ordinary romance dialogue and consent craft
+
+Use `knowledge/craft/ordinary-romance-dialogue-consent-craft.md` when writing realistic emotional romance. Chemistry must preserve refusals, exits, family transparency, non-transactional care, direct rejection of arranged-pressure plots, audible mutual consent, and post-commitment ordinary intimacy. Coercion is a violation requiring release/accountability/free choice, never a foundation redeemed merely by later gentleness.

@@ -179,3 +179,4 @@ TRU-AI Cinema hit/medium/low analysis is drafted in `knowledge/market/tru-ai-cin
 - Added and wired `studio/consensual_family_romance_integrity.py`; ordinary family-centered romance now gets creative warnings for missing consent architecture, coercive capture redeemed by care, absent mutual verbal consent, and wedding-only endings.
 - Full tests after integration: 792 passed.
 - Continue next with a fresh low-subscriber breakout lead after dedupe; handle new Devin Review findings first if they arrive.
+- Follow-up craft extraction added `knowledge/craft/ordinary-romance-dialogue-consent-craft.md`, converting the Asal zindagi timestamped evidence into sentence/scene-level dialogue rules for permission, confession, care, refusal, family negotiation, nikah consent, and post-marriage intimacy.
