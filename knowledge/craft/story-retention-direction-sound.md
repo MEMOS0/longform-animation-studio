@@ -257,3 +257,7 @@ The stronger dragon-egg film does not merely put a creature on screen. It opens 
 The lower-performing undead-army counterexample is visually polished and active; do not overread it as failure caused by quality or editing speed. Its cautionary mechanism is architectural: hidden royal inheritance, magic sword, spectral animal, and undead army arrive closer to a power-up chain, with less visible reciprocal care, creature consent, grief, or trust cost. Sparse dialogue is not inherently weak, but sparse dialogue plus power acquisition can remove the moral interpretation that makes spectacle matter.
 
 Use `creature_civic_reciprocity_integrity` as a transparent warning layer when a premise combines creature fantasy with kingdom/village/public rebellion stakes. It should not stack on every creature story; apply it when the creature’s power affects civic order or collective liberation.
+
+### Time-jump audience reorientation
+
+When chronology compresses (`years later`, `next morning`, epilogue, flash-forward), reorient through three simultaneous anchors: concrete place/time/age/light evidence, visible consequence of the prior turn, and a live unresolved dramatic question. Do not treat a caption or exposition line as sufficient orientation. Machine warning layer: `time_jump_reorientation` / `studio/time_jump_reorientation_integrity.py`.

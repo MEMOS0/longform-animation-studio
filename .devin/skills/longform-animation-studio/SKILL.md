@@ -1183,3 +1183,7 @@ Use `python -m studio.cli audit-handoff --package-root <dir> --premise-id <id>` 
 ### Creature-civic reciprocity
 
 When a creature fantasy affects civic order (kingdom, village, prisoners, rebellion, forced labor, public ritual), evaluate whether the creature is a wronged subject with care history, consent, grievance, and limits — not a pet, weapon, or power-up. Strong compressed versions open inside exploitation/capture pressure, transfer vulnerable inheritance through material rescue, build trust through ordinary care before spectacle, widen stakes into material civic harm, organize collective action, mirror the captivity wound in the climax, and end with creature agency plus civic restoration. Use `creature_civic_reciprocity_integrity` as a warning layer; do not use it as a performance predictor.
+
+### Time-jump reorientation
+
+After any explicit time jump, require place/time/age/light anchoring, visible prior consequence, and a live unresolved question in the entry image/hook. Use `time_jump_reorientation` as a creative warning layer, not a performance predictor.

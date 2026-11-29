@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 145,
+  "validator_count": 146,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -1065,6 +1065,14 @@
       "domain": "family/kinship/care",
       "docstring": "Integrity checks for forbidden-family romance driven by dramatic irony.",
       "craft_rule": "Forbidden-family romance works through audience-superior dramatic irony, protective misdirection, rotating social arenas, and family reclassification; coercion and possessiveness must become repaired flaws, never proof of love."
+    },
+    {
+      "key": "time_jump_reorientation",
+      "function": "evaluate_time_jump_reorientation",
+      "module": "studio/time_jump_reorientation_integrity.py",
+      "domain": "general",
+      "docstring": "Audience-reorientation warnings for time jumps and compressed chronology.",
+      "craft_rule": ""
     },
     {
       "key": "transformation_romance_integrity",
