@@ -8607,3 +8607,11 @@ def test_consensual_family_romance_review_regressions():
     assert not ev(captor,{},[])['checks']['coercion_or_abduction_is_not_redeemed_by_care_alone']
     fantasy={'logline':'A keeper rescues a dragon egg and protects the creature with love, courage, and care.','ending':'The dragon flies free and the valley is safe.'}
     assert ev(fantasy,{},[])['applies'] is False
+
+
+def test_creature_heir_forced_sacrifice_does_not_pass_as_choice():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    bad={'logline':'A king chooses to sacrifice the dragon child because only heir blood can seal the gate. The child is a key and weapon.','ending':'The child dies completing the ritual.'}
+    assert not ev(bad,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    good={'logline':'A woman protects a dragon child. The king demands sacrifice, but they refuse to sacrifice him and find another way. The seal requires free choice and the child freely chooses to help.','ending':'The child chooses freely and both worlds live in peace.'}
+    assert ev(good,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']

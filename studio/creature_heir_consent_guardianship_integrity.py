@@ -39,7 +39,8 @@ def evaluate_creature_heir_consent_guardianship_integrity(
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
     sacrifice_pressure = bool(re.search(r"sacrifice|must die|only.*blood|owe(?:s)? the world|required blood|use the child|weapon|tool|key", full))
-    anti_sacrifice = bool(re.search(r"not a sacrifice|another way|brings everyone home|does not owe|free choice|consent|choose|not a weapon|not yours to control", full))
+    anti_sacrifice = bool(re.search(r"not a sacrifice|another way|brings everyone home|does not owe|not a weapon|not yours to control|refuse(?:d)? to sacrifice|spare(?:d)? the child", full))
+    heir_free_choice = bool(re.search(r"free choice|consent|choice is yours|(?:heir|child|creature|hatchling|little one)[^.!?]{0,60}(?:freely )?chooses?|let (?:him|her|them|the child) choose", full + " " + ending))
 
     checks = {
         "bond_is_established_before_cosmic_exposition": bool(re.search(r"protect|care|hatch|egg|feed|little one|stay with me|bond|mother|raise|found", full[: max(1200, len(full) // 3)])),
@@ -47,7 +48,7 @@ def evaluate_creature_heir_consent_guardianship_integrity(
         "caretaker_protects_without_owning_destiny": bool(re.search(r"protect.*choose|let.*choose|not own|forgot to let.*live|not born to carry|choice is yours|you do not own", full)),
         "power_system_distinguishes_control_from_guardianship": bool(re.search(r"power is not|not control|guardian|protect|serve|mercy|shield|balance|restore", full)),
         "inherited_darkness_is_personalized_not_reduced_to_evil": bool(re.search(r"darkness.*(?:suffer|abandoned|afraid|heart|choice|free|once was|not born evil)|not remain in darkness|hunger.*soul", full)),
-        "seal_or_solution_requires_free_choice_not_sacrifice": (not sacrifice_pressure) or anti_sacrifice or bool(re.search(r"consent|free choice|choose|choice", ending)),
+        "seal_or_solution_requires_free_choice_not_sacrifice": (not sacrifice_pressure) or (anti_sacrifice and heir_free_choice),
         "opposing_light_shadow_or_two_worlds_are_integrated": bool(re.search(r"light.*shadow|shadow.*light|both worlds|two worlds|separate.*hunger|work together|balance|neither", full)),
         "violence_is_not_the_only_way_power_is_resolved": bool(re.search(r"mercy|forgive|free|consent|choice|separate|heal|protect|peace|not destroy", ending)),
         "community_or_ecology_benefits_beyond_the_bond_pair": bool(re.search(r"kingdom|people|creatures|world|humans and dragons|every living|future generations|peace", ending)),
