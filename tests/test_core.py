@@ -8301,3 +8301,10 @@ def test_vehicle_validator_separated_pronoun_upgrade_still_applies():
     from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
     premise={'logline':'A van is the crew shelter in a monster wasteland. ' + ('Route details and survival pressure expand. '*30) + 'It evolves through upgrade modules that cost fuel and parts.'}
     assert ev(premise,{},[])['applies'] is True
+
+
+def test_incapacitated_validator_accepts_explicit_bodily_autonomy_condemnation():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    premise={'logline':'A wife considers using her comatose husband body to breed an heir. Her mentor calls her plan a violation of his bodily autonomy.','ending':'They decide together after recovery.'}
+    out=ev(premise,{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
