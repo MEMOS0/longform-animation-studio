@@ -8679,3 +8679,22 @@ def test_creature_heir_coercion_scope_and_named_blood_regressions():
     assert not ev(unrelated,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
     ruled_out={'logline':'A dragon child protects the kingdom with ancient magic. The queen seals the gate without a blood ritual.','ending':'The child freely helps and survives.'}
     assert ev(ruled_out,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_mpreg_reproductive_autonomy_integrity_positive_negative_and_scope():
+    from studio.mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity as ev
+    positive={
+      'logline':'A lowly seahorse sanitation worker with dignity and dreams becomes pregnant with a dragon hybrid after a heat-crisis violation. The story names the violation; the dragon king apologizes, accepts punishment, asks again when sober, and the worker freely chooses whether to keep the pregnancy. Physicians treat morning sickness, pain, drainage risk, labor and recovery. The king loves him even without the heir, publicly challenges low bloodline stigma, and the ending makes them equal partners with an ordinary family future.',
+      'ending':'After a costly birth in the infirmary, he rests, chooses to keep the child, rules as an equal in his own name, and returns to ordinary family care.'
+    }
+    out=ev(positive,{},[])
+    assert out['applies']
+    assert out['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    assert out['checks']['reproductive_choice_is_explicit_and_continuing']
+    negative={'logline':'A dragon king drugs a virgin seahorse and takes him without consent because the kingdom needs an heir. The brood pouch matters more than the person. There is no apology, no renewed choice, no medical care, and the ending rewards him as romantic property.','ending':'The slave belongs to the king happily ever after.'}
+    bad=ev(negative,{},[])
+    assert bad['applies']
+    assert not bad['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    assert not bad['checks']['partner_loves_person_beyond_womb_egg_heir_or_bloodline']
+    ordinary={'logline':'A corporate employee is pregnant and her husband denies her role at the company.'}
+    assert not ev(ordinary,{},[])['applies']

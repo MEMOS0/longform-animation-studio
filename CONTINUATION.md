@@ -184,3 +184,10 @@ TRU-AI Cinema hit/medium/low analysis is drafted in `knowledge/market/tru-ai-cin
 ## 2026-11-29 Myztra creature-heir checkpoint
 - Completed `UM-Grzz-cbw` hit versus `yDVpPINiWfE` earlier/low dragon-mother variant comparison in `knowledge/market/myztra-creature-heir-consent-hit-low-comparison.md`, with timestamped evidence, sound/pacing metrics, sampled visual continuity notes, package caveats, and thumbnail comparison.
 - Added/wired `studio/consensual_family_romance_integrity.py` improvements and new `studio/creature_heir_consent_guardianship_integrity.py`; tests 794 passed. Low film is a strong anti-overfit counterexample: morally richer consent/guardianship writing but low discovery, denser lore/dialogue, and visual continuity rupture.
+
+## 2026-11-29 Pisces Love mpreg reproductive-autonomy checkpoint
+- Completed hit/medium/low comparison for `LzjPzkHv97k` (68,424 views/15d/88.6m), `ilwc-H8Qjfc` (9,664/13d/69.2m), and `gzNciMYLiOs` (3,457/16d/80.3m) in `knowledge/market/pisces-love-mpreg-reproductive-autonomy-hit-low-comparison.md`, plus dedicated visual packaging analysis in `knowledge/market/pisces-love-thumbnail-hit-low-analysis.md`.
+- Evidence includes full local media-derived timelines/contact sheets/metrics/sound arcs, English TTML transcripts, package classification, module fingerprints, and maxres thumbnails. Full-video files remain outside the repo in `C:/Users/Administrator/evidence_tmp/media_queue/`; derived evidence is committed.
+- Key anti-overfit result: low vampire-hunter film is visually lavish, politically coherent, and action-rich; its low discovery cannot be read as weak craft. Hit advantage is a clearer impossible-body/reproductive object chain, not proof of ethical superiority. The hit's drugged/coercive conception is a flaw the production system must repair rather than copy.
+- Added and wired `studio/mpreg_reproductive_autonomy_integrity.py`; full tests before evidence commit: 802 passed.
+- Next: commit/push Pisces integration, handle new Devin Review findings first, then continue uncovered fresh breakout dedupe.

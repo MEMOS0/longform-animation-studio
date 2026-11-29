@@ -2,7 +2,7 @@
   "evidence_warning": "Public discovery metadata and repository-coverage dedupe only; not CTR, retention, or creative-quality causality.",
   "inventory_rule": "Mention in recent-breakout-candidates or queue/inventory files is not treated as coverage.",
   "total_candidates": 310,
-  "uncovered_count": 178,
+  "uncovered_count": 176,
   "rows": [
     {
       "video_id": "iqCNxQ2_jSI",
@@ -3289,8 +3289,11 @@
       "views": 61461,
       "views_per_day_estimate": 4347.2,
       "candidate_strength": "watchlist",
-      "coverage_level": "uncovered",
-      "coverage_paths": [],
+      "coverage_level": "dedicated_or_comparative_report",
+      "coverage_paths": [
+        "knowledge/market/pisces-love-mpreg-reproductive-autonomy-hit-low-comparison.md",
+        "knowledge/market/pisces-love-thumbnail-hit-low-analysis.md"
+      ],
       "target_fit": "unclear_or_ai_animation",
       "saturated_mechanisms": [],
       "unusual_premise_marker": false,
