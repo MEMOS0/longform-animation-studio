@@ -23,13 +23,13 @@ POWER SHIFT: socially exposed and institutionally powerless → protector with a
 SCENE SUBTEXT: Care is meaningful only when it crosses a social boundary at cost.
 RHYTHM: threshold pressure first; hide/protect before explanation; end with creature response turning private care into public evidence
 
-The crowd watches the protagonist being barred from the public pump as the moonfin child crosses toward her.
+The crowd watches the protagonist being barred from the public oven as the moonfin child crosses toward her.
 
 The crowd blocks the public resource threshold.
 
-LAND TRUST OFFICER
+COAL GUILD OFFICER
 (clipped ration enforcement)
-Pump's for paying households, Nura. Back of the line.
+Oven ration's for guild households, Nura. Back of the line.
 
 SOUND — Crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; oven queue clatter and crowd breath.
 
@@ -45,15 +45,15 @@ Nura kneels and covers the creature.
 
 NURA
 (quiet protective action)
-Easy. Under my shawl—no one sees fins.
+Easy. Under my flour cloth—no one sees feathers.
 
 SOUND — Contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; oven queue clatter and crowd breath.
 
-The water response becomes visible to the nearest witness.
+The fire response becomes visible to the nearest witness.
 
 GRANDMOTHER
 (observational first recognition)
-Salt's rising. Look—she's crying, not performing.
+Coals are bending. Look—she's crying, not performing.
 
 SOUND — Object resonance, creature response, and negative space carry the reversal; oven queue clatter and crowd breath.
 
@@ -61,7 +61,7 @@ FINAL IMAGE — The protagonist kneels, hides the moonfin child, and closes a pr
 
 SOUND SPACE — Public clatter and accusation thin until creature breath, infant-like movement, and the first object touch remain audible.
 
-EXIT HOOK: why does a valuable creature trust the person the land trust calls worthless?
+EXIT HOOK: why does a valuable creature trust the person the coal guild calls worthless?
 
 ## S02 — 4.2-8.4 minutes
 
@@ -92,7 +92,7 @@ The protagonist accepts work while refusing monetized suffering.
 
 NURA
 (quiet work-boundary acceptance)
-Then I'll work the cart. Her pain isn't rent.
+Then I'll work the mill. Her pain isn't rent.
 
 SOUND — Contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; shelter labor, food, and roof timbre.
 
@@ -100,15 +100,15 @@ The blue glass salt vial is set beside the creature rather than used as a claim.
 
 GRANDMOTHER
 (observational boundary-setting)
-The blue glass salt vial opens the pump seam. It doesn't make her yours.
+The blue glass salt vial opens the oven seam. It doesn't make her yours.
 
 SOUND — Object resonance, creature response, and negative space carry the reversal; shelter labor, food, and roof timbre.
 
 FINAL IMAGE — The protagonist places the blue glass salt vial beside the moonfin child instead of selling access to it.
 
-SOUND SPACE — Water droplets, pump pressure, wet stone, and shared-food labor replace crowd noise as care becomes labor.
+SOUND SPACE — Fire crackle, coal shift, oven-door metal, warm bakery labor replace crowd noise as care becomes labor.
 
-EXIT HOOK: can kindness survive once the creature's water becomes profitable?
+EXIT HOOK: can kindness survive once the creature's fire becomes profitable?
 
 ## S03 — 8.4-13.4 minutes
 
@@ -117,13 +117,13 @@ POWER SHIFT: emotionally bonded but economically vulnerable → threatened but v
 SCENE SUBTEXT: Love and trust are shown through repeated protection, not declared as feelings.
 RHYTHM: bargain pressure tightens around bodily pain; refusal is immediate and embodied; end with commodification cost
 
-The antagonist's people chain the public pump while the moonfin child shakes behind the protagonist.
+The antagonist's people chain the public oven while the moonfin child shakes behind the protagonist.
 
 The offer converts creature pain into economic rescue.
 
-LAND TRUST OFFICER
+COAL GUILD OFFICER
 (soft transactional bargain)
-One fin-ray, and the debt ledger closes tonight.
+One feather, and the coal ledger closes tonight.
 
 SOUND — Crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; chain pressure against creature tremor.
 
@@ -143,15 +143,15 @@ Not while she's shaking.
 
 SOUND — Contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; chain pressure against creature tremor.
 
-Fear moves through the creature's fins, making the cost visible.
+Fear moves through the creature's feathers, making the cost visible.
 
-LAND TRUST OFFICER
+COAL GUILD OFFICER
 (sharp commodification escalation)
 Hold her still. Breathing creatures bring higher prices.
 
 SOUND — Chains, coin counts, hostile murmur, and creature distress overpower restraint; chain pressure against creature tremor.
 
-FINAL IMAGE — The protagonist opens the blue glass salt vial and compares its mark with the first salt trace.
+FINAL IMAGE — The protagonist opens the blue glass salt vial and compares its mark with the first heat trace.
 
 SOUND SPACE — Institutional chains, coin counts, ledger paper, and hostile murmur press against small creature fear sounds.
 
@@ -164,13 +164,13 @@ POWER SHIFT: competent but not yet publicly believed → dangerous enough to pro
 SCENE SUBTEXT: Competence threatens people whose power depends on others remaining illegible.
 RHYTHM: procedural challenge; competence is tested through work and witness verification; end with infrastructure contradicting the ledger
 
-The protagonist repairs a small pump fault while guild/customer witnesses watch.
+The protagonist repairs a small oven fault while guild/customer witnesses watch.
 
 Competence is reframed as illegality.
 
-LAND TRUST OFFICER
+COAL GUILD OFFICER
 (clipped license challenge)
-No license, no hand on that pump.
+No guild mark, no hand on that oven.
 
 SOUND — Crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; repair tools, oven seam, and witness murmur.
 
@@ -190,11 +190,11 @@ Test the work before you invent a thief.
 
 SOUND — Contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; repair tools, oven seam, and witness murmur.
 
-The first salt trace is exposed.
+The first heat trace is exposed.
 
 CUSTOMER
 (measured forensic contradiction)
-Salt inside this seal is fresh. Your ledger says it was closed.
+This seam is still hot. Your ledger says the oven was closed.
 
 SOUND — Object resonance, creature response, and negative space carry the reversal; repair tools, oven seam, and witness murmur.
 
@@ -211,13 +211,13 @@ POWER SHIFT: publicly accused and close to maximum powerlessness → stripped of
 SCENE SUBTEXT: Public shame is an attack on identity before it is an attack on facts.
 RHYTHM: public shame compresses time; the safer betrayal sounds reasonable; protection outranks reputation; end with proof escaping control
 
-Guards force the protagonist before the public pump as the accusation lands.
+Guards force the protagonist before the public oven as the accusation lands.
 
 Public accusation turns the creature into evidence.
 
-LAND TRUST OFFICER
+COAL GUILD OFFICER
 (amplified public accusation)
-Thief. You stole water and hid the proof.
+Thief. You stole fire and hid the guild proof.
 
 SOUND — Crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; accusation reverb collapsing into cloth and heartbeat.
 
@@ -225,7 +225,7 @@ Her grandmother offers the safer betrayal.
 
 GRANDMOTHER
 (low fearful compromise)
-Give them the child; perhaps they'll leave the pump standing.
+Give them the bird; perhaps they'll leave the oven standing.
 
 SOUND — Breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; accusation reverb collapsing into cloth and heartbeat.
 
@@ -288,7 +288,7 @@ The proof chain becomes a physical arrangement.
 
 CARE NETWORK WITNESS
 (procedural proof assembly)
-Salt marks, gate times, witnesses—line them up.
+Heat marks, kiln times, witnesses—line them up.
 
 SOUND — Object resonance, creature response, and negative space carry the reversal; paper, measurement ticks, and relay footsteps.
 
@@ -305,13 +305,13 @@ POWER SHIFT: morally credible and nearly ready to confront power → author of t
 SCENE SUBTEXT: Forgiveness is not owed before conduct changes.
 RHYTHM: restitution before absolution; legal rescue slows until consent becomes materially possible; end with voluntary approach
 
-The protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line.
+The protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line.
 
 Institutional rescue is offered before restitution.
 
-LAND TRUST OFFICER
+COAL GUILD OFFICER
 (controlled rescue framing)
-Take the rescue. Sign the apology.
+Take the guild pardon. Sign the confession.
 
 SOUND — Crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; hushed ledger alignment before public entry.
 
@@ -327,7 +327,7 @@ The protagonist refuses the shortcut public win.
 
 NURA
 (controlled restitution demand)
-Open the pump gate first. Then ask me to trust your ink.
+Open the oven door first. Then ask me to trust your ink.
 
 SOUND — Contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; hushed ledger alignment before public entry.
 
@@ -352,13 +352,13 @@ POWER SHIFT: able to choose the terms of public repair → secure in agency, wor
 SCENE SUBTEXT: Belonging is chosen when the wound-space becomes reversible and shared.
 RHYTHM: aftermath/community rhythm; revenge temptation is interrupted by survival needs; end with transformed shared infrastructure
 
-Neighbors carry shared water into the transformed pump space.
+Neighbors carry shared fire into the transformed oven space.
 
 The ending is tempted toward revenge.
 
-LAND TRUST OFFICER
+COAL GUILD OFFICER
 (post-defeat revenge temptation)
-The trust is finished. Take their gates and make them crawl.
+The guild is finished. Take their ovens and make them crawl.
 
 SOUND — Crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; shared fire/labor rhythm replacing crowd noise.
 
@@ -366,7 +366,7 @@ The community's material need interrupts triumph.
 
 GRANDMOTHER
 (quiet survival interruption)
-Revenge won't fill one cup.
+Revenge won't fill one bowl.
 
 SOUND — Breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; shared fire/labor rhythm replacing crowd noise.
 
@@ -374,7 +374,7 @@ The exclusion threshold is opened for communal use.
 
 NURA
 (calm communal choice)
-No. One gate open for everyone is worth more than ten men kneeling.
+No. One oven burning for everyone is worth more than ten men kneeling.
 
 SOUND — Contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; shared fire/labor rhythm replacing crowd noise.
 
@@ -388,6 +388,6 @@ SOUND — Object resonance, creature response, and negative space carry the reve
 
 FINAL IMAGE — The moonfin child crosses the home threshold freely while the blue glass salt vial remains open as public proof.
 
-SOUND SPACE — Water droplets, pump pressure, wet stone, and shared-food labor open into communal rhythm while the original public-humiliation sound returns transformed.
+SOUND SPACE — Fire crackle, coal shift, oven-door metal, warm bakery labor open into communal rhythm while the original public-humiliation sound returns transformed.
 
 EXIT HOOK: the ending repays the opening economic wound spatially and relationally rather than teasing ownership

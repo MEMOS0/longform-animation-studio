@@ -2,12 +2,18 @@
   "scene_id": "S06",
   "time_range": "24.4-31.1 minutes",
   "objective": "agency reconstruction and first proof chain movement",
-  "conflict": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+  "conflict": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
   "power_position_start": "no longer passive but still outmatched",
   "power_position_end": "active investigator with an accountable alliance",
-  "turn": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+  "turn": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
   "protagonist_decision": "accept only accountable help/advance while retaining control of the proof",
   "subtext": "Agency means accepting help without surrendering authorship of the proof.",
+  "character_psychology": {
+    "mask_pressure": "self-reliance becomes insufficient",
+    "misbelief_test": "help still feels like loss of authorship",
+    "defensive_behavior": "accepts help only after controlling every term",
+    "change_seed": "shares part of the proof process while keeping agency"
+  },
   "visual_action": {
     "first_image": "the protagonist lifts the blue glass salt vial over the work surface and reads pressure, timing, and witness geometry",
     "face_reaction": "the protagonist's expression shifts from despair toward controlled attention when the turn lands",
@@ -21,12 +27,12 @@
     "key_lines": [
       "Help me carry the proof, not my choice.",
       "Wait for permission and they own the truth.",
-      "Salt, timing, witnesses—line them up."
+      "Heat, timing, witnesses—line them up."
     ],
     "opposition_beats": [
       {
         "beat": "external_pressure",
-        "voice": "land trust",
+        "voice": "coal guild",
         "dramatic_job": "waiting for rescue would leave both truth and creature inside institutional control",
         "writing_note": "pressure should arrive as a demand, payment, threat, or institutional move"
       },
@@ -45,7 +51,7 @@
       {
         "beat": "evidence_or_cost",
         "voice": "blue glass salt vial",
-        "dramatic_job": "ledger timing, salt, pressure marks, and witness geometry begin aligning",
+        "dramatic_job": "ledger timing, heat, pressure marks, and witness geometry begin aligning",
         "writing_note": "end the scene with visible proof implication or irreversible cost"
       }
     ],
@@ -95,7 +101,7 @@
       {
         "beat": "evidence_or_cost",
         "speaker": "care network witness",
-        "line": "Salt marks, gate times, witnesses—line them up.",
+        "line": "Heat marks, kiln times, witnesses—line them up.",
         "action": "the proof chain becomes a physical arrangement",
         "subtext": "the proof chain must become procedural and physical so emotion cannot be dismissed as rumor",
         "voice_signature": "observed evidence: what was seen, measured, timed, or personally verified; no thematic explanation",
@@ -120,7 +126,7 @@
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
     "music_function": "let investigation rhythm replace battle music; each proof layer should have a distinct tactile sound",
     "silence_or_negative_space": "paper, pressure ticks, measurement scratches, witness whispers, and repeated object handling build the proof chain",
-    "motif": "blue glass vial taps, salt grains, water droplets, fin movement, and pump-stone resonance"
+    "motif": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance"
   },
   "edit_hook": {
     "entry_hook": "enter on the immediate consequence of the previous turn: the care network becomes a proof community around labor, shelter, and creature trust",

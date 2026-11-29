@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 132,
+  "validator_count": 133,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -145,6 +145,14 @@
       "domain": "general",
       "docstring": "Machine-readable channel/audience contract fit checks.",
       "craft_rule": ""
+    },
+    {
+      "key": "character_psychology_integrity",
+      "function": "evaluate_character_psychology_integrity",
+      "module": "studio/character_psychology_integrity.py",
+      "domain": "general",
+      "docstring": "Character-psychology integrity for long-form melodrama/fantasy planning.",
+      "craft_rule": "Character psychology works when a public mask, wound, misbelief, defensive strategy, contradiction, moral line, constrained agency, attachment pattern, and behavioral change proof generate scene choices. Antagonists need control psychology rather than flat evil; vulnerable children/creatures need fear/trust/autonomy interiority rather than cute-object function."
     },
     {
       "key": "child_economic_claimant_integrity",

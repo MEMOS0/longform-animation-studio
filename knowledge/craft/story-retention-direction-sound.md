@@ -191,3 +191,14 @@ The storyboard seed generator now treats shot pacing as a mode-specific directin
 The expanded 20-beat seed grammar includes environment detail, witness reaction, objection detail, decision gesture, turn reaction, cost detail, proof insert, sensory bridge, and evidence reaction. This prevents a four-line exchange from becoming four static talking shots. `studio/storyboard_pacing.py` now validates pacing after generation: slow dialogue without reaction/detail coverage, overlong non-sparse shots, missing insert coverage, and mismatch between mode intent and average shot length are warnings.
 
 Current regenerated 42-minute creature-economic examples allocate 205 director-seed shots across exact continuous coverage, averaging about 12.3 seconds per shot with shorter detail/reaction inserts and longer final-image or reconsolidation holds. This is a scaffold norm, not a causal retention target; directors must still adjust cutting to performance, generated-image quality, and sound.
+
+## Character-psychology production integration (2026-11-29)
+
+`studio/character_psychology_integrity.py` now makes the character psychology matrix machine-checkable. A premise is weak if it only labels a protagonist as wounded, afraid, kind, or strong. The required matrix is: public mask, private wound, misbelief, defensive strategy, contradiction, moral line, constrained agency mechanism, attachment pattern, and behavioral change proof.
+
+The validator also checks two common failure modes:
+
+- antagonists who are flat evil rather than control systems with fear, self-justification, strategy, and contradiction;
+- children/creatures who function as cute objects rather than persons with fear responses, trust signals, autonomy boundaries, and behavioral change proof.
+
+Generated scenes now carry `character_psychology` fields: `mask_pressure`, `misbelief_test`, `defensive_behavior`, and `change_seed`. These are not extra exposition to insert into dialogue. They are directing/writing instructions for how psychology becomes behavior under pressure. The final change must be enacted—opening, sharing, accepting, returning, telling the truth, or letting someone choose—not merely declared through status or victory.

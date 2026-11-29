@@ -227,6 +227,19 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         power_start = transformation_materials["power_start"]
         power_end = transformation_materials["power_end"]
         subtext = transformation_materials["subtext"]
+
+    psychology_by_index = [
+        ("public competence mask is pressured by humiliation", "accepting help feels like surrendering control", "hides danger and solves the first threat alone", "protects before knowing whether protection is safe"),
+        ("self-reliance is tested by shelter/work", "help appears possible but is misread as debt or control", "tries to pay immediately or refuse care", "accepts work/boundary without surrendering dignity"),
+        ("composure is tested by renewed extraction", "control feels safer than trust", "controls proof, creature, or access instead of asking for help", "chooses protection even when control becomes costly"),
+        ("competence becomes visible and therefore dangerous", "competence must be hidden or it will be stolen", "keeps proof close and under-explains to allies", "lets one witness verify the work"),
+        ("public mask collapses under accusation", "silence feels safer than exposing the vulnerable anchor", "tries to absorb punishment alone", "protects truth without surrendering the vulnerable anchor"),
+        ("self-reliance becomes insufficient", "help still feels like loss of authorship", "accepts help only after controlling every term", "shares part of the proof process while keeping agency"),
+        ("control must give way to trust", "winning alone feels safer than repair", "wants confession/victory before restitution", "waits for consent and makes restitution precede trust"),
+        ("the old mask is no longer needed", "safety no longer requires possession", "the final temptation is control, revenge, or ownership", "opens/shares the space and lets belonging remain chosen"),
+    ]
+    mask_pressure, misbelief_test, defensive_behavior, change_seed = psychology_by_index[index - 1]
+
     return {
         "scene_id": f"S{index:02d}",
         "time_range": sequence.get("time_range", "0-0 minutes"),
@@ -237,6 +250,12 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         "turn": turn,
         "protagonist_decision": sequence.get("protagonist_choice", "act despite social cost"),
         "subtext": subtext,
+        "character_psychology": {
+            "mask_pressure": mask_pressure,
+            "misbelief_test": misbelief_test,
+            "defensive_behavior": defensive_behavior,
+            "change_seed": change_seed,
+        },
         "visual_action": {
             "first_image": first_image,
             "face_reaction": f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",

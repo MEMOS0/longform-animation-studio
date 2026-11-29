@@ -2,14 +2,20 @@
   "scene_id": "S04",
   "time_range": "13.4-18.9 minutes",
   "objective": "competence deepens while antagonist reaches for irreversible control",
-  "conflict": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+  "conflict": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
   "power_position_start": "competent but not yet publicly believed",
   "power_position_end": "dangerous enough to provoke the antagonist",
-  "turn": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+  "turn": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
   "protagonist_decision": "protect the creature's consent even when selling it would solve the economic wound",
   "subtext": "Competence threatens people whose power depends on others remaining illegible.",
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
   "visual_action": {
-    "first_image": "the protagonist repairs a small pump fault while guild/customer witnesses watch",
+    "first_image": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
     "face_reaction": "the protagonist's expression shifts from confidence toward controlled attention when the turn lands",
     "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
     "final_image": "she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale"
@@ -19,15 +25,15 @@
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "Your ledger can lie; salt can't.",
+      "Your ledger can lie; heat can't.",
       "One honest customer before you call me a thief.",
-      "The pump remembers every hand that opened it."
+      "The oven remembers every hand that opened it."
     ],
     "opposition_beats": [
       {
         "beat": "external_pressure",
-        "voice": "land trust",
-        "dramatic_job": "the land trust reframes competence as theft or illegality",
+        "voice": "coal guild",
+        "dramatic_job": "the coal guild reframes competence as theft or illegality",
         "writing_note": "pressure should arrive as a demand, payment, threat, or institutional move"
       },
       {
@@ -45,15 +51,15 @@
       {
         "beat": "evidence_or_cost",
         "voice": "blue glass salt vial",
-        "dramatic_job": "the pump creates timestamps, pressure marks, or access traces",
+        "dramatic_job": "the oven creates timestamps, pressure marks, or access traces",
         "writing_note": "end the scene with visible proof implication or irreversible cost"
       }
     ],
     "spoken_exchange": [
       {
         "beat": "external_pressure",
-        "speaker": "land trust",
-        "line": "No license, no hand on that pump.",
+        "speaker": "coal guild",
+        "line": "No guild mark, no hand on that oven.",
         "action": "competence is reframed as illegality",
         "subtext": "competence is dangerous to the authority because it exposes whom the system actually depends on",
         "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
@@ -95,8 +101,8 @@
       {
         "beat": "evidence_or_cost",
         "speaker": "customer witness",
-        "line": "Salt inside this seal is fresh. Your ledger says it was closed.",
-        "action": "the first salt trace is exposed",
+        "line": "This seam is still hot. Your ledger says the oven was closed.",
+        "action": "the first heat trace is exposed",
         "subtext": "the infrastructure itself becomes a witness that contradicts institutional authorship",
         "voice_signature": "observed evidence: what was seen, measured, timed, or personally verified; no thematic explanation",
         "withheld_need": "tell the truth while minimizing retaliation or public exposure",
@@ -120,7 +126,7 @@
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
     "music_function": "use sound interruptions to show the antagonist converting competence into threat",
     "silence_or_negative_space": "practical repair textures and system mechanics carry competence; guild/customer murmur interrupts rhythm",
-    "motif": "blue glass vial taps, salt grains, water droplets, fin movement, and pump-stone resonance"
+    "motif": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance"
   },
   "edit_hook": {
     "entry_hook": "enter on the immediate consequence of the previous turn: a minor worker/witness notices a detail that later becomes evidence",

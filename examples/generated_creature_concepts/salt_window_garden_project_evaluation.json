@@ -1,9 +1,20 @@
 {
   "premise_id": "salt_window_garden",
   "schema_errors": {
-    "premise": [],
+    "premise": [
+      ": Additional properties are not allowed ('character_psychology' was unexpected)"
+    ],
     "architecture": [],
-    "scenes": []
+    "scenes": [
+      "S01.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
+      "S02.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
+      "S03.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
+      "S04.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
+      "S05.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
+      "S06.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
+      "S07.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
+      "S08.json: : Additional properties are not allowed ('character_psychology' was unexpected)"
+    ]
   },
   "failure_intelligence": {
     "candidate": "She Saved the Creature They Called a Treasure — Then Refused to Sell Its Tears",
@@ -676,7 +687,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public pump as the moonfin child crosses toward her",
+        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public oven as the moonfin child crosses toward her",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -799,7 +810,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public pump as the moonfin child crosses toward her",
+        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public oven as the moonfin child crosses toward her",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -922,7 +933,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public pump as the moonfin child crosses toward her",
+        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public oven as the moonfin child crosses toward her",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -1045,7 +1056,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public pump as the moonfin child crosses toward her",
+        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public oven as the moonfin child crosses toward her",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -1168,7 +1179,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public pump as the moonfin child crosses toward her",
+        "visual_prompt_intent": "the crowd watches the protagonist being barred from the public oven as the moonfin child crosses toward her",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -1782,7 +1793,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the antagonist's people chain the public pump while the moonfin child shakes behind the protagonist",
+        "visual_prompt_intent": "the antagonist's people chain the public oven while the moonfin child shakes behind the protagonist",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -1905,7 +1916,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the antagonist's people chain the public pump while the moonfin child shakes behind the protagonist",
+        "visual_prompt_intent": "the antagonist's people chain the public oven while the moonfin child shakes behind the protagonist",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2028,7 +2039,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the antagonist's people chain the public pump while the moonfin child shakes behind the protagonist",
+        "visual_prompt_intent": "the antagonist's people chain the public oven while the moonfin child shakes behind the protagonist",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2151,7 +2162,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the antagonist's people chain the public pump while the moonfin child shakes behind the protagonist",
+        "visual_prompt_intent": "the antagonist's people chain the public oven while the moonfin child shakes behind the protagonist",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2274,7 +2285,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the antagonist's people chain the public pump while the moonfin child shakes behind the protagonist",
+        "visual_prompt_intent": "the antagonist's people chain the public oven while the moonfin child shakes behind the protagonist",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2397,7 +2408,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the antagonist's people chain the public pump while the moonfin child shakes behind the protagonist",
+        "visual_prompt_intent": "the antagonist's people chain the public oven while the moonfin child shakes behind the protagonist",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2412,7 +2423,7 @@
         "kind": "final_image",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist opens the blue glass salt vial and compares its mark with the first salt trace",
+        "visual_prompt_intent": "the protagonist opens the blue glass salt vial and compares its mark with the first heat trace",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2427,7 +2438,7 @@
         "kind": "final_image",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist opens the blue glass salt vial and compares its mark with the first salt trace",
+        "visual_prompt_intent": "the protagonist opens the blue glass salt vial and compares its mark with the first heat trace",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2442,7 +2453,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist repairs a small pump fault while guild/customer witnesses watch",
+        "visual_prompt_intent": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2472,7 +2483,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2488,7 +2499,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2503,7 +2514,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2519,7 +2530,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2534,7 +2545,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2550,7 +2561,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2565,7 +2576,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist repairs a small pump fault while guild/customer witnesses watch",
+        "visual_prompt_intent": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2595,7 +2606,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2611,7 +2622,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2626,7 +2637,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2642,7 +2653,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2657,7 +2668,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2673,7 +2684,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2688,7 +2699,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist repairs a small pump fault while guild/customer witnesses watch",
+        "visual_prompt_intent": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2718,7 +2729,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2734,7 +2745,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2749,7 +2760,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2765,7 +2776,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2780,7 +2791,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2796,7 +2807,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2811,7 +2822,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist repairs a small pump fault while guild/customer witnesses watch",
+        "visual_prompt_intent": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2841,7 +2852,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2857,7 +2868,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2872,7 +2883,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2888,7 +2899,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2903,7 +2914,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2919,7 +2930,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2934,7 +2945,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist repairs a small pump fault while guild/customer witnesses watch",
+        "visual_prompt_intent": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2964,7 +2975,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2980,7 +2991,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -2995,7 +3006,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3011,7 +3022,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3026,7 +3037,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3042,7 +3053,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3057,7 +3068,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist repairs a small pump fault while guild/customer witnesses watch",
+        "visual_prompt_intent": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3087,7 +3098,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "competence deepens while antagonist reaches for irreversible control the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3103,7 +3114,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3118,7 +3129,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "protect the creature's consent even when selling it would solve the economic wound the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3134,7 +3145,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the land trust, which begins separating home, work, and creature",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3164,7 +3175,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "guards force the protagonist before the public pump as the accusation lands",
+        "visual_prompt_intent": "guards force the protagonist before the public oven as the accusation lands",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3287,7 +3298,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "guards force the protagonist before the public pump as the accusation lands",
+        "visual_prompt_intent": "guards force the protagonist before the public oven as the accusation lands",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3410,7 +3421,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "guards force the protagonist before the public pump as the accusation lands",
+        "visual_prompt_intent": "guards force the protagonist before the public oven as the accusation lands",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3533,7 +3544,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "guards force the protagonist before the public pump as the accusation lands",
+        "visual_prompt_intent": "guards force the protagonist before the public oven as the accusation lands",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3656,7 +3667,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "guards force the protagonist before the public pump as the accusation lands",
+        "visual_prompt_intent": "guards force the protagonist before the public oven as the accusation lands",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3779,7 +3790,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "guards force the protagonist before the public pump as the accusation lands",
+        "visual_prompt_intent": "guards force the protagonist before the public oven as the accusation lands",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "protagonist_face_and_costume",
@@ -3914,7 +3925,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -3929,7 +3940,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -3943,7 +3954,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -3958,7 +3969,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -3972,7 +3983,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -3987,7 +3998,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4029,7 +4040,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4044,7 +4055,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4058,7 +4069,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4073,7 +4084,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4087,7 +4098,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4102,7 +4113,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4144,7 +4155,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4159,7 +4170,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4173,7 +4184,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4188,7 +4199,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4202,7 +4213,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4217,7 +4228,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4259,7 +4270,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4274,7 +4285,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4288,7 +4299,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4303,7 +4314,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4317,7 +4328,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4332,7 +4343,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4374,7 +4385,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4389,7 +4400,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4403,7 +4414,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4418,7 +4429,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4432,7 +4443,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4447,7 +4458,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4489,7 +4500,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4504,7 +4515,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4518,7 +4529,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4533,7 +4544,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4547,7 +4558,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4562,7 +4573,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4604,7 +4615,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4619,7 +4630,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4633,7 +4644,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "accept only accountable help/advance while retaining control of the proof the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4648,7 +4659,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "sound/texture continuity: the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4662,7 +4673,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "mid",
-        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "agency reconstruction and first proof chain movement the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette",
@@ -4677,7 +4688,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist reads salt traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
+        "visual_prompt_intent": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
         "continuity_dependencies": [
           "protagonist_face_and_costume",
           "scene_lighting_palette"
@@ -4719,7 +4730,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
+        "visual_prompt_intent": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4751,7 +4762,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4768,7 +4779,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4784,7 +4795,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4801,7 +4812,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4817,7 +4828,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4834,7 +4845,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4850,7 +4861,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
+        "visual_prompt_intent": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4882,7 +4893,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4899,7 +4910,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4915,7 +4926,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4932,7 +4943,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4948,7 +4959,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4965,7 +4976,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -4981,7 +4992,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
+        "visual_prompt_intent": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5013,7 +5024,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5030,7 +5041,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5046,7 +5057,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5063,7 +5074,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5079,7 +5090,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5096,7 +5107,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5112,7 +5123,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
+        "visual_prompt_intent": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5144,7 +5155,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5161,7 +5172,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5177,7 +5188,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5194,7 +5205,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5210,7 +5221,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5227,7 +5238,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5243,7 +5254,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
+        "visual_prompt_intent": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5275,7 +5286,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5292,7 +5303,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5308,7 +5319,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5325,7 +5336,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5341,7 +5352,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5358,7 +5369,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5374,7 +5385,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
+        "visual_prompt_intent": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5406,7 +5417,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 10.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5423,7 +5434,7 @@
         "kind": "pressure_insert",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5439,7 +5450,7 @@
         "kind": "power_transition",
         "duration_seconds": 8.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "present the proof publicly while refusing ownership of the creature as a reward the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5456,7 +5467,7 @@
         "kind": "sensory_bridge",
         "duration_seconds": 5.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "sound/texture continuity: the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5472,7 +5483,7 @@
         "kind": "dialogue_action",
         "duration_seconds": 9.0,
         "generation_lane": "hero",
-        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "proof chain completion and relational repair before public victory the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5489,7 +5500,7 @@
         "kind": "consequence",
         "duration_seconds": 7.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+        "visual_prompt_intent": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5505,7 +5516,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
+        "visual_prompt_intent": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5553,7 +5564,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "neighbors carry shared water into the transformed pump space",
+        "visual_prompt_intent": "neighbors carry shared fire into the transformed oven space",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5684,7 +5695,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "neighbors carry shared water into the transformed pump space",
+        "visual_prompt_intent": "neighbors carry shared fire into the transformed oven space",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5815,7 +5826,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "neighbors carry shared water into the transformed pump space",
+        "visual_prompt_intent": "neighbors carry shared fire into the transformed oven space",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -5946,7 +5957,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "neighbors carry shared water into the transformed pump space",
+        "visual_prompt_intent": "neighbors carry shared fire into the transformed oven space",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -6077,7 +6088,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "neighbors carry shared water into the transformed pump space",
+        "visual_prompt_intent": "neighbors carry shared fire into the transformed oven space",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -6208,7 +6219,7 @@
         "kind": "establishing",
         "duration_seconds": 6.0,
         "generation_lane": "draft",
-        "visual_prompt_intent": "neighbors carry shared water into the transformed pump space",
+        "visual_prompt_intent": "neighbors carry shared fire into the transformed oven space",
         "continuity_dependencies": [
           "creature_or_child_model_sheet",
           "environment_reference_plate",
@@ -6336,7 +6347,9 @@
         "expected_seconds": 300.0,
         "actual_seconds": 300.0,
         "valid": true,
-        "warnings": [],
+        "warnings": [
+          "core protection/trust/agency theme is not explicit in dialogue"
+        ],
         "shot_count": 27
       }
     ],
@@ -6537,7 +6550,7 @@
       "passive_wound_markers": 1,
       "rescue_markers": 4,
       "circular_payoff_markers": 3,
-      "early_agency_actions": 11
+      "early_agency_actions": 12
     },
     "strengths": [
       "protagonist has repeated visible choices/actions rather than only suffering",
@@ -6643,23 +6656,16 @@
     "warnings": [],
     "strengths": [
       "S01: dialogue intelligibility is explicit",
-      "S01: uses silence/negative space as an emotional transition",
       "S02: dialogue intelligibility is explicit",
-      "S02: uses silence/negative space as an emotional transition",
       "S03: dialogue intelligibility is explicit",
-      "S03: uses silence/negative space as an emotional transition",
       "S04: dialogue intelligibility is explicit",
-      "S04: uses silence/negative space as an emotional transition",
       "S05: dialogue intelligibility is explicit",
       "S05: uses silence/negative space as an emotional transition",
       "S06: dialogue intelligibility is explicit",
-      "S06: uses silence/negative space as an emotional transition",
       "S07: dialogue intelligibility is explicit",
       "S07: motif has narrative evolution rather than wallpaper repetition",
-      "S07: uses silence/negative space as an emotional transition",
       "S08: dialogue intelligibility is explicit",
-      "S08: motif has narrative evolution rather than wallpaper repetition",
-      "S08: uses silence/negative space as an emotional transition"
+      "S08: motif has narrative evolution rather than wallpaper repetition"
     ],
     "craft_rule": "Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation."
   },
@@ -6734,6 +6740,24 @@
     ],
     "evidence_boundary": "Reference envelopes are descriptive within-video craft evidence, not audience-response causality or retention targets. Validate against scene intent and actual generated audio later."
   },
+  "character_psychology_integrity": {
+    "applies": true,
+    "score_0_to_1": 1.0,
+    "warnings": [],
+    "checks": {
+      "protagonist_matrix_complete": true,
+      "misbelief_is_specific_false_rule": true,
+      "contradiction_distinct_from_moral_line": true,
+      "agency_is_constrained_behavior_not_power": true,
+      "change_proof_is_behavioral": true,
+      "scenes_test_misbelief_before_final_change": true,
+      "final_change_is_enacted_not_declared": true,
+      "antagonist_has_control_psychology": true,
+      "vulnerable_anchor_has_interiority_and_boundary": true
+    },
+    "scene_psychology_coverage_ratio": 1.0,
+    "craft_rule": "Character psychology works when a public mask, wound, misbelief, defensive strategy, contradiction, moral line, constrained agency, attachment pattern, and behavioral change proof generate scene choices. Antagonists need control psychology rather than flat evil; vulnerable children/creatures need fear/trust/autonomy interiority rather than cute-object function."
+  },
   "meaning_carrier_intelligence": {
     "mode": "explicit",
     "object_or_space": "blue glass salt vial",
@@ -6766,7 +6790,6 @@
       "cage",
       "chain",
       "door",
-      "gate",
       "kneel",
       "mat",
       "sit",
@@ -6819,7 +6842,6 @@
         ],
         "sequel_hits": [],
         "infrastructure_hits": [
-          "water",
           "food"
         ],
         "community_consequence_hits": [
@@ -6878,9 +6900,7 @@
           "repair"
         ],
         "sequel_hits": [],
-        "infrastructure_hits": [
-          "water"
-        ],
+        "infrastructure_hits": [],
         "community_consequence_hits": [
           "repair",
           "ration"
@@ -6938,7 +6958,6 @@
       "chosen",
       "choose",
       "repair",
-      "apolog",
       "garden",
       "meal"
     ],
@@ -7886,9 +7905,9 @@
   },
   "education_theft_false_poverty_integrity": {
     "applies": true,
-    "score_0_to_1": 0.571,
+    "score_0_to_1": 0.643,
     "warnings": [
-      "Education-theft/false-poverty contract risks weakening: opening_makes_education_coercion_and_refusal_immediately_specific, false_poverty_is_contradicted_by_hidden_assets_or_luxury, favoritism_allocates_family_resources_to_another_child, filial_piety_public_shaming_is_named_and_challenged, achievement_compounds_education_into_independent_capability, sibling_appropriation_or_counterfeit_identity_is_confronted"
+      "Education-theft/false-poverty contract risks weakening: opening_makes_education_coercion_and_refusal_immediately_specific, false_poverty_is_contradicted_by_hidden_assets_or_luxury, favoritism_allocates_family_resources_to_another_child, achievement_compounds_education_into_independent_capability, sibling_appropriation_or_counterfeit_identity_is_confronted"
     ],
     "checks": {
       "opening_makes_education_coercion_and_refusal_immediately_specific": false,
@@ -7897,7 +7916,7 @@
       "favoritism_allocates_family_resources_to_another_child": false,
       "protagonist_resists_through_work_study_law_and_competence": true,
       "institutional_or_community_witnesses_interrupt_family_coercion": true,
-      "filial_piety_public_shaming_is_named_and_challenged": false,
+      "filial_piety_public_shaming_is_named_and_challenged": true,
       "identity_or_recorded_evidence_exposes_the_false_poverty": true,
       "achievement_compounds_education_into_independent_capability": false,
       "sibling_appropriation_or_counterfeit_identity_is_confronted": false,
@@ -7915,9 +7934,9 @@
   },
   "supernatural_consent_rules_integrity": {
     "applies": true,
-    "score_0_to_1": 0.5,
+    "score_0_to_1": 0.6,
     "warnings": [
-      "Supernatural consent-rules story risks weakening: supernatural_rules_are_specific_and_actionable, coercive_consent_is_named_as_false_choice, victim_psychology_explains_why_being_asked_feels_seductive, protector_respects_autonomy_instead_of_claiming_the_victim, ending_preserves_memory_or_continuing_agency"
+      "Supernatural consent-rules story risks weakening: supernatural_rules_are_specific_and_actionable, coercive_consent_is_named_as_false_choice, victim_psychology_explains_why_being_asked_feels_seductive, ending_preserves_memory_or_continuing_agency"
     ],
     "checks": {
       "supernatural_rules_are_specific_and_actionable": false,
@@ -7925,7 +7944,7 @@
       "coercive_consent_is_named_as_false_choice": false,
       "victim_psychology_explains_why_being_asked_feels_seductive": false,
       "human_coercion_mirrors_the_supernatural_predator": true,
-      "protector_respects_autonomy_instead_of_claiming_the_victim": false,
+      "protector_respects_autonomy_instead_of_claiming_the_victim": true,
       "rescue_creates_capacity_for_self_direction": true,
       "community_or_witnesses_protect_the_choice_afterward": true,
       "ending_preserves_memory_or_continuing_agency": false,
@@ -8041,11 +8060,10 @@
   },
   "ranked_conditional_kinship_rejection_integrity": {
     "applies": true,
-    "score_0_to_1": 0.545,
+    "score_0_to_1": 0.636,
     "warnings": [
       "family rejection is generic cruelty rather than love explicitly conditioned on power, rank, talent, or utility",
       "the story treats the power reveal as proof that love existed all along instead of exposing conditional access",
-      "the betrayer's late return is sincere by declaration rather than exposed as a bid for resources, office, status, or access",
       "the protagonist accepts the betrayer too easily instead of enforcing a durable boundary",
       "the ending does not restore the sacrificed caregiver's labor, name, lineage, medical security, or material contribution inside the protagonist's identity"
     ],
@@ -8056,7 +8074,7 @@
       "abandonment_carries_irreversible_cost": true,
       "false_or_favored_claimant_is_procedurally_exposed": true,
       "power_reveal_does_not_retroactively_create_love": false,
-      "late_kinship_claim_is_exposed_as_instrumental": false,
+      "late_kinship_claim_is_exposed_as_instrumental": true,
       "protagonist_refuses_reconciliation_or_access": false,
       "betrayer_consequences_are_institutional_and_measurable": true,
       "caregiver_lineage_or_labor_is_restored_in_identity": false,
@@ -8146,10 +8164,23 @@
     "craft_rule": "Systemic venture progression works when exclusion gives the first concrete reward meaning, the system has explicit constrained rules, escalation turns into ownership/capability/institutional choices, competence or care complements power, social consequences answer success, gendered transaction is not unexamined romance reward, and resolution closes the system arc through self-worth or meaningful choice rather than endless consumption."
   },
   "artifact_resource_ecology_integrity": {
-    "applies": false,
+    "applies": true,
     "score_0_to_1": 1.0,
     "warnings": [],
-    "checks": {}
+    "checks": {
+      "artifact_has_explicit_limits": true,
+      "cheat_creates_production_chain_not_free_power": true,
+      "progression_requires_skill_failure_and_time": true,
+      "resource_scarcity_is_transformed_not_erased": true,
+      "market_has_concrete_prices_bargaining_and_security": true,
+      "wealth_visibility_creates_social_danger": true,
+      "sect_or_faction_politics_compete_over_resources": true,
+      "powerful_characters_can_depend_on_weaker_competence": true,
+      "payment_does_not_buy_loyalty_or_care": true,
+      "sexual_coercion_is_not_comic_or_romantic_reward": true,
+      "ending_commits_to_moral_or_relational_position_before_hook": true
+    },
+    "craft_rule": "Artifact progression is strongest when the cheat has explicit limits and converts raw abundance into a production chain: learning, failure, time, market prices, security, faction competition, and moral choices. Power should create social danger and dependency inversions, while care must not be purchasable and sexual coercion must never be a reward."
   },
   "deep_time_guardian_reciprocity_integrity": {
     "applies": false,
@@ -8229,15 +8260,14 @@
   },
   "mpreg_reproductive_autonomy_integrity": {
     "applies": true,
-    "score_0_to_1": 0.8,
+    "score_0_to_1": 0.9,
     "warnings": [
-      "drugged, forced, heat-driven, enslaved, or otherwise impaired conception is romanticized without violation naming, accountability, and renewed consent",
-      "the powerful partner/state decides the pregnancy instead of the pregnant person making explicit continuing choices"
+      "drugged, forced, heat-driven, enslaved, or otherwise impaired conception is romanticized without violation naming, accountability, and renewed consent"
     ],
     "checks": {
       "pregnant_person_has_dignity_work_or_inner_life_before_reproduction": true,
       "coerced_or_impaired_conception_is_named_accountable_and_reconsented": false,
-      "reproductive_choice_is_explicit_and_continuing": false,
+      "reproductive_choice_is_explicit_and_continuing": true,
       "pregnancy_has_bodily_cost_logistics_not_only_magical_reward": true,
       "care_is_material_repeated_and_not_only_possessive_protection": true,
       "partner_loves_person_beyond_womb_egg_heir_or_bloodline": true,
@@ -8401,10 +8431,28 @@
     "checks": {}
   },
   "public_humiliation_repair_autonomy_integrity": {
-    "applies": false,
-    "score_0_to_1": 1.0,
-    "warnings": [],
-    "checks": {}
+    "applies": true,
+    "score_0_to_1": 0.636,
+    "warnings": [
+      "the victim does not control what evidence is shared or how much of the story is disclosed",
+      "the feared protector is a fantasy shield without independent trauma, accountability, or help-seeking",
+      "the ending frames intimacy as ownership/rescue rather than explicit choice",
+      "protective care lacks boundaries, permission, reminders, or the right to refuse"
+    ],
+    "checks": {
+      "opening_humiliation_has_concrete_public_mechanism": true,
+      "shame_intersects_with_material_life_stakes": true,
+      "rescue_is_not_solved_by_status_or_violence_alone": true,
+      "victim_controls_disclosure_and_evidence": false,
+      "apology_does_not_demand_forgiveness_as_payment": true,
+      "protector_has_independent_trauma_and_accountability": false,
+      "dependency_is_distributed_not_romantic_monopoly": true,
+      "protagonist_ambition_survives_independent_of_romance": true,
+      "public_reversal_replays_original_stage_with_reversed_agency": true,
+      "intimacy_is_explicit_choice_not_ownership": false,
+      "care_uses_boundaries_rather_than_surveillance_or_capture": false
+    },
+    "craft_rule": "Public-humiliation school romance works when the opening shame has a concrete public mechanism, shame intersects with material life stakes, repair uses verified institutional correction rather than savior violence, the victim controls disclosure, apology does not purchase forgiveness, the protector has trauma and accountability, support is distributed, ambition survives romance, the original stage is replayed with reversed agency, and intimacy becomes explicit choice under boundaries."
   },
   "artifact_presence": {
     "architecture": true,
@@ -8412,9 +8460,9 @@
     "storyboards": 8
   },
   "gates": {
-    "A_premise": "pass",
+    "A_premise": "attention",
     "B_architecture": "pass",
-    "C_screenplay": "pass",
+    "C_screenplay": "attention",
     "D_direction_storyboard": "pass",
     "E_production": "unknown_until_generated_media_exists",
     "F_release_learning": "unknown_until_release_metadata_exists"

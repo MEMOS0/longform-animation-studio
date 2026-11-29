@@ -186,6 +186,9 @@
       "items": {
         "type": "string"
       }
+    },
+    "character_psychology": {
+      "type": "object"
     }
   }
 }

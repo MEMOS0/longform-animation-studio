@@ -8999,3 +8999,22 @@ def test_storyboard_pacing_accepts_regenerated_creature_boards():
     out=ev(scenes,boards)
     assert not out['warnings'],out['warnings']
     assert out['rows'][0]['detail_or_reaction_ratio']>=.25
+
+
+def test_character_psychology_integrity_requires_behavioral_change_and_antagonist_interiority():
+    from studio.character_psychology_integrity import evaluate_character_psychology_integrity as ev
+    bad={'protagonist':{'identity':'A'},'emotional_engine':{'wound':'hurt','injustice':'a villain harms her','protective_counterforce':'a child'}}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert any('protagonist psychology matrix' in w for w in out['warnings'])
+    assert any('antagonist lacks' in w for w in out['warnings'])
+    assert any('child/creature anchor' in w for w in out['warnings'])
+
+
+def test_character_psychology_integrity_generated_creature_examples_pass():
+    import json,glob
+    from studio.character_psychology_integrity import evaluate_character_psychology_integrity as ev
+    p=json.load(open('examples/generated_creature_concepts/emberseed_oven_cart_premise.json',encoding='utf8'))
+    scenes=[json.load(open(x,encoding='utf8')) for x in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    out=ev(p,{},scenes)
+    assert out['score_0_to_1']==1.0,out['warnings']

@@ -8,6 +8,12 @@
   "turn": "a flour miller and night watchman offers food, shelter, and patient labor before understanding what the creature is worth",
   "protagonist_decision": "accept honest help without turning the creature into payment",
   "subtext": "Help becomes dignity when it creates work rather than dependence.",
+  "character_psychology": {
+    "mask_pressure": "self-reliance is tested by shelter/work",
+    "misbelief_test": "help appears possible but is misread as debt or control",
+    "defensive_behavior": "tries to pay immediately or refuse care",
+    "change_seed": "accepts work/boundary without surrendering dignity"
+  },
   "visual_action": {
     "first_image": "a flour miller carries food into the shelter while the protagonist refuses payment for pain",
     "face_reaction": "the protagonist's expression shifts from survival fear toward controlled attention when the turn lands",
