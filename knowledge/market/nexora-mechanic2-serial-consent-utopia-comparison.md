@@ -40,9 +40,9 @@ Archived originals: `data/raw/thumbnails/nexora/`; metadata index: `data/process
 |---|---:|---:|---:|---:|---:|
 | `-5YdZLLKMqY` Final Chapter | 40 | 15s | .138 | .268 | 276 platform cues |
 | `HgK61ikF4YI` Episode 1 | 32 | 19s | .127 | .232 | 222 platform cues |
-| `XJcsQxFtAQs` fragment | 23 | 20s | .118 | .216 | no platform cues; 71 machine-assisted transcript segments |
+| `XJcsQxFtAQs` fragment | 23 | 20s | .118 | .216 | no platform cues; 60 machine-assisted transcript segments after quality gating |
 
-Neither continuation uses terminal static filler. The fragment’s final 50 seconds cannot be classified as filler because caption/dialogue evidence is absent, consistent with the hardened detector.
+Neither continuation uses terminal static filler. After machine-transcript quality gating, the fragment has 60 usable machine-assisted dialogue cues; its final 50 seconds are still not classified as terminal static filler because the segment is not visually static enough and contains trailing dialogue evidence.
 
 ## Episode 1: community-preserving migration and mystery setup
 
@@ -113,14 +113,18 @@ Machine sound-arc modes are descriptive and normalized within each video; they a
 | `KcaifB7MhwQ` original feature | 41.9% action/event-dense, 25.3% mixed, 20.4% dialogue-forward, 12.5% sparse reconsolidation | Survival/salvage action dominates; dialogue islands exist inside a high-event mix |
 | `HgK61ikF4YI` Episode 1 | 26.3% action/event-dense, 20.7% mixed, 46.2% dialogue-forward, 6.9% sparse | The continuation shifts toward exposition, mystery, migration ethics, and relational decision-making |
 | `-5YdZLLKMqY` Final Chapter | 22.0% action/event-dense, 31.7% mixed, 37.9% dialogue-forward, 8.5% sparse | The resolution is more dialogue-forward than the original action-heavy feature |
-| `XJcsQxFtAQs` fragment | no dialogue-dependent modes | Archived audio/transcript evidence lacks usable dialogue evidence, so sound-mode classification is correctly suppressed rather than inventing a profile |
+| `XJcsQxFtAQs` fragment | 45.5% mixed, 30.8% dialogue-forward, 16.8% action/event-dense, 7.0% sparse | After quality-gated machine transcription, the fragment is dialogue/mixed-heavy because it repackages the underground-wonder discovery module rather than the feature's survival-action spine |
 
 Specific peaks align with the editorial reading:
 
 - In the original feature, high-onset windows cluster around the salvage/action sequence at about 53.8–54.2m; loud terminal music also appears near 109–111m.
 - In Episode 1, the loudest/onset peaks occur in the opening anomaly sequence around 2.2–2.8m, while quiet dense dialogue includes captain/location confirmation and assistant/relational scenes.
 - In the Final Chapter, unusually high-onset dialogue windows occur during mutual-learning dialogue near 19.5–20.8m (“There is much we can learn from one another,” “I would like to learn more”), while quiet dense windows include domestic/integration moments such as Kyra's introduction and “Even from other worlds?”
-- The fragment's missing dialogue-dependent profile is a data-integrity result, not evidence that the fragment lacks dialogue.
+- The fragment's dialogue/mixed-heavy profile does not make it an original continuation. It reflects which module was recycled: the underground sanctuary/wonder sequence is more conversational than the feature's survival-action spine. This strengthens the need to fingerprint fragments before comparing sound envelopes.
+
+### Fragment sound-identity correction
+
+Earlier archive notes correctly suppressed dialogue-dependent modes when no reliable dialogue evidence was available. After local machine transcription and quality gating, `XJcsQxFtAQs` now has usable machine-assisted dialogue evidence. Its sound profile is not evidence of a new standalone creative direction; it is the sonic signature of the specific recycled underground-discovery module. This is a methodological warning: sound envelopes must be compared only after format/fingerprint classification.
 
 ### Serial sound doctrine addition
 
