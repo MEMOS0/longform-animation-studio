@@ -963,3 +963,8 @@ In professional workplace romance, romantic credibility should be earned through
 ## Epistemic sound-envelope doctrine
 
 In procedural or evidence-driven drama, align sound with the cost of new information. Public confrontation/review scenes can use sharper attack density and higher energy as receipts, records, and testimony land. Confession, consent, and relational repair often work better quieter, slower, and less percussive when the words carry the turn. Treat machine loudness/onset observations as evidence to inspect, not causal retention proof. SeoulFate evidence: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`.
+
+
+## Cinematic fantasy sound-mode doctrine
+
+Separate procedural/moral testimony, forced-cooperation action, and reconsolidation as distinct sonic modes. Action can be loud and onset-dense with sparse functional dialogue; testimony should be controlled and dialogue-forward with pauses; aftermath must make room for meaning integration. A proof-of-concept may sustain climax energy into the ending, but a complete film generally needs reconsolidation so impact becomes consequence. Treat machine loudness/onset data as craft evidence, not retention causality. Evidence: `knowledge/market/lennard-institutional-truth-proof-of-concept-comparison.md`.

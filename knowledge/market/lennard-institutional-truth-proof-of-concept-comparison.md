@@ -101,3 +101,34 @@ For institutional fantasy or authoritarian-order stories:
 6. end the short by resolving the epistemic question even if the political conflict continues.
 
 This mechanism is especially suited to professional long-form animation because it scales cleanly: a short can expose one falsified record, while a feature can expose the entire archive/order.
+
+## Sound-design evidence
+
+Machine audio profiles are not listener studies, but they clarify the different sound grammars of the complete moral short and the compressed proof-of-concept.
+
+### In Service of the Realm
+
+- Opening interrogation/journey (0–5m): rms .0555, onset 4.86/s, silence .225, about 13.8 dialogue words per 10-second window.
+- Creature attack/forced cooperation (about 6–9.5m): rms rises to .0656 and onset density to 5.65/s while dialogue collapses to about 2.8 words/window.
+- Aftermath/travel/revelation approach (9–13m): rms drops to .0412 and silence rises to .259; the sound makes space for uncertainty.
+- Aldamir witness testimony and final moral turn (13–15m): rms recovers to .0498 with much denser dialogue (about 11.5 words/window).
+
+Specific alignment: the attack at about 6.2–6.7m has onset peaks around 8/s with almost no dialogue, while the writ/Bracken Ford interrogation at 3.2m and the “no necromancer” reveal at 12.2m are comparatively quiet but dialogue-dense. This is a professional contrast pattern: action carries sonic attack; moral testimony carries informational density.
+
+### BONE THRONE
+
+- Opening misrecognition/rescue (0–2m): rms .0628, silence .299.
+- Betrayal/confrontation (2–4m): rms jumps to .0963 and silence falls to .124.
+- Interrupted recognition/capture/vow (4–5m): rms remains high at .0939 while onset density rises to 6.0/s.
+
+The compressed short does not meaningfully decompress after its escalation. The loudest measured window is around 4.5m — “No! No! Take him away.” — with rms about .162. That supports the report's structural reading: the piece functions as a sustained proof-of-concept climax/franchise opening rather than a complete moral short with a quiet reconsolidation phase.
+
+### Sound craft doctrine addition
+
+For cinematic fantasy, separate at least three sonic modes:
+
+1. **procedural/moral testimony** — lower or controlled energy, dialogue-forward, pauses allowed;
+2. **forced-cooperation action** — louder, higher onset density, dialogue sparse and functional;
+3. **reconsolidation** — quieter aftermath where the meaning of violence/testimony lands.
+
+A proof-of-concept can sustain mode 2 into the ending, but a complete film usually needs mode 3 or the audience receives impact without meaning integration. This is a craft observation, not a retention causal claim.
