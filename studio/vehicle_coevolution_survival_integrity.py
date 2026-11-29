@@ -29,8 +29,8 @@ def evaluate_vehicle_coevolution_survival_integrity(
     vehicle_terms = r"(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)"
     vehicle_leveling = False
     direct_level_patterns = [
-        rf"\b{vehicle_terms}\s+(?:slowly|quickly|eventually)?\s*levels?\s+up\b",
-        rf"\b{vehicle_terms}\s+(?:is|was|reaches?|hits?|gains?|unlocks?|upgrades?|evolves?)\s+(?:at\s+|to\s+|another\s+|a\s+)?levels?\b",
+        rf"\b{vehicle_terms}\s+(?:slowly|quickly|eventually|finally)?\s*levels?\s+up\b",
+        rf"\b{vehicle_terms}\s+(?:slowly|quickly|eventually|finally)?\s*(?:is|was|reaches?|hits?|gains?|unlocks?|upgrades?|evolves?)\s+(?:at\s+|to\s+|another\s+|a\s+)?levels?\b(?!\s+(?:with|of|in|on|to)\b)",
         rf"\blevels?\s+\d+\s+{vehicle_terms}\b",
     ]
     for sentence in re.split(r"(?<=[.!?])\s+|\n+", full):
