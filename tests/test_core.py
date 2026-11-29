@@ -8631,3 +8631,13 @@ def test_creature_heir_fatal_song_and_guardian_choice_regressions():
     assert not ev(fatal,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
     guardian={'logline':'A queen is the guardian of a dragon child. The ritual demands the child as blood, but the queen finds another way and chooses it alone.','ending':'The queen chooses the seal and the child survives.'}
     assert not ev(guardian,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_threat_bloodmoon_and_adverb_choice_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    threat={'logline':'A king says the dragon child must die, but the guardians refuse to sacrifice her and find a bloodless way. The child freely chooses to close the gate without blood.','ending':'The child closes the gate without blood and survives in peace.'}
+    assert ev(threat,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    moon={'logline':'A hatchling dragon guardian protects the gate during a blood moon. There is no sacrifice; she freely chooses to close it with a song instead of blood.','ending':'The hatchling freely chooses to sing, closes the gate without blood, and survives.'}
+    assert ev(moon,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    adverb={'logline':'A dragon child faces required blood for the ritual, but the guardians refuse to sacrifice him and use a song instead of blood.','ending':'The child finally chooses to sing and closes the gate without blood.'}
+    assert ev(adverb,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
