@@ -8029,3 +8029,19 @@ def test_vampire_opening_turn_and_ancient_character_regressions():
     arch['sequences'][0]['function']='An ancient vampire watches the witness enter the club.'
     out=ev(premise,arch,[])
     assert out['checks']['opening_uses_perception_anomaly_before_lore_dump'] is True
+
+
+def test_fingerprint_anthology_modules(tmp_path):
+    from tools.fingerprint_anthology_modules import fingerprint_ids
+    def ttml(lines):
+        body=''.join(f'<p begin="00:00:{i*10:02d}.000" end="00:00:{i*10+3:02d}.000">{line}</p>' for i,line in enumerate(lines))
+        return f'<tt xmlns="http://www.w3.org/ns/ttml"><body><div>{body}</div></body></tt>'
+    a=['This opening sentence is long enough to be tracked.','A second opening sentence creates an exact contiguous module.','Then the first story continues independently.']
+    b=['This opening sentence is long enough to be tracked.','A second opening sentence creates an exact contiguous module.','The second package diverges into another anthology module.']
+    for vid, lines in [('aaa',a),('bbb',b)]:
+        (tmp_path/f'{vid}.en.ttml').write_text(ttml(lines),encoding='utf8')
+    report=fingerprint_ids(['aaa','bbb'],tmp_path)
+    pair=report['pairs'][0]
+    assert pair['opening_module_shared'] is True
+    assert pair['packaging_hypothesis']=='shared opening module'
+    assert pair['distinct_shared_long_lines']==2
