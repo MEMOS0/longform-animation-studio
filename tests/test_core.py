@@ -8145,3 +8145,12 @@ def test_package_format_classifier_compilation_precedes_episode_chapters(tmp_pat
     (root/'data/raw/piped').mkdir(parents=True)
     (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'Falling for My Boss complete series','description':'Complete series. Episode 1 00:00 Episode 2 10:00','duration':5400}),encoding='utf8')
     assert clf.classify_video('VID')['package_type']=='claimed_compilation_or_binge_object'
+
+
+def test_breakout_dedupe_coverage_handles_outside_directory(tmp_path):
+    from tools.dedupe_breakout_candidates import coverage_index
+    outside=tmp_path/'outside'
+    outside.mkdir()
+    (outside/'report.md').write_text('analysis of VIDEOID123',encoding='utf8')
+    out=coverage_index(outside,['VIDEOID123'])
+    assert out['VIDEOID123']

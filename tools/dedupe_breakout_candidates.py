@@ -63,6 +63,14 @@ def load_candidates(path: Path) -> list[dict[str, Any]]:
     return list(by_id.values())
 
 
+def _display_path(path: Path) -> str:
+    resolved = path.resolve()
+    try:
+        return str(resolved.relative_to(ROOT)).replace("\\", "/")
+    except ValueError:
+        return str(resolved).replace("\\", "/")
+
+
 def coverage_index(knowledge_dir: Path, video_ids: list[str]) -> dict[str, list[str]]:
     wanted = set(video_ids)
     coverage = {vid: [] for vid in video_ids}
@@ -75,7 +83,7 @@ def coverage_index(knowledge_dir: Path, video_ids: list[str]) -> dict[str, list[
             continue
         for vid in wanted:
             if vid in text:
-                coverage[vid].append(str(path.relative_to(ROOT)).replace("\\", "/"))
+                coverage[vid].append(_display_path(path))
     return coverage
 
 
@@ -183,7 +191,8 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=ROOT / "data/processed/fresh_breakout_dedupe_report.json")
     parser.add_argument("--markdown", type=Path, default=ROOT / "knowledge/market/fresh-breakout-dedupe-report.md")
     args = parser.parse_args()
-    report = dedupe(args.candidates, args.knowledge_dir)
+    knowledge_dir = args.knowledge_dir if args.knowledge_dir.is_absolute() else (ROOT / args.knowledge_dir)
+    report = dedupe(args.candidates, knowledge_dir)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     write_markdown(report, args.markdown)
     top = [row for row in report["rows"] if row["coverage_level"] == "uncovered" and row.get("candidate_strength") == "strong_lead"][:12]
