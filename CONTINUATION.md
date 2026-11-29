@@ -2,7 +2,7 @@
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
 Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
-Latest verified local commit: `eecaad7` — `Add creature civic reciprocity intelligence`  
+Latest verified pushed commit: `4b59c35` — `Checkpoint creature civic continuation`  
 Latest verified tests: `856 passed`
 
 ## Just completed after restart
@@ -15,7 +15,7 @@ Latest verified tests: `856 passed`
 
 ## Immediate next work
 
-1. Push this work if not yet pushed; if rotation corrupts refs again, resolve latest short SHA with `git rev-parse` and write the full SHA into `.git/refs/heads/devin/1795869000-drama-spotlight-exit-autonomy` and the matching origin ref.
+1. If rotation corrupts refs again, resolve latest short SHA with `git rev-parse` and write the full SHA into `.git/refs/heads/devin/1795869000-drama-spotlight-exit-autonomy` and the matching origin ref.
 2. Handle real Devin Review findings only if actionable; routine skipped/failed review infrastructure is ignored per user.
 3. Continue fresh-breakout analysis using `data/processed/fresh_breakout_dedupe_report.json`; next strong uncovered candidates include BingeClip `xbbiNGbW0zI`, Avery Stories `1skVt1mnsZU`, Fatebound Realms `2yJJpxgOat0`, and NENASTUDIO `M7_GIY6yp5I`, but check saturation/coverage before choosing.
 4. Retry Slay zombie evidence later; do not pretend inaccessible videos were watched.
