@@ -23,10 +23,13 @@ def evaluate_alien_gift_ecology_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    alien = bool(re.search(r"alien|planet|kepler|second contact|first contact|visitor|guest|off-world|another world|living planet", full))
+    strong_alien_contact = bool(re.search(r"\balien\b|extraterrestrial|kepler|second contact|first contact|off-world|living planet|another world|terraform|colonist|colony ship", full))
+    planetary_ecology = bool(
+        re.search(r"\bplanet\b", full)
+        and re.search(r"ecology|reef|symbiont|parasite|infection|species|terraform|colony|colonist|living planet", full)
+    )
     system = bool(re.search(r"gift|lantern|stone|lamp|ecology|reef|symbiont|parasite|infection|species|terraform|colony|colonist", full))
-    relation = bool(re.search(r"return|thank|remember|share|give|exchange|protect|contact|home|defend|coexist", full))
-    if not (alien and system):
+    if not ((strong_alien_contact or planetary_ecology) and system):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     ending_units = scenes[-max(1, min(3, len(scenes))):] if scenes else []
