@@ -1,0 +1,145 @@
+"""Classify long-video packaging format before interpreting performance.
+
+This is packaging evidence, not audience-response proof. It combines public
+metadata, media probe dimensions, terminal-static detection, and lightweight
+subtitle repetition signals so hit/low comparisons do not accidentally treat
+vertical binge objects, sequels, compilations, or fragments as standalone films.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def load_json(path: Path) -> Any:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
+def text_terms(text: str) -> dict[str, bool]:
+    low = text.lower()
+    return {
+        "season_or_part": bool(re.search(r"\bseason\s*\d+\b|\bpart\s*\d+\b|\bepisode\s*\d+\b|\bep\.?\s*\d+\b", low)),
+        "compilation_claim": bool(re.search(r"full movie|complete series|all episodes?|collection|compilation|marathon|binge|merged|combined", low)),
+        "microdrama_terms": bool(re.search(r"short drama|mini drama|micro drama|short series|vertical drama", low)),
+        "anime_terms": bool(re.search(r"#anime\b|\banime\b|\bdub\b", low)),
+    }
+
+
+def cue_stats(ttml_path: Path) -> dict[str, Any]:
+    if not ttml_path.exists():
+        return {"cue_count": 0, "repeated_long_line_count": 0, "repetition_ratio": 0.0, "opening_recap_like": False}
+    text = ttml_path.read_text(encoding="utf-8", errors="ignore")
+    bodies = re.findall(r"<p[^>]*begin=\"([^\"]+)\"[^>]*>(.*?)</p>", text, re.S)
+    lines: list[tuple[float, str]] = []
+    for begin, body in bodies:
+        try:
+            h, m, rest = begin.split(":")
+            start = int(h) * 3600 + int(m) * 60 + float(rest.replace(",", "."))
+        except Exception:
+            start = 0.0
+        clean = re.sub(r"<[^>]+>", " ", body)
+        clean = re.sub(r"[^a-z0-9 ]+", " ", clean.lower()).strip()
+        if clean:
+            lines.append((start, clean))
+    counts: dict[str, int] = {}
+    for _, line in lines:
+        if len(line.split()) >= 5:
+            counts[line] = counts.get(line, 0) + 1
+    repeated = sum(n - 1 for n in counts.values() if n > 1)
+    opening = [line for start, line in lines if start < 180]
+    opening_recap_like = len(opening) > 12 and sum(1 for line in opening if re.search(r"previously|last time|recap|as you know", line)) >= 2
+    total = len(lines)
+    return {
+        "cue_count": total,
+        "repeated_long_line_count": repeated,
+        "repetition_ratio": round(repeated / total, 4) if total else 0.0,
+        "opening_recap_like": opening_recap_like,
+    }
+
+
+def classify_video(video_id: str) -> dict[str, Any]:
+    piped = load_json(ROOT / "data" / "raw" / "piped" / f"{video_id}.piped.json") or {}
+    summary = load_json(ROOT / "evidence" / "media" / video_id / "media_summary.json") or load_json(ROOT / "evidence" / "media" / video_id / f"{video_id}.media_summary.json") or {}
+    probe = summary.get("probe") if isinstance(summary.get("probe"), dict) else {}
+    width = int(probe.get("width") or 0)
+    height = int(probe.get("height") or 0)
+    orientation = "unknown"
+    if width and height:
+        orientation = "portrait" if height > width * 1.15 else "landscape" if width > height * 1.15 else "square"
+    duration = float(summary.get("duration_seconds") or piped.get("duration") or 0)
+    title = piped.get("title") or ""
+    description = piped.get("description") or ""
+    tags = " ".join(str(x) for x in piped.get("tags") or [])
+    terms = text_terms("\n".join([title, description, tags]))
+    cues = cue_stats(ROOT / "data" / "raw" / "piped" / f"{video_id}.en.ttml")
+    terminal = summary.get("terminal_static_packaging") or summary.get("terminal_static_segment") or {}
+    terminal_static = bool(terminal.get("is_terminal_static"))
+
+    reasons: list[str] = []
+    if orientation == "portrait" and (terms["microdrama_terms"] or duration >= 45 * 60):
+        package_type = "vertical_microdrama_binge_object"
+        reasons.append("portrait frame plus explicit short/mini-drama packaging" if terms["microdrama_terms"] else "portrait frame plus long binge-scale runtime")
+    elif terms["season_or_part"]:
+        package_type = "serialized_installment"
+        reasons.append("explicit season/part/episode marker")
+    elif terms["compilation_claim"] and duration >= 45 * 60:
+        package_type = "claimed_compilation_or_binge_object"
+        reasons.append("compilation/full-series language plus long container runtime")
+    elif cues["opening_recap_like"] and duration >= 45 * 60:
+        package_type = "probable_serialized_or_compilation_object"
+        reasons.append("dense repeated/recap-like opening lines")
+    elif duration and duration < 35 * 60:
+        package_type = "compressed_standalone_or_special"
+        reasons.append("short runtime relative to 60-120 minute features")
+    elif duration:
+        package_type = "standalone_longform_candidate"
+        reasons.append("no compilation or serial marker detected")
+    else:
+        package_type = "insufficient_evidence"
+        reasons.append("missing duration and media analysis")
+
+    if terminal_static:
+        reasons.append("terminal static subscribe/end-card packaging detected")
+    if cues["repetition_ratio"] >= 0.08:
+        reasons.append("elevated repeated subtitle-line ratio; check recap/reuse before comparing")
+
+    return {
+        "video_id": video_id,
+        "package_type": package_type,
+        "orientation": orientation,
+        "width": width,
+        "height": height,
+        "duration_seconds": duration,
+        "title": title,
+        "metadata_terms": terms,
+        "subtitle_repetition": cues,
+        "terminal_static_packaging": terminal_static,
+        "classification_basis": reasons,
+        "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison.",
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--ids", required=True)
+    parser.add_argument("--output")
+    args = parser.parse_args()
+    rows = [classify_video(vid.strip()) for vid in args.ids.split(",") if vid.strip()]
+    output = {"rows": rows}
+    if args.output:
+        out = Path(args.output)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    print(json.dumps(output, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

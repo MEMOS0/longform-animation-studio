@@ -1,0 +1,95 @@
+{
+  "evidence_tier": 2,
+  "evidence_warning": "Subtitle-derived exact-text packaging evidence; inspect media before treating a package/module split as confirmed.",
+  "videos": [
+    {
+      "video_id": "_K4ULtrzNus",
+      "cue_count": 2927
+    },
+    {
+      "video_id": "PurOUAP0EXo",
+      "cue_count": 2190
+    },
+    {
+      "video_id": "_A5R61n3R-I",
+      "cue_count": 2585
+    }
+  ],
+  "pairs": [
+    {
+      "a": "_K4ULtrzNus",
+      "b": "PurOUAP0EXo",
+      "shared_long_line_instances": 2,
+      "distinct_shared_long_lines": 2,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 132.092,
+          "a_end": 135.092,
+          "b_start": 3466.799,
+          "b_end": 3470.64,
+          "time_offset_seconds": 3334.71,
+          "sample_line": "what are you doing"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 1620.009,
+          "a_end": 1624.109,
+          "b_start": 5231.12,
+          "b_end": 5237.32,
+          "time_offset_seconds": 3611.11,
+          "sample_line": "i ll come with you"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "_K4ULtrzNus",
+      "b": "_A5R61n3R-I",
+      "shared_long_line_instances": 3,
+      "distinct_shared_long_lines": 3,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 132.092,
+          "a_end": 135.092,
+          "b_start": 3715.432,
+          "b_end": 3718.432,
+          "time_offset_seconds": 3583.34,
+          "sample_line": "what are you doing"
+        },
+        {
+          "cue_count": 1,
+          "a_start": 1726.91,
+          "a_end": 1731.01,
+          "b_start": 4682.243,
+          "b_end": 4687.243,
+          "time_offset_seconds": 2955.33,
+          "sample_line": "what do you want in exchange"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "PurOUAP0EXo",
+      "b": "_A5R61n3R-I",
+      "shared_long_line_instances": 1,
+      "distinct_shared_long_lines": 1,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 3466.799,
+          "a_end": 3470.64,
+          "b_start": 3715.432,
+          "b_end": 3718.432,
+          "time_offset_seconds": 248.63,
+          "sample_line": "what are you doing"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    }
+  ]
+}

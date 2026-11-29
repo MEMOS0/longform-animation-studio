@@ -8103,3 +8103,17 @@ def test_incapacitated_awareness_intimacy_integrity():
 
     neutral={'logline':'A dragon protects a mountain village.'}
     assert ev(neutral,{},[])['applies'] is False
+
+
+def test_package_format_classifier_portrait_binge_object(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root = tmp_path
+    monkeypatch.setattr(clf, 'ROOT', root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'Short Drama mini series','description':'mini drama','tags':['short drama'],'duration':5000}),encoding='utf8')
+    (root/'evidence/media/VID/media_summary.json').write_text(json.dumps({'duration_seconds':5000,'probe':{'width':202,'height':360}}),encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='vertical_microdrama_binge_object'
+    assert out['orientation']=='portrait'

@@ -108,3 +108,16 @@ Next work:
 2. Continue fresh low-subscriber breakout dedupe/analysis. Before choosing a candidate, grep dedicated reports/validators; inventory mention is not coverage.
 3. Deepen module fingerprinting beyond exact subtitle reuse: frame/audio fingerprints and boundary segmentation are still future tooling.
 4. Continue minute/second/sentence/structure evidence analysis; machine transcript and contact-sheet caveats remain binding.
+
+
+## Current checkpoint — 2026-11-29 03:12 +03
+
+QueenDrama-us incapacitated-awareness comparison was committed in `e4f3411` with validator, evidence, thumbnails, scan dedupe, and 756 tests. A package-format classifier is being added now; it correctly classifies QueenDrama uploads as `vertical_microdrama_binge_object`.
+
+Next active analysis is Star Anime road-survival vehicle co-evolution:
+- hit `_K4ULtrzNus`, 143m, 211k/6d;
+- explicit continuation `PurOUAP0EXo`, 120m, 15k/17h, high velocity not failure;
+- low direct comparator `_A5R61n3R-I`, 129m, 16k/8d.
+Exact subtitle fingerprint output shows hit/season2 are true continuation, not reused module (only incidental 2 long-line overlap); low is independent. Hit language is vehicle/level/sequence dominant; low is trade/coin/water/service-area dominant. Low is witty/economically procedural, not weak craft. Analyze visuals/sound, compare opening/ending/team economics, then decide whether a distinct vehicle-companion/co-evolution validator is warranted beyond existing progression-system validator.
+
+Files/downloads in progress: low media `_A5R61n3R-I` downloaded and media analysis running; season2 `PurOUAP0EXo` downloaded and analysis running; hit `_K4ULtrzNus` still downloading. Remove `audio_16k.wav` before commit.
