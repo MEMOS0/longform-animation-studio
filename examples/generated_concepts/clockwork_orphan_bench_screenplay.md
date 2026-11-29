@@ -57,7 +57,7 @@ You shared yours before anyone told you to.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: flat brass tuning key is introduced as emotionally and practically significant.
+FINAL IMAGE — She closes a protective hand around flat brass tuning key while the audience above misreads labor as shame.
 
 SOUND SPACE — Public laughter and clatter thin into close breath/contact silence at the moment of alliance.
 
@@ -104,7 +104,7 @@ Fair. But if they ask, I won't say you're hiding here.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: the protagonist demonstrates bell tuner expertise, proof literacy, persistence, and dignity-preserving work ethic in a small practical problem.
+FINAL IMAGE — Flat brass tuning key moves from hidden inheritance onto the shared work surface as shelter becomes labor rather than charity.
 
 SOUND SPACE — Warm practical labor textures replace dining-room laughter.
 
@@ -151,7 +151,7 @@ The bell resonance answers before she does.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: the rules of flat brass tuning key and the protagonist's proof literacy become legible.
+FINAL IMAGE — She turns flat brass tuning key toward the light, exposing a maker's mark while the punishment lesson fails to erase it.
 
 SOUND SPACE — Intimate object/craft detail against hostile public murmur.
 
@@ -198,7 +198,7 @@ The bell resonance doesn't match the time they wrote down.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: first contradiction in the antagonist's timeline/object story appears.
+FINAL IMAGE — She uses flat brass tuning key to complete the repair as institutional witnesses record control instead of competence.
 
 SOUND SPACE — Competence rhythm interrupted by institutional silence and door/lock sounds.
 
@@ -245,7 +245,7 @@ The filed maker's mark doesn't fit her hands or her hours.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: the key opens the master bell casing and reveals the original registry plate becomes the central question, but the proof chain is incomplete.
+FINAL IMAGE — Flat brass tuning key slides into public view while she shields the vulnerable witness instead of protecting her own image.
 
 SOUND SPACE — Public noise drops into a thin close perspective during the decisive accusation.
 
@@ -292,7 +292,7 @@ Then we need eyes on every angle before they close the room.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: maker marks, timing, witness geometry, or object behavior contradict the frame-up.
+FINAL IMAGE — Flat brass tuning key is measured beside independent records, changing from private memory into forensic proof.
 
 SOUND SPACE — Quiet concentrated labor, location-specific reverberation, and proof-object texture.
 
@@ -339,7 +339,7 @@ I heard what was said when the doors were closed.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: all layers of the proof chain align through flat brass tuning key: object, craft knowledge, timeline, witness, and motive.
+FINAL IMAGE — She places flat brass tuning key openly before the same audience and steps back rather than claiming ownership of the truth.
 
 SOUND SPACE — Near-silent resolve and restrained breathing rather than triumphant music.
 
@@ -386,7 +386,7 @@ Then I'll sit here because I want to—not because you allow it.
 
 SOUND — Object resonance, public silence, or communal movement carries the reversal.
 
-FINAL IMAGE — Flat brass tuning key visible after the power shift, its meaning altered by: the object is used openly in the proof/restoration ritual before the final communal meal in the grease-pit floor converted into a communal worker breakfast bench.
+FINAL IMAGE — Flat brass tuning key remains in use on the communal work surface as the former punishment floor becomes chosen shared space.
 
 SOUND SPACE — The original humiliation sound motif returns transformed into communal rhythm or completed musical motif.
 

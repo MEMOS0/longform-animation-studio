@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 136,
+  "validator_count": 137,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -1057,6 +1057,14 @@
       "domain": "general",
       "docstring": "Muted-intelligibility and visual causality heuristics.",
       "craft_rule": ""
+    },
+    {
+      "key": "visual_causality_continuity",
+      "function": "evaluate_visual_causality_continuity",
+      "module": "studio/visual_causality_continuity_integrity.py",
+      "domain": "general",
+      "docstring": "Cross-scene visual causality and continuity integrity.",
+      "craft_rule": "Visual continuity is causal direction: each scene must enter and exit through consequential images, carry object/space/body/proof continuity across boundaries, vary power geography, make reactions visible, and transform the opening world in the ending rather than merely labeling a power shift."
     },
     {
       "key": "wordless_creature_survival_legibility",

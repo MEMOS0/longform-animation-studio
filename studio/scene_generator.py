@@ -72,6 +72,28 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
     key_lines = line_options[index - 1]
     first_image_override = None
     final_image_override = None
+    generic_face_reactions = [
+        "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
+        "her jaw tightens while her hands continue the practical task instead of pleading for permission",
+        "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders",
+        "her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion",
+        "her face freezes under accusation or threat, then turns toward the person or creature she can still protect",
+        "her eyes move between object, record, witness, and space as separate facts become one proof chain",
+        "grief reaches her eyes without collapse; she keeps the decisive object or path visible and waits for others to choose",
+        "her face unguards into tired recognition as bodies, work, or movement become chosen rather than forced",
+    ]
+    generic_verticals = [
+        "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
+        "horizontal labor, care, shelter, or threshold surfaces answer the opening hierarchy with shared practical ground",
+        "institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen",
+        "doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence",
+        "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level",
+        "proof, objects, bodies, and material traces spread across horizontal surfaces rather than heroic elevation",
+        "the original arena returns, but the protagonist controls distance, timing, placement, and who may enter the sightline",
+        "vertical hierarchy resolves into shared ground, open thresholds, free movement, or communal work rather than triumphant elevation",
+    ]
+    face_reaction_override = generic_face_reactions[index - 1]
+    vertical_override = generic_verticals[index - 1]
     sound_override = None
     spoken_exchange = []
     scene_rhythm = "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation"
@@ -215,6 +237,39 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "silence_or_negative_space": sound,
             "motif": motif,
         }
+        social_final_images = [
+            f"she closes a protective hand around {object_name} while the audience above misreads labor as shame",
+            f"{object_name} moves from hidden inheritance onto the shared work surface as shelter becomes labor rather than charity",
+            f"she turns {object_name} toward the light, exposing a maker's mark while the punishment lesson fails to erase it",
+            f"she uses {object_name} to complete the repair as institutional witnesses record control instead of competence",
+            f"{object_name} slides into public view while she shields the vulnerable witness instead of protecting her own image",
+            f"{object_name} is measured beside independent records, changing from private memory into forensic proof",
+            f"she places {object_name} openly before the same audience and steps back rather than claiming ownership of the truth",
+            f"{object_name} remains in use on the communal work surface as the former punishment floor becomes chosen shared space",
+        ]
+        social_faces = [
+            "her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces",
+            "her jaw tightens at charity language while her hands keep working rather than pleading",
+            "her gaze catches the object mark and holds there while fear stays visible in her shoulders",
+            "her breath shortens when control interrupts the repair, but her fingers finish the exact motion",
+            "her face freezes under accusation, then turns toward the witness she can still protect",
+            "her eyes move from object to record to witness as separate facts become one proof chain",
+            "tears reach her eyes without collapse; she keeps the object visible and waits for others to choose",
+            "her face unguards into tired recognition as people sit or work by choice around her",
+        ]
+        social_verticals = [
+            "status height stays above the grease-pit floor, but the vulnerable figures remain larger in the moral foreground",
+            "table height and doorway control are answered by hands working on the same horizontal surface",
+            "the institution's aisle and podium compress the object lesson while witness sightlines quietly widen",
+            "office doors, locks, and raised authority frames interrupt but cannot fully contain the bench-level repair",
+            "the audience circle closes around the accused body while the object remains visible at floor level",
+            "proof spreads across horizontal benches, ledgers, windows, and doorways rather than heroic elevation",
+            "the original audience geometry returns, but the protagonist controls placement, distance, and timing",
+            "vertical status collapses into shared floor-level labor, meal space, and open access routes",
+        ]
+        final_image_override = social_final_images[index - 1]
+        face_reaction_override = social_faces[index - 1]
+        vertical_override = social_verticals[index - 1]
     if transformation_materials:
         key_lines = transformation_materials["key_lines"]
         spoken_exchange = transformation_materials["spoken_exchange"]
@@ -277,8 +332,8 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         },
         "visual_action": {
             "first_image": first_image,
-            "face_reaction": f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
-            "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+            "face_reaction": face_reaction_override or f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
+            "vertical_composition": vertical_override or "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
             "final_image": final_image,
         },
         "dialogue_design": {

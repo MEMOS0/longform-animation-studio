@@ -9132,3 +9132,24 @@ def test_sound_music_arc_flags_template_wallpaper_and_no_resolution():
     evaluation = evaluate_sound_music_arc({"channel_contract": "default"}, [scene])
     assert evaluation["score_0_to_1"] < 0.55
     assert evaluation["warnings"]
+
+
+def test_visual_causality_continuity_generated_contract_scaffolds_pass():
+    from studio.visual_causality_continuity_integrity import evaluate_visual_causality_continuity
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_visual_causality_continuity(scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_visual_causality_flags_power_shift_labels_and_template_geography():
+    from studio.visual_causality_continuity_integrity import evaluate_visual_causality_continuity
+    scene = {"scene_id": "S00", "turn": "power changes", "visual_action": {"first_image": "crowd watches", "final_image": "object visible after the power shift, its meaning altered by clue", "face_reaction": "she feels controlled attention", "vertical_composition": "power occupies height"}}
+    evaluation = evaluate_visual_causality_continuity([scene])
+    assert evaluation["score_0_to_1"] < 0.7
+    assert evaluation["warnings"]

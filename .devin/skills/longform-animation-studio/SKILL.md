@@ -1143,3 +1143,7 @@ For compressed horizontal revenge/restoration stories, do not confuse compressio
 ## Sound/Music Arc Rule
 
 Use `sound_music_arc` before production prompting. Do not let music-function, silence, or motif text repeat as slots across scenes. Shape the whole film: explicit modes, evolving music, scene-specific negative space, dialogue intelligibility, decisive action silence, post-peak reconsolidation, and an ending motif transformed into relational/material resolution. Treat warnings as direction problems, never audience-response predictions.
+
+## Visual Causality and Continuity Rule
+
+Use `visual_causality_continuity` before storyboard/prompt export. Do not accept repeated vertical compositions, generic face reactions, or final images that merely say the object is visible after a power shift. Carry object/space/body/proof consequences across scene boundaries and make the ending visibly transform the opening world.

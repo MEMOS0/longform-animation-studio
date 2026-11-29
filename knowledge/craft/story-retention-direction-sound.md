@@ -215,3 +215,7 @@ Generated scenes now carry `character_psychology` fields: `mask_pressure`, `misb
 - whether the ending answers the central dramatic question and repays the opening wound/material stakes.
 
 This validator is deliberately transparent and heuristic. It does not predict audience retention. It catches architecture that uses jeopardy wallpaper, repeated yes/no outcome questions, static turns, or endings that abandon the original promise. Generated social, creature-economic, compressed-survival, and transformation-romance scaffolds now pass the gate; compressed and transformation hooks are allowed to use atmospheric/conceptual specificity rather than forced proof vocabulary.
+
+## Visual causality and continuity integration (2026-11-29)
+
+Scene visuals are now checked as cross-scene causal direction, not decorative shot filler. Entry and exit images should differ; exit images should show behavior/proof/space rather than label a power shift; object/body/space/proof continuity should survive transitions; vertical power geography and face reactions should vary by scene; and the ending should transform the opening visual world. Machine gate: `visual_causality_continuity` / `studio/visual_causality_continuity_integrity.py`. This is a warning system, not a comprehension or retention predictor.
