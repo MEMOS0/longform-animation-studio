@@ -51,6 +51,15 @@ def _object_linked_choice(text: str, object_pattern: str, choice_pattern: str) -
     return False
 
 
+def _reproductive_event_contexts(text: str, reproductive_pattern: str) -> list[str]:
+    sentences = _sentences(text)
+    contexts: list[str] = []
+    for index, sentence in enumerate(sentences):
+        if re.search(reproductive_pattern, sentence):
+            contexts.append(" ".join(sentences[max(0, index - 1): index + 2]))
+    return contexts
+
+
 def _ending_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], full: str) -> str:
     parts: list[str] = []
 
@@ -76,7 +85,7 @@ def evaluate_incapacitated_awareness_intimacy_integrity(
     incapacity_pattern = r"\bcoma\b|comatose|unconscious|cannot move|can't move|could not move|paralyz|incapacitated|sleeping (?:alpha|bride|husband|wife)|unable to (?:move|speak|answer)"
     intimate_pattern = r"husband|wife|bride|groom|marry|marriage|romance|mate|spouse|child|heir|baby|intimacy|caregiver|sponge bath"
     incapacity = bool(re.search(incapacity_pattern, full))
-    direct_incapacitated_care = bool(re.search(r"(?:care for|caring for|cares for|nurse|tend|look after)\s+(?:the\s+)?(?:unconscious|comatose|incapacitated|paralyzed|sleeping)(?:\s+\w+){0,3}", full))
+    direct_incapacitated_care = bool(re.search(r"(?:care for|caring for|cares for|nurse|tend|look after)\s+(?:the\s+|an\s+)?(?:unconscious|comatose|incapacitated|paralyzed|sleeping)(?:\s+\w+){0,3}", full))
     intimate_care_stakes = _near(full, incapacity_pattern, intimate_pattern, 280) or direct_incapacitated_care
     if not (incapacity and intimate_care_stakes):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
@@ -85,8 +94,20 @@ def evaluate_incapacitated_awareness_intimacy_integrity(
         re.search(r"hear(?:s|ing)? (?:her|his|their|every|inner)? ?thoughts?|inner thoughts?|mind[- ]reading|read(?:s|ing)? (?:her|his|their)? ?mind|hear you.*can(?:not|'t) move", full)
     )
     reproductive_pattern = r"have (?:his|her|their) child|child .*claim|heir .*claim|schedule a baby|father a child|sex with|use (?:his|her) body|reproductive|breed"
-    explicit_reproductive_exploitation = bool(re.search(r"use (?:his|her) body|sex with|breed|father a child|schedule a baby", full))
-    reproductive_or_intimate_use = explicit_reproductive_exploitation or _near(full, reproductive_pattern, incapacity_pattern, 300)
+    explicit_abuse_pattern = r"use (?:his|her) body|breed|father a child|schedule a baby"
+    consensual_or_recovered_pattern = r"after recovery|once recovered|when (?:he|she|they) (?:is|are)? ?(?:awake|conscious|recovered)|with consent|mutual consent|consensual"
+    reproductive_contexts = _reproductive_event_contexts(full, reproductive_pattern)
+    active_reproductive_contexts = [
+        context
+        for context in reproductive_contexts
+        if (
+            re.search(explicit_abuse_pattern, context)
+            or re.search(incapacity_pattern, context)
+        )
+        and not re.search(consensual_or_recovered_pattern, context)
+    ]
+    explicit_reproductive_exploitation = bool(active_reproductive_contexts)
+    reproductive_or_intimate_use = explicit_reproductive_exploitation
     hidden_consciousness = bool(
         re.search(r"secretly (?:awake|conscious)|regained consciousness|pretend(?:s|ing)? (?:to be|he is|she is)? ?(?:coma|asleep|unconscious)|keep .*thinking .*out cold|hides? (?:his|her) awakening", full)
     )
@@ -102,17 +123,12 @@ def evaluate_incapacitated_awareness_intimacy_integrity(
         ),
         "nonconsensual_intimate_or_reproductive_use_is_marked_as_violation": (
             not reproductive_or_intimate_use
-            or bool(
-                _near(
-                    full,
-                    reproductive_pattern,
-                    r"cannot consent|can't consent|without consent|violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet",
-                    240,
+            or all(
+                re.search(
+                    r"cannot consent|can't consent|without consent|that(?:'s| is) a violation|this is a violation|violation of consent|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet",
+                    context,
                 )
-                or (
-                    explicit_reproductive_exploitation
-                    and re.search(r"cannot consent|can't consent|without consent|violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet", full)
-                )
+                for context in active_reproductive_contexts
             )
         ),
         "intimacy_or_reproduction_waits_for_capacity_and_mutual_choice": bool(

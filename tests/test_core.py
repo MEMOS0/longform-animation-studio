@@ -8240,3 +8240,15 @@ def test_vehicle_validator_ignores_nonvehicle_transformation_romance():
     from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
     premise=json.load(open('examples/generated_transformation_concepts/saltglass_swim_lesson_premise.json',encoding='utf8'))
     assert ev(premise,{},[])['applies'] is False
+
+
+def test_incapacitated_validator_patient_article_and_consensual_recovery_context():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    patient={'logline':'She cares for an unconscious patient.','ending':'After recovery, with mutual consent, they have sex.'}
+    out=ev(patient,{},[])
+    assert out['applies'] is True
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+    unrelated_violation={'logline':'A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. Elsewhere a copyright violation is exposed.','ending':'They move.'}
+    out=ev(unrelated_violation,{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False
