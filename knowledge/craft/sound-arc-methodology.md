@@ -53,3 +53,9 @@ All three SeoulFate films are dominated by mixed/dialogue-forward sound rather t
 3. Compare within the same video first, then within channel/format, then cross-channel.
 4. Treat terminal music, gameplay, ads, and subscribe cards as packaging material, not narrative sound design.
 5. Use sound arcs to ask better questions: where does information land, where does action replace dialogue, and where does the film make room for consequence?
+
+## Corpus-wide index
+
+`tools/build_sound_arc_index.py` builds `data/processed/sound_arc_index.json` from committed media timelines. Current generation covers 245 videos with zero processing errors. Across those per-video relative classifications, the machine index contains approximately 13.3 hours of action/event-dense windows, 95.6 hours dialogue-forward, 100.2 hours mixed, and 35.8 hours sparse-reconsolidation.
+
+Do not treat those aggregate hours as genre prevalence or audience-response evidence: each video is normalized against itself, and the corpus is intentionally biased toward breakouts/failure counterexamples. Use the index as a navigation layer to find windows worth inspecting, not as a ranking of films.

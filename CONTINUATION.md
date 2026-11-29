@@ -77,7 +77,7 @@ Committed in `d984302b9a1fe30dfd53a2f30190072c2912b023`: SeoulFate procedural-ev
 
 ## Additional priority after SeoulFate
 
-Latest verified pushed commit is pending after sound-arc tooling commit; check `git log -1` after push. After rotation, Windows loose refs for the branch and remote branch were zero-filled again; both were repaired non-destructively to `d984302b9a1fe30dfd53a2f30190072c2912b023` before committing. Always verify with `git cat-file` and rewrite broken refs non-destructively.
+Latest verified pushed commit: `2ee9e91b43efcb4034651763b35816795cb4b1d9` plus pending sound-index commit; check `git log -1` after push. After rotation, Windows loose refs for the branch and remote branch were zero-filled again; both were repaired non-destructively to `d984302b9a1fe30dfd53a2f30190072c2912b023` before committing. Always verify with `git cat-file` and rewrite broken refs non-destructively.
 
 Next high-value research direction: deepen sound-design and audiovisual rhythm analysis. Current media profiles cover visual/contact-sheet/dialogue evidence, but the user explicitly asked for exceptional depth in sound design and retention. Prioritize building or extending audio-event analysis: music presence/energy shifts, silence, dialogue density, emotional transitions, loudness contour, and synchronization with reveals/reversals. Use already-downloaded hit/low pairs before downloading more videos.
 
@@ -89,3 +89,6 @@ Additional sound integration in `e15a62f`: Lennard report now distinguishes test
 
 
 Sound-arc tooling implemented locally: `studio/sound_arc.py` summarizes relative action/event-dense, dialogue-forward, sparse-reconsolidation, mixed modes plus onset/loudness/quiet-dense peaks; integrated into `media_analysis` summaries and covered by tests. Validate/commit before continuing.
+
+
+Sound corpus index generated locally: `data/processed/sound_arc_index.json`, 245 videos, zero errors, built by `tools/build_sound_arc_index.py`. Commit this tool/index and continue using it as a navigation layer before deeper manual sound inspection.
