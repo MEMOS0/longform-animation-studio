@@ -94,3 +94,25 @@ In the shaman low comparator, loud/action peaks around 10.2m and 17.7–18.2m su
 ### Sound doctrine addition
 
 For guardian-bond fantasy, action/event density should be punctured by quiet, information-dense relational scenes. If everything stays loud, protection becomes spectacle without stakes; if everything stays quiet, the creature/world promise disappears. The strongest structure alternates sonic modes: loud rescue/threat, quiet motive/consent, then louder morally meaningful confrontation.
+
+## Storm Dragon hit transcript and sound evidence
+
+`r0HRn1bJ2hA` had no public subtitle track through Piped, so the first review was visual/metadata-only. It has now been machine-transcribed locally with faster-whisper `base.en` and backfilled into the media timeline. This is machine-assisted audio-transcription evidence, not independently verified verbatim.
+
+Machine profile after transcript backfill: 189 machine transcript cues; sound modes are dialogue-forward 1,290s, mixed 1,060s, action/event-dense 1,006s, sparse reconsolidation 410s. The hit is therefore not pure action. Its sonic architecture alternates dragon/attack energy with substantial dialogue-forward protection, community, and sacrifice material.
+
+### Opening doctrine evidence
+
+At **3.2–3.4m**, the elder states the central rule: “Only one of you will be named Protector. A protector does not hunt. He guards.” At **7.3–7.6m**, the village's dependence is explicit: “We owe to her… As long as she stays, so will the rain,” and Dante has stood between her and danger for years. This confirms that the storm dragon is ecological infrastructure and protected kin, not a collectible power-up.
+
+### Mid-film displacement evidence
+
+Around **30.5–31.7m**, the stranger-at-gate material mirrors the dragon's vulnerability: “I was a stranger at a gate once,” “They gave me a home,” followed by the question “Where is she? … The one who brings you the storm and the rain.” At **32.5–33.3m**, the village is driven inside while characters search for the dragon. Quiet dense dialogue at **39.7m** includes cost and aftermath: “You held nothing back. You kept them safe. Rest now old friend… A man came out of the trees… He threw fire with his bare hands.”
+
+### Ending cost evidence
+
+At **58.1–58.5m**, the extractive logic becomes explicit: “You have to take Blue's power.” / “You want me to kill her?” The refusal is relational rather than abstract heroism: “I'm getting her out of here… I swore I'd protect you. It was supposed to be my life not yours.” At **59.4–59.5m**, another character names the violation: “You were supposed to protect her.” The final machine transcript ends around **61.97m** with “She didn't leave you alone, Thomas,” preserving relational aftermath instead of pure victory.
+
+### Revised hit doctrine
+
+The storm-dragon hit and orphanage hit share the same core pattern: supernatural power is legitimate only when subordinated to protection of a vulnerable home/ecology. Sound intensity can sell attack and scale, but the decisive turns are quiet or dialogue-forward: protection oath, rain dependency, stranger displacement, restraint, sacrifice, and aftermath. This strengthens the guardian-bond alternation doctrine. The machine transcript also removes the earlier evidentiary gap: the hit's dialogue mechanics are no longer unverified, though the transcript remains machine-assisted rather than verbatim.

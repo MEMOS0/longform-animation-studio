@@ -978,3 +978,13 @@ Use `studio/sound_arc.py` output as descriptive inspection evidence, not audienc
 ## Serial sound-envelope evolution doctrine
 
 A franchise continuation may shift from action/event-dense survival sound toward dialogue-forward mystery, consent, migration, or integration sound when the central dramatic question changes. Preserve high-energy peaks for genuine anomaly/action events, but let resolution chapters leave sonic room for domestic and social consequences. Suppress dialogue-dependent sound modes when transcript/dialogue evidence is missing rather than inventing a profile. Evidence: `knowledge/market/nexora-mechanic2-serial-consent-utopia-comparison.md`.
+
+
+## Contemporary caregiving melodrama sound doctrine
+
+For contemporary contract/caregiving melodrama, sound intensity should track social exposure and relational consequence rather than physical action. Public humiliation, family revelation, contract inspection, child attachment, and status confrontation may become onset-dense while remaining dialogue-forward. Keep consent, recognition, and care-knowledge scenes quieter and information-dense so the words carry the turn. Do not treat sonic austerity as failure: a chamber drama can be more dialogue-forward than a hit and still fail in discovery for packaging or distribution reasons. Evidence: `knowledge/market/hushfall-longform-caregiving-autonomy-hit-low-comparison.md`.
+
+
+## Guardian-bond sound alternation doctrine
+
+For creature/guardian fantasy, alternate loud rescue/threat spectacle with quiet motive, consent, home-stakes, and kinship scenes. Loudness can sell scale, but quiet dialogue must supply why the creature matters. If action/event density consumes every scene, protection becomes spectacle without stakes; if every scene stays quiet, the creature/world promise disappears. Evaluate machine sound arcs only after accounting for missing or machine-generated dialogue evidence. Evidence: `knowledge/market/artilleon-guardian-bond-consent-rules-hit-low-comparison.md`.

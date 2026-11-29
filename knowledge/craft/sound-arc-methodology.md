@@ -59,3 +59,14 @@ All three SeoulFate films are dominated by mixed/dialogue-forward sound rather t
 `tools/build_sound_arc_index.py` builds `data/processed/sound_arc_index.json` from committed media timelines. Current generation covers 245 videos with zero processing errors. Across those per-video relative classifications, the machine index contains approximately 13.3 hours of action/event-dense windows, 95.6 hours dialogue-forward, 100.2 hours mixed, and 35.8 hours sparse-reconsolidation.
 
 Do not treat those aggregate hours as genre prevalence or audience-response evidence: each video is normalized against itself, and the corpus is intentionally biased toward breakouts/failure counterexamples. Use the index as a navigation layer to find windows worth inspecting, not as a ranking of films.
+
+## Machine-transcript backfill
+
+Some fantasy/animation uploads expose no usable platform subtitles through Piped even though dialogue is present. In those cases, dialogue-dependent sound modes must initially be suppressed. A stronger workflow is:
+
+1. machine-transcribe the downloaded audio with `tools/transcribe_machine.py`;
+2. persist the timestamped JSONL and model metadata beside other derived evidence;
+3. backfill the transcript into the existing 10-second timeline with `tools/backfill_transcript_timeline.py`;
+4. regenerate `sound_arc` and label the evidence as machine-assisted, not independently verified verbatim.
+
+Do not silently mix platform-subtitle and machine-transcript evidence. Platform captions, uploaded TTML, ASR captions, and local machine transcription have different error profiles. When machine transcription quality is uncertain, use it to locate windows for human/model inspection rather than as exact quotation evidence.
