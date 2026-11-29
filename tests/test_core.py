@@ -8148,15 +8148,8 @@ def test_package_format_classifier_prequel_is_serialized():
 def test_package_format_classifier_reads_vtt_cues(tmp_path):
     import tools.classify_package_format as clf
     path=tmp_path/'VID.en.ttml'
-    content="WEBVTT
-
-00:00:01.000 --> 00:00:03.000
-We are going home together
-
-00:00:04.000 --> 00:00:06.000
-We are going home together
-"
-    path.write_text(content,encoding='utf8')
+    rows=['WEBVTT','','00:00:01.000 --> 00:00:03.000','We are going home together','','00:00:04.000 --> 00:00:06.000','We are going home together','']
+    path.write_text(chr(10).join(rows),encoding='utf8')
     out=clf.cue_stats(path)
     assert out['cue_count']==2
     assert out['repeated_long_line_count']==1
