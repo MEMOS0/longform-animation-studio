@@ -38,21 +38,56 @@ def evaluate_creature_heir_consent_guardianship_integrity(
             ending_units.append(architecture["sequences"][-1])
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
-    sacrifice_pressure = bool(re.search(r"sacrifice|must die|only.*blood|(?:requires?|demands?|needs?|uses?|costs?)[^.!?]{0,50}blood|blood (?:is required|must be spilled|is the price)|demands?.*blood|owe(?:s)? the world|required blood|use the child|weapon|tool|key", full))
-    non_sacrificial_method = bool(re.search(r"without (?:blood|sacrifice)|bloodless|instead of blood|song instead|voice instead|music instead|freely seals?|seals? the gate without", full + " " + ending))
-    anti_sacrifice = bool(
-        re.search(r"not a sacrifice|another way|brings everyone home|does not owe|not a weapon|not yours to control|refuse(?:d)? to sacrifice|spare(?:d)? the child", full)
-        or non_sacrificial_method
-    )
     creature_names = set(re.findall(r"(?:dragon child|hatchling|creature|baby dragon)(?: named| called) ([a-z][a-z]+)", full[:4000]))
     creature_names.update(re.findall(r"([a-z][a-z]+)(?:,| is)? (?:a|the) (?:dragon child|hatchling|baby dragon)", full[:4000]))
     creature_names.difference_update({"the", "a", "an", "child", "dragon", "creature", "hatchling", "baby"})
     heir_terms = "heir|child|creature|hatchling|little one"
     if creature_names:
         heir_terms += "|" + "|".join(re.escape(name) for name in sorted(creature_names))
-    heir_free_choice = bool(re.search(r"free choice|consent|choice is yours|(?:" + heir_terms + r")(?: [a-z]+ly)?(?: freely)? chooses?|let (?:him|her|them|the child) choose", full + " " + ending))
 
-    fatal_sacrifice = bool(re.search(r"(?:" + heir_terms + r")[^.!?]{0,80}(?:chooses? to die|dies|died|dead|death|give(?:s)? (?:his|her|their) life|sacrifices? (?:himself|herself|themself))|(?:dies|died|dead|death)[^.!?]{0,80}(?:seal|gate|ritual)", full + " " + ending))
+    sentences = [part.strip() for part in re.split(r"(?<=[.!?])\s+|\n+", full + " " + ending) if part.strip()]
+    ritual = r"seal|gate|ritual|prophecy|spell|ceremony|bloodline magic|ancient magic"
+
+    sacrifice_pressure = False
+    for sentence in sentences:
+        if re.search(r"sacrifice|must die|owe(?:s)? the world|use the child|weapon|tool|key", sentence):
+            sacrifice_pressure = True
+        if "blood" in sentence and re.search(ritual, sentence) and re.search(
+            r"child'?s blood|(?:his|her|their) blood|blood of the (?:heir|child)|with [^.!?]*blood|using [^.!?]*blood|requires?|demands?|needs?|costs?|price|must be spilled",
+            sentence,
+        ):
+            sacrifice_pressure = True
+
+    non_sacrificial_method = bool(re.search(r"without (?:blood|sacrifice)|bloodless|instead of blood|song instead|voice instead|music instead|freely seals?|seals? the gate without", full + " " + ending))
+    anti_sacrifice = bool(
+        re.search(r"not a sacrifice|another way|brings everyone home|does not owe|not a weapon|not yours to control|refuse(?:d)? to sacrifice|spare(?:d)? the child", full)
+        or non_sacrificial_method
+    )
+
+    coercion_words = r"unwillingly|forced|ordered|under orders|coerced|against (?:his|her|their) will|compelled"
+    heir_free_choice = False
+    for sentence in sentences:
+        if re.search(coercion_words, sentence):
+            continue
+        if re.search(r"free choice|informed consent|freely consent|choice is yours", sentence):
+            heir_free_choice = True
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:[a-z]+ly\s+){0,2}chooses?\b", sentence):
+            heir_free_choice = True
+        if re.search(r"let (?:him|her|them|the child) choose", sentence):
+            heir_free_choice = True
+
+    fatal_sacrifice = False
+    for sentence in sentences:
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:and\s+(?:his|her|their)\s+[a-z]+\s+)?(?:[a-z]+ly\s+)?(?:die|dies|died)\b", sentence):
+            fatal_sacrifice = True
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:chooses?|chose)\s+to\s+die\b", sentence):
+            fatal_sacrifice = True
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:is|was|were|are)\s+(?:dead|killed|sacrificed)\b", sentence):
+            fatal_sacrifice = True
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:gives?|gave)\s+(?:his|her|their)\s+life\b", sentence):
+            fatal_sacrifice = True
+        if re.search(r"(?:death of the\s+(?:" + heir_terms + r")|(?:" + heir_terms + r")'?s death)", sentence):
+            fatal_sacrifice = True
 
     checks = {
         "bond_is_established_before_cosmic_exposition": bool(re.search(r"protect|care|hatch|egg|feed|little one|stay with me|bond|mother|raise|found", full[: max(1200, len(full) // 3)])),

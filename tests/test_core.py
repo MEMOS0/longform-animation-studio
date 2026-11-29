@@ -8641,3 +8641,17 @@ def test_creature_heir_threat_bloodmoon_and_adverb_choice_regressions():
     assert ev(moon,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
     adverb={'logline':'A dragon child faces required blood for the ritual, but the guardians refuse to sacrifice him and use a song instead of blood.','ending':'The child finally chooses to sing and closes the gate without blood.'}
     assert ev(adverb,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_structural_sacrifice_semantics_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    blood={'logline':'A dragon child named Ember protects the gate. The queen seals the gate with the child\'s blood against his will.','ending':'Ember survives but never chooses.'}
+    assert not ev(blood,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    coerced={'logline':'A dragon child faces required blood for the ritual. The guardians use a song instead of blood, but the child unwillingly chooses under orders.','ending':'The gate closes without blood.'}
+    assert not ev(coerced,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    fatal={'logline':'A dragon child freely sings to avoid a blood ritual, using a song instead of blood.','ending':'The child and her guardian die as the gate closes.'}
+    assert not ev(fatal,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    mother={'logline':'A dragon child carries her dead mother\'s lantern. The ritual demands blood, but guardians refuse sacrifice and use a song instead of blood.','ending':'The child freely chooses to sing, closes the gate without blood, and survives.'}
+    assert ev(mother,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    routine={'logline':'A dragon child guardian protects a gate. A healer needs the child\'s blood for a routine test. The gate later closes peacefully.','ending':'The child survives and the kingdom is at peace.'}
+    assert ev(routine,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
