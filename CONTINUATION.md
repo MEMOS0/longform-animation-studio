@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 When Crowns Bleed rhythm windows
+
+Latest small evidence addition: machine 10-second rhythm windows for When Crowns Bleed appended to `sound-arc-methodology.md`. II escalates loudness+motion+dialogue together into the circular cliffhanger; IV is dialogue-dense early/mid then shifts late act toward motion and lower terminal loudness; Pale Rider moves from quiet pastoral sound into late-act escalation. Dreamy love life remains blocked; do not fake analysis. Next: commit/push, then continue production intelligence or choose another accessible uncovered candidate. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 lane-seconds skill documentation
 
 Latest small production-system update: skill documentation now explicitly says lane allocation must validate both shot count and planned seconds, because a few long hero shots can consume more budget than many short shots. Targeted production-lane tests pass. Dreamy love life remains blocked; do not fake analysis. Next: commit/push this documentation, then continue production intelligence or another access path after context rotation. If rotation corrupts refs, repair using latest full SHA.
