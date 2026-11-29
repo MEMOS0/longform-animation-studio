@@ -1,3 +1,7 @@
+# Current handoff note — 2026-11-29
+
+Repository state is active and evidence-heavy. Start with `CONTINUATION.md` for latest checkpoints, then use `data/processed/validator_index.json`, `data/processed/sound_arc_index.json` (304 videos), and the market reports. Newest completed deep dives: Fatebound compressed dragon-care hit/hit/low and When Crowns Bleed serialized assassin hit/breakout/prequel counterexample. Dreamy love life Tamil romance is selected but access-blocked; do not treat it as analyzed. Production system now includes lane-second budgeting and sound-mode-inferred director-seed pacing.
+
 # Agent handoff: operating the long-form animation studio
 
 Read this first if you are an AI agent asked to research, plan, write, direct, or produce an original long-form animated film. This repository is a production-intelligence system, not a prompt pack and not a hit-prediction machine.
