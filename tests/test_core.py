@@ -8379,3 +8379,30 @@ def test_deep_time_guardian_reciprocity_integrity():
     assert out['applies'] is True
     assert out['score_0_to_1'] < 0.7
     assert ev({'logline':'A modern couple opens a bakery.'},{},[])['applies'] is False
+
+
+def test_criminal_institution_care_legitimacy_integrity():
+    from studio.criminal_institution_care_legitimacy_integrity import evaluate_criminal_institution_care_legitimacy_integrity as ev
+    good={'logline':'A mafia family adopts Mia, a five-year-old orphan found hungry and cold in a dumpster. She can heal with touch and talk to animals.','middle':'Grandpa Turtle tells her hidden medical supplies are in the wine cellar when a rare nerve-repair drug does not exist in the city. The underworld learns she is the Costa princess, while auctions, ports, customs seizures, businesses, and the mayor shape the war. She exposes a radioactive fake gemstone, draws a dress that becomes a legitimate fashion success, and is shielded from the ugliness of violence.','ending':'The father promises the family guns will only be fired to protect family, the underground businesses will become legitimate, and he will start a foundation to protect trafficked children. They give Mia the carousel, amusement park, laughter, and childhood she missed.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A mafia family adopts a magical orphan who talks to animals.','middle':'They use her as a lucky charm while cutting off hands and feeding enemies to dogs for fun.','ending':'The empire becomes richer and more feared.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.7
+    assert ev({'logline':'A baker adopts a child.'},{},[])['applies'] is False
+
+
+def test_review_round_magic_ring_denial_and_gauge_level_regressions():
+    from studio.artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity as artifact
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    assert artifact({'logline':'A magic ring copies spirit herbs for a cultivator who learns alchemy.','ending':'They trade pills in a spirit-stone market.'},{},[])['applies'] is True
+    gauge={'logline':'A family drives a van through flood survival.','middle':'The flood gauge reaches level 2 while the van stays unchanged.','ending':'They survive.'}
+    assert vehicle(gauge,{},[])['applies'] is False
+    leveling={'logline':'A survival van becomes the crew mobile shelter.','middle':'The van gains levels while they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(leveling,{},[])['applies'] is True
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. The nurse calls it anything but a violation.'
+    out=incapacity({'logline':base,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False

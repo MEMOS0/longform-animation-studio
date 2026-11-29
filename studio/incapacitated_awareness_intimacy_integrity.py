@@ -67,12 +67,17 @@ def _has_consent_condemnation(context: str) -> bool:
         if re.search(r"\bno\s+$", prefix):
             continue
         return True
-    return bool(
-        re.search(
-            r"calls?\s+(?:her|his|their|this|that|the)?\s*(?:it|plan|use|using|breeding|coercion|exploitation).{0,50}violation",
-            context,
-        )
-    )
+    indirect = r"calls?\s+(?:her|his|their|this|that|the)?\s*(?:it|plan|use|using|breeding|coercion|exploitation).{0,50}violation"
+    for match in re.finditer(indirect, context):
+        local_violation = re.search(r"violation", match.group(0))
+        if not local_violation:
+            continue
+        absolute_violation = match.start() + local_violation.start()
+        prefix = context[match.start():absolute_violation]
+        if re.search(r"\b(?:no|not|never|anything but(?: a)?)\s+$", prefix):
+            continue
+        return True
+    return False
 
 
 def _ending_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], full: str) -> str:

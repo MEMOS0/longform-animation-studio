@@ -26,7 +26,13 @@ def evaluate_vehicle_coevolution_survival_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     vehicle = bool(re.search(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full))
     strong_progression = bool(re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|mobile fortress|vehicle symbiosis", full))
-    leveling_progression = bool(re.search(r"(?<!-)levels?|(?<!-)leveling|level\s+\d+|gains?\s+(?:a\s+)?level", full))
+    leveling_progression = False
+    for sentence in re.split(r"(?<=[.!?])\s+|\n+", full):
+        if not re.search(r"levels?|leveling", sentence):
+            continue
+        if re.search(r"gains?\s+(?:a\s+)?levels?|levels?\s+up|unlock\w*\s+(?:a\s+)?levels?|(?:vehicle|van|rv|motorcycle|bike|car|truck|fortress)\s+(?:reaches?|hits?|gains?|unlocks?).{0,30}levels?|levels?\s+\d+\s+(?:vehicle|van|rv|motorcycle|bike|car|truck|fortress)", sentence):
+            leveling_progression = True
+            break
     progression = strong_progression or leveling_progression
     vehicle_progression = any(
         re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|levels?|leveling|mobile fortress|vehicle symbiosis", full[max(0, match.start() - 240): match.end() + 240])

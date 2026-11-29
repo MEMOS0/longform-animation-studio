@@ -125,6 +125,7 @@ from .vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution
 from .systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity
 from .artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity
 from .deep_time_guardian_reciprocity_integrity import evaluate_deep_time_guardian_reciprocity_integrity
+from .criminal_institution_care_legitimacy_integrity import evaluate_criminal_institution_care_legitimacy_integrity
 from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
@@ -501,6 +502,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "systemic_venture_progression_integrity": evaluate_systemic_venture_progression_integrity(premise, architecture, scenes),
         "artifact_resource_ecology_integrity": evaluate_artifact_resource_ecology_integrity(premise, architecture, scenes),
         "deep_time_guardian_reciprocity_integrity": evaluate_deep_time_guardian_reciprocity_integrity(premise, architecture, scenes),
+        "criminal_institution_care_legitimacy_integrity": evaluate_criminal_institution_care_legitimacy_integrity(premise, architecture, scenes),
         "public_humiliation_repair_autonomy_integrity": evaluate_public_humiliation_repair_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
