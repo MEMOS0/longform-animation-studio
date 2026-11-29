@@ -968,3 +968,8 @@ In procedural or evidence-driven drama, align sound with the cost of new informa
 ## Cinematic fantasy sound-mode doctrine
 
 Separate procedural/moral testimony, forced-cooperation action, and reconsolidation as distinct sonic modes. Action can be loud and onset-dense with sparse functional dialogue; testimony should be controlled and dialogue-forward with pauses; aftermath must make room for meaning integration. A proof-of-concept may sustain climax energy into the ending, but a complete film generally needs reconsolidation so impact becomes consequence. Treat machine loudness/onset data as craft evidence, not retention causality. Evidence: `knowledge/market/lennard-institutional-truth-proof-of-concept-comparison.md`.
+
+
+## Sound-arc evidence use
+
+Use `studio/sound_arc.py` output as descriptive inspection evidence, not audience-response proof. Compare windows within the same video first: action/event-dense, dialogue-forward, sparse-reconsolidation, and mixed are relative craft categories. Always pair onset/loudness peaks with subtitle and contact-sheet evidence; treat terminal music, gameplay, ads, and subscribe cards as packaging rather than narrative sound. Methodology: `knowledge/craft/sound-arc-methodology.md`.
