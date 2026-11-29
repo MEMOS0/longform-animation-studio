@@ -7956,3 +7956,18 @@ def test_anonymous_care_economic_dignity_integrity():
     assert out["applies"] is True
     assert out["score_0_to_1"] >= 0.75
     assert ev({"logline": "A dragon princess wins a magic tournament."}, {}, [])["applies"] is False
+
+
+def test_anonymous_care_scope_ordering_and_dependency_regressions():
+    import json
+    from studio.anonymous_care_economic_dignity_integrity import evaluate_anonymous_care_economic_dignity_integrity as ev
+
+    storm=json.load(open('examples/stormglass_keepers/premise.json',encoding='utf8'))
+    assert ev(storm,{},[])['applies'] is False
+
+    premise={'logline':'A night cook secretly buys charity gifts with rent money and is falsely accused.'}
+    dependency={'ending':'A benefactor pays every bill and the couple kisses.'}
+    out=ev(premise,dependency,[{'action':'She works the kitchen shift under a loan deadline.'},{'action':'The unsigned pink robe and green ink are evidence.'},{'action':'She kisses him before exoneration. Later he apologizes.'}])
+    assert out['applies'] is True
+    assert out['checks']['romance_waits_for_truth_or_epistemic_repair'] is False
+    assert out['checks']['rescue_preserves_economic_agency_not_dependency'] is False

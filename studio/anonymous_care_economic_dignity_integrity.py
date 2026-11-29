@@ -35,8 +35,8 @@ def evaluate_anonymous_care_economic_dignity_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    care_domain = bool(re.search(r"anonymous|unsigned|no card|gift|charity|shelter|soup line|angel tree|care table|meal|robe|candle|pie|hospital|kindness", full))
-    economic_precarity = bool(re.search(r"rent|debt|loan|bank|wage|salary|price|customer|shop|job|badge|shift|bill|invoice|receipt|labor|worker|ownership", full))
+    care_domain = bool(re.search(r"\banonymous\b|\bunsigned\b|\bno card\b|\bgifts?\b|\bcharity\b|\bshelter\b|\bsoup line\b|\bangel tree\b|\bcare table\b|\bmeals?\b|\brobes?\b|\bcandles?\b|\bpies?\b|\bhospital\b|\bkindness\b", full))
+    economic_precarity = bool(re.search(r"\brent\b|\bdebt\b|\bloans?\b|\bbank\b|\bwages?\b|\bsalary\b|\bprices?\b|\bcustomers?\b|\bshops?\b|\bjobs?\b|\bbadges?\b|\bshifts?\b|\bbills?\b|\binvoices?\b|\breceipts?\b|\blabor\b|\bworkers?\b|\bownership\b", full))
     if not (care_domain and economic_precarity):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
@@ -48,15 +48,41 @@ def evaluate_anonymous_care_economic_dignity_integrity(
     ending = _ending_text(architecture, scenes, full)
     romance_present = bool(re.search(r"romance|love|dinner|proposal|kiss|marry|relationship", full))
 
+    intimacy_re = r"kiss(?:ed|es|ing)?|proposal|proposes?|marry|marriage|romantic confession|love confession|asked? her out|asked? him out|proper dinner|boyfriend|girlfriend"
+    repair_re = r"exonerat|unfounded|cleared|false accusation|truth (?:is )?(?:out|revealed)|apolog|confess|read every line|tells? the truth|epistemic repair"
+
+    def first_match(pattern: str, text: str) -> re.Match[str] | None:
+        return re.search(pattern, text)
+
+    scene_intimacy: tuple[int, int] | None = None
+    scene_repair: tuple[int, int] | None = None
+    for index, scene in enumerate(scenes):
+        scene_text = _text(scene).lower()
+        intimacy = first_match(intimacy_re, scene_text)
+        repair = first_match(repair_re, scene_text)
+        if intimacy and scene_intimacy is None:
+            scene_intimacy = (index, intimacy.start())
+        if repair and scene_repair is None:
+            scene_repair = (index, repair.start())
+    if scene_intimacy and scene_repair:
+        repair_before_intimacy = scene_repair < scene_intimacy
+    elif scene_intimacy:
+        repair_before_intimacy = False
+    else:
+        intimacy = first_match(intimacy_re, full)
+        repair = first_match(repair_re, full)
+        repair_before_intimacy = bool((not intimacy) or (repair and repair.start() < intimacy.start()))
+    agency_in_resolution = bool(re.search(r"fair price|corrected price|salary|salaried|job back|badge|shift|ownership|retains? control|customers? not (?:a )?collection|market proof|paid what .*poured|labor-accountable", ending))
+
     checks = {
         "protagonist_has_concrete_labor_and_material_deadline": bool(re.search(r"cook|waitress|server|nurse|maker|shop owner|kitchen|night shift|candle|pie|labor", full)) and bool(re.search(r"deadline|due|rent|loan|debt|by noon|before christmas|evict|suspension|badge", full)),
         "anonymous_care_is_inherited_through_object_or_procedure": bool(re.search(r"no card|no name|unsigned|anonymous|pink robe|cornbread|candle tin|red bow|extra plate|recipe|hand.?knit|green ink|night cook", full)),
         "kindness_costs_the_giver_before_reward": bool(re.search(r"rent money|own money|savings|sold .*machine|lost .*job|suspended|debt|price|risk|cost|sacrific", full)),
         "kindness_creates_procedural_institutional_conflict": bool(re.search(r"fraud|invoice|receipt|edited (?:camera )?tape|missing gifts?|misattribut|credit|public relations|photo credit|exclusive rights?|underpricing|canceled order|wage theft|suspension", full)),
-        "rescue_preserves_economic_agency_not_dependency": bool(re.search(r"customers? not (?:a )?collection|fair price|corrected price|salary|salaried|job|badge|shift|ownership|retains? control|not a favor|penny .*didn.?t (?:pour|earn)|buy what .*makes|market proof", full)),
+        "rescue_preserves_economic_agency_not_dependency": agency_in_resolution,
         "proof_uses_records_objects_or_witness_procedure": bool(re.search(r"receipts?|invoices?|camera footage|witness|handwriting|green ink|bank|loan number|price comparison|gift count|bed count|audit|records?|exact (?:size|number|price)", full)),
         "concealment_or_hidden_identity_is_ethically_contested": bool(re.search(r"last one to know|tell .* truth|don.?t lie|without telling|ask first|not a test|secret|hidden identity|conceal\w*|trust", full)),
-        "romance_waits_for_truth_or_epistemic_repair": (not romance_present) or bool(re.search(r"after the report|unfounded|truth before|once .*knows|when .*truth|believe|apolog|read every line|i want it from you", full)),
+        "romance_waits_for_truth_or_epistemic_repair": (not romance_present) or repair_before_intimacy,
         "scaling_care_keeps_accountability_without_donor_narcissism": bool(re.search(r"monthly receipts?|audit|salary|salaried|not a favor|customers?|ownership|no plaque|not a donation|accountability|transparent", full)),
         "ending_expands_the_care_system_beyond_the_couple": bool(re.search(r"every hospital|table|shelter beds?|extra plate|customers?|community|workers?|families|tonight|job|ownership|house.*kept|care system", ending)),
         "care_object_returns_transformed_in_the_ending": bool(re.search(r"robe|peppermint|candle|pie|scarf|machine|green ink|gift|plate|badge|tin|bow", ending)),
