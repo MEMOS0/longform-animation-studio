@@ -219,3 +219,7 @@ This validator is deliberately transparent and heuristic. It does not predict au
 ## Visual causality and continuity integration (2026-11-29)
 
 Scene visuals are now checked as cross-scene causal direction, not decorative shot filler. Entry and exit images should differ; exit images should show behavior/proof/space rather than label a power shift; object/body/space/proof continuity should survive transitions; vertical power geography and face reactions should vary by scene; and the ending should transform the opening visual world. Machine gate: `visual_causality_continuity` / `studio/visual_causality_continuity_integrity.py`. This is a warning system, not a comprehension or retention predictor.
+
+## Full-runtime pacing integration (2026-11-29)
+
+Runtime pacing is now checked at minute-map level: continuous scene ranges, varied durations, alternating dialogue/action/proof/quiet registers, a legible midpoint inversion, post-midpoint reconsolidation, no unbroken late action wall, and consequence-led endings. Machine gate: `full_runtime_pacing` / `studio/full_runtime_pacing_integrity.py`. These are craft warnings, not retention predictions.

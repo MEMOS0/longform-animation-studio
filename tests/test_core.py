@@ -9153,3 +9153,24 @@ def test_visual_causality_flags_power_shift_labels_and_template_geography():
     evaluation = evaluate_visual_causality_continuity([scene])
     assert evaluation["score_0_to_1"] < 0.7
     assert evaluation["warnings"]
+
+
+def test_full_runtime_pacing_generated_contract_scaffolds_pass():
+    from studio.full_runtime_pacing_integrity import evaluate_full_runtime_pacing
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_full_runtime_pacing(premise, scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_full_runtime_pacing_flags_flat_monotone_minute_map():
+    from studio.full_runtime_pacing_integrity import evaluate_full_runtime_pacing
+    scenes = [{"scene_id": f"S{i:02d}", "time_range": f"{i*5}-{(i+1)*5} minutes", "objective": "continue", "turn": "continue", "sound_design": {"mode_intent": "mixed", "music_function": "", "silence_or_negative_space": "", "motif": "", "dialogue_priority": ""}, "dialogue_design": {"spoken_exchange": []}, "visual_action": {"first_image": "", "final_image": ""}} for i in range(8)]
+    evaluation = evaluate_full_runtime_pacing({}, scenes)
+    assert evaluation["score_0_to_1"] < 0.7
+    assert evaluation["warnings"]

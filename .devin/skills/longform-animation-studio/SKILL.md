@@ -1147,3 +1147,7 @@ Use `sound_music_arc` before production prompting. Do not let music-function, si
 ## Visual Causality and Continuity Rule
 
 Use `visual_causality_continuity` before storyboard/prompt export. Do not accept repeated vertical compositions, generic face reactions, or final images that merely say the object is visible after a power shift. Carry object/space/body/proof consequences across scene boundaries and make the ending visibly transform the opening world.
+
+## Full-Runtime Pacing Rule
+
+Use `full_runtime_pacing` before production planning. Do not treat dialogue, action, or silence density as fixed percentage targets. Check continuous minute coverage, varied scene durations, midpoint inversion, post-pressure reconsolidation, no late unbroken action wall, and consequence-led endings.

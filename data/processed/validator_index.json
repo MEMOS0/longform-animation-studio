@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 137,
+  "validator_count": 138,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -497,6 +497,14 @@
       "domain": "creature/fantasy",
       "docstring": "Compressed found-family guardian integrity checks.",
       "craft_rule": "Compressed guardian fantasy works when scale serves care: origin danger transfers a child into nonhuman custody, repeated care and competence build attachment, rupture precedes external rescue, and the climax physically restores custody rather than merely defeating enemies."
+    },
+    {
+      "key": "full_runtime_pacing",
+      "function": "evaluate_full_runtime_pacing",
+      "module": "studio/full_runtime_pacing_integrity.py",
+      "domain": "general",
+      "docstring": "Full-runtime pacing and dialogue/action density integrity.",
+      "craft_rule": "Full-runtime pacing is minute-level orchestration: continuous time coverage, varied scene durations, alternating dialogue/action/proof/quiet registers, a legible midpoint inversion, post-midpoint reconsolidation, no unbroken late action wall, and an ending that lands consequence rather than only spectacle."
     },
     {
       "key": "funeral_fake_death_reversal_integrity",
