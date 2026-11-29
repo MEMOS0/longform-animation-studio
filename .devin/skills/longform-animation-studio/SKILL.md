@@ -1028,6 +1028,10 @@ Before interpreting channel-internal performance, verify whether a long upload i
 
 Hidden owner/CEO/chairman/founder workplace reversals are strongest as institutional integrity stories, not wealth-reveal fantasies. Prove competence or principle before status; give at least one status-independent process defender; make the central abuse procedural (vendor fraud, duplicate invoices, conflict of interest, blacklisting, retaliation); do not let the reveal erase misconduct; use independent audit/evidence systems for consequences; repair deception or transactional leverage before romance/trust; and end by converting power into employee dignity, transparent process, appeal/protection, and procedural fairness. Use `hidden_company_institutional_reversal_integrity` as a warning surface; it is not a performance predictor.
 
+## Cross-Scene Anti-Template Dialogue Rule
+
+Do not accept generated dialogue scaffolds that reuse the same scene rhythm, parenthetical delivery, or acoustic description across an entire film. `dialogue_craft.py` now emits project-level warnings for this. A repeated motif is acceptable only when intentionally varied; exact reuse means the machine is filling slots rather than directing scenes. Creature-economic scenes should move through distinct rhythms: threshold protection, shelter/labor negotiation, bodily bargain, procedural competence test, public shame/proof escape, proof-custody relay, restitution-before-absolution, and communal aftermath.
+
 ## Validator navigation
 
 Before writing or evaluating a premise, consult `knowledge/craft/production-validator-index.md` and `data/processed/validator_index.json`. Choose the one or few mechanism-specific validators that actually apply; these are creative warning systems, not performance predictors. Do not stack all 130 gates onto every story. After research adds a doctrine, wire the validator into `studio/production.py`, regenerate the index with `python tools/build_validator_index.py`, and keep the evidence report linked in the skill.

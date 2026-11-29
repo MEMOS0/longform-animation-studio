@@ -8932,3 +8932,13 @@ def test_validator_index_covers_production_wiring():
     assert len(idx['rows'])==wired
     assert sum(1 for row in idx['rows'] if row.get('craft_rule'))>=100
     assert {row['key'] for row in idx['rows']}==set(dict.fromkeys(re.findall(r'"([a-z0-9_]+)"\s*:\s*evaluate_[a-z0-9_]+\(',prod)))
+
+
+def test_dialogue_craft_flags_cross_scene_template_repetition():
+    from studio.dialogue_craft import evaluate_scenes_dialogue
+    turn=lambda i:{"beat":"external_pressure","speaker":"A","line":"Move.","action":"A blocks the door.","subtext":"control","room_sound":"crowd texture, ledger paper, coin/metal","delivery":"clipped, public"}
+    scenes=[{"scene_id":f"S{i:02d}","dialogue_design":{"key_lines":[],"scene_rhythm":"same rhythm","spoken_exchange":[turn(i)],"opposition_beats":[{"beat":"external_pressure"},{"beat":"witness_objection"},{"beat":"protagonist_decision"},{"beat":"evidence_or_cost"}]}} for i in range(1,5)]
+    out=evaluate_scenes_dialogue(scenes)
+    assert any('scene rhythm template' in w for w in out['project_warnings'])
+    assert any('room-sound description repeats' in w for w in out['project_warnings'])
+    assert any('delivery/parenthetical pattern repeats' in w for w in out['project_warnings'])

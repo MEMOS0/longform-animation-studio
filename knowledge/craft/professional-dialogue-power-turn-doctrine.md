@@ -284,3 +284,16 @@ Evidence source: `knowledge/market/seven-clover-nora-contract-marriage-consent-r
 3. **Let the victim own revenge.** “Let her have her revenge. We'll step in if she needs us.”
 4. **Institutions can defend refusal.** “If Nora doesn't want you anymore, I stand with Nora.”
 5. **Non-retaliation is the romantic proof.** “This is business. The deal stands” and “Liking her is my problem. She doesn't owe me a thing.”
+
+## Cross-scene anti-template doctrine (2026-11-29)
+
+Generated scaffolds must not reuse one rhythm, parenthetical delivery, or acoustic description across an entire film. Repetition is sometimes useful as a motif, but exact reuse is usually a sign that the machine is filling slots rather than directing scenes.
+
+Production rules now encoded in `dialogue_craft.py`:
+
+- flag a scene-rhythm string repeated across most scenes;
+- flag exact room-sound reuse when it dominates the exchange or repeats within the same dramatic beat across scenes;
+- flag exact delivery/parenthetical reuse the same way;
+- treat these as rewrite warnings, not proof that a film will fail.
+
+The creature-economic generator now varies scene rhythm by dramatic movement: threshold protection, shelter/labor negotiation, bodily bargain, procedural competence test, public shame/proof escape, proof-custody relay, restitution-before-absolution, and communal aftermath. It also varies delivery and acoustic layers so each scene has a distinct pressure/proof job. This does not make the scaffold a final script; it prevents template monotony from masquerading as structure.

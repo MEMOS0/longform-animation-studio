@@ -199,6 +199,40 @@ def creature_dialogue_materials(ctx: dict[str, Any], index: int) -> dict[str, An
             "room_sound": "object resonance, creature response, and negative space carry the reversal",
         },
     }
+
+    scene_rhythms = [
+        "threshold pressure first; hide/protect before explanation; end with creature response turning private care into public evidence",
+        "shelter negotiation; labor boundary before comfort; end with the object separating access from ownership",
+        "bargain pressure tightens around bodily pain; refusal is immediate and embodied; end with commodification cost",
+        "procedural challenge; competence is tested through work and witness verification; end with infrastructure contradicting the ledger",
+        "public shame compresses time; the safer betrayal sounds reasonable; protection outranks reputation; end with proof escaping control",
+        "relay/investigation rhythm; speed contests custody of proof; end with aligned times, marks, and witnesses",
+        "restitution before absolution; legal rescue slows until consent becomes materially possible; end with voluntary approach",
+        "aftermath/community rhythm; revenge temptation is interrupted by survival needs; end with transformed shared infrastructure",
+    ]
+    delivery_focus = {
+        "external_pressure": [
+            "clipped ration enforcement", "clipped shelter pressure", "soft transactional bargain", "clipped license challenge",
+            "amplified public accusation", "urgent proof-custody pressure", "controlled rescue framing", "post-defeat revenge temptation",
+        ],
+        "witness_objection": [
+            "low sensory alarm", "low shelter boundary", "low bodily-risk warning", "measured witness caution",
+            "low fearful compromise", "urgent custody warning", "low consent warning", "quiet survival interruption",
+        ],
+        "protagonist_decision": [
+            "quiet protective action", "quiet work-boundary acceptance", "barely audible refusal", "steady procedural challenge",
+            "controlled protective defiance", "firm collaborative boundary", "controlled restitution demand", "calm communal choice",
+        ],
+        "evidence_or_cost": [
+            "observational first recognition", "observational boundary-setting", "sharp commodification escalation", "measured forensic contradiction",
+            "observational proof escape", "procedural proof assembly", "quiet consent confirmation", "quiet communal verification",
+        ],
+    }
+    scene_acoustic_layers = [
+        "oven queue clatter and crowd breath", "shelter labor, food, and roof timbre", "chain pressure against creature tremor", "repair tools, oven seam, and witness murmur",
+        "accusation reverb collapsing into cloth and heartbeat", "paper, measurement ticks, and relay footsteps", "hushed ledger alignment before public entry", "shared fire/labor rhythm replacing crowd noise",
+    ]
+
     voice_profiles = {
         "authority": {
             "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
@@ -246,6 +280,8 @@ def creature_dialogue_materials(ctx: dict[str, Any], index: int) -> dict[str, An
                 "status_shift": "authority tries to convert fear and bodily harm into control",
                 "room_sound": "chains, coin counts, hostile murmur, and creature distress overpower restraint",
             })
+        craft["delivery"] = delivery_focus[beat][index - 1] + "; " + craft["delivery"]
+        craft["room_sound"] = craft["room_sound"] + "; " + scene_acoustic_layers[index - 1]
         enriched_exchange.append({
             "beat": beat,
             "speaker": speaker,
@@ -258,7 +294,7 @@ def creature_dialogue_materials(ctx: dict[str, Any], index: int) -> dict[str, An
     return {
         "key_lines": key_lines,
         "spoken_exchange": enriched_exchange,
-        "scene_rhythm": "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation",
+        "scene_rhythm": scene_rhythms[index - 1],
         "rewrite_directives": [
             "keep every turn short enough to be interrupted by movement, crowd noise, or creature reaction",
             "make each answer respond to the previous speaker's concrete pressure rather than restating theme",

@@ -60,9 +60,9 @@
         "withheld_need": "preserve control over the resource and prevent the protagonist's competence from exposing dependence on her",
         "power_move": "coercive exclusion or institutional demand",
         "listening_response": "answers the immediate resource/status threat before anyone can explain the larger conflict",
-        "delivery": "clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
+        "delivery": "clipped license challenge; clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
         "status_shift": "authority controls the threshold, crowd, or paperwork",
-        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body"
+        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; repair tools, oven seam, and witness murmur"
       },
       {
         "beat": "witness_objection",
@@ -74,9 +74,9 @@
         "withheld_need": "tell the truth while minimizing retaliation or public exposure",
         "power_move": "reasonable protective objection that makes the safe betrayal legible",
         "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
-        "delivery": "low, urgent, close-mic; advice sounds practical rather than thematic",
+        "delivery": "measured witness caution; low, urgent, close-mic; advice sounds practical rather than thematic",
         "status_shift": "fear moves from public punishment into relational and bodily cost",
-        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty"
+        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; repair tools, oven seam, and witness murmur"
       },
       {
         "beat": "protagonist_decision",
@@ -88,9 +88,9 @@
         "withheld_need": "survive without becoming complicit in the ownership system that victimized her",
         "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
         "listening_response": "answers the objection by changing behavior, not by winning the argument",
-        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "delivery": "steady procedural challenge; quiet, concrete, no pleading; short enough to survive interruption",
         "status_shift": "the protagonist accepts cost and takes moral initiative",
-        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice"
+        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; repair tools, oven seam, and witness murmur"
       },
       {
         "beat": "evidence_or_cost",
@@ -102,12 +102,12 @@
         "withheld_need": "tell the truth while minimizing retaliation or public exposure",
         "power_move": "material proof or irreversible cost escapes verbal control",
         "listening_response": "the final speaker reacts to what the room/object/creature has made undeniable",
-        "delivery": "observational and restrained; do not explain the meaning after the image proves it",
+        "delivery": "measured forensic contradiction; observational and restrained; do not explain the meaning after the image proves it",
         "status_shift": "truth, personhood, or proof becomes publicly harder to erase",
-        "room_sound": "object resonance, creature response, and negative space carry the reversal"
+        "room_sound": "object resonance, creature response, and negative space carry the reversal; repair tools, oven seam, and witness murmur"
       }
     ],
-    "scene_rhythm": "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation",
+    "scene_rhythm": "procedural challenge; competence is tested through work and witness verification; end with infrastructure contradicting the ledger",
     "rewrite_directives": [
       "keep every turn short enough to be interrupted by movement, crowd noise, or creature reaction",
       "make each answer respond to the previous speaker's concrete pressure rather than restating theme",
