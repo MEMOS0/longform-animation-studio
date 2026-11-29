@@ -1144,6 +1144,12 @@ For compressed horizontal revenge/restoration stories, do not confuse compressio
 
 
 
+
+
+## Relational visual motif transformation
+
+Before storyboard production, define one repeatable relational visual motif (hand/object/body/spatial configuration) and transform it at least three times: vulnerable state, pressured/inverted state, final cost/repair/chosen-bond state. Genre icons, spectacle scale, artifacts, and beautiful silhouettes cannot substitute for this chain. Evidence and anti-overfit comparison: `knowledge/craft/vndl-visual-motif-hitlow-evidence.md`.
+
 ## Sound-drop aftermath proof
 
 For every loud peak or dynamic drop, direct the first five seconds after the drop as emotional evidence, not merely reduced loudness. Name concrete material/body sound (breath, footsteps, contact, object, water, metal, room tone, creature/child voice) and what it proves (cost, care, recognition, grief, survival, belonging). Machine gate: `post_drop_aftermath_proof_is_material_and_emotional` inside `sound_music_arc`. Evidence and anti-overfit comparison: `knowledge/craft/second-pass-hitlow-sound-evidence.md`.
