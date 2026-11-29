@@ -48,11 +48,11 @@ def evaluate_humble_labor_hidden_power_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    opening = _phase_text(architecture, scenes, "opening")
+    opening = _text(premise.get("opening_event")).lower() + "\n" + _phase_text(architecture, scenes, "opening")
     late = _phase_text(architecture, scenes, "late")
 
-    labor = bool(re.search(r"farm(?:er|ing|work)?|cook(?:ing)?|clean(?:ing|er)?|househusband|housework|fields?|crop|shovel|servant|caregiver|meal", full))
-    hidden_power = bool(re.search(r"hidden (?:power|identity|mastery)|concealed (?:power|identity)|secretly (?:an?|the)?\s*(?:immortal|master|invincible)|useless|immortal|kung fu|invincible|legendary master", full))
+    labor = bool(re.search(r"farm(?:er|ing|work)?|cook(?:ing)?|clean(?:ing|er)?|househusband|housework|repair\w*|fields?|crop|shovel|servant|caregiver|meal", full))
+    hidden_power = bool(re.search(r"hidden (?:power|identity|mastery)|concealed (?:power|identity)|secretly (?:an?|the)?\s*(?:immortal|master|invincible)|useless|hides? (?:his|her|their) power|immortal|kung fu|invincible|legendary master", full))
     misread = bool(re.search(r"useless|coward|trash|humiliat\w*|mock(?:ed|s|ing)?|look(?:ed|s)? down|underestimat\w*|divorce\w*|disrespect\w*", full))
     if not (labor and hidden_power and misread):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
@@ -80,10 +80,10 @@ def evaluate_humble_labor_hidden_power_integrity(
             re.search(r"arrest|court|expos\w*|defeat|apolog\w*|confess|lose|ruin|justice|evidence|proof|accountability", late)
         ),
         "ending_values_chosen_ordinary_home_or_dignified_autonomy": bool(
-            re.search(r"simple farmer|content living|farm work|chosen ordinary|dignified autonomy|walked away|key to (?:the )?home|free choice|independent life|ordinary home", late)
+            re.search(r"simple farmer|content living|farm work|chosen ordinary|go(?:es)? back to (?:cook\w*|farm\w*|care\w*|clean\w*)|dignified autonomy|walked away|key to (?:the )?home|free choice|independent life|ordinary home", late)
         ),
         "service_identity_survives_after_status_reveal": bool(
-            re.search(r"still (?:cook\w*|farm\w*|care\w*|clean\w*|protect\w*)|returns? to (?:the )?(?:farm|kitchen|home|work)|continues? (?:cook\w*|farm\w*|care\w*|clean\w*)|simple farmer|ordinary home care|ordinary labor|ordinary labour", late)
+            re.search(r"still (?:cook\w*|farm\w*|care\w*|clean\w*|protect\w*)|returns? to (?:the )?(?:farm|kitchen|home|work)|continues? (?:cook\w*|farm\w*|care\w*|clean\w*)|simple farmer|ordinary home care|go(?:es)? back to (?:cook\w*|farm\w*|care\w*|clean\w*)|ordinary labor|ordinary labour", late)
         ),
     }
     missing = [k for k, v in checks.items() if not v]
