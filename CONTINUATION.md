@@ -74,3 +74,9 @@ Committed in `d984302b9a1fe30dfd53a2f30190072c2912b023`: SeoulFate procedural-ev
 - Videos analyzed end-to-end with contact sheets/subtitles: hit `1CWrxsVxfUM`, medium `mDwMmlc0yJk`, low `mLKolnzGaU0`.
 - Key doctrine: procedural-evidence romance. Low upload is strong writing/procedural craft despite low views; do not treat low discovery as weak-writing evidence.
 - Evidence artifacts are committed under `evidence/media/`, `data/processed/`, `data/raw/piped/`, `data/raw/thumbnails/seoulfate/`.
+
+## Additional priority after SeoulFate
+
+Latest verified pushed commit is now `45f7b3eacf42ac33c49c2422008324608c60b618` (`Update continuation checkpoint`). After rotation, Windows loose refs for the branch and remote branch were zero-filled again; both were repaired non-destructively to `d984302b9a1fe30dfd53a2f30190072c2912b023` before committing. Always verify with `git cat-file` and rewrite broken refs non-destructively.
+
+Next high-value research direction: deepen sound-design and audiovisual rhythm analysis. Current media profiles cover visual/contact-sheet/dialogue evidence, but the user explicitly asked for exceptional depth in sound design and retention. Prioritize building or extending audio-event analysis: music presence/energy shifts, silence, dialogue density, emotional transitions, loudness contour, and synchronization with reveals/reversals. Use already-downloaded hit/low pairs before downloading more videos.
