@@ -8045,3 +8045,24 @@ def test_fingerprint_anthology_modules(tmp_path):
     assert pair['opening_module_shared'] is True
     assert pair['packaging_hypothesis']=='shared opening module'
     assert pair['distinct_shared_long_lines']==2
+
+
+def test_hidden_company_institutional_reversal_integrity():
+    from studio.hidden_company_institutional_reversal_integrity import evaluate_hidden_company_institutional_reversal_integrity as ev
+    good={
+      'logline':'A hidden owner enters a company interview and says judge my work before status.',
+      'conflict':'Vendor fraud, duplicate invoices, conflict of interest, blacklist and retaliation abuse process.',
+      'ending':'Independent audit and forensic evidence packet lead to board referral, restitution, corrected invoice, transparent hiring, whistleblower protections, appeal process, employee dignity and procedural fairness. Ownership reveal does not erase misconduct; no automatic forgiveness, still accountable. Date only after trust must be rebuilt, no favors and no special treatment. Diana defends independent review before learning ownership.'
+    }
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert all(out['checks'].values()), out['warnings']
+
+    bad={'logline':'A hidden owner enters a company interview.','conflict':'A rude manager causes conflict of interest.','ending':'The ownership reveal erases everything and romance starts immediately.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['independent_review_or_audit_drives_truth']
+    assert not out['checks']['power_final_use_protects_employee_dignity_and_fair_process']
+
+    neutral={'logline':'A hidden dragon cares for a forest community.'}
+    assert ev(neutral,{},[])['applies'] is False

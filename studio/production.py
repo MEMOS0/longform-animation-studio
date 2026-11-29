@@ -119,6 +119,7 @@ from .service_dignity_institutional_repair_integrity import evaluate_service_dig
 from .anonymous_care_economic_dignity_integrity import evaluate_anonymous_care_economic_dignity_integrity
 from .cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity
 from .vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity
+from .hidden_company_institutional_reversal_integrity import evaluate_hidden_company_institutional_reversal_integrity
 from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
@@ -489,6 +490,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "anonymous_care_economic_dignity_integrity": evaluate_anonymous_care_economic_dignity_integrity(premise, architecture, scenes),
         "cross_world_object_exchange_integrity": evaluate_cross_world_object_exchange_integrity(premise, architecture, scenes),
         "vampire_visibility_oath_coexistence_integrity": evaluate_vampire_visibility_oath_coexistence_integrity(premise, architecture, scenes),
+        "hidden_company_institutional_reversal_integrity": evaluate_hidden_company_institutional_reversal_integrity(premise, architecture, scenes),
         "public_humiliation_repair_autonomy_integrity": evaluate_public_humiliation_repair_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
