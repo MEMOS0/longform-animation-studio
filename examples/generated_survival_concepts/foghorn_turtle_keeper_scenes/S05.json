@@ -8,10 +8,29 @@
   "turn": "the protagonist finds survivors, victims, or an ancient leatherback turtle carrying moss and shell scars trapped inside the predator's web/nest/territory",
   "protagonist_decision": "escape alone or turn back toward the predator center with a rescue obligation",
   "subtext": "Escape without rescue would repeat the original guilt wound.",
+  "meaning_carrier": {
+    "object_or_space": "bent brass foghorn valve key",
+    "opening_meaning": "the key is a maintenance tool Noor uses as routine maintenance before the wreck",
+    "closing_reversal": "the same key opens the foghorn line that drives the crab into the tide gate and frees trapped passengers",
+    "final_sequence_use": "the object operates the final light/sound/trap mechanism before the rescued group reaches the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home"
+  },
+  "character_psychology": {
+    "mask_pressure": "public mask collapses under accusation",
+    "misbelief_test": "silence feels safer than exposing the vulnerable anchor",
+    "defensive_behavior": "tries to absorb punishment alone",
+    "change_seed": "protects truth without surrendering the vulnerable anchor"
+  },
   "visual_action": {
     "first_image": "the nest/cave interior opens as a living map of victims, webs, shells, cages, tunnels, or root-like structures",
-    "face_reaction": "the protagonist's expression shifts from tender fear toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect",
+    "vertical_composition": "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level",
+    "lighting_color_design": {
+      "key_light": "harsh public/exposure light flattens the accused or protective body",
+      "color_temperature": "overbright public color against shadowed witness or vulnerable anchor",
+      "contrast": "maximum public contrast",
+      "visibility_motivation": "humiliation, attack, accusation, or exposure",
+      "final_light_change": "the decisive proof/object/vulnerable body stays visible at low or marginalized level"
+    },
     "final_image": "Noor sees survivors and an ancient leatherback turtle carrying moss and shell scars alive but trapped, then withdraws before the predator cycle returns"
   },
   "dialogue_design": {
@@ -54,14 +73,16 @@
         "line": "They're alive. We save them.",
         "action": "Noor counts the trapped bodies and turns back toward the nest entrance",
         "subtext": "escape becomes rescue through choice",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "terse occupational protection: position, path, light, line, mechanism, and who must move now; no speeches about bravery",
+        "withheld_need": "repair the guilt of escape by protecting others without turning control into ownership",
+        "power_move": "turns escape back into rescue after counting living captives",
+        "listening_response": "answers the discovery of breathing trapped bodies rather than the abstract desire to survive",
         "delivery": "whispered, hard",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
-        "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
+        "status_shift": "escape competence becomes rescue obligation",
+        "room_sound": "muffled bodies, web/cave resonance, distant predator rhythm, and the protagonist's stopped breath carry recognition"
       }
     ],
-    "scene_rhythm": "visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
+    "scene_rhythm": "slow the public rupture enough for shame/exposure to become bodily, then cut on protective choice; visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
     "rewrite_directives": [
       "write objectives that remain understandable with sound off",
       "use creature behavior, terrain, tools, animal reaction, and occupational action instead of exposition",
@@ -70,13 +91,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "sparse_reconsolidation",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "muffled living bodies, web/cave resonance, distant predator rhythm, dripping or structural creaks, suppressed breath",
     "silence_or_negative_space": "the protagonist's realization lands in near silence before the rescue decision",
     "motif": "bent brass foghorn valve key clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: an injured seabird chick tangled in radio wire guides or warns without becoming a magical solution",
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist slows down to free, feed, warm, or protect an injured seabird chick tangled in radio wire even though the predator may still be near — while the unanswered question remains: why is the animal leading her toward danger instead of away from it?",
     "exit_hook": "can she return with a plan before the predator comes back?"
   },
   "failure_checks": [

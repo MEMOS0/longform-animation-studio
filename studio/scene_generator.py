@@ -48,9 +48,9 @@ SUBTEXT = [
 ]
 
 
-def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index: int) -> dict[str, Any]:
+def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index: int, previous_sequence: dict[str, Any] | None = None) -> dict[str, Any]:
     object_name = premise.get("meaning_carrier", {}).get("object_or_space", "inherited object")
-    motif = premise.get("meaning_carrier", {}).get("sensory_signature", "a restrained tactile sound motif")
+    motif = premise.get("meaning_carrier", {}).get("sensory_signature") or f"{object_name} contact, material resonance, and restrained breath"
     visual = sequence.get("visual_setpiece", "a status space under pressure")
     turn = sequence.get("turn", "the power balance changes")
     clue = sequence.get("new_capability_or_clue", "a new clue or capability appears")
@@ -69,9 +69,41 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         ["I choose the room, the witnesses, and the questions.", "If you want forgiveness, change what you do before you ask for trust.", "Give me back the proof and I will show you the truth."],
         ["This floor is not punishment anymore. Everyone sits by choice.", "I refuse revenge without repair.", "We save the legacy by opening the doors, not by becoming the cage."],
     ]
+    lighting_designs = [
+        {"key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable", "color_temperature": "cold/neutral public light with one small warm or saturated object glint", "contrast": "hard vertical contrast", "visibility_motivation": "status spectacle and exposure", "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"},
+        {"key_light": "lower practical/work light moves closer to hand, body, shelter, or care labor", "color_temperature": "cold edges warmed only by chosen labor or protection", "contrast": "softening horizontal contrast", "visibility_motivation": "work and care must remain practically visible", "final_light_change": "object/body contact becomes easier to read without romanticizing scarcity"},
+        {"key_light": "institutional, mechanical, or territorial light cuts across the previous warmth", "color_temperature": "cool institutional or hostile tones interrupted by the object's/material's identifying color", "contrast": "broken contrast and interrupted sightlines", "visibility_motivation": "control systems trying to make competence illegible", "final_light_change": "the identifying mark or material trace becomes readable through a narrow beam"},
+        {"key_light": "task lighting follows hands, tools, movement, or creature response rather than heroic faces", "color_temperature": "mixed work colors, neither glamorous nor uniformly dark", "contrast": "competence pools against door/lock/predator/authority shadow", "visibility_motivation": "procedure and risk must be spatially legible", "final_light_change": "a completed action or proof detail remains visible as control interrupts the space"},
+        {"key_light": "harsh public/exposure light flattens the accused or protective body", "color_temperature": "overbright public color against shadowed witness or vulnerable anchor", "contrast": "maximum public contrast", "visibility_motivation": "humiliation, attack, accusation, or exposure", "final_light_change": "the decisive proof/object/vulnerable body stays visible at low or marginalized level"},
+        {"key_light": "forensic side light rakes across objects, records, terrain, mechanisms, or witnesses", "color_temperature": "alternating cool evidence light and warmer care/craft practicals", "contrast": "layered investigative contrast", "visibility_motivation": "proof assembly and causal linkage", "final_light_change": "independent proof elements align in one readable visual path"},
+        {"key_light": "controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable", "color_temperature": "restrained near-monochrome with one recurring warm/cold motif color", "contrast": "quiet narrowed contrast", "visibility_motivation": "reconsolidation and irreversible choice", "final_light_change": "the decisive object/proof/relationship remains visible without triumph lighting"},
+        {"key_light": "the opening hostile public light returns but is reorganized by shared action and open access", "color_temperature": "the original cold/public palette transformed by warm communal, free, or environmental light", "contrast": "horizontal shared contrast replaces vertical spectacle", "visibility_motivation": "restoration, return, consent, or communal consequence", "final_light_change": "the opening shadow/glare becomes shared visibility rather than erasing the cost"},
+    ][index - 1]
     key_lines = line_options[index - 1]
     first_image_override = None
     final_image_override = None
+    generic_face_reactions = [
+        "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
+        "her jaw tightens while her hands continue the practical task instead of pleading for permission",
+        "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders",
+        "her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion",
+        "her face freezes under accusation or threat, then turns toward the person or creature she can still protect",
+        "her eyes move between object, record, witness, and space as separate facts become one proof chain",
+        "grief reaches her eyes without collapse; she keeps the decisive object or path visible and waits for others to choose",
+        "her face unguards into tired recognition as bodies, work, or movement become chosen rather than forced",
+    ]
+    generic_verticals = [
+        "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
+        "horizontal labor, care, shelter, or threshold surfaces answer the opening hierarchy with shared practical ground",
+        "institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen",
+        "doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence",
+        "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level",
+        "proof, objects, bodies, and material traces spread across horizontal surfaces rather than heroic elevation",
+        "the original arena returns, but the protagonist controls distance, timing, placement, and who may enter the sightline",
+        "vertical hierarchy resolves into shared ground, open thresholds, free movement, or communal work rather than triumphant elevation",
+    ]
+    face_reaction_override = generic_face_reactions[index - 1]
+    vertical_override = generic_verticals[index - 1]
     sound_override = None
     spoken_exchange = []
     scene_rhythm = "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation"
@@ -154,7 +186,18 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             (resource_texture + " open into communal rhythm while the original public-humiliation sound returns transformed", "the ending motif resolves because home, consent, and shared survival are visible, not because the score insists they are resolved"),
         ]
         negative_space, music_function = creature_sound[index - 1]
+        sound_mode_intents = [
+            "mixed",
+            "dialogue_forward",
+            "mixed",
+            "dialogue_forward",
+            "dialogue_forward",
+            "mixed",
+            "sparse_reconsolidation",
+            "mixed",
+        ]
         sound_override = {
+            "mode_intent": sound_mode_intents[index - 1],
             "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
             "music_function": music_function,
             "silence_or_negative_space": negative_space,
@@ -186,6 +229,57 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         spoken_exchange = social_materials["spoken_exchange"]
         scene_rhythm = social_materials["scene_rhythm"]
         rewrite_directives = social_materials["rewrite_directives"]
+        social_modes = ["dialogue_forward", "dialogue_forward", "dialogue_forward", "mixed", "dialogue_forward", "mixed", "sparse_reconsolidation", "mixed"]
+        social_music = [
+            "no heroic score yet; public laughter and room geometry must expose the status ritual before music comments",
+            "a small labor rhythm may form only after shelter becomes work rather than charity",
+            "institutional murmur and license language interrupt craft texture; music stays restrained",
+            "a competent work pulse is interrupted by doors, locks, and institutional silence rather than becoming montage wallpaper",
+            "music withholds resolution during accusation so public shame remains bodily and spatial",
+            "investigation rhythm is tactile and procedural; paper, measurement, witness movement, and object contact replace battle scoring",
+            "a restrained care motif may answer earlier kindness but must not become triumph before restitution",
+            "the original humiliation rhythm returns transformed into communal labor/meal rhythm because access and conduct have changed",
+        ]
+        sound_override = {
+            "mode_intent": social_modes[index - 1],
+            "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+            "music_function": social_music[index - 1],
+            "silence_or_negative_space": sound,
+            "motif": motif,
+        }
+        social_final_images = [
+            f"she closes a protective hand around {object_name} while the audience above misreads labor as shame",
+            f"{object_name} moves from hidden inheritance onto the shared work surface as shelter becomes labor rather than charity",
+            f"she turns {object_name} toward the light, exposing a maker's mark while the punishment lesson fails to erase it",
+            f"she uses {object_name} to complete the repair as institutional witnesses record control instead of competence",
+            f"{object_name} slides into public view while she shields the vulnerable witness instead of protecting her own image",
+            f"{object_name} is measured beside independent records, changing from private memory into forensic proof",
+            f"she places {object_name} openly before the same audience and steps back rather than claiming ownership of the truth",
+            f"{object_name} remains in use on the communal work surface as the former punishment floor becomes chosen shared space",
+        ]
+        social_faces = [
+            "her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces",
+            "her jaw tightens at charity language while her hands keep working rather than pleading",
+            "her gaze catches the object mark and holds there while fear stays visible in her shoulders",
+            "her breath shortens when control interrupts the repair, but her fingers finish the exact motion",
+            "her face freezes under accusation, then turns toward the witness she can still protect",
+            "her eyes move from object to record to witness as separate facts become one proof chain",
+            "tears reach her eyes without collapse; she keeps the object visible and waits for others to choose",
+            "her face unguards into tired recognition as people sit or work by choice around her",
+        ]
+        social_verticals = [
+            "status height stays above the grease-pit floor, but the vulnerable figures remain larger in the moral foreground",
+            "table height and doorway control are answered by hands working on the same horizontal surface",
+            "the institution's aisle and podium compress the object lesson while witness sightlines quietly widen",
+            "office doors, locks, and raised authority frames interrupt but cannot fully contain the bench-level repair",
+            "the audience circle closes around the accused body while the object remains visible at floor level",
+            "proof spreads across horizontal benches, ledgers, windows, and doorways rather than heroic elevation",
+            "the original audience geometry returns, but the protagonist controls placement, distance, and timing",
+            "vertical status collapses into shared floor-level labor, meal space, and open access routes",
+        ]
+        final_image_override = social_final_images[index - 1]
+        face_reaction_override = social_faces[index - 1]
+        vertical_override = social_verticals[index - 1]
     if transformation_materials:
         key_lines = transformation_materials["key_lines"]
         spoken_exchange = transformation_materials["spoken_exchange"]
@@ -193,6 +287,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         rewrite_directives = transformation_materials["rewrite_directives"]
         first_image_override = transformation_materials["first_image"]
         final_image_override = transformation_materials["final_image"]
+        sound_override = transformation_materials.get("sound_override")
     if premise.get("channel_contract") == "compressed_creature_survival":
         survival_materials = compressed_survival_scene_materials(premise, index)
         key_lines = survival_materials["key_lines"]
@@ -216,6 +311,31 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         power_start = transformation_materials["power_start"]
         power_end = transformation_materials["power_end"]
         subtext = transformation_materials["subtext"]
+
+    rhythm_prefixes = [
+        "enter inside the status/threat procedure before exposition and let protection become spatial",
+        "compress care into repeatable labor or shelter behavior rather than gratitude speeches",
+        "let retaliation interrupt the bond rhythm and force proof/object rules into action",
+        "alternate competence procedure with institutional obstruction so skill becomes dangerous visibly",
+        "slow the public rupture enough for shame/exposure to become bodily, then cut on protective choice",
+        "shift into investigation/preparation rhythm where each proof or tool layer changes capability",
+        "thin the pace into reconsolidation and consent before the public reversal",
+        "return to the opening arena with transformed spacing, communal consequence, and no sequel-bait tail",
+    ]
+    scene_rhythm = rhythm_prefixes[index - 1] + "; " + scene_rhythm
+
+    psychology_by_index = [
+        ("public competence mask is pressured by humiliation", "accepting help feels like surrendering control", "hides danger and solves the first threat alone", "protects before knowing whether protection is safe"),
+        ("self-reliance is tested by shelter/work", "help appears possible but is misread as debt or control", "tries to pay immediately or refuse care", "accepts work/boundary without surrendering dignity"),
+        ("composure is tested by renewed extraction", "control feels safer than trust", "controls proof, creature, or access instead of asking for help", "chooses protection even when control becomes costly"),
+        ("competence becomes visible and therefore dangerous", "competence must be hidden or it will be stolen", "keeps proof close and under-explains to allies", "lets one witness verify the work"),
+        ("public mask collapses under accusation", "silence feels safer than exposing the vulnerable anchor", "tries to absorb punishment alone", "protects truth without surrendering the vulnerable anchor"),
+        ("self-reliance becomes insufficient", "help still feels like loss of authorship", "accepts help only after controlling every term", "shares part of the proof process while keeping agency"),
+        ("control must give way to trust", "winning alone feels safer than repair", "wants confession/victory before restitution", "waits for consent and makes restitution precede trust"),
+        ("the old mask is no longer needed", "safety no longer requires possession", "the final temptation is control, revenge, or ownership", "opens/shares the space and lets belonging remain chosen"),
+    ]
+    mask_pressure, misbelief_test, defensive_behavior, change_seed = psychology_by_index[index - 1]
+
     return {
         "scene_id": f"S{index:02d}",
         "time_range": sequence.get("time_range", "0-0 minutes"),
@@ -226,10 +346,18 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         "turn": turn,
         "protagonist_decision": sequence.get("protagonist_choice", "act despite social cost"),
         "subtext": subtext,
+        "meaning_carrier": premise.get("meaning_carrier", {}),
+        "character_psychology": {
+            "mask_pressure": mask_pressure,
+            "misbelief_test": misbelief_test,
+            "defensive_behavior": defensive_behavior,
+            "change_seed": change_seed,
+        },
         "visual_action": {
             "first_image": first_image,
-            "face_reaction": f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
-            "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+            "face_reaction": face_reaction_override or f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
+            "vertical_composition": vertical_override or "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+            "lighting_color_design": lighting_designs,
             "final_image": final_image,
         },
         "dialogue_design": {
@@ -243,13 +371,18 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "rewrite_directives": rewrite_directives,
         },
         "sound_design": {
+            "mode_intent": (sound_override or {}).get("mode_intent", ""),
             "dialogue_priority": (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture"),
             "music_function": (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension"),
             "silence_or_negative_space": (sound_override or {}).get("silence_or_negative_space", sound),
             "motif": (sound_override or {}).get("motif", motif),
         },
         "edit_hook": {
-            "entry_hook": f"enter on the immediate consequence of the previous turn: {relationship}",
+            "entry_hook": (
+                f"enter inside {visual}; establish {object_name}, power geography, and the cost of attention before explanation"
+                if index == 1 or not previous_sequence
+                else f"enter on the visible consequence of the prior turn — {previous_sequence.get('turn', 'the power balance changed')} — while the unanswered question remains: {previous_sequence.get('retention_hook', 'what will this cost?')}"
+            ),
             "exit_hook": hook,
         },
         "failure_checks": [
@@ -262,7 +395,12 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
 
 
 def generate_scenes(premise: dict[str, Any], architecture: dict[str, Any]) -> list[dict[str, Any]]:
-    return [scene_from_sequence(seq, premise, i + 1) for i, seq in enumerate(architecture.get("sequences", []))]
+    scenes = []
+    previous = None
+    for i, seq in enumerate(architecture.get("sequences", [])):
+        scenes.append(scene_from_sequence(seq, premise, i + 1, previous))
+        previous = seq
+    return scenes
 
 
 def write_scenes(premise_path: Path, architecture_path: Path, output_dir: Path) -> list[dict[str, Any]]:

@@ -1,0 +1,27 @@
+{
+  "evidence_class": "manual_package_format_classification",
+  "warning": "Classification prevents category errors; it is not performance evidence.",
+  "items": [
+    {
+      "video_id": "El79AEZDO90",
+      "classification": "compressed_horizontal_standalone_story",
+      "orientation": "horizontal_640x360",
+      "duration_seconds": 1485,
+      "basis": "single continuous fashion-authorship plot with closure; no episode/season compilation markers"
+    },
+    {
+      "video_id": "Wf7ABZw-AH4",
+      "classification": "compressed_horizontal_standalone_story",
+      "orientation": "horizontal_640x360",
+      "duration_seconds": 3041,
+      "basis": "single continuous inheritance/land-lease plot with closure; no episode/season compilation markers"
+    },
+    {
+      "video_id": "a8kR-u1SilY",
+      "classification": "compressed_horizontal_standalone_story",
+      "orientation": "horizontal_640x360",
+      "duration_seconds": 1139,
+      "basis": "single continuous HOA ordinance reversal with closure; no episode/season compilation markers"
+    }
+  ]
+}

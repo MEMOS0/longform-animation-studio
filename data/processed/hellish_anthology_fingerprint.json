@@ -1,0 +1,180 @@
+{
+  "evidence_tier": 2,
+  "evidence_warning": "Subtitle-derived exact-text packaging evidence; inspect media before treating a package/module split as confirmed.",
+  "videos": [
+    {
+      "video_id": "OrHIALkIwFQ",
+      "cue_count": 554
+    },
+    {
+      "video_id": "X7LoBQ4Apf0",
+      "cue_count": 691
+    },
+    {
+      "video_id": "kgTkdSZTKpQ",
+      "cue_count": 589
+    },
+    {
+      "video_id": "9-mlcnxWyGE",
+      "cue_count": 397
+    }
+  ],
+  "pairs": [
+    {
+      "a": "OrHIALkIwFQ",
+      "b": "X7LoBQ4Apf0",
+      "shared_long_line_instances": 276,
+      "distinct_shared_long_lines": 276,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 153,
+          "a_start": 3.9,
+          "a_end": 585.197,
+          "b_start": 3.9,
+          "b_end": 585.197,
+          "time_offset_seconds": 0.0,
+          "sample_line": "save yourself the humiliation upstairs"
+        },
+        {
+          "cue_count": 49,
+          "a_start": 797.299,
+          "a_end": 976.301,
+          "b_start": 797.399,
+          "b_end": 976.301,
+          "time_offset_seconds": 0.1,
+          "sample_line": "she rejected qualified candidates"
+        },
+        {
+          "cue_count": 28,
+          "a_start": 615.698,
+          "a_end": 719.698,
+          "b_start": 615.698,
+          "b_end": 719.698,
+          "time_offset_seconds": 0.0,
+          "sample_line": "before we begin i need to report"
+        },
+        {
+          "cue_count": 25,
+          "a_start": 985.402,
+          "a_end": 1095.602,
+          "b_start": 985.402,
+          "b_end": 1095.702,
+          "time_offset_seconds": 0.0,
+          "sample_line": "he used to do anything for me"
+        },
+        {
+          "cue_count": 17,
+          "a_start": 730.998,
+          "a_end": 793.199,
+          "b_start": 730.998,
+          "b_end": 793.199,
+          "time_offset_seconds": 0.0,
+          "sample_line": "preserve recruitment records vendor"
+        }
+      ],
+      "opening_module_shared": true,
+      "packaging_hypothesis": "shared opening module"
+    },
+    {
+      "a": "OrHIALkIwFQ",
+      "b": "kgTkdSZTKpQ",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "OrHIALkIwFQ",
+      "b": "9-mlcnxWyGE",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "X7LoBQ4Apf0",
+      "b": "kgTkdSZTKpQ",
+      "shared_long_line_instances": 96,
+      "distinct_shared_long_lines": 95,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 10,
+          "a_start": 2317.716,
+          "a_end": 2350.017,
+          "b_start": 1196.403,
+          "b_end": 1231.505,
+          "time_offset_seconds": -1121.31,
+          "sample_line": "ms bennett mr dean wants to see you"
+        },
+        {
+          "cue_count": 9,
+          "a_start": 2496.518,
+          "a_end": 2521.318,
+          "b_start": 1375.206,
+          "b_end": 1400.006,
+          "time_offset_seconds": -1121.31,
+          "sample_line": "mine what are you doing here"
+        },
+        {
+          "cue_count": 8,
+          "a_start": 2154.314,
+          "a_end": 2190.014,
+          "b_start": 1032.902,
+          "b_end": 1068.702,
+          "time_offset_seconds": -1121.41,
+          "sample_line": "10 for some advice about life"
+        },
+        {
+          "cue_count": 8,
+          "a_start": 2551.318,
+          "a_end": 2578.82,
+          "b_start": 1430.006,
+          "b_end": 1457.506,
+          "time_offset_seconds": -1121.31,
+          "sample_line": "pay every bennett invoice for goods"
+        },
+        {
+          "cue_count": 7,
+          "a_start": 2354.317,
+          "a_end": 2377.517,
+          "b_start": 1233.005,
+          "b_end": 1256.205,
+          "time_offset_seconds": -1121.31,
+          "sample_line": "call the three customers who asked to"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "reused module/fragment"
+    },
+    {
+      "a": "X7LoBQ4Apf0",
+      "b": "9-mlcnxWyGE",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "kgTkdSZTKpQ",
+      "b": "9-mlcnxWyGE",
+      "shared_long_line_instances": 1,
+      "distinct_shared_long_lines": 1,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 1835.71,
+          "a_end": 1838.312,
+          "b_start": 1395.746,
+          "b_end": 1400.186,
+          "time_offset_seconds": -439.96,
+          "sample_line": "what are you doing here"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    }
+  ]
+}

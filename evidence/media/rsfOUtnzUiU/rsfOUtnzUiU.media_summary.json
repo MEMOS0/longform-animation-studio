@@ -1,0 +1,72 @@
+{
+  "video_id": "rsfOUtnzUiU",
+  "probe": {
+    "duration": 1741.380499,
+    "size": 121253531,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\rsfOUtnzUiU\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\rsfOUtnzUiU\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\rsfOUtnzUiU\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\rsfOUtnzUiU\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\rsfOUtnzUiU\\contact_sheets\\contact_004.jpg"
+  ],
+  "seconds_indexed": 1741,
+  "shot_count": 54,
+  "shot_length_mean_seconds": 32.24074074074074,
+  "shot_length_median_seconds": 14.0,
+  "shot_length_p90_seconds": 91.50000000000001,
+  "visual_motion_mean": 0.1398174176324268,
+  "visual_brightness_mean": 0.3846967815582537,
+  "dialogue_cues": 687,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 572.397,
+      "text": "Ladies and gentlemen, may I introduce"
+    },
+    "first_power_or_identity_language": {
+      "time": 25.2,
+      "text": "Oh my god, are you still cleaning?"
+    },
+    "first_care_or_belonging_language": {
+      "time": 38.1,
+      "text": "skincare routine took forever."
+    },
+    "dialogue_words_per_minute": [
+      90,
+      89,
+      138,
+      126,
+      93,
+      73,
+      72,
+      87,
+      89,
+      80,
+      96,
+      98,
+      94,
+      93,
+      117,
+      93,
+      103,
+      85,
+      89,
+      105,
+      64,
+      124,
+      93,
+      67,
+      109,
+      110,
+      126,
+      116,
+      81
+    ],
+    "cue_count": 687
+  }
+}

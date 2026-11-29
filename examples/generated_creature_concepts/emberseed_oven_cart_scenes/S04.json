@@ -8,10 +8,29 @@
   "turn": "the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature",
   "protagonist_decision": "protect the creature's consent even when selling it would solve the economic wound",
   "subtext": "Competence threatens people whose power depends on others remaining illegible.",
+  "meaning_carrier": {
+    "object_or_space": "blackened brass oven key",
+    "opening_meaning": "the key is dismissed as scrap because the guild removed her mother's maker mark",
+    "closing_reversal": "the key opens the sealed oven ledger wall and proves the license was stolen",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal or work ritual in the ash floor converted into a communal dawn bakery where guild and non-guild families eat together"
+  },
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
   "visual_action": {
     "first_image": "the protagonist repairs a small oven fault while guild/customer witnesses watch",
-    "face_reaction": "the protagonist's expression shifts from confidence toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion",
+    "vertical_composition": "doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence",
+    "lighting_color_design": {
+      "key_light": "task lighting follows hands, tools, movement, or creature response rather than heroic faces",
+      "color_temperature": "mixed work colors, neither glamorous nor uniformly dark",
+      "contrast": "competence pools against door/lock/predator/authority shadow",
+      "visibility_motivation": "procedure and risk must be spatially legible",
+      "final_light_change": "a completed action or proof detail remains visible as control interrupts the space"
+    },
     "final_image": "she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale"
   },
   "dialogue_design": {
@@ -58,11 +77,11 @@
         "subtext": "competence is dangerous to the authority because it exposes whom the system actually depends on",
         "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
         "withheld_need": "preserve control over the resource and prevent the protagonist's competence from exposing dependence on her",
-        "power_move": "coercive exclusion or institutional demand",
-        "listening_response": "answers the immediate resource/status threat before anyone can explain the larger conflict",
-        "delivery": "clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
-        "status_shift": "authority controls the threshold, crowd, or paperwork",
-        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body"
+        "power_move": "license gatekeeping against competence; coercive exclusion or institutional demand",
+        "listening_response": "license procedure answers competence with exclusion; answers the immediate resource/status threat before anyone can explain the larger conflict",
+        "delivery": "clipped license challenge; clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
+        "status_shift": "licensing owns the public definition of competence; authority controls the threshold, crowd, or paperwork",
+        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; repair tools, oven seam, and witness murmur"
       },
       {
         "beat": "witness_objection",
@@ -72,11 +91,11 @@
         "subtext": "the witness is not defending the protagonist emotionally; they are defending results they personally verified",
         "voice_signature": "observed evidence: what was seen, measured, timed, or personally verified; no thematic explanation",
         "withheld_need": "tell the truth while minimizing retaliation or public exposure",
-        "power_move": "reasonable protective objection that makes the safe betrayal legible",
-        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
-        "delivery": "low, urgent, close-mic; advice sounds practical rather than thematic",
-        "status_shift": "fear moves from public punishment into relational and bodily cost",
-        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty"
+        "power_move": "verification caution before public defense; reasonable protective objection that makes the safe betrayal legible",
+        "listening_response": "the objection answers enthusiasm with verification discipline; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "measured witness caution; low, urgent, close-mic; advice sounds practical rather than thematic",
+        "status_shift": "verified work begins to counter institutional status; fear moves from public punishment into relational and bodily cost",
+        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; repair tools, oven seam, and witness murmur"
       },
       {
         "beat": "protagonist_decision",
@@ -86,11 +105,11 @@
         "subtext": "the protagonist asks for evidence to be tested rather than asking to be believed",
         "voice_signature": "short embodied refusal or acceptance of cost: what she will do with her hands now, not abstract courage",
         "withheld_need": "survive without becoming complicit in the ownership system that victimized her",
-        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
-        "listening_response": "answers the objection by changing behavior, not by winning the argument",
-        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
-        "status_shift": "the protagonist accepts cost and takes moral initiative",
-        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice"
+        "power_move": "demand proof testing rather than belief; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers suspicion by inviting a test; answers the objection by changing behavior, not by winning the argument",
+        "delivery": "steady procedural challenge; quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she shifts the conflict from belief to proof; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; repair tools, oven seam, and witness murmur"
       },
       {
         "beat": "evidence_or_cost",
@@ -100,14 +119,14 @@
         "subtext": "the infrastructure itself becomes a witness that contradicts institutional authorship",
         "voice_signature": "observed evidence: what was seen, measured, timed, or personally verified; no thematic explanation",
         "withheld_need": "tell the truth while minimizing retaliation or public exposure",
-        "power_move": "material proof or irreversible cost escapes verbal control",
-        "listening_response": "the final speaker reacts to what the room/object/creature has made undeniable",
-        "delivery": "observational and restrained; do not explain the meaning after the image proves it",
-        "status_shift": "truth, personhood, or proof becomes publicly harder to erase",
-        "room_sound": "object resonance, creature response, and negative space carry the reversal"
+        "power_move": "infrastructure contradicts the ledger; material proof or irreversible cost escapes verbal control",
+        "listening_response": "the witness reacts to physical/infrastructure contradiction; the final speaker reacts to what the room/object/creature has made undeniable",
+        "delivery": "measured forensic contradiction; observational and restrained; do not explain the meaning after the image proves it",
+        "status_shift": "the ledger loses authority over fact; truth, personhood, or proof becomes publicly harder to erase",
+        "room_sound": "object resonance, creature response, and negative space carry the reversal; repair tools, oven seam, and witness murmur"
       }
     ],
-    "scene_rhythm": "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation",
+    "scene_rhythm": "alternate competence procedure with institutional obstruction so skill becomes dangerous visibly; procedural challenge; competence is tested through work and witness verification; end with infrastructure contradicting the ledger",
     "rewrite_directives": [
       "keep every turn short enough to be interrupted by movement, crowd noise, or creature reaction",
       "make each answer respond to the previous speaker's concrete pressure rather than restating theme",
@@ -116,13 +135,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "dialogue_forward",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
     "music_function": "use sound interruptions to show the antagonist converting competence into threat",
     "silence_or_negative_space": "practical repair textures and system mechanics carry competence; guild/customer murmur interrupts rhythm",
     "motif": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: a minor worker/witness notices a detail that later becomes evidence",
+    "entry_hook": "enter on the visible consequence of the prior turn — the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input — while the unanswered question remains: how much suffering is the system willing to monetize before witnesses understand it?",
     "exit_hook": "will the audience see the trap before the protagonist does?"
   },
   "failure_checks": [

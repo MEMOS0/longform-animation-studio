@@ -2,42 +2,38 @@
   {
     "shot_id": "S06_DS001",
     "scene_id": "S06",
-    "timecode": "0.00-18.06",
-    "duration_seconds": 18.06,
+    "timecode": "0.00-16.27",
+    "duration_seconds": 16.27,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; Noor crawls through the stranded ferry hull and the lighthouse foghorn/lens mechanism, opens panels, pulls wires, braces doors, and tests improvised light or sound barriers. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; Noor crawls through the stranded ferry hull and the lighthouse foghorn/lens mechanism, opens panels, pulls wires, braces doors, and tests improvised light or sound barriers. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "sound rhythm turns preparation into suspense rather than montage noise",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -51,42 +47,48 @@
   {
     "shot_id": "S06_DS002",
     "scene_id": "S06",
-    "timecode": "18.06-28.90",
-    "duration_seconds": 10.84,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from guilt toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
+    "timecode": "16.27-23.60",
+    "duration_seconds": 7.32,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; Noor crawls through the stranded ferry hull and the lighthouse foghorn/lens mechanism, opens panels, pulls wires, braces doors, and tests improvised light or sound barriers; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "settle",
+    "camera_intent": "insert drift",
     "dialogue": "",
-    "audio_direction": "breath/room tone",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -100,42 +102,43 @@
   {
     "shot_id": "S06_DS003",
     "scene_id": "S06",
-    "timecode": "28.90-43.20",
-    "duration_seconds": 14.3,
+    "timecode": "23.60-36.48",
+    "duration_seconds": 12.88,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; occupational preparation and object transformation. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; occupational preparation and object transformation. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "lateral track",
     "dialogue": "",
     "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
     "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -149,42 +152,63 @@
   {
     "shot_id": "S06_DS004",
     "scene_id": "S06",
-    "timecode": "43.20-60.06",
-    "duration_seconds": 16.86,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge. Emotional action must remain readable before spectacle.",
+    "timecode": "36.48-42.99",
+    "duration_seconds": 6.51,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her eyes move between object, record, witness, and space as separate facts become one proof chain. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow tightening",
-    "dialogue": "The light can hold it. Help me keep the line open.",
-    "audio_direction": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
+    "camera_intent": "reaction insert",
+    "dialogue": "",
+    "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -198,42 +222,63 @@
   {
     "shot_id": "S06_DS005",
     "scene_id": "S06",
-    "timecode": "60.06-69.39",
-    "duration_seconds": 9.33,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "timecode": "42.99-58.18",
+    "duration_seconds": 15.19,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "macro",
-    "dialogue": "",
-    "audio_direction": "object/room texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
+    "camera_intent": "slow tightening",
+    "dialogue": "The light can hold it. Help me keep the line open.",
+    "audio_direction": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -247,42 +292,43 @@
   {
     "shot_id": "S06_DS006",
     "scene_id": "S06",
-    "timecode": "69.39-81.13",
-    "duration_seconds": 11.74,
+    "timecode": "58.18-66.59",
+    "duration_seconds": 8.41,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "high or low angle",
+    "camera_intent": "macro",
     "dialogue": "",
-    "audio_direction": "negative space",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -296,42 +342,48 @@
   {
     "shot_id": "S06_DS007",
     "scene_id": "S06",
-    "timecode": "81.13-96.93",
-    "duration_seconds": 15.8,
+    "timecode": "66.59-80.83",
+    "duration_seconds": 14.24,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Professional identity becomes agency when it converts wreckage into a plan.. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Professional identity becomes agency when it converts wreckage into a plan.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
     "dialogue": "",
     "audio_direction": "mechanical clicks, electrical charge, tool rhythm, metal stress, cloth movement, and brief failed-test silence",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
     "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -345,42 +397,48 @@
   {
     "shot_id": "S06_DS008",
     "scene_id": "S06",
-    "timecode": "96.93-109.28",
-    "duration_seconds": 12.34,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Noor braces the mechanism while pointing to the open path. Emotional action must remain readable before spectacle.",
+    "timecode": "80.83-88.70",
+    "duration_seconds": 7.87,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "static intimate",
-    "dialogue": "The light can hold it. Help me keep the line open.",
-    "audio_direction": "music drops before decision",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: competence becomes shared action without surrendering authorship",
+    "camera_intent": "insert or handheld detail",
+    "dialogue": "",
+    "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -394,42 +452,38 @@
   {
     "shot_id": "S06_DS009",
     "scene_id": "S06",
-    "timecode": "109.28-129.45",
-    "duration_seconds": 20.17,
-    "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge. Emotional action must remain readable before spectacle.",
+    "timecode": "88.70-99.82",
+    "duration_seconds": 11.12,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; risk noise, light, fire, or machinery that can attract the predator in order to control where it goes. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "reframe",
+    "camera_intent": "static intimate",
     "dialogue": "",
-    "audio_direction": "sound motif shifts",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "audio_direction": "music drops before decision",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -443,42 +497,53 @@
   {
     "shot_id": "S06_DS010",
     "scene_id": "S06",
-    "timecode": "129.45-143.29",
-    "duration_seconds": 13.85,
+    "timecode": "99.82-107.14",
+    "duration_seconds": 7.32,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of risk noise, light, fire, or machinery that can attract the predator in order to control where it goes. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; risk noise, light, fire, or machinery that can attract the predator in order to control where it goes; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "backward track",
+    "camera_intent": "macro",
     "dialogue": "",
-    "audio_direction": "consequence foley",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -492,42 +557,38 @@
   {
     "shot_id": "S06_DS011",
     "scene_id": "S06",
-    "timecode": "143.29-152.02",
-    "duration_seconds": 8.73,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; bent brass foghorn valve key locks into the mechanism and the first controlled test flashes/sounds through the wreck; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "timecode": "107.14-115.01",
+    "duration_seconds": 7.87,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "insert or detail",
+    "camera_intent": "witness/relationship reaction",
     "dialogue": "",
-    "audio_direction": "object/motif texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -541,42 +602,258 @@
   {
     "shot_id": "S06_DS012",
     "scene_id": "S06",
-    "timecode": "152.02-174.00",
-    "duration_seconds": 21.98,
-    "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; bent brass foghorn valve key locks into the mechanism and the first controlled test flashes/sounds through the wreck. Emotional action must remain readable before spectacle.",
+    "timecode": "115.01-127.48",
+    "duration_seconds": 12.48,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of risk noise, light, fire, or machinery that can attract the predator in order to control where it goes. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow pull-back",
-    "dialogue": "The light can hold it. Help me keep the line open.",
-    "audio_direction": "bent brass foghorn valve key clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm unresolved",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
+    "camera_intent": "backward track",
+    "dialogue": "",
+    "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S06_DS013",
+    "scene_id": "S06",
+    "timecode": "127.48-134.94",
+    "duration_seconds": 7.46,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of risk noise, light, fire, or machinery that can attract the predator in order to control where it goes; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro insert",
+    "dialogue": "",
+    "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S06_DS014",
+    "scene_id": "S06",
+    "timecode": "134.94-142.81",
+    "duration_seconds": 7.87,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; bent brass foghorn valve key locks into the mechanism and the first controlled test flashes/sounds through the wreck; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro evidence detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S06_DS015",
+    "scene_id": "S06",
+    "timecode": "142.81-154.20",
+    "duration_seconds": 11.39,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Professional identity becomes agency when it converts wreckage into a plan.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S06_DS016",
+    "scene_id": "S06",
+    "timecode": "154.20-174.00",
+    "duration_seconds": 19.8,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; bent brass foghorn valve key locks into the mechanism and the first controlled test flashes/sounds through the wreck. Emotional action must remain readable before spectacle. Lighting/color direction: key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow pull-back",
+    "dialogue": "",
+    "audio_direction": "bent brass foghorn valve key clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm unresolved",
+    "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:bent brass foghorn valve key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:bent brass foghorn valve key",
+        "asset_prompt": "bent brass foghorn valve key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [

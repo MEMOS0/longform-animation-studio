@@ -1,0 +1,72 @@
+{
+  "video_id": "d4Z-yWtYOIc",
+  "probe": {
+    "duration": 1715.954649,
+    "size": 76772619,
+    "width": 202,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\d4Z-yWtYOIc\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\d4Z-yWtYOIc\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\d4Z-yWtYOIc\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\d4Z-yWtYOIc\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\d4Z-yWtYOIc\\contact_sheets\\contact_004.jpg"
+  ],
+  "seconds_indexed": 1716,
+  "shot_count": 53,
+  "shot_length_mean_seconds": 32.37735849056604,
+  "shot_length_median_seconds": 17.0,
+  "shot_length_p90_seconds": 93.00000000000003,
+  "visual_motion_mean": 0.13914194909339045,
+  "visual_brightness_mean": 0.30149366415788514,
+  "dialogue_cues": 906,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 2.5,
+      "text": "She wouldn't have died."
+    },
+    "first_power_or_identity_language": {
+      "time": 23.7,
+      "text": "Chicago underworld's new godmother."
+    },
+    "first_care_or_belonging_language": {
+      "time": 49.2,
+      "text": "Everyone knows I love you, so they"
+    },
+    "dialogue_words_per_minute": [
+      174,
+      93,
+      167,
+      174,
+      165,
+      146,
+      148,
+      182,
+      186,
+      204,
+      208,
+      193,
+      202,
+      225,
+      200,
+      194,
+      215,
+      215,
+      191,
+      185,
+      171,
+      152,
+      178,
+      185,
+      205,
+      188,
+      174,
+      207,
+      115
+    ],
+    "cue_count": 906
+  }
+}

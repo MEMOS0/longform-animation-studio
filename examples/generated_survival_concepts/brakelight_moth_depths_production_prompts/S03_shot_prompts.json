@@ -2,42 +2,53 @@
   {
     "shot_id": "S03_DS001",
     "scene_id": "S03",
-    "timecode": "0.00-13.70",
-    "duration_seconds": 13.7,
+    "timecode": "0.00-13.99",
+    "duration_seconds": 13.99,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; a dust-blue giant moth whose wings react to light emerges at giant scale but injured, hesitant, or reactive rather than simply attacking. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; a dust-blue giant moth whose wings react to light emerges at giant scale but injured, hesitant, or reactive rather than simply attacking. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "the alliance forms in shared breathing and reduced movement rather than dialogue",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -51,42 +62,48 @@
   {
     "shot_id": "S03_DS002",
     "scene_id": "S03",
-    "timecode": "13.70-21.92",
-    "duration_seconds": 8.22,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from terror toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
+    "timecode": "13.99-20.29",
+    "duration_seconds": 6.3,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; a dust-blue giant moth whose wings react to light emerges at giant scale but injured, hesitant, or reactive rather than simply attacking; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "settle",
+    "camera_intent": "insert drift",
     "dialogue": "",
-    "audio_direction": "breath/room tone",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -100,42 +117,38 @@
   {
     "shot_id": "S03_DS003",
     "scene_id": "S03",
-    "timecode": "21.92-32.77",
-    "duration_seconds": 10.85,
+    "timecode": "20.29-31.37",
+    "duration_seconds": 11.08,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; creature ecology and moral differentiation. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; creature ecology and moral differentiation. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "lateral track",
     "dialogue": "",
     "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -149,42 +162,63 @@
   {
     "shot_id": "S03_DS004",
     "scene_id": "S03",
-    "timecode": "32.77-45.56",
-    "duration_seconds": 12.79,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat. Emotional action must remain readable before spectacle.",
+    "timecode": "31.37-36.96",
+    "duration_seconds": 5.6,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow tightening",
-    "dialogue": "Easy. I won't hurt you.",
-    "audio_direction": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
+    "camera_intent": "reaction insert",
+    "dialogue": "",
+    "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -198,42 +232,43 @@
   {
     "shot_id": "S03_DS005",
     "scene_id": "S03",
-    "timecode": "45.56-52.64",
-    "duration_seconds": 7.08,
+    "timecode": "36.96-44.19",
+    "duration_seconds": 7.23,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -247,42 +282,43 @@
   {
     "shot_id": "S03_DS006",
     "scene_id": "S03",
-    "timecode": "52.64-61.55",
-    "duration_seconds": 8.91,
+    "timecode": "44.19-53.29",
+    "duration_seconds": 9.1,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -296,42 +332,53 @@
   {
     "shot_id": "S03_DS007",
     "scene_id": "S03",
-    "timecode": "61.55-73.54",
-    "duration_seconds": 11.99,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Not every powerful creature carries the same moral meaning.. Emotional action must remain readable before spectacle.",
+    "timecode": "53.29-60.05",
+    "duration_seconds": 6.76,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow lateral drift",
+    "camera_intent": "insert or handheld detail",
     "dialogue": "",
-    "audio_direction": "hostile creature texture softens into wing/skin/shell movement, exhausted breath, and environmental tone",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
+    "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -345,42 +392,58 @@
   {
     "shot_id": "S03_DS008",
     "scene_id": "S03",
-    "timecode": "73.54-82.90",
-    "duration_seconds": 9.36,
+    "timecode": "60.05-69.61",
+    "duration_seconds": 9.56,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Ilsa lowers her hand and light rather than reaching for a weapon. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Ilsa lowers her hand and light rather than reaching for a weapon. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "static intimate",
     "dialogue": "Easy. I won't hurt you.",
-    "audio_direction": "music drops before decision",
+    "audio_direction": "wing/skin movement, exhausted breath, water or wind tone, and reduced predator rhythm carry the fragile alliance; dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: restraint is the first proof of safety",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -394,42 +457,43 @@
   {
     "shot_id": "S03_DS009",
     "scene_id": "S03",
-    "timecode": "82.90-98.20",
-    "duration_seconds": 15.3,
+    "timecode": "69.61-85.24",
+    "duration_seconds": 15.63,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reframe",
     "dialogue": "",
     "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -443,42 +507,48 @@
   {
     "shot_id": "S03_DS010",
     "scene_id": "S03",
-    "timecode": "98.20-108.71",
-    "duration_seconds": 10.51,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of risk stillness, gentleness, or contact rather than treating every creature as a monster. Emotional action must remain readable before spectacle.",
+    "timecode": "85.24-92.00",
+    "duration_seconds": 6.76,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "backward track",
+    "camera_intent": "witness/relationship reaction",
     "dialogue": "",
-    "audio_direction": "consequence foley",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -492,42 +562,38 @@
   {
     "shot_id": "S03_DS011",
     "scene_id": "S03",
-    "timecode": "108.71-115.33",
-    "duration_seconds": 6.62,
+    "timecode": "92.00-98.42",
+    "duration_seconds": 6.41,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; Ilsa's open hand or light touches the creature's boundary without capturing it; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of risk stillness, gentleness, or contact rather than treating every creature as a monster. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "insert or detail",
+    "camera_intent": "macro insert",
     "dialogue": "",
-    "audio_direction": "object/motif texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -541,42 +607,168 @@
   {
     "shot_id": "S03_DS012",
     "scene_id": "S03",
-    "timecode": "115.33-132.00",
-    "duration_seconds": 16.67,
-    "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; Ilsa's open hand or light touches the creature's boundary without capturing it. Emotional action must remain readable before spectacle.",
+    "timecode": "98.42-105.18",
+    "duration_seconds": 6.76,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; Ilsa's open hand or light touches the creature's boundary without capturing it; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow pull-back",
-    "dialogue": "Easy. I won't hurt you.",
-    "audio_direction": "cracked red brake-light lens clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm unresolved",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
+    "camera_intent": "macro evidence detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S03_DS013",
+    "scene_id": "S03",
+    "timecode": "105.18-114.98",
+    "duration_seconds": 9.8,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Not every powerful creature carries the same moral meaning.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:cracked red brake-light lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:cracked red brake-light lens",
+        "asset_prompt": "cracked red brake-light lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S03_DS014",
+    "scene_id": "S03",
+    "timecode": "114.98-132.00",
+    "duration_seconds": 17.02,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; Ilsa's open hand or light touches the creature's boundary without capturing it. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow pull-back",
+    "dialogue": "",
+    "audio_direction": "cracked red brake-light lens clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm unresolved",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [

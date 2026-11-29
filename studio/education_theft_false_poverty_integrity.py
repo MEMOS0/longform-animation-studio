@@ -29,10 +29,19 @@ def evaluate_education_theft_false_poverty_integrity(premise: dict[str, Any], ar
     if not (education and family and poverty and coercion):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
+    opening_parts: list[str] = []
+    if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+        count = max(1, (len(architecture["sequences"]) + 2) // 3)
+        opening_parts.extend(_text(item).lower() for item in architecture["sequences"][:count])
+    if scenes:
+        count = max(1, (len(scenes) + 2) // 3)
+        opening_parts.extend(_text(item).lower() for item in scenes[:count])
+    opening = "\n".join(opening_parts) or _text(premise).lower() or full[:max(1, len(full) // 3)]
+
     reconciliation = bool(re.search(r"forgiv\w*[^.\n]{0,50}(?:parents?|mother|father|family)|reunit\w*[^.\n]{0,50}(?:parents?|mother|father|family)|reconcil\w*[^.\n]{0,50}(?:parents?|mother|father|family)", end))
 
     checks = {
-        "opening_makes_education_coercion_and_refusal_immediately_specific": bool(re.search(r"quit school|dropping out|not quitting school|pay my own tuition|college entrance exams", full)),
+        "opening_makes_education_coercion_and_refusal_immediately_specific": bool(re.search(r"quit school|dropping out|not quitting school|pay my own tuition|college entrance exams", opening)),
         "economic_exploitation_is_material_and_procedural": bool(re.search(r"tuition|scrapyard|recycling yard|child labor|wages?|pay\w*[^.\n]{0,30}(?:family|parents?)|labor bureau|contract|sign\w*|living expenses", full)),
         "false_poverty_is_contradicted_by_hidden_assets_or_luxury": bool(re.search(r"pretend\w*[^.\n]{0,30}poor|act poor|luxury store|designer|chanel|storefronts?|fully paid|assets|hidden money|rich family", full)),
         "favoritism_allocates_family_resources_to_another_child": bool(re.search(r"sister|brother|younger daughter|all meant for|favored|elite school|study abroad|assets are all meant", full)),

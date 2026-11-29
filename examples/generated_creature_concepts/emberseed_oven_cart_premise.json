@@ -87,5 +87,30 @@
     "costly_protagonist_action": "Lio protects a sparrow-sized emberseed bird child whose feathers can relight cold ovens at cost to her home, business, safety, and the chance to solve debt quickly",
     "consent_or_personhood_repair": "the creature is never owned as a reward; authority must admit the fraud, the creature chooses home/contact, and the protagonist accepts partnership without possession",
     "payoff_image": "the ash floor converted into a communal dawn bakery where guild and non-guild families eat together; the emberseed returns to the volcanic nesting vents after helping reopen the communal ovens"
+  },
+  "character_psychology": {
+    "protagonist": {
+      "public_mask": "Lio appears self-sufficient, composed, and unwilling to owe anyone, even when exhaustion and precarity are visible",
+      "private_wound": "Lio is trapped by debt, housing insecurity, public shame, and the fear that survival may require exploiting someone weaker.",
+      "misbelief": "accepting help means surrendering control; only total self-reliance can prevent humiliation or exploitation",
+      "defensive_strategy": "overwork, concealment, proof control, preemptive refusal of help, and solving danger alone before anyone can use it against her",
+      "contradiction": "she protects another vulnerable person's freedom while trying to control every proof, choice, and outcome because she fears being powerless",
+      "moral_line": "she will not sell, cage, or use a vulnerable person's pain even when that choice costs home, safety, or public vindication",
+      "agency_mechanism": "small-business craft, observation of material proof, persistence, care under pressure, and ethical refusal",
+      "attachment_pattern": "she trusts care proven through labor and consistency, but tests helpers by whether they respect her hands, evidence, and right to refuse",
+      "change_proof": "she accepts accountable help without surrendering authorship, opens or shares the resource rather than possessing it, and tells the truth before control is perfect"
+    },
+    "antagonist_shadow": {
+      "control_strategy": "uses debt, licenses, ledgers, public shame, legal paperwork, and creature ownership and resource licensing to make extraction appear orderly",
+      "fear": "being exposed as dependent on the labor, resources, or legitimacy of the people being controlled",
+      "self_justification": "claims scarcity, order, safety, or tradition requires centralized control and public obedience",
+      "contradiction": "claims to protect the community while starving, frightening, or humiliating the people who sustain it"
+    },
+    "vulnerable_anchor": {
+      "fear_response": "the creature/child anchor freezes, hides, withdraws, or reacts bodily to sudden hands, chains, raised voices, or ownership language",
+      "trust_signal": "trust appears through voluntary approach, eating, singing, touching, returning, or remaining near help without being forced",
+      "autonomy_boundary": "contact, testimony, rescue, homecoming, or intimacy must remain chosen after coercion is removed",
+      "change_proof": "the vulnerable anchor crosses, speaks, returns, or accepts contact by choice only after safety and non-possession are visible"
+    }
   }
 }

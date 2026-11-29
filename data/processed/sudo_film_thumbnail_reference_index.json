@@ -1,0 +1,194 @@
+{
+  "evidence_class": "tier_1_metadata_plus_visual_inspection",
+  "causality_warning": "Thumbnail observations are packaging evidence, not CTR proof. Early views are discovery evidence only.",
+  "items": [
+    {
+      "video_id": "IXz1DZqkFtI",
+      "channel": "Sudo Film Drama",
+      "channel_key": "sudo_film_drama",
+      "title": "Abandoned for 18 Years, Now I'm Humanity's Only S-Rank | Full Movie",
+      "views_at_collection": 35423,
+      "performance_bucket": "hit_early_breakout",
+      "thumbnail_path": "data/raw/thumbnails/sudo_film_drama/IXz1DZqkFtI.jpg",
+      "mechanism": "conditional kinship rejection / hidden S-rank",
+      "visual_metrics": {
+        "width": 1280,
+        "height": 720,
+        "aspect_ratio": 1.7778,
+        "brightness": 0.35477322340011597,
+        "contrast": 0.3000885546207428,
+        "saturation": 0.548030041530501,
+        "colorfulness": 0.29740452766418457,
+        "edge_density": 0.2957400173611111,
+        "center_salience_proxy": 0.16629795730113983,
+        "face_count": 0,
+        "faces": [],
+        "mobile_brightness": 0.35531073808670044,
+        "mobile_contrast": 0.26344868540763855,
+        "dominant_palette": [
+          {
+            "rgb": [
+              23,
+              16,
+              23
+            ],
+            "hex": "#171017",
+            "share": 0.32708333333333334,
+            "hue": 300.0,
+            "lightness": 0.07647058823529412,
+            "saturation": 0.17948717948717946
+          },
+          {
+            "rgb": [
+              80,
+              62,
+              74
+            ],
+            "hex": "#503e4a",
+            "share": 0.23076388888888888,
+            "hue": 320.0,
+            "lightness": 0.2784313725490196,
+            "saturation": 0.1267605633802817
+          },
+          {
+            "rgb": [
+              190,
+              136,
+              101
+            ],
+            "hex": "#be8865",
+            "share": 0.18333333333333332,
+            "hue": 23.595505617977526,
+            "lightness": 0.5705882352941176,
+            "saturation": 0.406392694063927
+          },
+          {
+            "rgb": [
+              191,
+              197,
+              221
+            ],
+            "hex": "#bfc5dd",
+            "share": 0.138125,
+            "hue": 228.0,
+            "lightness": 0.807843137254902,
+            "saturation": 0.30612244897959195
+          },
+          {
+            "rgb": [
+              75,
+              118,
+              184
+            ],
+            "hex": "#4b76b8",
+            "share": 0.12069444444444444,
+            "hue": 216.33027522935777,
+            "lightness": 0.5078431372549019,
+            "saturation": 0.4342629482071714
+          }
+        ]
+      },
+      "evidence_note": "Packaging evidence only; no CTR/retention proof. 4A4 was hours old when measured and must not be treated as a failure.",
+      "visual_mechanics": [
+        "relational abandonment/reversal promise",
+        "ranked power transformation foregrounded",
+        "family-power melodrama legible before pure action spectacle"
+      ]
+    },
+    {
+      "video_id": "4A4uUorFaHg",
+      "channel": "Sudo Film Drama",
+      "channel_key": "sudo_film_drama",
+      "title": "F-Rank Blacksmith: My Hammer Holds the God of Thunder | Full Movie",
+      "views_at_collection": 344,
+      "performance_bucket": "early_second_not_failure",
+      "thumbnail_path": "data/raw/thumbnails/sudo_film_drama/4A4uUorFaHg.jpg",
+      "mechanism": "class sacrifice craft reversal / Thor legacy",
+      "visual_metrics": {
+        "width": 1280,
+        "height": 720,
+        "aspect_ratio": 1.7778,
+        "brightness": 0.3726791441440582,
+        "contrast": 0.28966793417930603,
+        "saturation": 0.45033840550108933,
+        "colorfulness": 0.2436729222536087,
+        "edge_density": 0.4210926649305556,
+        "center_salience_proxy": 0.1714773327112198,
+        "face_count": 0,
+        "faces": [],
+        "mobile_brightness": 0.3730332553386688,
+        "mobile_contrast": 0.2455710768699646,
+        "dominant_palette": [
+          {
+            "rgb": [
+              36,
+              25,
+              27
+            ],
+            "hex": "#24191b",
+            "share": 0.314375,
+            "hue": 349.0909090909091,
+            "lightness": 0.1196078431372549,
+            "saturation": 0.18032786885245902
+          },
+          {
+            "rgb": [
+              90,
+              72,
+              73
+            ],
+            "hex": "#5a4849",
+            "share": 0.29159722222222223,
+            "hue": 356.6666666666667,
+            "lightness": 0.3176470588235294,
+            "saturation": 0.11111111111111116
+          },
+          {
+            "rgb": [
+              128,
+              128,
+              147
+            ],
+            "hex": "#808093",
+            "share": 0.1582638888888889,
+            "hue": 240.0,
+            "lightness": 0.5392156862745098,
+            "saturation": 0.08085106382978718
+          },
+          {
+            "rgb": [
+              220,
+              205,
+              187
+            ],
+            "hex": "#dccdbb",
+            "share": 0.11875,
+            "hue": 32.72727272727274,
+            "lightness": 0.7980392156862746,
+            "saturation": 0.32038834951456335
+          },
+          {
+            "rgb": [
+              195,
+              145,
+              82
+            ],
+            "hex": "#c39152",
+            "share": 0.11701388888888889,
+            "hue": 33.451327433628315,
+            "lightness": 0.5431372549019607,
+            "saturation": 0.48497854077253205
+          }
+        ]
+      },
+      "evidence_note": "Packaging evidence only; no CTR/retention proof. 4A4 was hours old when measured and must not be treated as a failure.",
+      "visual_mechanics": [
+        "central hammer-wielding protagonist",
+        "luminous god figure and lightning",
+        "large tentacled monster spectacle",
+        "gold/white high-contrast typography",
+        "father/class sacrifice absent from packaging"
+      ]
+    }
+  ]
+}

@@ -8,10 +8,29 @@
   "turn": "Noor is knocked against the radio desk as the ferry breaks apart outside the lighthouse",
   "protagonist_decision": "save whoever can still be reached before understanding what caused the disaster",
   "subtext": "Care means reaching vulnerable life before answers are available.",
+  "meaning_carrier": {
+    "object_or_space": "bent brass foghorn valve key",
+    "opening_meaning": "the key is a maintenance tool Noor uses as routine maintenance before the wreck",
+    "closing_reversal": "the same key opens the foghorn line that drives the crab into the tide gate and frees trapped passengers",
+    "final_sequence_use": "the object operates the final light/sound/trap mechanism before the rescued group reaches the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home"
+  },
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
     "first_image": "the role/vehicle/location contract reads instantly: the stranded ferry hull and the lighthouse foghorn/lens mechanism breaking apart under the disaster",
-    "face_reaction": "the protagonist's expression shifts from routine control toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
+    "vertical_composition": "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
+    "lighting_color_design": {
+      "key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable",
+      "color_temperature": "cold/neutral public light with one small warm or saturated object glint",
+      "contrast": "hard vertical contrast",
+      "visibility_motivation": "status spectacle and exposure",
+      "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"
+    },
     "final_image": "Noor reaches an injured seabird chick tangled in radio wire while bent brass foghorn valve key catches a first meaningful glint in the wreckage"
   },
   "dialogue_design": {
@@ -55,11 +74,13 @@
         "line": "What hit us?",
         "action": "the survivor looks up through dust and debris",
         "subtext": "fear needs orientation before courage",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "fractured survivor orientation: pain, confusion, apology, or concrete observation spoken in short breath units",
+        "withheld_need": "understand what happened and survive without becoming a burden or repeating a misjudgment",
+        "power_move": "disorientation makes the disaster legible as a question that must be answered spatially",
+        "listening_response": "the survivor's question listens to impact, dust, injury, and missing orientation rather than backstory",
         "delivery": "fractured, breathless",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
-        "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
+        "status_shift": "surviving bodies become evidence that the wreck is still dangerous and inhabited",
+        "room_sound": "impact metal, settling debris, distant alarm remnants, animal distress, and the survivor's uneven breath remain beneath the sparse line"
       },
       {
         "beat": "protagonist_decision",
@@ -67,14 +88,16 @@
         "line": "Stay behind me.",
         "action": "Noor steps between the survivor and the shifting wreck",
         "subtext": "protection becomes responsibility before understanding",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "terse occupational protection: position, path, light, line, mechanism, and who must move now; no speeches about bravery",
+        "withheld_need": "repair the guilt of escape by protecting others without turning control into ownership",
+        "power_move": "interposes her body before understanding the whole threat",
+        "listening_response": "answers the survivor's disorientation with immediate positioning rather than explanation",
         "delivery": "low, immediate",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
-        "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
+        "status_shift": "the protagonist becomes protector before she has knowledge or safety",
+        "room_sound": "impact metal, settling debris, distant alarm remnants, animal distress, and the survivor's uneven breath remain beneath the sparse line"
       }
     ],
-    "scene_rhythm": "visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
+    "scene_rhythm": "enter inside the status/threat procedure before exposition and let protection become spatial; visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
     "rewrite_directives": [
       "write objectives that remain understandable with sound off",
       "use creature behavior, terrain, tools, animal reaction, and occupational action instead of exposition",
@@ -83,13 +106,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "action_or_event_dense",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "impact metal, debris, wind/water, alarm remnants, breath, and small animal distress; no musical explanation",
     "silence_or_negative_space": "brief silence after impacts lets the audience locate bodies, animal sound, and the first object glint",
     "motif": "bent brass foghorn valve key clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: an injured seabird chick tangled in radio wire is introduced as vulnerable life inside the disaster rather than decoration",
+    "entry_hook": "enter inside the opening role/vehicle/location contract is readable in one image: the stranded ferry hull and the lighthouse foghorn/lens mechanism under catastrophe; establish bent brass foghorn valve key, power geography, and the cost of attention before explanation",
     "exit_hook": "who is still alive inside the wreck, and what outside force caused the disaster?"
   },
   "failure_checks": [

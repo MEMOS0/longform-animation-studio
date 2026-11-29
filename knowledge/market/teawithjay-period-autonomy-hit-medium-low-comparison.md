@@ -97,3 +97,15 @@ Mechanics to reuse without copying: one relational contradiction, one social wor
 11. Do not label low-discovery films bad when visual, structural, and packaging evidence is strong; separate craft quality from channel-audience fit and distribution uncertainty.
 
 Integrated validator: `studio/period_autonomy_evidence_romance_integrity.py` (creative warning system, not performance predictor).
+
+## Ashes of Carthage sound-arc evidence
+
+`Y3gjfUSTNHE` now has a quality-passing local machine transcript backfilled into the media timeline. It remains machine-assisted evidence, not verbatim transcription. Sound-arc modes are descriptive within-video categories, not audience-response evidence.
+
+Mode distribution: mixed 35.2%, dialogue-forward 31.7%, action/event-dense 25.5%, sparse reconsolidation 7.6%. This is much more dialogue/procedure-forward than a generic battle epic. The distribution supports the report's central claim: the low-discovery film is a strong protective-education/loyalty drama, not empty spectacle.
+
+Quiet dense windows carry the film's moral/educational mechanism: “Don't watch your hands. What am I about to do? That's not fair” around 8.0m; substitution/decoy logic around 13.3m; and the patience/object/memory exchange around 19.0m (“Patience. Let them come to you… I kept it. I never sold it… You sold us once. I did.”). High-onset windows include the family separation around 1.7m and the late release/return line “She'd be proud. Go home” around 21.2m.
+
+### Period-autonomy sound doctrine addition
+
+For historical/protector drama, battle loudness should not erase education, oath, patience, sacrifice, and succession dialogue. Quiet dense speech can carry the moral transmission that makes later action meaningful. Low discovery again does not imply weak sonic or screenplay craft.

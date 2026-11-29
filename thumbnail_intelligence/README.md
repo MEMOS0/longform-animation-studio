@@ -25,3 +25,19 @@ Hit packaging combines pregnancy bodily vulnerability, public luxury shame, the 
 
 ### Drama Encore complete-series packaging lesson
 Drama Encore episodes and the hit compilation share the same luxury-office almost-kiss base thumbnail; the compilation adds “The Complete Series / Episodes 1–6.” Use this as evidence that completeness signaling can alter binge packaging independently of base romantic imagery, without inferring CTR causality.
+
+## Drama Spotlight physical-jeopardy packaging lesson
+
+`data/raw/thumbnails/drama_spotlight/montage.jpg` compares a hit, medium, and low comparator from the same channel. The hit thumbnail encodes altitude, parachute escape, crying pregnancy stakes, and “HE LEFT HER AT 1,000 METERS FOR HIS EX!” in one glance. The medium airport/wedding image is clear but more socially conventional; the low comparator is polished but sells generalized self-choice (“THIS TIME, I CHOOSE ME!”) rather than a specific irreversible dilemma. Treat this as a packaging hypothesis, not CTR proof: visual specificity of irreversible cost may outperform generic empowerment even when all three images are technically polished.
+
+## Meem AI sensory-survival packaging lesson
+
+`data/raw/thumbnails/meem_ai/montage.jpg` compares a fresh hit, medium creature-horror film, and low jungle-spectacle comparator from a 641-subscriber channel. The hit encodes relational protection (child + dog + survivor group + pursuers) inside urban disaster; the medium is legible but generic cabin-creature horror; the low comparator is polished dinosaur spectacle that reads closer to franchise pastiche. Treat this as a hypothesis, not CTR proof: relational specificity may communicate narrative necessity better than scale alone.
+
+## SPF Drama family-split packaging lesson
+
+`data/raw/thumbnails/spf_drama/rsfOUtnzUiU.jpg` uses a torn-paper composition: wealthy judging family on the left, crying ordinary heroine on the right, with “They Never Loved Me / Until One Day.” It sells family rejection clearly but omits the film's distinctive street-food microenterprise/hidden-CEO mechanism. Treat this as a packaging hypothesis rather than CTR proof: broad emotional wounds may package discovery, while differentiated labor mechanisms sustain the story after the click.
+
+## KJ Nova Frame hybrid-western packaging lesson
+
+Archived thumbnails for `eRUwisrG5wk`, `3m67-a0B9MM`, and `hePvxjegpL0` show a distinction between specific weird-job packaging and generic epic fantasy. The hit-side images use huge yellow distressed type plus nonhuman working adventurers, western props, machines, creature scale, and readable action. The low comparator is polished but broader: princess, ancient power, giant, war. This is not CTR proof; it is a distinctiveness hypothesis supported by within-channel discovery contrast.

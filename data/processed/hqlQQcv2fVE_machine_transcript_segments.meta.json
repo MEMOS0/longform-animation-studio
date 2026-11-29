@@ -1,0 +1,13 @@
+{
+  "video_id": "hqlQQcv2fVE",
+  "source_media": "C:\\Users\\Administrator\\evidence_tmp\\media_queue\\hqlQQcv2fVE.mp4",
+  "output": "data\\processed\\hqlQQcv2fVE_machine_transcript_segments.jsonl",
+  "model": "small.en",
+  "beam_size": 1,
+  "segment_count": 193,
+  "language": "en",
+  "language_probability": 1,
+  "duration_seconds": 2238.533,
+  "elapsed_seconds": 241.867,
+  "evidence_warning": "Machine-assisted audio transcription; not independently verified verbatim."
+}

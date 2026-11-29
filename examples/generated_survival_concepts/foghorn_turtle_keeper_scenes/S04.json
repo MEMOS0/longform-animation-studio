@@ -8,10 +8,29 @@
   "turn": "the protagonist slows down to free, feed, warm, or protect an injured seabird chick tangled in radio wire even though the predator may still be near",
   "protagonist_decision": "lose escape time to protect a vulnerable life that cannot yet help her",
   "subtext": "Small acts of care cost time but create direction, trust, and identity.",
+  "meaning_carrier": {
+    "object_or_space": "bent brass foghorn valve key",
+    "opening_meaning": "the key is a maintenance tool Noor uses as routine maintenance before the wreck",
+    "closing_reversal": "the same key opens the foghorn line that drives the crab into the tide gate and frees trapped passengers",
+    "final_sequence_use": "the object operates the final light/sound/trap mechanism before the rescued group reaches the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home"
+  },
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
   "visual_action": {
     "first_image": "an injured seabird chick tangled in radio wire trembles in wire, cloth, water, dust, or darkness while danger remains off-screen but audible",
-    "face_reaction": "the protagonist's expression shifts from panic toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion",
+    "vertical_composition": "doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence",
+    "lighting_color_design": {
+      "key_light": "task lighting follows hands, tools, movement, or creature response rather than heroic faces",
+      "color_temperature": "mixed work colors, neither glamorous nor uniformly dark",
+      "contrast": "competence pools against door/lock/predator/authority shadow",
+      "visibility_motivation": "procedure and risk must be spatially legible",
+      "final_light_change": "a completed action or proof detail remains visible as control interrupts the space"
+    },
     "final_image": "Noor releases/protects it and notices the path or behavior it has been trying to reveal"
   },
   "dialogue_design": {
@@ -46,7 +65,7 @@
       }
     ],
     "spoken_exchange": [],
-    "scene_rhythm": "visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
+    "scene_rhythm": "alternate competence procedure with institutional obstruction so skill becomes dangerous visibly; visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
     "rewrite_directives": [
       "write objectives that remain understandable with sound off",
       "use creature behavior, terrain, tools, animal reaction, and occupational action instead of exposition",
@@ -55,13 +74,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "sparse_reconsolidation",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "tiny animal vocalization, cloth/wire/water texture, wind or cave tone, footsteps, and close breath at the quietest density",
     "silence_or_negative_space": "music withdraws so care is audible as time lost and risk accepted",
     "motif": "bent brass foghorn valve key clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: an injured seabird chick tangled in radio wire becomes an active emotional partner rather than a passive pet image",
+    "entry_hook": "enter on the visible consequence of the prior turn — an ancient leatherback turtle carrying moss and shell scars enters the ecosystem and proves that not every giant creature is the same kind of threat — while the unanswered question remains: is the strange creature a threat, a victim, or the first ally?",
     "exit_hook": "why is the animal leading her toward danger instead of away from it?"
   },
   "failure_checks": [

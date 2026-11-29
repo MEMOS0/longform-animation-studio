@@ -1,0 +1,81 @@
+{
+  "video_id": "mLKolnzGaU0",
+  "probe": {
+    "duration": 1621.449433,
+    "size": 69389068,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\mLKolnzGaU0\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\mLKolnzGaU0\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\mLKolnzGaU0\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\mLKolnzGaU0\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\mLKolnzGaU0\\contact_sheets\\contact_004.jpg"
+  ],
+  "seconds_indexed": 1621,
+  "shot_count": 50,
+  "shot_length_mean_seconds": 32.42,
+  "shot_length_median_seconds": 24.5,
+  "shot_length_p90_seconds": 77.2,
+  "visual_motion_mean": 0.09804695235599202,
+  "visual_brightness_mean": 0.3503802382879311,
+  "dialogue_cues": 529,
+  "terminal_static_segment": {
+    "start_seconds": 1618,
+    "duration_seconds": 3,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 1621,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.0,
+    "p90_histogram_diff": 0.0,
+    "brightness_range": 0.0,
+    "edge_density_range": 0.0,
+    "colorfulness_range": 0.0,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 15.6,
+      "text": "Is [music] visitor parking reserved?"
+    },
+    "first_care_or_belonging_language": {
+      "time": 180.092,
+      "text": "Premium contracts protect our margins."
+    },
+    "dialogue_words_per_minute": [
+      46,
+      74,
+      77,
+      115,
+      90,
+      85,
+      110,
+      89,
+      58,
+      99,
+      114,
+      76,
+      99,
+      113,
+      95,
+      110,
+      83,
+      110,
+      94,
+      100,
+      84,
+      118,
+      102,
+      95,
+      98,
+      90,
+      86
+    ],
+    "cue_count": 529
+  }
+}

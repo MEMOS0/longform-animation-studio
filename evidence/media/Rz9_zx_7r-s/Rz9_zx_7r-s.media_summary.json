@@ -1,0 +1,62 @@
+{
+  "video_id": "Rz9_zx_7r-s",
+  "probe": {
+    "duration": 1376.269932,
+    "size": 85174187,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\Rz9_zx_7r-s\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\Rz9_zx_7r-s\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\Rz9_zx_7r-s\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\Rz9_zx_7r-s\\contact_sheets\\contact_003.jpg"
+  ],
+  "seconds_indexed": 1376,
+  "shot_count": 43,
+  "shot_length_mean_seconds": 32.0,
+  "shot_length_median_seconds": 13.0,
+  "shot_length_p90_seconds": 104.20000000000022,
+  "visual_motion_mean": 0.10914776052451872,
+  "visual_brightness_mean": 0.24668267692796625,
+  "dialogue_cues": 181,
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 162.0,
+      "text": "complains about my cooking."
+    },
+    "first_care_or_belonging_language": {
+      "time": 20.96,
+      "text": "To save humanity,"
+    },
+    "dialogue_words_per_minute": [
+      49,
+      3,
+      55,
+      5,
+      20,
+      8,
+      32,
+      47,
+      20,
+      8,
+      54,
+      70,
+      29,
+      39,
+      5,
+      7,
+      50,
+      47,
+      52,
+      41,
+      77,
+      47,
+      32
+    ],
+    "cue_count": 181
+  }
+}

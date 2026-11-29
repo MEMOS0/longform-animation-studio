@@ -8,30 +8,141 @@
   "turn": "the protagonist refuses passive rescue and begins reading the evidence through established competence",
   "protagonist_decision": "accept only accountable help/advance while retaining control of the proof",
   "subtext": "Agency means accepting help without surrendering authorship of the proof.",
+  "meaning_carrier": {
+    "object_or_space": "hairline-cracked lantern lens",
+    "opening_meaning": "the lens is evidence of the flood that killed Ari's father and is treated as superstition",
+    "closing_reversal": "the same lens projects the pressure signature that proves sabotage",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal in the service tunnel floor where survivors and officials share the first dry meal"
+  },
+  "character_psychology": {
+    "mask_pressure": "self-reliance becomes insufficient",
+    "misbelief_test": "help still feels like loss of authorship",
+    "defensive_behavior": "accepts help only after controlling every term",
+    "change_seed": "shares part of the proof process while keeping agency"
+  },
   "visual_action": {
     "first_image": "investigation through craft locations, work surfaces, and overlooked service spaces",
-    "face_reaction": "the protagonist's expression shifts from despair toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
-    "final_image": "hairline-cracked lantern lens visible after the power shift, its meaning altered by: maker marks, timing, witness geometry, or object behavior contradict the frame-up"
+    "face_reaction": "her eyes move from object to record to witness as separate facts become one proof chain",
+    "vertical_composition": "proof spreads across horizontal benches, ledgers, windows, and doorways rather than heroic elevation",
+    "lighting_color_design": {
+      "key_light": "forensic side light rakes across objects, records, terrain, mechanisms, or witnesses",
+      "color_temperature": "alternating cool evidence light and warmer care/craft practicals",
+      "contrast": "layered investigative contrast",
+      "visibility_motivation": "proof assembly and causal linkage",
+      "final_light_change": "independent proof elements align in one readable visual path"
+    },
+    "final_image": "hairline-cracked lantern lens is measured beside independent records, changing from private memory into forensic proof"
   },
   "dialogue_design": {
     "function": "make choices, objections, and proof implications audible rather than explaining theme",
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "Help me, but do not take the proof from my hands.",
-      "I choose the risk because silence costs more.",
-      "The object remembers what power overlooked."
+      "Carry the copy. The original stays with me.",
+      "Fast hands can bury truth as easily as carry it.",
+      "Lies fail when they have to answer every angle."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "antagonist or social crowd",
+        "dramatic_job": "the protagonist refuses passive rescue and begins reading the evidence through established competence",
+        "writing_note": "pressure must be specific behavior, not generic cruelty"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "caregiver, worker, or vulnerable witness",
+        "dramatic_job": "the care network and minor witnesses become an active proof community",
+        "writing_note": "the objection should make the safe choice reasonable"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "accept only accountable help/advance while retaining control of the proof",
+        "writing_note": "the answer is a choice or refusal, not a theme statement"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "object, proof, or consequence",
+        "dramatic_job": "maker marks, timing, witness geometry, or object behavior contradict the frame-up",
+        "writing_note": "the scene must leave a visible cost or proof implication"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "a canteen cook",
+        "line": "Give me the proof. I can move faster than you.",
+        "action": "a canteen cook reaches for the proof with urgent protective intent",
+        "subtext": "help becomes dangerous when speed quietly transfers authorship away from the person who paid the cost",
+        "voice_signature": "practical sensory risk: work, food, shelter, timing, survival, and the price of sheltering someone vulnerable",
+        "withheld_need": "help without letting charity become ownership or a safer betrayal",
+        "power_move": "speed of help threatening custody of proof; procedural exclusion, coercive offer, accusation, or status demand",
+        "listening_response": "exhaustion answers the need for speed before authorship; answers the immediate threat before the room can hear the larger truth",
+        "delivery": "clipped, public, procedural; power sounds impersonal rather than emotionally loud",
+        "status_shift": "urgency threatens custody of proof; authority controls the room, paperwork, or resource threshold",
+        "room_sound": "ledger paper, measurement scratches, archive dust, witness footsteps, window light noise, and repeated object contact build the proof chain; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "practical witness",
+        "line": "Fast hands can bury truth as easily as carry it.",
+        "action": "practical witness blocks the transfer without accusing care",
+        "subtext": "the witness understands that whoever controls proof can erase it",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "proof-custody warning against well-meaning takeover; reasonable protective objection or testimony that makes the cost legible",
+        "listening_response": "the witness answers speed by identifying custody risk; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low, practical, specific; care and evidence sound observed rather than inspirational",
+        "status_shift": "custody becomes the central power question; fear or truth moves from abstraction into relational and material consequence",
+        "room_sound": "ledger paper, measurement scratches, archive dust, witness footsteps, window light noise, and repeated object contact build the proof chain; breath, object contact, work rhythm, and nearby movement replace public certainty"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Ari",
+        "line": "Carry the copy. The original stays with me.",
+        "action": "Ari separates duplication from authorship",
+        "subtext": "the protagonist accepts support without surrendering accountability",
+        "voice_signature": "short embodied boundary: what she will test, carry, refuse, repay, or open with her hands now",
+        "withheld_need": "survive without accepting dignity as a gift controlled by the people who harmed her",
+        "power_move": "accepts help while keeping proof authorship; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers takeover risk by defining custody and accompaniment; answers the objection by changing behavior rather than winning the argument",
+        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she accepts help without surrendering authorship; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "ledger paper, measurement scratches, archive dust, witness footsteps, window light noise, and repeated object contact build the proof chain; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "practical witness",
+        "line": "Then we need eyes on every angle before they close the room.",
+        "action": "practical witness begins arranging timing, access, and testimony",
+        "subtext": "a proof chain becomes stronger when independent angles must all be answered",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "aligned proof angles become procedural force; material proof, witness choice, or irreversible social cost escapes verbal control",
+        "listening_response": "the group reacts to independent proof angles aligning; the final speaker reacts to what the room/object/proof has made undeniable",
+        "delivery": "observational and restrained; do not explain what the image or evidence already proves",
+        "status_shift": "proof gains independent procedural force; truth becomes harder for the institution or crowd to erase",
+        "room_sound": "ledger paper, measurement scratches, archive dust, witness footsteps, window light noise, and repeated object contact build the proof chain; object resonance, public silence, or communal movement carries the reversal"
+      }
+    ],
+    "scene_rhythm": "shift into investigation/preparation rhythm where each proof or tool layer changes capability; enter inside a procedural status move, let a witness or caregiver make the safe cost reasonable, answer through embodied refusal/work, then end on material proof or changed access",
+    "rewrite_directives": [
+      "keep each line short enough to be interrupted by labor, crowd noise, or object movement",
+      "make every answer respond to the previous speaker's concrete pressure rather than restating theme",
+      "let tools, seating, doors, ledgers, witnesses, and work rhythms carry meaning between lines",
+      "avoid naming feelings that spatial action or evidence has already proven"
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
+    "mode_intent": "mixed",
+    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "music_function": "investigation rhythm is tactile and procedural; paper, measurement, witness movement, and object contact replace battle scoring",
     "silence_or_negative_space": "quiet concentrated labor, location-specific reverberation, and proof-object texture",
-    "motif": "a restrained tactile sound motif"
+    "motif": "hairline-cracked lantern lens contact, material resonance, and restrained breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the care network and minor witnesses become an active proof community",
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence — while the unanswered question remains: who planted the proof, and can the victim author the reversal?",
     "exit_hook": "which small detail will collapse the antagonist's timeline?"
   },
   "failure_checks": [

@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:03.100" end="00:00:06.700" style="s2">Sign it.</p>
+<p begin="00:00:04.200" end="00:00:08.600" style="s2">Your shift ends in four minutes.</p>
+<p begin="00:00:06.700" end="00:00:11.600" style="s2">There&#39;s no proof the food arrived. The</p>
+<p begin="00:00:08.600" end="00:00:11.600" style="s2">supplier billed us.</p>
+<p begin="00:00:11.700" end="00:00:16.299" style="s2">The supplier billed us.</p>
+<p begin="00:00:13.600" end="00:00:19.400" style="s2">That is proof.</p>
+<p begin="00:00:16.299" end="00:00:21.100" style="s2">It&#39;s proof they sent an invoice.</p>
+<p begin="00:00:19.400" end="00:00:24.700" style="s2">You reconcile night expenses, Ms.</p>
+<p begin="00:00:21.100" end="00:00:28.700" style="s2">Ellery. You don&#39;t investigate vendors.</p>
+<p begin="00:00:24.700" end="00:00:28.700" style="s2">Then don&#39;t ask me to certify a delivery.</p>
+<p begin="00:00:35.400" end="00:00:38.800" style="s2">You may find your next shift</p>
+<p begin="00:00:36.700" end="00:00:41.800" style="s2">uncomfortable.</p>
+<p begin="00:00:38.800" end="00:00:42.800" style="s2">Then someone should read the report.</p>
+<p begin="00:00:41.800" end="00:00:45.200" style="s2">Then someone should read [music] the</p>
+<p begin="00:00:42.800" end="00:00:45.200" style="s2">report.</p>
+<p begin="00:00:48.400" end="00:00:52.300" style="s2">&gt;&gt; Keep it.</p>
+<p begin="00:00:49.800" end="00:00:55.000" style="s2">You worked all night.</p>
+<p begin="00:00:52.300" end="00:00:55.000" style="s2">&gt;&gt; So did you.</p>
+<p begin="00:00:55.200" end="00:00:59.200" style="s2">&gt;&gt; They said the meal deliveries were</p>
+<p begin="00:00:56.600" end="00:00:59.200" style="s2">delayed.</p>
+<p begin="00:01:00.900" end="00:01:05.500" style="s2">&gt;&gt; For three separate weeks?</p>
+<p begin="00:01:03.200" end="00:01:07.000" style="s2">&gt;&gt; No trucks came through my dock.</p>
+<p begin="00:01:05.500" end="00:01:10.000" style="s2">I keep the log.</p>
+<p begin="00:01:07.000" end="00:01:10.000" style="s2">&gt;&gt; The handwritten log?</p>
+<p begin="00:01:10.100" end="00:01:14.700" style="s2">&gt;&gt; Every license plate,</p>
+<p begin="00:01:12.600" end="00:01:15.900" style="s2">every arrival.</p>
+<p begin="00:01:14.700" end="00:01:17.500" style="s2">I still</p>
+<p begin="00:01:15.900" end="00:01:20.800" style="s2">Carefully, Imani.</p>
+<p begin="00:01:17.500" end="00:01:22.100" style="s2">Some people count on us staying quiet.</p>
+<p begin="00:01:20.800" end="00:01:24.600" style="s2">&gt;&gt; Then somebody should count what they&#39;re</p>
+<p begin="00:01:22.100" end="00:01:24.600" style="s2">taking.</p>
+<p begin="00:01:33.000" end="00:01:37.800" style="s2">&gt;&gt; Imani, your pregnancy test is positive.</p>
+<p begin="00:01:36.800" end="00:01:38.800" style="s2">&gt;&gt; Positive?</p>
+<p begin="00:01:37.800" end="00:01:41.500" style="s2">&gt;&gt; Yes. [music]</p>
+<p begin="00:01:38.800" end="00:01:41.500" style="s2">You&#39;re pregnant.</p>
+<p begin="00:01:42.800" end="00:01:46.000" style="s2">&gt;&gt; I need to tell my husband.</p>
+<p begin="00:01:46.700" end="00:01:49.900" style="s2">&gt;&gt; What is it?</p>
+<p begin="00:01:48.300" end="00:01:52.100" style="s2">&gt;&gt; Our laboratory found a serious</p>
+<p begin="00:01:49.900" end="00:01:54.300" style="s2">identification discrepancy.</p>
+<p begin="00:01:52.100" end="00:01:56.100" style="s2">&gt;&gt; What kind of discrepancy?</p>
+<p begin="00:01:54.300" end="00:02:00.400" style="s2">&gt;&gt; The sperm sample documented for your</p>
+<p begin="00:01:56.100" end="00:02:00.400" style="s2">procedure may not match your husband&#39;s.</p>
+<p begin="00:02:01.100" end="00:02:04.092" style="s2">&gt;&gt; You&#39;re saying</p>
+<p begin="00:02:01.592" end="00:02:06.492" style="s2">&gt;&gt; baby isn&#39;t his?</p>
+<p begin="00:02:04.092" end="00:02:07.892" style="s2">&gt;&gt; I&#39;m saying we cannot confirm that yet.</p>
+<p begin="00:02:06.492" end="00:02:09.492" style="s2">&gt;&gt; You checked our names. I watched you</p>
+<p begin="00:02:07.892" end="00:02:11.292" style="s2">check.</p>
+<p begin="00:02:09.492" end="00:02:15.892" style="s2">&gt;&gt; I know. There will be an independent</p>
+<p begin="00:02:11.292" end="00:02:15.892" style="s2">investigation. You deserve every answer.</p>
+<p begin="00:02:16.292" end="00:02:20.692" style="s2">And this pregnancy,</p>
+<p begin="00:02:17.892" end="00:02:22.092" style="s2">your medical decisions remain yours.</p>
+<p begin="00:02:20.692" end="00:02:23.492" style="s2">We&#39;ll provide separate counseling and</p>
+<p begin="00:02:22.092" end="00:02:24.792" style="s2">care.</p>
+<p begin="00:02:23.492" end="00:02:27.292" style="s2">I&#39;ve waited years [music] for this</p>
+<p begin="00:02:24.792" end="00:02:27.292" style="s2">child.</p>
+<p begin="00:02:33.392" end="00:02:36.992" style="s2">&gt;&gt; Imani,</p>
+<p begin="00:02:34.692" end="00:02:39.692" style="s2">I thought you worked tonight.</p>
+<p begin="00:02:36.992" end="00:02:42.192" style="s2">&gt;&gt; I had an appointment.</p>
+<p begin="00:02:39.692" end="00:02:42.192" style="s2">&gt;&gt; How long?</p>
+<p begin="00:02:42.992" end="00:02:46.292" style="s2">&gt;&gt; This isn&#39;t where we should [music]</p>
+<p begin="00:02:43.792" end="00:02:48.792" style="s2">discuss it.</p>
+<p begin="00:02:46.292" end="00:02:51.592" style="s2">&gt;&gt; You&#39;re standing in my workplace.</p>
+<p begin="00:02:48.792" end="00:02:54.992" style="s2">&gt;&gt; We&#39;ve been unhappy for years.</p>
+<p begin="00:02:51.592" end="00:02:56.092" style="s2">&gt;&gt; You told me we were trying again.</p>
+<p begin="00:02:54.992" end="00:02:58.492" style="s2">&gt;&gt; I didn&#39;t know how to tell you it was</p>
+<p begin="00:02:56.092" end="00:02:58.492" style="s2">over.</p>
+<p begin="00:02:59.092" end="00:03:02.492" style="s2">&gt;&gt; Maybe she finally understands.</p>
+<p begin="00:03:03.992" end="00:03:09.692" style="s2">I came here with news for my husband.</p>
+<p begin="00:03:07.392" end="00:03:12.992" style="s2">&gt;&gt; What news?</p>
+<p begin="00:03:09.692" end="00:03:12.992" style="s2">&gt;&gt; It doesn&#39;t belong in this room.</p>
+<p begin="00:03:18.492" end="00:03:21.092" style="s2">&gt;&gt; Both of you consented to this</p>
+<p begin="00:03:19.692" end="00:03:22.492" style="s2">conversation.</p>
+<p begin="00:03:21.092" end="00:03:25.092" style="s2">&gt;&gt; I can stay.</p>
+<p begin="00:03:22.492" end="00:03:25.092" style="s2">&gt;&gt; Please do.</p>
+<p begin="00:03:25.192" end="00:03:30.092" style="s2">&gt;&gt; Ms. Ellery,</p>
+<p begin="00:03:26.692" end="00:03:30.092" style="s2">I am sorry we met this way.</p>
+<p begin="00:03:31.192" end="00:03:36.692" style="s2">&gt;&gt; Are you the man whose sample they found?</p>
+<p begin="00:03:34.492" end="00:03:39.692" style="s2">&gt;&gt; Possibly. I stored it before surgery.</p>
+<p begin="00:03:36.692" end="00:03:42.192" style="s2">The clinic contacted me yesterday.</p>
+<p begin="00:03:39.692" end="00:03:45.392" style="s2">&gt;&gt; We have a traceability concern.</p>
+<p begin="00:03:42.192" end="00:03:45.392" style="s2">We are still investigating.</p>
+<p begin="00:03:46.192" end="00:03:50.592" style="s2">&gt;&gt; I want independent testing and proper</p>
+<p begin="00:03:48.392" end="00:03:52.792" style="s2">responsibility if it&#39;s mine.</p>
+<p begin="00:03:50.592" end="00:03:54.192" style="s2">&gt;&gt; Responsibility means what exactly?</p>
+<p begin="00:03:52.792" end="00:03:56.092" style="s2">&gt;&gt; Medical costs,</p>
+<p begin="00:03:54.192" end="00:03:57.592" style="s2">legal advice, whatever support [music]</p>
+<p begin="00:03:56.092" end="00:04:00.992" style="s2">is needed.</p>
+<p begin="00:03:57.592" end="00:04:00.992" style="s2">&gt;&gt; You don&#39;t have to solve my life.</p>
+<p begin="00:04:02.292" end="00:04:05.627" style="s2">&gt;&gt; Then tell me what would help.</p>
+<p begin="00:04:04.494" end="00:04:09.094" style="s2">&gt;&gt; The truth,</p>
+<p begin="00:04:05.627" end="00:04:12.094" style="s2">[music] without anyone deciding for me.</p>
+<p begin="00:04:09.094" end="00:04:15.294" style="s2">&gt;&gt; That seems reasonable.</p>
+<p begin="00:04:12.094" end="00:04:15.294" style="s2">&gt;&gt; It shouldn&#39;t be remarkable.</p>
+<p begin="00:04:19.094" end="00:04:22.002" style="s2">The meal fund transactions are under</p>
+<p begin="00:04:20.694" end="00:04:22.294" style="s2">independent review.</p>
+<p begin="00:04:22.002" end="00:04:24.494" style="s2">&gt;&gt; [music]</p>
+<p begin="00:04:22.294" end="00:04:26.694" style="s2">&gt;&gt; We can replace the missing deliveries.</p>
+<p begin="00:04:24.494" end="00:04:28.394" style="s2">The missing the deliveries?</p>
+<p begin="00:04:26.694" end="00:04:31.094" style="s2">&gt;&gt; And explain why you signed for trucks</p>
+<p begin="00:04:28.394" end="00:04:31.094" style="s2">that never came.</p>
+<p begin="00:04:31.494" end="00:04:34.894" style="s2">&gt;&gt; You said the supplier would make it</p>
+<p begin="00:04:32.694" end="00:04:37.194" style="s2">right.</p>
+<p begin="00:04:34.894" end="00:04:39.694" style="s2">&gt;&gt; I said [music] we needed time.</p>
+<p begin="00:04:37.194" end="00:04:41.694" style="s2">&gt;&gt; What are you doing?</p>
+<p begin="00:04:39.694" end="00:04:44.294" style="s2">&gt;&gt; She handled the night accounts. Let her</p>
+<p begin="00:04:41.694" end="00:04:44.294" style="s2">explain them.</p>
+<p begin="00:04:44.928" end="00:04:46.948" style="s2">&gt;&gt; [music]</p>
+<p begin="00:04:50.294" end="00:04:53.394" style="s2">&gt;&gt; She didn&#39;t approve those payments.</p>
+<p begin="00:04:51.478" end="00:04:55.294" style="s2">[music]</p>
+<p begin="00:04:53.394" end="00:04:57.594" style="s2">&gt;&gt; You signed the deliveries.</p>
+<p begin="00:04:55.294" end="00:05:01.194" style="s2">Remember that.</p>
+<p begin="00:04:57.594" end="00:05:01.194" style="s2">Nobody will believe a night clerk.</p>
+<p begin="00:05:01.303" end="00:05:03.323" style="s2">[music]</p>
+<p begin="00:05:03.994" end="00:05:07.694" style="s2">You&#39;re suspended pending an independent</p>
+<p begin="00:05:05.794" end="00:05:09.594" style="s2">review. I reported those payments this</p>
+<p begin="00:05:07.694" end="00:05:13.594" style="s2">allegation.</p>
+<p begin="00:05:09.594" end="00:05:13.594" style="s2">The investigators will examine that.</p>
+<p begin="00:05:17.894" end="00:05:21.094" style="s2">Who signed the actual payment [music]</p>
+<p begin="00:05:19.194" end="00:05:22.494" style="s2">authorization? I didn&#39;t have that</p>
+<p begin="00:05:21.094" end="00:05:25.294" style="s2">access.</p>
+<p begin="00:05:22.494" end="00:05:26.894" style="s2">I can&#39;t make findings before the review.</p>
+<p begin="00:05:25.294" end="00:05:29.494" style="s2">Do the investigators know I was the</p>
+<p begin="00:05:26.894" end="00:05:29.494" style="s2">complainant?</p>
+<p begin="00:05:32.494" end="00:05:37.494" style="s2">&gt;&gt; They have the compliance reference.</p>
+<p begin="00:05:35.394" end="00:05:39.894" style="s2">&gt;&gt; The findings aren&#39;t mine to make. Please</p>
+<p begin="00:05:37.494" end="00:05:41.594" style="s2">preserve my account history</p>
+<p begin="00:05:39.894" end="00:05:45.294" style="s2">and the original files. [music] Your</p>
+<p begin="00:05:41.594" end="00:05:45.294" style="s2">access has already been disabled.</p>
+<p begin="00:05:49.118" end="00:05:51.894" style="s2">&gt;&gt; [music]</p>
+<p begin="00:05:50.694" end="00:05:53.594" style="s2">&gt;&gt; You shouldn&#39;t be handling all this</p>
+<p begin="00:05:51.894" end="00:05:55.694" style="s2">alone.</p>
+<p begin="00:05:53.594" end="00:05:58.494" style="s2">&gt;&gt; I&#39;m not handling it well.</p>
+<p begin="00:05:55.694" end="00:05:58.494" style="s2">There&#39;s a difference.</p>
+<p begin="00:05:59.599" end="00:06:01.619" style="s2">&gt;&gt; [music]</p>
+<p begin="00:06:04.894" end="00:06:07.895" style="s2">&gt;&gt; I can speak to the hotel board.</p>
+<p begin="00:06:06.695" end="00:06:10.495" style="s2">&gt;&gt; If you fix this, they&#39;ll call it</p>
+<p begin="00:06:07.895" end="00:06:10.495" style="s2">influence.</p>
+<p begin="00:06:10.595" end="00:06:14.495" style="s2">&gt;&gt; You were accused because [music] you</p>
+<p begin="00:06:11.695" end="00:06:14.495" style="s2">challenged them.</p>
+<p begin="00:06:15.695" end="00:06:18.495" style="s2">&gt;&gt; And I need [music] that established</p>
+<p begin="00:06:17.495" end="00:06:20.295" style="s2">properly.</p>
+<p begin="00:06:18.495" end="00:06:21.995" style="s2">&gt;&gt; What have you done?</p>
+<p begin="00:06:20.295" end="00:06:24.095" style="s2">&gt;&gt; Requested a lawyer,</p>
+<p begin="00:06:21.995" end="00:06:25.495" style="s2">preservation [music] of system records,</p>
+<p begin="00:06:24.095" end="00:06:27.095" style="s2">an outside audit.</p>
+<p begin="00:06:25.495" end="00:06:30.095" style="s2">&gt;&gt; All right.</p>
+<p begin="00:06:27.095" end="00:06:30.095" style="s2">&gt;&gt; You&#39;re not going to argue?</p>
+<p begin="00:06:31.039" end="00:06:33.059" style="s2">&gt;&gt; [music]</p>
+<p begin="00:06:34.895" end="00:06:40.395" style="s2">&gt;&gt; I usually do. It hasn&#39;t worked today.</p>
+<p begin="00:06:37.495" end="00:06:43.495" style="s2">May I pay for the tea?</p>
+<p begin="00:06:40.395" end="00:06:43.495" style="s2">&gt;&gt; You can get the next one.</p>
+<p begin="00:06:49.895" end="00:06:53.295" style="s2">Both of you consented to the prenatal</p>
+<p begin="00:06:51.995" end="00:06:55.929" style="s2">test.</p>
+<p begin="00:06:53.295" end="00:06:59.395" style="s2">The results strongly support Mr. Ryu&#39;s</p>
+<p begin="00:06:55.929" end="00:06:59.395" style="s2">[music] genetic paternity.</p>
+<p begin="00:07:03.495" end="00:07:05.895" style="s2">You don&#39;t have to say anything [music]</p>
+<p begin="00:07:04.695" end="00:07:08.295" style="s2">immediately.</p>
+<p begin="00:07:05.895" end="00:07:09.395" style="s2">&gt;&gt; I should say something useful.</p>
+<p begin="00:07:08.295" end="00:07:13.695" style="s2">&gt;&gt; There are separate [music] legal</p>
+<p begin="00:07:09.395" end="00:07:13.695" style="s2">questions. We can refer you both.</p>
+<p begin="00:07:18.695" end="00:07:21.395" style="s2">&gt;&gt; Is that</p>
+<p begin="00:07:20.095" end="00:07:22.695" style="s2">the baby&#39;s hand?</p>
+<p begin="00:07:21.395" end="00:07:23.595" style="s2">&gt;&gt; That&#39;s what the technician [music]</p>
+<p begin="00:07:22.695" end="00:07:24.695" style="s2">thinks.</p>
+<p begin="00:07:23.595" end="00:07:26.495" style="s2">&gt;&gt; It&#39;s</p>
+<p begin="00:07:24.695" end="00:07:29.795" style="s2">very small.</p>
+<p begin="00:07:26.495" end="00:07:29.795" style="s2">&gt;&gt; The baby&#39;s working on it.</p>
+<p begin="00:07:32.595" end="00:07:37.995" style="s2">You&#39;re burning them.</p>
+<p begin="00:07:35.295" end="00:07:40.395" style="s2">&gt;&gt; I&#39;m doing exactly what you said. [music]</p>
+<p begin="00:07:37.995" end="00:07:43.795" style="s2">&gt;&gt; I said lower the heat.</p>
+<p begin="00:07:40.395" end="00:07:43.795" style="s2">&gt;&gt; You said it very [music] politely.</p>
+<p begin="00:07:46.795" end="00:07:49.495" style="s2">My mother would have taken that spoon</p>
+<p begin="00:07:48.095" end="00:07:52.295" style="s2">away.</p>
+<p begin="00:07:49.495" end="00:07:55.195" style="s2">&gt;&gt; She taught you to cook.</p>
+<p begin="00:07:52.295" end="00:07:58.195" style="s2">&gt;&gt; She ran a noodle shop in Daegu.</p>
+<p begin="00:07:55.195" end="00:07:58.195" style="s2">She kept me [music] at the till.</p>
+<p begin="00:08:00.395" end="00:08:04.595" style="s2">&gt;&gt; My grandmother kept everyone at her</p>
+<p begin="00:08:01.995" end="00:08:06.595" style="s2">table even after an argument.</p>
+<p begin="00:08:04.595" end="00:08:09.097" style="s2">&gt;&gt; Your grandmother?</p>
+<p begin="00:08:06.595" end="00:08:11.255" style="s2">&gt;&gt; She said nobody leaves hungry.</p>
+<p begin="00:08:09.097" end="00:08:13.275" style="s2">I think it was a threat.</p>
+<p begin="00:08:11.255" end="00:08:13.275" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:08:18.097" end="00:08:21.797" style="s2">&gt;&gt; Not bad?</p>
+<p begin="00:08:19.397" end="00:08:24.397" style="s2">&gt;&gt; Definitely memorable.</p>
+<p begin="00:08:21.797" end="00:08:24.397" style="s2">&gt;&gt; How was your day?</p>
+<p begin="00:08:28.297" end="00:08:32.197" style="s2">&gt;&gt; Better than yesterday.</p>
+<p begin="00:08:30.297" end="00:08:34.397" style="s2">You&#39;re an improvement over silence.</p>
+<p begin="00:08:32.197" end="00:08:39.297" style="s2">&gt;&gt; Thank you for inviting me.</p>
+<p begin="00:08:34.397" end="00:08:39.297" style="s2">&gt;&gt; Thank you for not bringing a chef.</p>
+<p begin="00:08:45.297" end="00:08:50.997" style="s2">&gt;&gt; What are you taking everything?</p>
+<p begin="00:08:47.597" end="00:08:50.997" style="s2">&gt;&gt; Now we [music] are only vulnerability.</p>
+<p begin="00:08:58.697" end="00:09:03.097" style="s2">&gt;&gt; We tried for years. Every failed test</p>
+<p begin="00:09:00.697" end="00:09:05.397" style="s2">was my [music] fault somehow.</p>
+<p begin="00:09:03.097" end="00:09:08.697" style="s2">&gt;&gt; He never said it in those words.</p>
+<p begin="00:09:05.397" end="00:09:11.497" style="s2">&gt;&gt; He never said it in [music] those words.</p>
+<p begin="00:09:08.697" end="00:09:11.497" style="s2">&gt;&gt; He didn&#39;t need to?</p>
+<p begin="00:09:12.497" end="00:09:16.097" style="s2">&gt;&gt; Now I worry she&#39;ll hear how she</p>
+<p begin="00:09:13.997" end="00:09:18.497" style="s2">happened.</p>
+<p begin="00:09:16.097" end="00:09:21.197" style="s2">&gt;&gt; She may ask one day.</p>
+<p begin="00:09:18.497" end="00:09:24.197" style="s2">&gt;&gt; What do I tell her?</p>
+<p begin="00:09:21.197" end="00:09:26.797" style="s2">&gt;&gt; The truth when she&#39;s old [music] enough</p>
+<p begin="00:09:24.197" end="00:09:26.797" style="s2">and that she was</p>
+<p begin="00:09:30.497" end="00:09:34.441" style="s2">&gt;&gt; I don&#39;t usually do this with strangers.</p>
+<p begin="00:09:33.397" end="00:09:36.461" style="s2">&gt;&gt; Then we should stop being strangers.</p>
+<p begin="00:09:34.441" end="00:09:36.461" style="s2">[music]</p>
+<p begin="00:09:43.397" end="00:09:47.897" style="s2">&gt;&gt; These invoices used your duties a meal</p>
+<p begin="00:09:45.597" end="00:09:49.697" style="s2">fund reconciliation? [music]</p>
+<p begin="00:09:47.897" end="00:09:50.797" style="s2">&gt;&gt; Checking charges against receipts?</p>
+<p begin="00:09:49.697" end="00:09:53.997" style="s2">&gt;&gt; Not</p>
+<p begin="00:09:50.797" end="00:09:53.997" style="s2">not approving vendors.</p>
+<p begin="00:09:58.297" end="00:10:00.641" style="s2">&gt;&gt; The event office says you certified</p>
+<p begin="00:09:59.997" end="00:10:01.197" style="s2">delivery.</p>
+<p begin="00:10:00.641" end="00:10:02.797" style="s2">&gt;&gt; [music]</p>
+<p begin="00:10:01.197" end="00:10:03.697" style="s2">&gt;&gt; I reported missing delivery evidence</p>
+<p begin="00:10:02.797" end="00:10:05.897" style="s2">first.</p>
+<p begin="00:10:03.697" end="00:10:08.697" style="s2">&gt;&gt; Your complaint is preserved. That much</p>
+<p begin="00:10:05.897" end="00:10:08.697" style="s2">is verified.</p>
+<p begin="00:10:11.121" end="00:10:13.141" style="s2">&gt;&gt; [music]</p>
+<p begin="00:10:13.598" end="00:10:16.298" style="s2">&gt;&gt; That was uploaded after they suspended</p>
+<p begin="00:10:15.498" end="00:10:17.298" style="s2">me.</p>
+<p begin="00:10:16.298" end="00:10:18.998" style="s2">&gt;&gt; Yes,</p>
+<p begin="00:10:17.298" end="00:10:20.298" style="s2">but someone could upload an older signed</p>
+<p begin="00:10:18.998" end="00:10:23.698" style="s2">form.</p>
+<p begin="00:10:20.298" end="00:10:23.698" style="s2">&gt;&gt; I never signed [music] that page.</p>
+<p begin="00:10:29.698" end="00:10:33.298" style="s2">&gt;&gt; I can&#39;t say who made it yet. Their</p>
+<p begin="00:10:31.398" end="00:10:35.198" style="s2">archive is due [music] tomorrow.</p>
+<p begin="00:10:33.298" end="00:10:37.998" style="s2">I need the original scan,</p>
+<p begin="00:10:35.198" end="00:10:37.998" style="s2">not this copy.</p>
+<p begin="00:10:38.698" end="00:10:41.998" style="s2">&gt;&gt; And Mr. Moss&#39;s log?</p>
+<p begin="00:10:43.698" end="00:10:47.398" style="s2">&gt;&gt; He agreed to speak with us.</p>
+<p begin="00:10:46.498" end="00:10:49.498" style="s2">We&#39;ll compare it against [music]</p>
+<p begin="00:10:47.398" end="00:10:51.698" style="s2">independent gate records.</p>
+<p begin="00:10:49.498" end="00:10:53.198" style="s2">Reporting it was right.</p>
+<p begin="00:10:51.698" end="00:10:56.498" style="s2">But we still have to [music] establish</p>
+<p begin="00:10:53.198" end="00:10:56.498" style="s2">who made that document.</p>
+<p begin="00:10:59.198" end="00:11:02.498" style="s2">&gt;&gt; No direct payment into the old meal</p>
+<p begin="00:11:00.898" end="00:11:04.298" style="s2">fund.</p>
+<p begin="00:11:02.498" end="00:11:05.998" style="s2">&gt;&gt; A third-party administrator then.</p>
+<p begin="00:11:04.298" end="00:11:08.498" style="s2">&gt;&gt; An employee should see where the money</p>
+<p begin="00:11:05.998" end="00:11:08.498" style="s2">goes.</p>
+<p begin="00:11:08.598" end="00:11:11.698" style="s2">&gt;&gt; You don&#39;t trust the hotel.</p>
+<p begin="00:11:14.698" end="00:11:20.098" style="s2">&gt;&gt; Trust is what [music] got us here.</p>
+<p begin="00:11:17.598" end="00:11:22.098" style="s2">&gt;&gt; The board asked me to attend tomorrow.</p>
+<p begin="00:11:20.098" end="00:11:25.598" style="s2">Will you come as my guest?</p>
+<p begin="00:11:22.098" end="00:11:25.598" style="s2">&gt;&gt; Wouldn&#39;t that complicate things?</p>
+<p begin="00:11:28.898" end="00:11:32.198" style="s2">&gt;&gt; Probably.</p>
+<p begin="00:11:30.598" end="00:11:33.698" style="s2">&gt;&gt; Then I&#39;ll come</p>
+<p begin="00:11:32.198" end="00:11:36.298" style="s2">for the [music] workers.</p>
+<p begin="00:11:33.698" end="00:11:36.298" style="s2">&gt;&gt; Of course.</p>
+<p begin="00:11:38.798" end="00:11:41.798" style="s2">&gt;&gt; There.</p>
+<p begin="00:11:39.898" end="00:11:43.798" style="s2">Now you look [music] convincing.</p>
+<p begin="00:11:41.798" end="00:11:45.498" style="s2">&gt;&gt; Was I failing before?</p>
+<p begin="00:11:43.798" end="00:11:47.498" style="s2">&gt;&gt; Quite badly.</p>
+<p begin="00:11:45.498" end="00:11:50.798" style="s2">&gt;&gt; Will I see you tomorrow?</p>
+<p begin="00:11:47.498" end="00:11:50.798" style="s2">&gt;&gt; You have my number, Mr. Ryu.</p>
+<p begin="00:11:56.398" end="00:12:03.098" style="s2">They&#39;ll get the access report tomorrow.</p>
+<p begin="00:11:59.198" end="00:12:03.098" style="s2">&gt;&gt; After the donors arrive, if we&#39;re lucky.</p>
+<p begin="00:12:06.798" end="00:12:11.698" style="s2">Take that document off the system.</p>
+<p begin="00:12:08.698" end="00:12:15.199" style="s2">&gt;&gt; Deleting it would make things worse.</p>
+<p begin="00:12:11.698" end="00:12:15.199" style="s2">&gt;&gt; You&#39;re dragging Ryu into this.</p>
+<p begin="00:12:20.499" end="00:12:25.499" style="s2">&gt;&gt; He&#39;ll distance himself. She&#39;ll be alone.</p>
+<p begin="00:12:23.299" end="00:12:26.999" style="s2">&gt;&gt; And if they clear her?</p>
+<p begin="00:12:25.499" end="00:12:29.328" style="s2">&gt;&gt; Then they&#39;ll ask who signed for the</p>
+<p begin="00:12:26.999" end="00:12:31.348" style="s2">missing food.</p>
+<p begin="00:12:29.328" end="00:12:31.348" style="s2">[music]</p>
+<p begin="00:12:34.499" end="00:12:38.999" style="s2">Mr. Ryu has no ongoing personal</p>
+<p begin="00:12:36.699" end="00:12:41.499" style="s2">involvement with Miss Ellery.</p>
+<p begin="00:12:38.999" end="00:12:43.499" style="s2">Is that what I am to you?</p>
+<p begin="00:12:41.499" end="00:12:44.999" style="s2">&gt;&gt; A lawyer prepared options. I haven&#39;t</p>
+<p begin="00:12:43.499" end="00:12:47.699" style="s2">approved one.</p>
+<p begin="00:12:44.999" end="00:12:49.399" style="s2">&gt;&gt; But you let them write it.</p>
+<p begin="00:12:47.699" end="00:12:50.599" style="s2">&gt;&gt; A trade reporter received a false</p>
+<p begin="00:12:49.399" end="00:12:52.199" style="s2">allegation.</p>
+<p begin="00:12:50.599" end="00:12:52.908" style="s2">Our financing partners are asking</p>
+<p begin="00:12:52.199" end="00:12:53.399" style="s2">questions.</p>
+<p begin="00:12:52.908" end="00:12:54.799" style="s2">&gt;&gt; [music]</p>
+<p begin="00:12:53.399" end="00:12:56.499" style="s2">&gt;&gt; You want me to disappear until it&#39;s</p>
+<p begin="00:12:54.799" end="00:12:59.999" style="s2">safe?</p>
+<p begin="00:12:56.499" end="00:13:02.999" style="s2">&gt;&gt; I want your private life kept private.</p>
+<p begin="00:12:59.999" end="00:13:02.999" style="s2">&gt;&gt; That&#39;s not [music] the same thing.</p>
+<p begin="00:13:05.999" end="00:13:08.699" style="s2">You never asked me</p>
+<p begin="00:13:08.099" end="00:13:10.499" style="s2">again.</p>
+<p begin="00:13:08.699" end="00:13:12.099" style="s2">&gt;&gt; I was afraid</p>
+<p begin="00:13:10.499" end="00:13:14.199" style="s2">the attention would hurt you.</p>
+<p begin="00:13:12.099" end="00:13:15.099" style="s2">&gt;&gt; It already does.</p>
+<p begin="00:13:14.199" end="00:13:18.599" style="s2">So does this.</p>
+<p begin="00:13:15.099" end="00:13:18.599" style="s2">&gt;&gt; I&#39;ve [music] never been ashamed of you.</p>
+<p begin="00:13:19.399" end="00:13:22.299" style="s2">&gt;&gt; Then don&#39;t let [music] them speak for</p>
+<p begin="00:13:20.499" end="00:13:24.299" style="s2">you.</p>
+<p begin="00:13:22.299" end="00:13:26.299" style="s2">&gt;&gt; The sole pilot investors postponed</p>
+<p begin="00:13:24.299" end="00:13:27.799" style="s2">tomorrow&#39;s financing vote. They want a</p>
+<p begin="00:13:26.299" end="00:13:30.099" style="s2">public denial.</p>
+<p begin="00:13:27.799" end="00:13:32.499" style="s2">Without funding, 12 planned hires must</p>
+<p begin="00:13:30.099" end="00:13:32.499" style="s2">wait.</p>
+<p begin="00:13:34.899" end="00:13:38.499" style="s2">We can issue the statement tonight.</p>
+<p begin="00:13:37.099" end="00:13:40.999" style="s2">No denial.</p>
+<p begin="00:13:38.499" end="00:13:42.099" style="s2">No disclosure about her medical history.</p>
+<p begin="00:13:40.999" end="00:13:43.399" style="s2">Then the financing [music] stays</p>
+<p begin="00:13:42.099" end="00:13:45.199" style="s2">delayed.</p>
+<p begin="00:13:43.399" end="00:13:48.899" style="s2">Tell the team myself.</p>
+<p begin="00:13:45.199" end="00:13:48.899" style="s2">No offers until funds are secured.</p>
+<p begin="00:13:51.899" end="00:13:55.999" style="s2">&gt;&gt; They invited the whole dock.</p>
+<p begin="00:13:54.499" end="00:13:59.899" style="s2">First time ever.</p>
+<p begin="00:13:55.999" end="00:13:59.899" style="s2">&gt;&gt; Then they&#39;d better feed you afterward.</p>
+<p begin="00:14:06.099" end="00:14:09.099" style="s2">&gt;&gt; Thank you for supporting [music] our</p>
+<p begin="00:14:07.399" end="00:14:11.999" style="s2">staff tonight.</p>
+<p begin="00:14:09.099" end="00:14:15.299" style="s2">Before you donate, you should know who</p>
+<p begin="00:14:11.999" end="00:14:15.299" style="s2">certified [music] the missing</p>
+<p begin="00:14:19.201" end="00:14:24.701" style="s2">Ms. Ellery, our suspended night auditor,</p>
+<p begin="00:14:22.301" end="00:14:27.201" style="s2">is here with tonight&#39;s principal donor.</p>
+<p begin="00:14:24.701" end="00:14:31.001" style="s2">&gt;&gt; I saw her [music] handle those invoices.</p>
+<p begin="00:14:27.201" end="00:14:31.001" style="s2">&gt;&gt; Reviewing isn&#39;t approving, Elliot.</p>
+<p begin="00:14:33.501" end="00:14:36.701" style="s2">That&#39;s an unverified accusation. Take it</p>
+<p begin="00:14:35.701" end="00:14:39.101" style="s2">down. [music]</p>
+<p begin="00:14:36.701" end="00:14:42.350" style="s2">Our donors deserve to know.</p>
+<p begin="00:14:39.101" end="00:14:42.350" style="s2">They deserve verified facts. [music]</p>
+<p begin="00:14:48.845" end="00:14:50.865" style="s2">&gt;&gt; [music]</p>
+<p begin="00:14:51.201" end="00:14:55.401" style="s2">&gt;&gt; Imani.</p>
+<p begin="00:14:52.801" end="00:14:56.501" style="s2">&gt;&gt; They&#39;ll make you part of it.</p>
+<p begin="00:14:55.401" end="00:14:57.901" style="s2">&gt;&gt; They already have.</p>
+<p begin="00:14:56.501" end="00:14:59.001" style="s2">&gt;&gt; Your investors, [music]</p>
+<p begin="00:14:57.901" end="00:15:02.901" style="s2">your company.</p>
+<p begin="00:14:59.001" end="00:15:04.301" style="s2">&gt;&gt; They postponed our expansion vote.</p>
+<p begin="00:15:02.901" end="00:15:05.875" style="s2">&gt;&gt; Because of me?</p>
+<p begin="00:15:04.301" end="00:15:07.001" style="s2">&gt;&gt; Because of the allegation. I could</p>
+<p begin="00:15:05.875" end="00:15:08.501" style="s2">[music] have</p>
+<p begin="00:15:07.001" end="00:15:09.701" style="s2">denied knowing you.</p>
+<p begin="00:15:08.501" end="00:15:12.101" style="s2">I didn&#39;t.</p>
+<p begin="00:15:09.701" end="00:15:13.901" style="s2">&gt;&gt; You should have told me.</p>
+<p begin="00:15:12.101" end="00:15:16.901" style="s2">&gt;&gt; I didn&#39;t want [music] you to feel you</p>
+<p begin="00:15:13.901" end="00:15:16.901" style="s2">owed me that choice.</p>
+<p begin="00:15:17.301" end="00:15:21.101" style="s2">&gt;&gt; Elliot said he would stay. He didn&#39;t.</p>
+<p begin="00:15:20.101" end="00:15:23.001" style="s2">You don&#39;t [music] have to stand beside</p>
+<p begin="00:15:21.101" end="00:15:24.401" style="s2">me.</p>
+<p begin="00:15:23.001" end="00:15:26.180" style="s2">&gt;&gt; I know.</p>
+<p begin="00:15:24.401" end="00:15:28.200" style="s2">&gt;&gt; Then please go.</p>
+<p begin="00:15:26.180" end="00:15:28.200" style="s2">&gt;&gt; [music]</p>
+<p begin="00:15:31.420" end="00:15:34.801" style="s2">[music]</p>
+<p begin="00:15:32.901" end="00:15:38.001" style="s2">&gt;&gt; You haven&#39;t eaten. I could tell.</p>
+<p begin="00:15:34.801" end="00:15:41.301" style="s2">&gt;&gt; Mr. Moss, you don&#39;t owe me lunch.</p>
+<p begin="00:15:38.001" end="00:15:41.301" style="s2">&gt;&gt; Neither did you that night.</p>
+<p begin="00:15:45.601" end="00:15:49.101" style="s2">&gt;&gt; The auditor took my receiving logs this</p>
+<p begin="00:15:48.201" end="00:15:51.101" style="s2">morning.</p>
+<p begin="00:15:49.101" end="00:15:54.201" style="s2">&gt;&gt; You agreed to testify?</p>
+<p begin="00:15:51.101" end="00:15:54.201" style="s2">&gt;&gt; I told him what I saw.</p>
+<p begin="00:15:54.801" end="00:15:57.501" style="s2">I can live with that.</p>
+<p begin="00:15:56.101" end="00:15:59.901" style="s2">&gt;&gt; They could make work difficult [music]</p>
+<p begin="00:15:57.501" end="00:15:59.901" style="s2">for you.</p>
+<p begin="00:16:01.101" end="00:16:04.501" style="s2">&gt;&gt; It&#39;s already difficult</p>
+<p begin="00:16:03.501" end="00:16:08.601" style="s2">for the people missing [music] their</p>
+<p begin="00:16:04.501" end="00:16:10.101" style="s2">meals. You gave us a way to be heard.</p>
+<p begin="00:16:08.601" end="00:16:12.901" style="s2">Don&#39;t disappear now.</p>
+<p begin="00:16:10.101" end="00:16:12.901" style="s2">&gt;&gt; I&#39;m going back.</p>
+<p begin="00:16:17.501" end="00:16:20.802" style="s2">&gt;&gt; I I going as you asked.</p>
+<p begin="00:16:19.702" end="00:16:22.202" style="s2">&gt;&gt; I know. [music]</p>
+<p begin="00:16:20.802" end="00:16:24.602" style="s2">Thank you.</p>
+<p begin="00:16:22.202" end="00:16:26.002" style="s2">Are you sure about your decision?</p>
+<p begin="00:16:24.602" end="00:16:27.502" style="s2">&gt;&gt; The funding [music] may still fall</p>
+<p begin="00:16:26.002" end="00:16:30.302" style="s2">through.</p>
+<p begin="00:16:27.502" end="00:16:32.902" style="s2">&gt;&gt; I can&#39;t promise this ends cleanly.</p>
+<p begin="00:16:30.302" end="00:16:32.902" style="s2">&gt;&gt; Neither can I.</p>
+<p begin="00:16:33.902" end="00:16:39.802" style="s2">&gt;&gt; Will you walk [music] in with me?</p>
+<p begin="00:16:36.902" end="00:16:39.802" style="s2">&gt;&gt; If that&#39;s what you want.</p>
+<p begin="00:16:43.602" end="00:16:47.502" style="s2">&gt;&gt; Ms. Holt,</p>
+<p begin="00:16:45.102" end="00:16:49.202" style="s2">that accusation was made publicly.</p>
+<p begin="00:16:47.502" end="00:16:51.602" style="s2">You&#39;re suspended. This isn&#39;t your</p>
+<p begin="00:16:49.202" end="00:16:51.602" style="s2">meeting.</p>
+<p begin="00:16:56.302" end="00:16:59.202" style="s2">Then it shouldn&#39;t have been your</p>
+<p begin="00:16:57.302" end="00:17:01.602" style="s2">accusation.</p>
+<p begin="00:16:59.202" end="00:17:04.202" style="s2">Ms. Ellery deserves a public correction</p>
+<p begin="00:17:01.602" end="00:17:08.402" style="s2">if the evidence warrants it.</p>
+<p begin="00:17:04.202" end="00:17:08.402" style="s2">What can the board state on the record?</p>
+<p begin="00:17:13.002" end="00:17:16.902" style="s2">&gt;&gt; The access report arrived today. We can</p>
+<p begin="00:17:15.202" end="00:17:18.302" style="s2">now establish her role.</p>
+<p begin="00:17:16.902" end="00:17:21.702" style="s2">&gt;&gt; Then please start with the date I</p>
+<p begin="00:17:18.302" end="00:17:21.702" style="s2">reported the missing receipts.</p>
+<p begin="00:17:23.802" end="00:17:26.902" style="s2">&gt;&gt; Ms. Ellery reported the missing delivery</p>
+<p begin="00:17:25.702" end="00:17:27.902" style="s2">records before she [music] was</p>
+<p begin="00:17:26.902" end="00:17:29.902" style="s2">suspended.</p>
+<p begin="00:17:27.902" end="00:17:32.302" style="s2">&gt;&gt; She still signed the approval. We</p>
+<p begin="00:17:29.902" end="00:17:36.102" style="s2">uploaded it later.</p>
+<p begin="00:17:32.302" end="00:17:36.102" style="s2">&gt;&gt; That is what we needed to establish.</p>
+<p begin="00:17:39.302" end="00:17:42.402" style="s2">The archive retained the unsigned</p>
+<p begin="00:17:40.802" end="00:17:43.402" style="s2">original. Someone added a signature</p>
+<p begin="00:17:42.402" end="00:17:47.002" style="s2">later.</p>
+<p begin="00:17:43.402" end="00:17:48.302" style="s2">&gt;&gt; She may have signed a separate copy.</p>
+<p begin="00:17:47.002" end="00:17:50.802" style="s2">From which account was that copy</p>
+<p begin="00:17:48.302" end="00:17:50.802" style="s2">submitted?</p>
+<p begin="00:17:52.302" end="00:17:55.402" style="s2">&gt;&gt; An event management account after</p>
+<p begin="00:17:54.212" end="00:17:56.102" style="s2">[music] Ms. Ellery&#39;s access was</p>
+<p begin="00:17:55.402" end="00:17:58.202" style="s2">disabled.</p>
+<p begin="00:17:56.102" end="00:18:00.202" style="s2">&gt;&gt; People share accounts.</p>
+<p begin="00:17:58.202" end="00:18:03.102" style="s2">You can&#39;t prove anything from that.</p>
+<p begin="00:18:00.202" end="00:18:07.002" style="s2">&gt;&gt; That issue remains under investigation.</p>
+<p begin="00:18:03.102" end="00:18:07.002" style="s2">But it was not Ms. Ellery&#39;s submission.</p>
+<p begin="00:18:07.902" end="00:18:13.002" style="s2">&gt;&gt; Ask the dock attendant. He&#39;s [music] her</p>
+<p begin="00:18:09.502" end="00:18:14.702" style="s2">friend. He wrote the log himself.</p>
+<p begin="00:18:13.002" end="00:18:15.502" style="s2">Was his notebook your only receiving</p>
+<p begin="00:18:14.702" end="00:18:17.802" style="s2">record?</p>
+<p begin="00:18:15.502" end="00:18:21.602" style="s2">&gt;&gt; No. Independent gate entry records show</p>
+<p begin="00:18:17.802" end="00:18:21.602" style="s2">no deliveries on the build dates.</p>
+<p begin="00:18:21.703" end="00:18:25.103" style="s2">&gt;&gt; You signed that the supplies arrived.</p>
+<p begin="00:18:24.103" end="00:18:28.203" style="s2">Tell them.</p>
+<p begin="00:18:25.103" end="00:18:31.403" style="s2">&gt;&gt; I signed the sheets you gave me.</p>
+<p begin="00:18:28.203" end="00:18:33.303" style="s2">&gt;&gt; You were responsible for receiving them.</p>
+<p begin="00:18:31.403" end="00:18:35.303" style="s2">&gt;&gt; Mr. Dane&#39;s confirmations [music] are</p>
+<p begin="00:18:33.303" end="00:18:38.903" style="s2">part of the continuing inquiry.</p>
+<p begin="00:18:35.303" end="00:18:41.372" style="s2">&gt;&gt; My role was to flag missing evidence.</p>
+<p begin="00:18:38.903" end="00:18:42.003" style="s2">I did. The board rejects the accusation</p>
+<p begin="00:18:41.372" end="00:18:44.403" style="s2">[music]</p>
+<p begin="00:18:42.003" end="00:18:45.903" style="s2">against Ms. Ellery. We owe her an</p>
+<p begin="00:18:44.403" end="00:18:47.903" style="s2">apology.</p>
+<p begin="00:18:45.903" end="00:18:50.803" style="s2">I am sorry. [music] Her suspension will</p>
+<p begin="00:18:47.903" end="00:18:53.203" style="s2">be lifted. Lost wages will be addressed.</p>
+<p begin="00:18:50.803" end="00:18:55.303" style="s2">And the meal fund? It will be [music]</p>
+<p begin="00:18:53.203" end="00:18:58.303" style="s2">independently administered while we</p>
+<p begin="00:18:55.303" end="00:18:58.303" style="s2">complete the review.</p>
+<p begin="00:19:01.503" end="00:19:06.203" style="s2">Ms. Moore, Mr. Dane,</p>
+<p begin="00:19:03.503" end="00:19:09.303" style="s2">your access is suspended. Hand over your</p>
+<p begin="00:19:06.203" end="00:19:09.303" style="s2">cards, please.</p>
+<p begin="00:19:16.088" end="00:19:20.403" style="s2">[music]</p>
+<p begin="00:19:17.903" end="00:19:23.903" style="s2">Nobody will believe a night clerk. The</p>
+<p begin="00:19:20.403" end="00:19:23.903" style="s2">records did.</p>
+<p begin="00:19:30.603" end="00:19:34.903" style="s2">&gt;&gt; I owe you an apology.</p>
+<p begin="00:19:33.203" end="00:19:35.903" style="s2">&gt;&gt; You listened tonight.</p>
+<p begin="00:19:34.903" end="00:19:38.903" style="s2">&gt;&gt; I should have listened before [music]</p>
+<p begin="00:19:35.903" end="00:19:40.323" style="s2">making plans for you.</p>
+<p begin="00:19:38.903" end="00:19:43.203" style="s2">&gt;&gt; I heard Elliot leaving before you even</p>
+<p begin="00:19:40.323" end="00:19:43.203" style="s2">[music] said goodbye.</p>
+<p begin="00:19:44.908" end="00:19:46.603" style="s2">&gt;&gt; [music]</p>
+<p begin="00:19:45.403" end="00:19:48.903" style="s2">&gt;&gt; I&#39;m not Elliot.</p>
+<p begin="00:19:46.603" end="00:19:48.903" style="s2">&gt;&gt; I know.</p>
+<p begin="00:19:49.103" end="00:19:53.203" style="s2">I treated you like you might be. What</p>
+<p begin="00:19:51.303" end="00:19:54.403" style="s2">happened to the warehouse pilot?</p>
+<p begin="00:19:53.203" end="00:19:56.503" style="s2">&gt;&gt; Delayed.</p>
+<p begin="00:19:54.403" end="00:19:59.303" style="s2">12 planned hires must wait.</p>
+<p begin="00:19:56.503" end="00:20:00.703" style="s2">I face the team tomorrow.</p>
+<p begin="00:19:59.303" end="00:20:01.903" style="s2">&gt;&gt; I&#39;m sorry it</p>
+<p begin="00:20:00.703" end="00:20:04.803" style="s2">cost you something.</p>
+<p begin="00:20:01.903" end="00:20:07.203" style="s2">&gt;&gt; The false allegation cost us.</p>
+<p begin="00:20:04.803" end="00:20:09.703" style="s2">Telling the truth was my choice.</p>
+<p begin="00:20:07.203" end="00:20:10.503" style="s2">May I ask you something without a lawyer</p>
+<p begin="00:20:09.703" end="00:20:13.303" style="s2">present?</p>
+<p begin="00:20:10.503" end="00:20:14.903" style="s2">&gt;&gt; That would be a change.</p>
+<p begin="00:20:13.303" end="00:20:16.303" style="s2">&gt;&gt; Dinner tomorrow.</p>
+<p begin="00:20:14.903" end="00:20:17.303" style="s2">A real date.</p>
+<p begin="00:20:16.303" end="00:20:19.903" style="s2">Not about the clinic.</p>
+<p begin="00:20:17.303" end="00:20:21.403" style="s2">&gt;&gt; You could have asked sooner, Sang-gyeom.</p>
+<p begin="00:20:19.903" end="00:20:22.705" style="s2">&gt;&gt; I was</p>
+<p begin="00:20:21.403" end="00:20:25.505" style="s2">afraid you&#39;d say no.</p>
+<p begin="00:20:22.705" end="00:20:25.505" style="s2">&gt;&gt; I&#39;m saying yes.</p>
+<p begin="00:20:31.414" end="00:20:33.434" style="s2">[music]</p>
+<p begin="00:20:40.605" end="00:20:44.205" style="s2">You&#39;re</p>
+<p begin="00:20:42.305" end="00:20:45.805" style="s2">&gt;&gt; City Hall confirmed Tuesday. [music]</p>
+<p begin="00:20:44.205" end="00:20:48.405" style="s2">Small room as promised.</p>
+<p begin="00:20:45.805" end="00:20:50.305" style="s2">&gt;&gt; And a seat for a Mr. Moss?</p>
+<p begin="00:20:48.405" end="00:20:51.805" style="s2">&gt;&gt; Front row.</p>
+<p begin="00:20:50.305" end="00:20:54.705" style="s2">He asked about the food.</p>
+<p begin="00:20:51.805" end="00:20:54.705" style="s2">&gt;&gt; Of course he did.</p>
+<p begin="00:20:58.705" end="00:21:05.405" style="s2">&gt;&gt; Are you going to read every page?</p>
+<p begin="00:21:01.705" end="00:21:05.405" style="s2">&gt;&gt; I always read before I sign.</p>
+</div>
+</body>
+</tt>

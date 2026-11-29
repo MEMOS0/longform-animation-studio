@@ -1,0 +1,79 @@
+{
+  "channel": "Nightfall Drama",
+  "measured_at": "2026-11-28",
+  "evidence_note": "Packaging observations only; no CTR/retention data. `_NBPFI1oAJs` is an aged lower-discovery comparator, not proof of creative failure. `0qpb2zqqsc8` was hours old and is not treated as low performance.",
+  "items": [
+    {
+      "video_id": "qVXG1XlPYcw",
+      "role": "hit",
+      "views": 12463635,
+      "duration_s": 3082,
+      "thumbnail": "data/raw/thumbnails/nightfall_drama/qVXG1XlPYcw.jpg",
+      "observations": [
+        "exact card-terminal/payment humiliation object visible",
+        "waitress/date/man triangle causally specific",
+        "lobster/champagne restaurant setting immediately readable"
+      ]
+    },
+    {
+      "video_id": "pT9NHcgjJnI",
+      "role": "high_medium",
+      "views": 3711162,
+      "duration_s": 3453,
+      "thumbnail": "data/raw/thumbnails/nightfall_drama/pT9NHcgjJnI.jpg",
+      "observations": [
+        "elderly mother with bag outside store plus suited son communicates remittance/presence conflict",
+        "large MOM? text increases legibility",
+        "less triangular complexity than hit"
+      ]
+    },
+    {
+      "video_id": "GJK-iy4jPVA",
+      "role": "medium",
+      "views": 2604128,
+      "duration_s": 3105,
+      "thumbnail": "data/raw/thumbnails/nightfall_drama/GJK-iy4jPVA.jpg",
+      "observations": [
+        "cardboard cart/chains and suited caller sharply encode class-labor contrast",
+        "party wager mechanism is less directly visible",
+        "strong craft/struggle signal"
+      ]
+    },
+    {
+      "video_id": "_NBPFI1oAJs",
+      "role": "aged_low_comparator",
+      "views": 267023,
+      "duration_s": 2758,
+      "thumbnail": "data/raw/thumbnails/nightfall_drama/_NBPFI1oAJs.jpg",
+      "observations": [
+        "polished rich/ordinary split and HE THOUGHT I WAS POOR text",
+        "does not package later evidence/studio sabotage engine",
+        "low discovery cannot be blamed on polish"
+      ]
+    },
+    {
+      "video_id": "0qpb2zqqsc8",
+      "role": "fresh_bonus_not_failure",
+      "views": 131833,
+      "duration_s": 2577,
+      "thumbnail": "data/raw/thumbnails/nightfall_drama/0qpb2zqqsc8.jpg",
+      "observations": [
+        "same-day upload makes raw views non-comparable",
+        "bank/bill/veteran inheritance packaging is specific but not used in hit-low causal comparison"
+      ]
+    },
+    {
+      "video_id": "a8kR-u1SilY",
+      "role": "compressed_fresh_procedural_hit_candidate",
+      "views": 45256,
+      "duration_s": 1139,
+      "thumbnail": "data/raw/thumbnails/nightfall_compressed/a8kR-u1SilY.jpg",
+      "observations": [
+        "idyllic neighborhood plus absurd debris-truck scale creates immediate spatial violation",
+        "clipboard-bearing antagonist and delivery-driver protagonist encode procedural/class opposition",
+        "object-centered conflict is readable at mobile scale without wealth romance",
+        "fresh discovery evidence only; not CTR proof"
+      ]
+    }
+  ]
+}

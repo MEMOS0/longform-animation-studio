@@ -1,0 +1,55 @@
+{
+  "video_id": "6D4_ZMnPx7I",
+  "probe": {
+    "duration": 299.978594,
+    "size": 23274784,
+    "width": 640,
+    "height": 266,
+    "fps": "24/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\6D4_ZMnPx7I\\contact_sheets\\contact_000.jpg"
+  ],
+  "seconds_indexed": 300,
+  "shot_count": 10,
+  "shot_length_mean_seconds": 30.0,
+  "shot_length_median_seconds": 8.0,
+  "shot_length_p90_seconds": 72.59999999999995,
+  "visual_motion_mean": 0.1678901485602061,
+  "visual_brightness_mean": 0.3689718901862701,
+  "dialogue_cues": 72,
+  "terminal_static_segment": {
+    "start_seconds": 297,
+    "duration_seconds": 3,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 300,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.0,
+    "p90_histogram_diff": 0.0,
+    "brightness_range": 0.0,
+    "edge_density_range": 0.0,
+    "colorfulness_range": 0.0,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 281.33299999999997,
+      "text": "Where are you taking me?"
+    },
+    "first_care_or_belonging_language": {
+      "time": 52.458,
+      "text": "Oh, I loved her."
+    },
+    "dialogue_words_per_minute": [
+      39,
+      90,
+      72,
+      69,
+      63
+    ],
+    "cue_count": 72
+  }
+}

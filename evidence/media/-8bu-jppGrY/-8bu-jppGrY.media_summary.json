@@ -1,0 +1,88 @@
+{
+  "video_id": "-8bu-jppGrY",
+  "probe": {
+    "duration": 2564.504671,
+    "size": 115683367,
+    "width": 202,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\-8bu-jppGrY\\contact_sheets\\contact_000.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\-8bu-jppGrY\\contact_sheets\\contact_001.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\-8bu-jppGrY\\contact_sheets\\contact_002.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\-8bu-jppGrY\\contact_sheets\\contact_003.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\-8bu-jppGrY\\contact_sheets\\contact_004.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\-8bu-jppGrY\\contact_sheets\\contact_005.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\-8bu-jppGrY\\contact_sheets\\contact_006.jpg"
+  ],
+  "seconds_indexed": 2564,
+  "shot_count": 78,
+  "shot_length_mean_seconds": 32.87179487179487,
+  "shot_length_median_seconds": 13.5,
+  "shot_length_p90_seconds": 103.3,
+  "visual_motion_mean": 0.16073948599913196,
+  "visual_brightness_mean": 0.31235745219534117,
+  "dialogue_cues": 1022,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 289.094,
+      "text": "would kill me."
+    },
+    "first_power_or_identity_language": {
+      "time": 92.2,
+      "text": "CUT POWER TO THE MAIN SCREENS."
+    },
+    "first_care_or_belonging_language": {
+      "time": 7.1,
+      "text": "Come home early, mommy. Love you."
+    },
+    "dialogue_words_per_minute": [
+      92,
+      86,
+      115,
+      108,
+      84,
+      165,
+      72,
+      97,
+      122,
+      95,
+      110,
+      136,
+      95,
+      154,
+      209,
+      178,
+      149,
+      85,
+      58,
+      119,
+      132,
+      100,
+      128,
+      92,
+      159,
+      133,
+      148,
+      172,
+      174,
+      93,
+      182,
+      154,
+      173,
+      162,
+      173,
+      78,
+      118,
+      116,
+      92,
+      188,
+      137,
+      136,
+      93
+    ],
+    "cue_count": 1022
+  }
+}

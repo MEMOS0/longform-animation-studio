@@ -8,10 +8,29 @@
   "turn": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged",
   "protagonist_decision": "stop performing for the crowd and tell the family what the protection strategy has cost",
   "subtext": "Love distorted by fear can become the wound it tries to prevent.",
+  "meaning_carrier": {
+    "object_or_space": "cracked brass backstage key",
+    "opening_meaning": "the key opens the lighting booth where Mina secretly writes and where her mother once hid during harassment",
+    "closing_reversal": "the same key opens the booth publicly so Mina can claim authorship and choose visibility on her own terms",
+    "final_sequence_use": "the object is used openly in the final authorship/rescue ritual inside the station-hall staircase where students gather, film, whisper, and later applaud"
+  },
+  "character_psychology": {
+    "mask_pressure": "self-reliance is tested by shelter/work",
+    "misbelief_test": "help appears possible but is misread as debt or control",
+    "defensive_behavior": "tries to pay immediately or refuse care",
+    "change_seed": "accepts work/boundary without surrendering dignity"
+  },
   "visual_action": {
     "first_image": "the caregiver hides a bright garment while the protagonist stands before a mirror",
-    "face_reaction": "the protagonist's expression shifts from romantic hope toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her jaw tightens while her hands continue the practical task instead of pleading for permission",
+    "vertical_composition": "horizontal labor, care, shelter, or threshold surfaces answer the opening hierarchy with shared practical ground",
+    "lighting_color_design": {
+      "key_light": "lower practical/work light moves closer to hand, body, shelter, or care labor",
+      "color_temperature": "cold edges warmed only by chosen labor or protection",
+      "contrast": "softening horizontal contrast",
+      "visibility_motivation": "work and care must remain practically visible",
+      "final_light_change": "object/body contact becomes easier to read without romanticizing scarcity"
+    },
     "final_image": "the protagonist opens the garment bag and lays it aside instead of wearing the imposed image"
   },
   "dialogue_design": {
@@ -55,11 +74,13 @@
         "line": "I only wanted them not to hurt you.",
         "action": "the caregiver cannot meet the mirror or the protagonist's eyes",
         "subtext": "love is defending the control that caused the wound",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "protective or institutional control framed as help: arrangements, chances, hiding, timing, and practical consequences",
+        "withheld_need": "preserve control or care while avoiding admission that help became authorship theft",
+        "power_move": "protective control is confessed as love while still defending the hiding system",
+        "listening_response": "the caregiver answers the protagonist's pain by justifying the original fear rather than hearing the wound",
         "delivery": "defensive, breaking",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
-        "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
+        "status_shift": "family protection is exposed as part of the coercive gaze structure",
+        "room_sound": "mirror-room tone, garment zipper/cloth, held breath, and distant family noise make hiding acoustically exact"
       },
       {
         "beat": "protagonist_decision",
@@ -67,14 +88,16 @@
         "line": "You taught me hiding was love.",
         "action": "Mina places the hidden garment/object down instead of obeying it",
         "subtext": "naming the system is the first act of authorship",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "short consent/authorship boundaries: what she will enter, refuse, return, choose, or stop; no confidence speeches",
+        "withheld_need": "be visible without letting visibility repeat erasure or become payment for love",
+        "power_move": "names the hiding system and lays down the imposed object/garment",
+        "listening_response": "answers the caregiver's justification with exact recognition rather than rebellion spectacle",
         "delivery": "quiet, exact",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
-        "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
+        "status_shift": "the protagonist becomes author of the transformation instead of its object",
+        "room_sound": "mirror-room tone, garment zipper/cloth, held breath, and distant family noise make hiding acoustically exact"
       }
     ],
-    "scene_rhythm": "visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
+    "scene_rhythm": "compress care into repeatable labor or shelter behavior rather than gratitude speeches; visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
     "rewrite_directives": [
       "write the scene so the gaze geometry is understandable with sound off",
       "make the protagonist answer image pressure through behavior, boundaries, work, or movement rather than speeches about confidence",
@@ -84,13 +107,14 @@
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "crowd noise thins into domestic silence and difficult breathing rather than swelling consolation music",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "dialogue_forward",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "mirror-room music withdraws so hiding, fear, and the first act of naming remain exact",
+    "silence_or_negative_space": "let the mirror/garment room drop to breath before the protagonist names the hiding system",
+    "motif": "mirror glass, garment zipper/cloth, held breath, and room tone"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: a caregiver admits that protective control caused harm instead of only comforting the victim",
+    "entry_hook": "enter on the visible consequence of the prior turn — a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation — while the unanswered question remains: why does the future need the person everyone is trained not to see?",
     "exit_hook": "can transformation begin as permission rather than self-hatred?"
   },
   "failure_checks": [

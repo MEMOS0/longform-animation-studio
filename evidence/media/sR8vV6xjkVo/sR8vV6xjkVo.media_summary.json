@@ -1,0 +1,84 @@
+{
+  "video_id": "sR8vV6xjkVo",
+  "probe": {
+    "duration": 2364.255782,
+    "size": 69538757,
+    "width": 202,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\sR8vV6xjkVo\\contact_sheets\\contact_000.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\sR8vV6xjkVo\\contact_sheets\\contact_001.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\sR8vV6xjkVo\\contact_sheets\\contact_002.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\sR8vV6xjkVo\\contact_sheets\\contact_003.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\sR8vV6xjkVo\\contact_sheets\\contact_004.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\sR8vV6xjkVo\\contact_sheets\\contact_005.jpg"
+  ],
+  "seconds_indexed": 2364,
+  "shot_count": 72,
+  "shot_length_mean_seconds": 32.833333333333336,
+  "shot_length_median_seconds": 16.0,
+  "shot_length_p90_seconds": 92.09999999999997,
+  "visual_motion_mean": 0.11983315707830469,
+  "visual_brightness_mean": 0.28650593566322186,
+  "dialogue_cues": 1086,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 8.9,
+      "text": "to death. Give me another life. Oh damn,"
+    },
+    "first_power_or_identity_language": {
+      "time": 3.8,
+      "text": "Let me see what juicy secrets the holy"
+    },
+    "first_care_or_belonging_language": {
+      "time": 11.8,
+      "text": "family drama? What did this poor girl"
+    },
+    "dialogue_words_per_minute": [
+      164,
+      225,
+      245,
+      167,
+      207,
+      209,
+      137,
+      158,
+      163,
+      187,
+      174,
+      213,
+      166,
+      176,
+      155,
+      136,
+      134,
+      134,
+      160,
+      162,
+      158,
+      174,
+      165,
+      149,
+      157,
+      144,
+      113,
+      146,
+      142,
+      142,
+      68,
+      96,
+      122,
+      114,
+      140,
+      143,
+      160,
+      164,
+      110,
+      44
+    ],
+    "cue_count": 1086
+  }
+}

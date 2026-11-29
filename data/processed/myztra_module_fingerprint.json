@@ -1,0 +1,25 @@
+{
+  "evidence_tier": 2,
+  "evidence_warning": "Subtitle-derived exact-text packaging evidence; inspect media before treating a package/module split as confirmed.",
+  "videos": [
+    {
+      "video_id": "UM-Grzz-cbw",
+      "cue_count": 110
+    },
+    {
+      "video_id": "yDVpPINiWfE",
+      "cue_count": 229
+    }
+  ],
+  "pairs": [
+    {
+      "a": "UM-Grzz-cbw",
+      "b": "yDVpPINiWfE",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    }
+  ]
+}

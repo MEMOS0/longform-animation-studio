@@ -2,16 +2,35 @@
   "scene_id": "S07",
   "time_range": "31.1-37 minutes",
   "objective": "proof chain completion and relational repair before public victory",
-  "conflict": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+  "conflict": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
   "power_position_start": "morally credible and nearly ready to confront power",
   "power_position_end": "author of the coming public reversal",
-  "turn": "the proof chain shows the land trust fabricated the debt and diverted the water system",
+  "turn": "the proof chain shows the coal guild fabricated the debt and diverted the fire system",
   "protagonist_decision": "present the proof publicly while refusing ownership of the creature as a reward",
   "subtext": "Forgiveness is not owed before conduct changes.",
+  "meaning_carrier": {
+    "object_or_space": "blue glass salt vial",
+    "opening_meaning": "the vial is the last measured gift of clean rainwater left by Nura's mother",
+    "closing_reversal": "the same vial proves the land trust has been secretly diverting the town aquifer",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal or work ritual in the dry pump yard transformed into a shared garden where water and food are shared by choice"
+  },
+  "character_psychology": {
+    "mask_pressure": "control must give way to trust",
+    "misbelief_test": "winning alone feels safer than repair",
+    "defensive_behavior": "wants confession/victory before restitution",
+    "change_seed": "waits for consent and makes restitution precede trust"
+  },
   "visual_action": {
-    "first_image": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line",
-    "face_reaction": "the protagonist's expression shifts from fear toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "first_image": "the protagonist lays ledger, heat trace, witness statement, and blue glass salt vial in one line",
+    "face_reaction": "grief reaches her eyes without collapse; she keeps the decisive object or path visible and waits for others to choose",
+    "vertical_composition": "the original arena returns, but the protagonist controls distance, timing, placement, and who may enter the sightline",
+    "lighting_color_design": {
+      "key_light": "controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable",
+      "color_temperature": "restrained near-monochrome with one recurring warm/cold motif color",
+      "contrast": "quiet narrowed contrast",
+      "visibility_motivation": "reconsolidation and irreversible choice",
+      "final_light_change": "the decisive object/proof/relationship remains visible without triumph lighting"
+    },
     "final_image": "the moonfin child steps forward by choice as the protagonist refuses to claim ownership"
   },
   "dialogue_design": {
@@ -21,12 +40,12 @@
     "key_lines": [
       "Return what your papers stole before you ask for trust.",
       "She chooses first. Law second.",
-      "Let the water answer."
+      "Let the fire answer."
     ],
     "opposition_beats": [
       {
         "beat": "external_pressure",
-        "voice": "land trust",
+        "voice": "coal guild",
         "dramatic_job": "forgiveness or rescue is offered before restitution",
         "writing_note": "pressure should arrive as a demand, payment, threat, or institutional move"
       },
@@ -52,17 +71,17 @@
     "spoken_exchange": [
       {
         "beat": "external_pressure",
-        "speaker": "land trust",
-        "line": "Take the rescue. Sign the apology.",
+        "speaker": "coal guild",
+        "line": "Take the guild pardon. Sign the confession.",
         "action": "institutional rescue is offered before restitution",
         "subtext": "the institution prefers a rescue narrative that preserves its authority instead of making restitution",
         "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
         "withheld_need": "preserve control over the resource and prevent the protagonist's competence from exposing dependence on her",
-        "power_move": "coercive exclusion or institutional demand",
-        "listening_response": "answers the immediate resource/status threat before anyone can explain the larger conflict",
-        "delivery": "clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
-        "status_shift": "authority controls the threshold, crowd, or paperwork",
-        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body"
+        "power_move": "pardon offered before restitution; coercive exclusion or institutional demand",
+        "listening_response": "institutional rescue answers exposure with image control; answers the immediate resource/status threat before anyone can explain the larger conflict",
+        "delivery": "controlled rescue framing; clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
+        "status_shift": "legal paper owns the room before repair; authority controls the threshold, crowd, or paperwork",
+        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; hushed ledger alignment before public entry"
       },
       {
         "beat": "witness_objection",
@@ -72,25 +91,25 @@
         "subtext": "the creature cannot consent while legal coercion remains in the room",
         "voice_signature": "practical sensory risk: hands, timing, food, shelter, fear, bodily consequence; help sounds concrete rather than inspirational",
         "withheld_need": "protect the vulnerable without letting charity or shelter become ownership/control",
-        "power_move": "reasonable protective objection that makes the safe betrayal legible",
-        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
-        "delivery": "low, urgent, close-mic; advice sounds practical rather than thematic",
-        "status_shift": "fear moves from public punishment into relational and bodily cost",
-        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty"
+        "power_move": "consent warning against legal coercion; reasonable protective objection that makes the safe betrayal legible",
+        "listening_response": "the objection answers legal language with consent impossibility; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low consent warning; low, urgent, close-mic; advice sounds practical rather than thematic",
+        "status_shift": "consent becomes impossible while coercion remains; fear moves from public punishment into relational and bodily cost",
+        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; hushed ledger alignment before public entry"
       },
       {
         "beat": "protagonist_decision",
         "speaker": "Nura",
-        "line": "Open the pump gate first. Then ask me to trust your ink.",
+        "line": "Open the oven door first. Then ask me to trust your ink.",
         "action": "the protagonist refuses the shortcut public win",
         "subtext": "the protagonist refuses a shortcut victory because trust without repair would repeat the original theft",
         "voice_signature": "short embodied refusal or acceptance of cost: what she will do with her hands now, not abstract courage",
         "withheld_need": "survive without becoming complicit in the ownership system that victimized her",
-        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
-        "listening_response": "answers the objection by changing behavior, not by winning the argument",
-        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
-        "status_shift": "the protagonist accepts cost and takes moral initiative",
-        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice"
+        "power_move": "delay legal rescue until consent is possible; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers rescue by requiring restitution first; answers the objection by changing behavior, not by winning the argument",
+        "delivery": "controlled restitution demand; quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she redefines rescue as restitution; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; hushed ledger alignment before public entry"
       },
       {
         "beat": "evidence_or_cost",
@@ -100,14 +119,14 @@
         "subtext": "consent is staged materially before language, so the creature is not merely won as a prize",
         "voice_signature": "practical sensory risk: hands, timing, food, shelter, fear, bodily consequence; help sounds concrete rather than inspirational",
         "withheld_need": "protect the vulnerable without letting charity or shelter become ownership/control",
-        "power_move": "material proof or irreversible cost escapes verbal control",
-        "listening_response": "the final speaker reacts to what the room/object/creature has made undeniable",
-        "delivery": "observational and restrained; do not explain the meaning after the image proves it",
-        "status_shift": "truth, personhood, or proof becomes publicly harder to erase",
-        "room_sound": "object resonance, creature response, and negative space carry the reversal"
+        "power_move": "voluntary approach confirms consent; material proof or irreversible cost escapes verbal control",
+        "listening_response": "the speaker reacts to the creature's voluntary movement; the final speaker reacts to what the room/object/creature has made undeniable",
+        "delivery": "quiet consent confirmation; observational and restrained; do not explain the meaning after the image proves it",
+        "status_shift": "consent becomes materially visible; truth, personhood, or proof becomes publicly harder to erase",
+        "room_sound": "object resonance, creature response, and negative space carry the reversal; hushed ledger alignment before public entry"
       }
     ],
-    "scene_rhythm": "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation",
+    "scene_rhythm": "thin the pace into reconsolidation and consent before the public reversal; restitution before absolution; legal rescue slows until consent becomes materially possible; end with voluntary approach",
     "rewrite_directives": [
       "keep every turn short enough to be interrupted by movement, crowd noise, or creature reaction",
       "make each answer respond to the previous speaker's concrete pressure rather than restating theme",
@@ -116,13 +135,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "sparse_reconsolidation",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
     "music_function": "a restrained motif can answer earlier care sounds but must not become triumph before consent repair",
     "silence_or_negative_space": "near-silent proof assembly: each ledger, trace, witness, and object placement lands as a separate acoustic event",
-    "motif": "blue glass vial taps, salt grains, water droplets, fin movement, and pump-stone resonance"
+    "motif": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: former doubters change behavior before asking forgiveness",
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue — while the unanswered question remains: which small detail will collapse the antagonist's timeline?",
     "exit_hook": "will public proof repair social shame or only expose guilt?"
   },
   "failure_checks": [

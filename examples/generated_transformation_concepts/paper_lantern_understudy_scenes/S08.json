@@ -8,10 +8,29 @@
   "turn": "the rival's final attempt to annihilate visibility fails; the protagonist fights back and receives support without surrendering agency",
   "protagonist_decision": "step into the original public space as author/leader rather than object of attention",
   "subtext": "Visibility is repaired when the protagonist controls the original public space.",
+  "meaning_carrier": {
+    "object_or_space": "cracked brass backstage key",
+    "opening_meaning": "the key opens the lighting booth where Mina secretly writes and where her mother once hid during harassment",
+    "closing_reversal": "the same key opens the booth publicly so Mina can claim authorship and choose visibility on her own terms",
+    "final_sequence_use": "the object is used openly in the final authorship/rescue ritual inside the station-hall staircase where students gather, film, whisper, and later applaud"
+  },
+  "character_psychology": {
+    "mask_pressure": "the old mask is no longer needed",
+    "misbelief_test": "safety no longer requires possession",
+    "defensive_behavior": "the final temptation is control, revenge, or ownership",
+    "change_seed": "opens/shares the space and lets belonging remain chosen"
+  },
   "visual_action": {
     "first_image": "the rival raises a phone or blocks the final public threshold",
-    "face_reaction": "the protagonist's expression shifts from defensive survival toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her face unguards into tired recognition as bodies, work, or movement become chosen rather than forced",
+    "vertical_composition": "vertical hierarchy resolves into shared ground, open thresholds, free movement, or communal work rather than triumphant elevation",
+    "lighting_color_design": {
+      "key_light": "the opening hostile public light returns but is reorganized by shared action and open access",
+      "color_temperature": "the original cold/public palette transformed by warm communal, free, or environmental light",
+      "contrast": "horizontal shared contrast replaces vertical spectacle",
+      "visibility_motivation": "restoration, return, consent, or communal consequence",
+      "final_light_change": "the opening shadow/glare becomes shared visibility rather than erasing the cost"
+    },
     "final_image": "the protagonist steps into the same public space, lifts the object openly, and guides others forward"
   },
   "dialogue_design": {
@@ -55,14 +74,16 @@
         "line": "This time I choose the light.",
         "action": "Mina steps into the original public geometry and uses the object openly",
         "subtext": "visibility becomes authorship rather than approval-seeking",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "short consent/authorship boundaries: what she will enter, refuse, return, choose, or stop; no confidence speeches",
+        "withheld_need": "be visible without letting visibility repeat erasure or become payment for love",
+        "power_move": "enters the original public geometry and uses the object openly by choice",
+        "listening_response": "answers the original gaze wound with controlled visibility rather than approval-seeking",
         "delivery": "clear, unforced",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
-        "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
+        "status_shift": "the protagonist becomes public author and leader in the transformed wound-space",
+        "room_sound": "opening phone/crowd texture transformed into open doorway air, object resonance, communal steps, and forward movement"
       }
     ],
-    "scene_rhythm": "visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
+    "scene_rhythm": "return to the opening arena with transformed spacing, communal consequence, and no sequel-bait tail; visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
     "rewrite_directives": [
       "write the scene so the gaze geometry is understandable with sound off",
       "make the protagonist answer image pressure through behavior, boundaries, work, or movement rather than speeches about confidence",
@@ -72,13 +93,14 @@
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "crowd sound returns but no longer overwhelms the close voice/breath/object signature",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "mixed",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "the original public gaze rhythm returns transformed into chosen visibility and communal forward movement",
+    "silence_or_negative_space": "return the opening phone/crowd texture transformed into open threshold air and forward movement",
+    "motif": "the opening phone/crowd texture transformed into open doorway air, object resonance, and communal steps"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: family, institution, and partner repair conduct through public support and consequence rather than private apology alone",
+    "entry_hook": "enter on the visible consequence of the prior turn — years earlier Mina protected Aren from older students who scattered his lighting notes; he never forgot that she was brave before anyone admired her — while the unanswered question remains: what was real once the performance ends?",
     "exit_hook": "the ending answers the opening gaze wound through chosen authorship, not applause alone"
   },
   "failure_checks": [

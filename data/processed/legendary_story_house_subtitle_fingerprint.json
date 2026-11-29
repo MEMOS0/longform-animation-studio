@@ -1,0 +1,57 @@
+{
+  "evidence_tier": 2,
+  "evidence_warning": "Subtitle-derived exact-text packaging evidence; inspect media before treating a package/module split as confirmed.",
+  "videos": [
+    {
+      "video_id": "Fu-5XeIlHyM",
+      "cue_count": 830
+    },
+    {
+      "video_id": "ZQW8y-m81uA",
+      "cue_count": 1463
+    },
+    {
+      "video_id": "uNHfmpFmEd4",
+      "cue_count": 705
+    }
+  ],
+  "pairs": [
+    {
+      "a": "Fu-5XeIlHyM",
+      "b": "ZQW8y-m81uA",
+      "shared_long_line_instances": 1,
+      "distinct_shared_long_lines": 1,
+      "largest_exact_cue_blocks": [
+        {
+          "cue_count": 1,
+          "a_start": 2330.517,
+          "a_end": 2333.917,
+          "b_start": 4045.135,
+          "b_end": 4047.736,
+          "time_offset_seconds": 1714.62,
+          "sample_line": "who the hell are you"
+        }
+      ],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "Fu-5XeIlHyM",
+      "b": "uNHfmpFmEd4",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "ZQW8y-m81uA",
+      "b": "uNHfmpFmEd4",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    }
+  ]
+}

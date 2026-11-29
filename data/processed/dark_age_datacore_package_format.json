@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "video_id": "YtY8xJvu3-k",
+      "package_type": "standalone_longform_candidate",
+      "orientation": "unknown",
+      "width": 0,
+      "height": 0,
+      "duration_seconds": 2558.0,
+      "title": "He Slept for 300 Years... Now the Last Giant Must Save Humanity #FantasyMovie #EpicFantasy",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": true,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 375,
+        "repeated_long_line_count": 1,
+        "repetition_ratio": 0.0027,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "no compilation or serial marker detected"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "SXzu-VMzSIc",
+      "package_type": "standalone_longform_candidate",
+      "orientation": "unknown",
+      "width": 0,
+      "height": 0,
+      "duration_seconds": 3062.0,
+      "title": "The Secret Buried in the Dragon’s Bones Could Destroy the Realm |Full Fantasy Movie#MedievalFantasy",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 614,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "no compilation or serial marker detected"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "DJTCxmEPxzs",
+      "package_type": "compressed_standalone_or_special",
+      "orientation": "unknown",
+      "width": 0,
+      "height": 0,
+      "duration_seconds": 1949.0,
+      "title": "His Brother Left Him to Die... He Returned as a Dragon #FantasyMovie #Dragon",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": true,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 236,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "short runtime relative to 60-120 minute features"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    }
+  ]
+}

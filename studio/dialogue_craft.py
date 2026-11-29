@@ -6,6 +6,7 @@ to flag exposition-heavy or powerless lines before production.
 from __future__ import annotations
 
 import re
+from collections import Counter
 from typing import Any
 
 EXPOSITION_MARKERS = [
@@ -103,4 +104,58 @@ def evaluate_scenes_dialogue(scenes: list[dict[str, Any]]) -> dict[str, Any]:
         scene_rows.append({"scene_id": scene.get("scene_id"), "opposition_beat_count": len(beats), "spoken_exchange_turn_count": len(exchange), **{k: result[k] for k in ("line_count", "exposition_line_count", "power_action_line_count", "long_line_count", "warnings")}})
         if result["warnings"]:
             all_warnings[scene.get("scene_id", "<missing>")] = result["warnings"]
-    return {"scenes": scene_rows, "warnings_by_scene": all_warnings}
+    project_warnings: list[str] = []
+    rhythms = [str((scene.get("dialogue_design") or {}).get("scene_rhythm") or "").strip().lower() for scene in scenes]
+    rhythms = [rhythm for rhythm in rhythms if rhythm]
+    if len(rhythms) >= 4:
+        rhythm, count = Counter(rhythms).most_common(1)[0]
+        if count / len(rhythms) >= 0.75:
+            project_warnings.append("scene rhythm template repeats across most scenes; vary pressure/turn/proof rhythm instead of copying one scaffold")
+    room_sounds: list[str] = []
+    deliveries: list[str] = []
+    for scene in scenes:
+        for turn in (scene.get("dialogue_design") or {}).get("spoken_exchange") or []:
+            if not isinstance(turn, dict):
+                continue
+            room = str(turn.get("room_sound") or "").strip().lower()
+            delivery = str(turn.get("delivery") or "").strip().lower()
+            if room:
+                room_sounds.append(room)
+            if delivery:
+                deliveries.append(delivery)
+    if len(room_sounds) >= 4:
+        room, count = Counter(room_sounds).most_common(1)[0]
+        if count >= max(3, int(len(room_sounds) * 0.5)):
+            project_warnings.append("room-sound description repeats as a template; give each scene a distinct acoustic job tied to its proof/pressure turn")
+    if len(deliveries) >= 4:
+        delivery, count = Counter(deliveries).most_common(1)[0]
+        if count >= max(3, int(len(deliveries) * 0.5)):
+            project_warnings.append("delivery/parenthetical pattern repeats as a template; differentiate voice, status, and listening pressure by scene")
+    by_beat_room: dict[str, list[str]] = {}
+    by_beat_delivery: dict[str, list[str]] = {}
+    for scene in scenes:
+        for turn in (scene.get("dialogue_design") or {}).get("spoken_exchange") or []:
+            if not isinstance(turn, dict):
+                continue
+            beat = str(turn.get("beat") or "")
+            if not beat:
+                continue
+            room = str(turn.get("room_sound") or "").strip().lower()
+            delivery = str(turn.get("delivery") or "").strip().lower()
+            if room:
+                by_beat_room.setdefault(beat, []).append(room)
+            if delivery:
+                by_beat_delivery.setdefault(beat, []).append(delivery)
+    for beat, values in by_beat_room.items():
+        if len(values) >= 4:
+            value, count = Counter(values).most_common(1)[0]
+            if count / len(values) >= 0.75:
+                project_warnings.append(f"room-sound template repeats for {beat}; vary the acoustic job as pressure/proof changes")
+                break
+    for beat, values in by_beat_delivery.items():
+        if len(values) >= 4:
+            value, count = Counter(values).most_common(1)[0]
+            if count / len(values) >= 0.75:
+                project_warnings.append(f"delivery template repeats for {beat}; differentiate status/listening pressure scene by scene")
+                break
+    return {"scenes": scene_rows, "warnings_by_scene": all_warnings, "project_warnings": project_warnings}

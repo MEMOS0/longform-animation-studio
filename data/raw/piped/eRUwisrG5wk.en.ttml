@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:17.000" end="00:00:20.700" style="s2">What&#39;s that signal down there?</p>
+<p begin="00:00:25.300" end="00:00:29.700" style="s2">&gt;&gt; That&#39;s not right. It&#39;s pointing below</p>
+<p begin="00:00:27.100" end="00:00:29.700" style="s2">the sand.</p>
+<p begin="00:00:30.300" end="00:00:34.600" style="s2">&gt;&gt; There are three seals buried deep in the</p>
+<p begin="00:00:32.099" end="00:00:37.800" style="s2">Skyforge ruins. That&#39;s deep territory.</p>
+<p begin="00:00:34.600" end="00:00:37.800" style="s2">We&#39;ll need to move fast.</p>
+<p begin="00:00:40.500" end="00:00:45.900" style="s2">&gt;&gt; Here we are.</p>
+<p begin="00:00:42.900" end="00:00:45.900" style="s2">This is the place.</p>
+<p begin="00:00:47.000" end="00:00:51.100" style="s2">&gt;&gt; Tracks are fresh. Someone&#39;s been here.</p>
+<p begin="00:00:56.000" end="00:01:00.700" style="s2">Incredible. The Forge of the Titans.</p>
+<p begin="00:01:06.100" end="00:01:10.000" style="s2">&gt;&gt; Raiders</p>
+<p begin="00:01:07.200" end="00:01:10.000" style="s2">circling again.</p>
+<p begin="00:01:25.800" end="00:01:31.500" style="s2">&gt;&gt; Relic key signature confirmed. Access</p>
+<p begin="00:01:28.300" end="00:01:31.500" style="s2">protocol authorized.</p>
+<p begin="00:01:38.600" end="00:01:41.900" style="s2">&gt;&gt; We have to move now.</p>
+<p begin="00:01:48.731" end="00:01:50.751" style="s2">&gt;&gt; [panting]</p>
+<p begin="00:01:59.300" end="00:02:01.500" style="s2">&gt;&gt; HANG</p>
+<p begin="00:02:13.792" end="00:02:16.392" style="s2">&gt;&gt; HOLD ON.</p>
+<p begin="00:02:17.192" end="00:02:20.292" style="s2">THEY&#39;VE GOT US HOOKED.</p>
+<p begin="00:02:28.092" end="00:02:30.892" style="s2">&gt;&gt; HOLD ON, WE&#39;RE CLEAR.</p>
+<p begin="00:02:36.492" end="00:02:39.292" style="s2">&gt;&gt; HOLD RIGHT THERE.</p>
+<p begin="00:02:43.492" end="00:02:45.692" style="s2">Hold on.</p>
+<p begin="00:02:47.192" end="00:02:50.492" style="s2">&gt;&gt; You got the other shard, don&#39;t you?</p>
+<p begin="00:02:51.292" end="00:02:54.492" style="s2">Let&#39;s see what you&#39;ve got there.</p>
+<p begin="00:02:52.592" end="00:02:56.292" style="s2">&gt;&gt; This shard isn&#39;t just a relic. It&#39;s a</p>
+<p begin="00:02:54.492" end="00:02:58.192" style="s2">map key.</p>
+<p begin="00:02:56.292" end="00:03:02.192" style="s2">They&#39;re planning to awaken the Titan and</p>
+<p begin="00:02:58.192" end="00:03:02.192" style="s2">weaponize it. We have to stop them.</p>
+<p begin="00:03:06.692" end="00:03:10.292" style="s2">&gt;&gt; I&#39;ve got it. Heading for the storm.</p>
+<p begin="00:03:12.392" end="00:03:17.092" style="s2">&gt;&gt; Hold on.</p>
+<p begin="00:03:13.492" end="00:03:17.092" style="s2">We&#39;re losing POWER. BRACE YOURSELF.</p>
+<p begin="00:03:22.592" end="00:03:27.592" style="s2">IT&#39;S OPEN.</p>
+<p begin="00:03:24.692" end="00:03:27.592" style="s2">Let&#39;s move out.</p>
+<p begin="00:03:30.092" end="00:03:32.492" style="s2">&gt;&gt; Hang on.</p>
+<p begin="00:03:33.092" end="00:03:35.692" style="s2">&gt;&gt; I got it.</p>
+<p begin="00:03:40.592" end="00:03:42.992" style="s2">&gt;&gt; Got it.</p>
+<p begin="00:03:46.992" end="00:03:50.092" style="s2">&gt;&gt; That should buy us some time.</p>
+<p begin="00:03:54.492" end="00:03:56.512" style="s2">&gt;&gt; [sighs]</p>
+<p begin="00:04:01.692" end="00:04:05.394" style="s2">&gt;&gt; There, the stabilizer&#39;s calibrated.</p>
+<p begin="00:04:03.892" end="00:04:06.894" style="s2">Good. Let&#39;s see if the glyphs match the</p>
+<p begin="00:04:05.394" end="00:04:09.194" style="s2">coordinates.</p>
+<p begin="00:04:06.894" end="00:04:12.594" style="s2">&gt;&gt; The second seal lies beneath the drowned</p>
+<p begin="00:04:09.194" end="00:04:13.694" style="s2">temple, right there in the pool.</p>
+<p begin="00:04:12.594" end="00:04:15.794" style="s2">So we&#39;ll [snorts] need to dive down</p>
+<p begin="00:04:13.694" end="00:04:15.794" style="s2">there.</p>
+<p begin="00:04:31.828" end="00:04:33.848" style="s2">&gt;&gt; [music]</p>
+<p begin="00:04:38.894" end="00:04:41.394" style="s2">&gt;&gt; We made it.</p>
+<p begin="00:04:41.794" end="00:04:44.094" style="s2">Barely.</p>
+<p begin="00:05:06.594" end="00:05:10.194" style="s2">&gt;&gt; Hold on tight. They&#39;re gaining on us.</p>
+<p begin="00:05:28.294" end="00:05:32.394" style="s2">Move! Head for the ravine ahead.</p>
+<p begin="00:05:35.094" end="00:05:37.494" style="s2">&gt;&gt; Got it.</p>
+<p begin="00:05:35.394" end="00:05:37.494" style="s2">&gt;&gt; on!</p>
+<p begin="00:05:40.394" end="00:05:43.894" style="s2">Hang tight. WE&#39;RE CUTTING IT LOOSE.</p>
+<p begin="00:05:46.498" end="00:05:48.518" style="s2">&gt;&gt; [groaning and screaming]</p>
+<p begin="00:05:50.794" end="00:05:53.894" style="s2">&gt;&gt; Hold on. We&#39;re down.</p>
+<p begin="00:05:55.394" end="00:05:59.894" style="s2">&gt;&gt; Hold it!</p>
+<p begin="00:05:56.894" end="00:05:59.894" style="s2">That was too close.</p>
+<p begin="00:06:04.894" end="00:06:08.095" style="s2">&gt;&gt; They&#39;re They&#39;re this area.</p>
+<p begin="00:06:18.295" end="00:06:21.995" style="s2">&gt;&gt; Keep us steady. We&#39;re almost there.</p>
+<p begin="00:06:20.895" end="00:06:25.195" style="s2">Aye.</p>
+<p begin="00:06:21.995" end="00:06:25.195" style="s2">Holding course to the peak.</p>
+<p begin="00:06:28.795" end="00:06:33.495" style="s2">&gt;&gt; It&#39;s opening.</p>
+<p begin="00:06:30.995" end="00:06:37.195" style="s2">&gt;&gt; Let&#39;s move.</p>
+<p begin="00:06:33.495" end="00:06:37.195" style="s2">This way, it&#39;s deeper inside.</p>
+<p begin="00:06:38.244" end="00:06:42.095" style="s2">&gt;&gt; [clears throat]</p>
+<p begin="00:06:39.095" end="00:06:42.095" style="s2">&gt;&gt; Aye, watch your step.</p>
+<p begin="00:06:42.395" end="00:06:46.195" style="s2">&gt;&gt; We need to move now.</p>
+<p begin="00:06:44.795" end="00:06:48.795" style="s2">&gt;&gt; Agreed.</p>
+<p begin="00:06:46.195" end="00:06:48.795" style="s2">Keep moving.</p>
+<p begin="00:06:49.495" end="00:06:54.395" style="s2">&gt;&gt; Hand over the seals. Now.</p>
+<p begin="00:06:52.295" end="00:06:54.395" style="s2">&gt;&gt; No.</p>
+<p begin="00:07:06.295" end="00:07:08.795" style="s2">&gt;&gt; Hold on.</p>
+<p begin="00:07:10.295" end="00:07:13.295" style="s2">&gt;&gt; We&#39;re clear. Move to cover.</p>
+<p begin="00:07:29.395" end="00:07:34.795" style="s2">&gt;&gt; No, wait. The seals must be placed in</p>
+<p begin="00:07:31.695" end="00:07:37.395" style="s2">sequence, not to control it, but to calm</p>
+<p begin="00:07:34.795" end="00:07:37.395" style="s2">the Titan.</p>
+<p begin="00:07:41.595" end="00:07:45.095" style="s2">&gt;&gt; Almost there. Hold position.</p>
+<p begin="00:07:50.895" end="00:07:55.095" style="s2">&gt;&gt; It&#39;s done. We&#39;ve secured the first seal.</p>
+<p begin="00:08:21.097" end="00:08:24.697" style="s2">&gt;&gt; Help me.</p>
+<p begin="00:08:22.197" end="00:08:24.697" style="s2">Got you.</p>
+<p begin="00:08:24.897" end="00:08:29.097" style="s2">Thank you.</p>
+<p begin="00:08:26.297" end="00:08:31.397" style="s2">Hold on tight.</p>
+<p begin="00:08:29.097" end="00:08:31.397" style="s2">&gt;&gt; Hold on.</p>
+<p begin="00:08:44.397" end="00:08:47.597" style="s2">&gt;&gt; He&#39;s heading for the settlement.</p>
+<p begin="00:08:52.397" end="00:08:56.297" style="s2">All villagers evacuate immediately to</p>
+<p begin="00:08:54.897" end="00:08:59.997" style="s2">the shelters.</p>
+<p begin="00:08:56.297" end="00:08:59.997" style="s2">The threat is approaching from the west.</p>
+<p begin="00:09:01.397" end="00:09:05.797" style="s2">&gt;&gt; Hold.</p>
+<p begin="00:09:02.797" end="00:09:05.797" style="s2">Focus on me now.</p>
+<p begin="00:09:17.597" end="00:09:20.497" style="s2">HOLD ON TIGHT.</p>
+<p begin="00:09:23.897" end="00:09:28.297" style="s2">&gt;&gt; POWER&#39;S RE-ROUTED.</p>
+<p begin="00:09:25.597" end="00:09:28.297" style="s2">ENGINES HOLDING.</p>
+<p begin="00:09:59.297" end="00:10:01.997" style="s2">&gt;&gt; It&#39;s working.</p>
+<p begin="00:10:03.261" end="00:10:05.281" style="s2">&gt;&gt; [groaning]</p>
+<p begin="00:10:14.698" end="00:10:17.598" style="s2">&gt;&gt; That should do it.</p>
+<p begin="00:10:38.632" end="00:10:40.652" style="s2">&gt;&gt; [sighs]</p>
+<p begin="00:10:47.147" end="00:10:50.498" style="s2">[cheering]</p>
+<p begin="00:10:48.498" end="00:10:52.698" style="s2">&gt;&gt; THANK GOODNESS. THANK GOODNESS.</p>
+<p begin="00:10:50.498" end="00:10:55.198" style="s2">I CAN rebuild this skiff into a guardian</p>
+<p begin="00:10:52.698" end="00:10:55.198" style="s2">craft.</p>
+<p begin="00:10:56.198" end="00:10:59.898" style="s2">Let&#39;s see what&#39;s beyond that horizon.</p>
+<p begin="00:11:13.347" end="00:11:15.367" style="s2">&gt;&gt; [music]</p>
+<p begin="00:11:18.587" end="00:11:20.607" style="s2">[music]</p>
+</div>
+</body>
+</tt>

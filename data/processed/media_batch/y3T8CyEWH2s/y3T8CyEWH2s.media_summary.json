@@ -1,0 +1,346 @@
+{
+  "video_id": "y3T8CyEWH2s",
+  "probe": {
+    "duration": 597.034,
+    "size": 23406249,
+    "width": 640,
+    "height": 360,
+    "fps": "24/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "data\\processed\\media_batch\\y3T8CyEWH2s\\contact_sheets\\contact_000.jpg",
+    "data\\processed\\media_batch\\y3T8CyEWH2s\\contact_sheets\\contact_001.jpg"
+  ],
+  "seconds_indexed": 597,
+  "shot_count": 19,
+  "shot_length_mean_seconds": 31.42105263157895,
+  "shot_length_median_seconds": 14.0,
+  "shot_length_p90_seconds": 78.79999999999997,
+  "visual_motion_mean": 0.07704257666659066,
+  "visual_brightness_mean": 0.22123018891817361,
+  "dialogue_cues": 26,
+  "terminal_static_segment": {
+    "start_seconds": 583,
+    "duration_seconds": 14,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 597,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.1265835066112568,
+    "p90_histogram_diff": 0.2031790355864292,
+    "brightness_range": 0.189316738396883,
+    "edge_density_range": 0.03632139228284359,
+    "colorfulness_range": 0.34010733664035797,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 154.2,
+      "text": "Your father was Prince Aldric. The last of the royal line."
+    },
+    "first_care_or_belonging_language": {
+      "time": 322.44,
+      "text": "When the stone dims, they fall. Save your strength."
+    },
+    "dialogue_words_per_minute": [
+      0,
+      0,
+      33,
+      20,
+      9,
+      26,
+      4,
+      12,
+      8,
+      14
+    ],
+    "cue_count": 26
+  },
+  "sound_arc": {
+    "available": true,
+    "dialogue_evidence_available": true,
+    "window_count": 60,
+    "mode_seconds": {
+      "action_or_event_dense": 307,
+      "sparse_reconsolidation": 110,
+      "dialogue_forward": 50,
+      "mixed": 130
+    },
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.07102,
+        "mean_onsets_per_second": 4.85,
+        "mean_silence_ratio": 0.0224
+      },
+      {
+        "start": 20,
+        "end": 40,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.0331,
+        "mean_onsets_per_second": 3.75,
+        "mean_silence_ratio": 0.3658
+      },
+      {
+        "start": 40,
+        "end": 110,
+        "duration_seconds": 70,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.03501,
+        "mean_onsets_per_second": 5.829,
+        "mean_silence_ratio": 0.1721
+      },
+      {
+        "start": 110,
+        "end": 130,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.02606,
+        "mean_onsets_per_second": 2.9,
+        "mean_silence_ratio": 0.5048
+      },
+      {
+        "start": 150,
+        "end": 170,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 10.5,
+        "mean_rms": 0.03812,
+        "mean_onsets_per_second": 3.95,
+        "mean_silence_ratio": 0.4553
+      },
+      {
+        "start": 180,
+        "end": 200,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.02195,
+        "mean_onsets_per_second": 5.4,
+        "mean_silence_ratio": 0.3035
+      },
+      {
+        "start": 200,
+        "end": 230,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 6.667,
+        "mean_rms": 0.04917,
+        "mean_onsets_per_second": 5.0,
+        "mean_silence_ratio": 0.0682
+      },
+      {
+        "start": 250,
+        "end": 270,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.05039,
+        "mean_onsets_per_second": 3.1,
+        "mean_silence_ratio": 0.1038
+      },
+      {
+        "start": 270,
+        "end": 290,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 5.5,
+        "mean_rms": 0.03045,
+        "mean_onsets_per_second": 3.55,
+        "mean_silence_ratio": 0.0687
+      },
+      {
+        "start": 380,
+        "end": 460,
+        "duration_seconds": 80,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.06131,
+        "mean_onsets_per_second": 5.45,
+        "mean_silence_ratio": 0.1258
+      },
+      {
+        "start": 480,
+        "end": 520,
+        "duration_seconds": 40,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 1.25,
+        "mean_rms": 0.05347,
+        "mean_onsets_per_second": 5.975,
+        "mean_silence_ratio": 0.0495
+      },
+      {
+        "start": 520,
+        "end": 550,
+        "duration_seconds": 30,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 1.0,
+        "mean_rms": 0.02932,
+        "mean_onsets_per_second": 4.433,
+        "mean_silence_ratio": 0.442
+      },
+      {
+        "start": 550,
+        "end": 570,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 5.0,
+        "mean_rms": 0.04,
+        "mean_onsets_per_second": 6.15,
+        "mean_silence_ratio": 0.1422
+      }
+    ],
+    "onset_peaks": [
+      {
+        "start": 480,
+        "end": 490,
+        "rms_mean": 0.05108,
+        "onsets_per_second": 7.6,
+        "silence_ratio": 0.0096,
+        "dialogue_word_count": 2,
+        "dialogue_excerpt": "Free them!"
+      },
+      {
+        "start": 550,
+        "end": 560,
+        "rms_mean": 0.04813,
+        "onsets_per_second": 7.6,
+        "silence_ratio": 0.0575,
+        "dialogue_word_count": 4,
+        "dialogue_excerpt": "He kept it all."
+      },
+      {
+        "start": 390,
+        "end": 400,
+        "rms_mean": 0.08631,
+        "onsets_per_second": 7.5,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 330,
+        "end": 340,
+        "rms_mean": 0.03161,
+        "onsets_per_second": 6.9,
+        "silence_ratio": 0.1022,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "rms_mean": 0.023,
+        "onsets_per_second": 6.8,
+        "silence_ratio": 0.0863,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      }
+    ],
+    "loudness_peaks": [
+      {
+        "start": 400,
+        "end": 410,
+        "rms_mean": 0.09294,
+        "onsets_per_second": 4.9,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 390,
+        "end": 400,
+        "rms_mean": 0.08631,
+        "onsets_per_second": 7.5,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 380,
+        "end": 390,
+        "rms_mean": 0.0801,
+        "onsets_per_second": 6.3,
+        "silence_ratio": 0.0671,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 410,
+        "end": 420,
+        "rms_mean": 0.07594,
+        "onsets_per_second": 4.7,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "rms_mean": 0.07221,
+        "onsets_per_second": 4.9,
+        "silence_ratio": 0.0447,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      }
+    ],
+    "quiet_dense_dialogue": [
+      {
+        "start": 340,
+        "end": 350,
+        "rms_mean": 0.03089,
+        "onsets_per_second": 5.0,
+        "silence_ratio": 0.4505,
+        "dialogue_word_count": 9,
+        "dialogue_excerpt": "The blacksmith found a sword. Take it from her."
+      },
+      {
+        "start": 160,
+        "end": 170,
+        "rms_mean": 0.03159,
+        "onsets_per_second": 3.5,
+        "silence_ratio": 0.4217,
+        "dialogue_word_count": 10,
+        "dialogue_excerpt": "Speak your true name. I am Aelis, daughter of Aldric."
+      },
+      {
+        "start": 130,
+        "end": 140,
+        "rms_mean": 0.03558,
+        "onsets_per_second": 6.3,
+        "silence_ratio": 0.4377,
+        "dialogue_word_count": 12,
+        "dialogue_excerpt": "Father... what did you hide? Open it. He left it for you."
+      },
+      {
+        "start": 320,
+        "end": 330,
+        "rms_mean": 0.04171,
+        "onsets_per_second": 5.8,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 9,
+        "dialogue_excerpt": "When the stone dims, they fall. Save your strength."
+      },
+      {
+        "start": 150,
+        "end": 160,
+        "rms_mean": 0.04464,
+        "onsets_per_second": 4.4,
+        "silence_ratio": 0.4888,
+        "dialogue_word_count": 11,
+        "dialogue_excerpt": "Your father was Prince Aldric. The last of the royal line."
+      }
+    ],
+    "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  }
+}

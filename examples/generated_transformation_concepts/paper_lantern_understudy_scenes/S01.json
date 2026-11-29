@@ -8,10 +8,29 @@
   "turn": "a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation",
   "protagonist_decision": "protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her",
   "subtext": "Protection is meaningful only when it crosses the gaze boundary at cost.",
+  "meaning_carrier": {
+    "object_or_space": "cracked brass backstage key",
+    "opening_meaning": "the key opens the lighting booth where Mina secretly writes and where her mother once hid during harassment",
+    "closing_reversal": "the same key opens the booth publicly so Mina can claim authorship and choose visibility on her own terms",
+    "final_sequence_use": "the object is used openly in the final authorship/rescue ritual inside the station-hall staircase where students gather, film, whisper, and later applaud"
+  },
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
     "first_image": "phones rise while the protagonist steps between a frightened performer and the crowd",
-    "face_reaction": "the protagonist's expression shifts from mystery toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
+    "vertical_composition": "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
+    "lighting_color_design": {
+      "key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable",
+      "color_temperature": "cold/neutral public light with one small warm or saturated object glint",
+      "contrast": "hard vertical contrast",
+      "visibility_motivation": "status spectacle and exposure",
+      "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"
+    },
     "final_image": "the protagonist lowers the performer's shaking hands and guides her through a side door"
   },
   "dialogue_design": {
@@ -55,11 +74,13 @@
         "line": "Everyone is filming. We should go.",
         "action": "the witness pulls at a sleeve while phones rise",
         "subtext": "escape is reasonable because exposure has already become harm",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "social visibility risk in concrete terms: phones, stairs, whispers, names, and who is looking",
+        "withheld_need": "avoid becoming part of the crowd's harm while still responding honestly to what is visible",
+        "power_move": "escape is offered as protection because filming has already become harm",
+        "listening_response": "the witness answers rising phones and bodily exposure rather than the protagonist's later transformation wish",
         "delivery": "whispered urgency",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
-        "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
+        "status_shift": "public spectatorship owns the immediate danger",
+        "room_sound": "phone clicks, crowd murmur, sleeve fabric, side-door air, and the protected performer's shaking breath remain beneath the line"
       },
       {
         "beat": "protagonist_decision",
@@ -67,14 +88,16 @@
         "line": "Don't film her.",
         "action": "Mina steps between the vulnerable person and the phones",
         "subtext": "protection precedes self-protection",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "short consent/authorship boundaries: what she will enter, refuse, return, choose, or stop; no confidence speeches",
+        "withheld_need": "be visible without letting visibility repeat erasure or become payment for love",
+        "power_move": "steps between the vulnerable person and the filming crowd",
+        "listening_response": "answers the witness's fear by protecting the more exposed person instead of escaping first",
         "delivery": "low, shaking but firm",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
-        "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
+        "status_shift": "the protagonist becomes protector despite being misread herself",
+        "room_sound": "phone clicks, crowd murmur, sleeve fabric, side-door air, and the protected performer's shaking breath remain beneath the line"
       }
     ],
-    "scene_rhythm": "visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
+    "scene_rhythm": "enter inside the status/threat procedure before exposition and let protection become spatial; visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
     "rewrite_directives": [
       "write the scene so the gaze geometry is understandable with sound off",
       "make the protagonist answer image pressure through behavior, boundaries, work, or movement rather than speeches about confidence",
@@ -84,13 +107,14 @@
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "a polished future-performance sound fragment collapses into phone noise, crowd murmur, breath, and object texture",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "dialogue_forward",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "no confidence music yet; phone/crowd pressure must remain social threat before protection lands",
+    "silence_or_negative_space": "hold a thin silence inside phone noise when the protective body blocks the camera view",
+    "motif": "phone clicks, sleeve fabric, crowd breath, and side-door air"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the first bond is behavioral protection before admiration",
+    "entry_hook": "enter inside future performance fragment intercut with the station-hall staircase where students gather, film, whisper, and later applaud spectatorship and the private object space; establish cracked brass backstage key, power geography, and the cost of attention before explanation",
     "exit_hook": "why does the future need the person everyone is trained not to see?"
   },
   "failure_checks": [

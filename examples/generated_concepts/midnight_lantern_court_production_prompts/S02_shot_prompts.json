@@ -1,0 +1,1077 @@
+[
+  {
+    "shot_id": "S02_DS001",
+    "scene_id": "S02",
+    "timecode": "0.00-18.61",
+    "duration_seconds": 18.61,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; small labor ritual with inherited object, care-giver space, and first repeatable customer/ally interaction. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "warm practical labor textures replace dining-room laughter",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS002",
+    "scene_id": "S02",
+    "timecode": "18.61-26.98",
+    "duration_seconds": 8.37,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; small labor ritual with inherited object, care-giver space, and first repeatable customer/ally interaction; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert drift",
+    "dialogue": "",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS003",
+    "scene_id": "S02",
+    "timecode": "26.98-38.15",
+    "duration_seconds": 11.17,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her jaw tightens at charity language while her hands keep working rather than pleading. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "settle",
+    "dialogue": "",
+    "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS004",
+    "scene_id": "S02",
+    "timecode": "38.15-52.88",
+    "duration_seconds": 14.73,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; care network, work identity, and dignity economy. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "lateral track",
+    "dialogue": "",
+    "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS005",
+    "scene_id": "S02",
+    "timecode": "52.88-60.32",
+    "duration_seconds": 7.44,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her jaw tightens at charity language while her hands keep working rather than pleading; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reaction insert",
+    "dialogue": "",
+    "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS006",
+    "scene_id": "S02",
+    "timecode": "60.32-77.69",
+    "duration_seconds": 17.37,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a canteen cook points to unfinished labor instead of offering rescue. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow tightening",
+    "dialogue": "I don't have charity. I have work no one else will finish.",
+    "audio_direction": "oven fire, dough contact, knife work, door hinges, coins counted fairly, and night-kitchen quiet replace dining-room laughter; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: help is safest when it offers work rather than ownership or rescue",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS007",
+    "scene_id": "S02",
+    "timecode": "77.69-87.31",
+    "duration_seconds": 9.61,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a canteen cook hides Ari and trades food for lamp repairs before power intervenes offers shelter, food, and paid work before knowing his power or status; help becomes work and shelter rather than humiliating charity. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro",
+    "dialogue": "",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS008",
+    "scene_id": "S02",
+    "timecode": "87.31-99.40",
+    "duration_seconds": 12.1,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; table height and doorway control are answered by hands working on the same horizontal surface. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "high or low angle",
+    "dialogue": "",
+    "audio_direction": "negative space",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS009",
+    "scene_id": "S02",
+    "timecode": "99.40-115.69",
+    "duration_seconds": 16.28,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; the mayor's mute nephew keeps the object within sight without touching it. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow lateral drift",
+    "dialogue": "[points to her hands, then shakes his head at the crowd]",
+    "audio_direction": "oven fire, dough contact, knife work, door hinges, coins counted fairly, and night-kitchen quiet replace dining-room laughter; breath, object contact, work rhythm, and nearby movement replace public certainty; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the witness separates character from usefulness by naming behavior before observation",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS010",
+    "scene_id": "S02",
+    "timecode": "115.69-124.68",
+    "duration_seconds": 8.99,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a canteen cook hides Ari and trades food for lamp repairs before power intervenes offers shelter, food, and paid work before knowing his power or status; help becomes work and shelter rather than humiliating charity; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or handheld detail",
+    "dialogue": "",
+    "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS011",
+    "scene_id": "S02",
+    "timecode": "124.68-137.40",
+    "duration_seconds": 12.72,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Ari accepts the tools and sets a boundary around pity. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "static intimate",
+    "dialogue": "Then pay me when the work holds, not before.",
+    "audio_direction": "oven fire, dough contact, knife work, door hinges, coins counted fairly, and night-kitchen quiet replace dining-room laughter; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist preserves dignity by tying payment to real work",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS012",
+    "scene_id": "S02",
+    "timecode": "137.40-145.77",
+    "duration_seconds": 8.37,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; accept costly honest work while refusing payment that would commodify humiliation. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro",
+    "dialogue": "",
+    "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS013",
+    "scene_id": "S02",
+    "timecode": "145.77-166.55",
+    "duration_seconds": 20.78,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a canteen cook hides Ari and trades food for lamp repairs before power intervenes offers shelter, food, and paid work before knowing his power or status; help becomes work and shelter rather than humiliating charity. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "reframe",
+    "dialogue": "",
+    "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS014",
+    "scene_id": "S02",
+    "timecode": "166.55-175.55",
+    "duration_seconds": 8.99,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a canteen cook hides Ari and trades food for lamp repairs before power intervenes offers shelter, food, and paid work before knowing his power or status; help becomes work and shelter rather than humiliating charity; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "witness/relationship reaction",
+    "dialogue": "",
+    "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS015",
+    "scene_id": "S02",
+    "timecode": "175.55-189.81",
+    "duration_seconds": 14.27,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of accept costly honest work while refusing payment that would commodify humiliation. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "backward track",
+    "dialogue": "",
+    "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS016",
+    "scene_id": "S02",
+    "timecode": "189.81-198.34",
+    "duration_seconds": 8.53,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of accept costly honest work while refusing payment that would commodify humiliation; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro insert",
+    "dialogue": "",
+    "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS017",
+    "scene_id": "S02",
+    "timecode": "198.34-207.34",
+    "duration_seconds": 8.99,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; hairline-cracked lantern lens moves from hidden inheritance onto the shared work surface as shelter becomes labor rather than charity; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro evidence detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS018",
+    "scene_id": "S02",
+    "timecode": "207.34-216.33",
+    "duration_seconds": 8.99,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; hairline-cracked lantern lens moves from hidden inheritance onto the shared work surface as shelter becomes labor rather than charity; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS019",
+    "scene_id": "S02",
+    "timecode": "216.33-229.36",
+    "duration_seconds": 13.03,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Help becomes dignity when it creates work rather than dependence.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S02_DS020",
+    "scene_id": "S02",
+    "timecode": "229.36-252.00",
+    "duration_seconds": 22.64,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; hairline-cracked lantern lens moves from hidden inheritance onto the shared work surface as shelter becomes labor rather than charity. Emotional action must remain readable before spectacle. Lighting/color direction: key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow pull-back",
+    "dialogue": "Fair. But if they ask, I won't say you're hiding here.",
+    "audio_direction": "oven fire, dough contact, knife work, door hinges, coins counted fairly, and night-kitchen quiet replace dining-room laughter; object resonance, public silence, or communal movement carries the reversal; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: transparent shelter is riskier than hidden charity, which is why it matters",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  }
+]

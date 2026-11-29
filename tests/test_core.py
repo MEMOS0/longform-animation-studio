@@ -6630,3 +6630,2933 @@ def test_fatal_choice_ghost_testimony_integrity():
  s=[{'scene_number':1,'action':'She learned skydiving, but he calls her dramatic and says just jump while rescue pilots are fully booked. She clung to evidence with fingerprints. He was unaware and avoids prison, but is fired, ashamed, and not worthy to touch her body.'}]
  assert ev(p,a,s)['applies'] is True
  assert ev({'logline':'A couple argues at a wedding.'},{},[])['applies'] is False
+
+def test_fatal_choice_ghost_testimony_review_regressions():
+ from studio.fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity as ev
+ assert ev({'logline':'A wife is abandoned in a fake-death scheme and attends a staged funeral.'},{},[])['applies'] is False
+ p={'logline':'A pregnant woman becomes a ghost after her fiance abandons her in a fatal balloon accident to save his first love.'}
+ a={'opening_sequence':'At height the parachute is broken and leaking near a cliff.','ending':'She says she no longer loves him and walks away.'}
+ passive=[{'scene_number':1,'action':'Police find fingerprints after she dies; rescue pilots are fully booked.'}]
+ out=ev(p,a,passive)
+ assert out['checks']['opening_choice_has_irreversible_physical_stakes'] is True
+ assert out['checks']['ending_refuses_reconciliation_and_restores_victim_boundary'] is True
+ assert out['checks']['victim_preserves_evidence_or_agency_while_dying'] is False
+ active=[{'scene_number':1,'action':'Before she died she clung to the parachute as evidence, preserving the fingerprints.'}]
+ assert ev(p,a,active)['checks']['victim_preserves_evidence_or_agency_while_dying'] is True
+ reconciled={'opening_sequence':'At height the parachute is broken near a cliff.','ending':'She reunites with him and refuses to leave him.'}
+ assert ev(p,reconciled,active)['checks']['ending_refuses_reconciliation_and_restores_victim_boundary'] is False
+ resurrected={'opening_sequence':'At height the parachute is broken near a cliff.','ending':'She is brought back to life.'}
+ assert ev(p,resurrected,active)['checks']['loss_remains_irreversible'] is False
+
+def test_coercive_sacrifice_exit_autonomy_integrity():
+ from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as ev
+ p={'logline':'After her fiance gets his dying first love pregnant because the family needs an heir, she cancels the mafia wedding and chooses her medical career.'}
+ a={'ending':'At her chosen wedding she finds peace, joy, and a new life; his letter cannot undo the boundary.'}
+ s=[
+ {'scene_number':1,'action':'The medical report proves the pregnancy; she severs ties, cancels the ballroom booking, empties the closet, and flies to an international medical research institute.'},
+ {'scene_number':2,'action':'He calls it a lie and a hired ploy. She asks why he never loved her properly and says sacrificing your fiance is no excuse; the problem was never the rival but his arrogance. Even after he is hurt saving her, she says it is impossible.'},
+ ]
+ out=ev(p,a,s)
+ assert out['applies'] is True
+ assert out['score_0_to_1'] >= .7
+ assert ev({'logline':'A couple plans an ordinary wedding.'},{},[])['applies'] is False
+
+
+def test_pr9_review_regressions():
+    import json
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+    from studio.fatal_choice_ghost_testimony_integrity import _victim_evidence_action, evaluate_fatal_choice_ghost_testimony_integrity as evf
+
+    clock = json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json', encoding='utf8'))
+    assert evc(clock, {}, [])['applies'] is False
+
+    arch = {'sequences': [
+        {'sequence': 1, 'function': 'pregnant victim at height with damaged parachute leak no escape cliff', 'turn': 'x', 'protagonist_choice': 'x', 'emotional_shift': 'x', 'retention_hook': 'x'},
+        {'sequence': 8, 'function': 'ending no longer love final boundary walk away fired lost ashamed', 'turn': 'x', 'protagonist_choice': 'x', 'emotional_shift': 'x', 'retention_hook': 'x'},
+    ]}
+    premise = {'logline': 'A ghost victim named Astrid gives posthumous testimony after her fiance abandons her in a fatal balloon choice for his first love. She is skilled, he calls her dramatic. Rescue has no pilot. She clung to the parachute evidence. The antagonist slashed it. He was unaware but morally culpable.'}
+    out = evf(premise, arch, [])
+    assert out['applies'] is True
+    assert out['checks']['opening_choice_has_irreversible_physical_stakes'] is True
+    assert out['checks']['betrayer_loses_access_identity_or_right_to_grieve'] is True
+    assert out['checks']['ending_refuses_reconciliation_and_restores_victim_boundary'] is True
+
+    assert _victim_evidence_action('after the victim died, the detective saved her phone as evidence.') is False
+    assert _victim_evidence_action('astrid, the victim, knew the risk. astrid hid the phone as evidence.') is True
+
+
+def test_networked_apocalypse_child_interface_integrity():
+    from studio.networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity as ev
+    p={'logline':'Three years after the world went silent in an infection outbreak, scientist Adrien, who built the neural communication bridge but never approved the experiment, survives quietly with his dog. He protects Nora, a child who is not infected but can hear network signals.'}
+    a={'ending':'Nora refuses control, says she wants to free everyone, sets the networked creatures free; Atlas is carried on a stretcher, and the survivors ask whether it is really over before walking somewhere they can start again.'}
+    s=[
+        {'scene_number':1,'action':'News warnings show the collapse. At home Adrien makes breakfast for his dog Atlas in an intimate survival routine. Later he whispers because sound travels and the echoes can hear them.'},
+        {'scene_number':2,'action':'A recording from Nora\'s mother explains Project Ekko, the unfinished neural interface treatment, and why Nora can hear signals. They reach Station 17 with research credentials because it is their only chance.'},
+        {'scene_number':3,'action':'Elias says Nora was meant to become the heart of the network and use her to control it. Nora refuses control and frees everyone. The dog is wounded and carried out; the group walks together toward rebuilding.'},
+    ]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9
+    assert not out['warnings']
+
+    spectacle={'logline':'Infection creatures attack a jungle expedition network camp.'}
+    low=ev(spectacle,{},[{'action':'They run, shout let\'s go repeatedly, and escape by helicopter without learning anything.'}])
+    assert low['applies'] is False or low['score_0_to_1'] < 0.6
+
+
+def test_pr9_second_review_regressions():
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+    from studio.fatal_choice_ghost_testimony_integrity import _victim_names
+
+    premise={'logline':'Her fiance says the family needs an heir and demands sacrifice. She leaves him for a medical research career.'}
+    out=evc(premise,{},[])
+    assert out['applies'] is True
+
+    assert 'nora' not in _victim_names("nora, the victim's sister, saved evidence")
+    assert 'nora' in _victim_names('nora, the victim, saved evidence')
+
+
+def test_pr9_networked_apocalypse_review_regressions():
+    from studio.networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity as evn
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+
+    unrelated={'logline':'A care network collapse exposes a scheme involving a child.'}
+    assert evn(unrelated,{},[])['applies'] is False
+
+    arch={'sequences':[
+        {'sequence':1,'function':'news of infection outbreak; scientist makes breakfast for his dog in a silent world','turn':'they can hear sound','protagonist_choice':'hide','emotional_shift':'fear','retention_hook':'x'},
+        {'sequence':7,'function':'climax child refuses control and sets everyone free','turn':'network liberation','protagonist_choice':'free them','emotional_shift':'relief','retention_hook':'x'},
+        {'sequence':8,'function':'ending where do we go now start again','turn':'uncertain rebuilding','protagonist_choice':'walk together','emotional_shift':'hope','retention_hook':'x'},
+    ]}
+    premise={'logline':'In a neural network infection apocalypse, a scientist who caused the experiment protects a child who can hear signals.'}
+    out=evn(premise,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['opening_juxtaposes_mass_collapse_with_intimate_survival_routine'] is True
+    assert out['checks']['climax_converts_control_into_liberation_or_communication'] is True
+
+    villain_end={'ending':'The villain says joining the network can end their suffering, then the network enslaves everyone.'}
+    out=evn(premise,villain_end,[])
+    assert out['checks']['climax_converts_control_into_liberation_or_communication'] is False
+
+    routine={'logline':'Her husband says the family needs sacrifice for the wedding. She leaves work but returns to her partner and keeps her career research job.'}
+    assert evc(routine,{},[])['applies'] is False
+
+
+def test_microenterprise_incognito_romance_integrity():
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as ev
+    p={'logline':'A billionaire CEO pretends to be an assistant. After a humiliated daughter is excluded by her sister and parents, they start a street food stall together.'}
+    a={'sequences':[
+        {'sequence':1,'function':'She cleans a stain while the family prepares the sister to win a billionaire because the company is struggling and needs investors. They tell her to stay home.','turn':'x','protagonist_choice':'x','emotional_shift':'x','retention_hook':'x'},
+        {'sequence':8,'function':'He reveals he is the CEO, she asks why he was pretending, rejects family love that appears because she stands beside a rich man, and his proposal remembers how she turned $300 into a business.','turn':'x','protagonist_choice':'x','emotional_shift':'x','retention_hook':'x'},
+    ]}
+    s=[
+        {'action':'Clara pushed her at the party but the family believes Clara. She says she was not blaming anyone. Clark takes the blame and is fired. With only $300 savings, a camping stove, ingredients, and her cooking skill they start a business.'},
+        {'action':'They sell exactly zero bowls, learn customers are afraid to try something new, use a sample customer, count $480 in sales, chop onions and leeks together at the stall. In the boutique the family says two unemployed people cannot purchase anything and should be thrown out.'},
+        {'action':'He says women were interested in what he owned, not who he was; he loved her because she was kind when she thought he had nothing. She wanted them to love her when she was just me. Their first bowl of noodles remains part of the proposal.'},
+    ]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9
+    assert ev({'logline':'A billionaire heir falls in love at a luxury gala.'},{},[])['applies'] is False
+
+
+def test_pr9_third_review_regressions():
+    from studio.networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity as evn
+    from studio.coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity as evc
+    p={'logline':'An outbreak begins. In the outline, a neural interface causes civilizational collapse and a child can hear network signals.'}
+    a={'ending':'Survivors replace mind control with voluntary communication and uncertain rebuilding.'}
+    out=evn(p,a,[])
+    assert out['applies'] is True
+    assert out['checks']['climax_converts_control_into_liberation_or_communication'] is True
+    premise={'logline':'Her husband says the family needs sacrifice for the wedding. She leaves her jobless fiance and chooses her medical research career.'}
+    assert evc(premise,{},[])['applies'] is True
+
+
+def test_pr9_microenterprise_review_regressions():
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as ev
+    dragon={'logline':'An heir secretly raises a dragon in a workshop while his family pressures him.'}
+    assert ev(dragon,{},[])['applies'] is False
+
+    bare={'logline':'A billionaire CEO pretending to be poor meets a woman. Her family is poor and she starts a market stall.'}
+    out=ev(bare,{},[])
+    assert out['applies'] is True
+    assert out['checks']['hidden_wealth_motivation_is_epistemic_not_random_deception'] is False
+    assert out['checks']['identity_reveal_creates_informed_consent_conflict'] is False
+    assert out['checks']['market_feedback_is_procedural_not_instant_success'] is False
+    assert out['checks']['relationship_is_built_through_joint_labor_not_luxury_dates'] is False
+
+    closed={'logline':'A billionaire CEO pretending to be poor helps a woman start a food stall after family exclusion. Samples improve sales. They work together cooking.'}
+    end={'ending_payoff':'They close the stall and live on inherited wealth.'}
+    assert ev(closed,end,[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is False
+
+
+def test_pr9_microenterprise_fourth_review_regressions():
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as ev
+    tailor={'logline':'A billionaire CEO pretending to be poor meets a humiliated daughter whose family rejects her. She opens a tailoring shop.'}
+    assert ev(tailor,{},[])['applies'] is True
+
+    base='A billionaire CEO pretending to be poor helps a humiliated daughter start a food stall after family exclusion. Samples improve sales. They work together cooking.'
+    upgrade={'ending_payoff':'They close the stall and reopen as a restaurant she owns.'}
+    assert ev({'logline':base},upgrade,[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is True
+
+    luxury={'ending_payoff':'They keep the mansion and live on inherited wealth.'}
+    assert ev({'logline':base},luxury,[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is False
+
+    scenes=[{'action':'He confesses pretending.'},{'action':'How could you deceive me?'}]
+    assert ev({'logline':base},{'ending_payoff':'They continue the business.'},scenes)['checks']['identity_reveal_creates_informed_consent_conflict'] is True
+
+
+def test_relic_expedition_guardian_integrity():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    p={'logline':'A desert pilot and engineer follow a signal to the Skyforge ruins. Raiders want to weaponize the Titan with a relic shard.'}
+    a={'sequences':[{'function':'Tracks are fresh and the crew must move fast through the desert mine route.'}], 'ending':'They rebuild the skiff into a guardian craft, calibrate a storm warning beetle, and look beyond the horizon toward a new page.'}
+    s=[{'action':'They decode glyphs and coordinates, use a map key, calibrate the stabilizer, and place three seals in sequence not to control but to calm the Titan. Villagers evacuate the settlement to shelters.'},{'action':'The antagonist wants to harness the engine and control every desert town. Keep us steady, says the pilot; the engineer says aye. The pulse matches and it is working.'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] == 1.0
+    assert ev({'logline':'A princess awakens an ancient guardian.'},{},[])['applies'] is False
+
+
+def test_pr9_relic_and_shop_review_regressions():
+    import json
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as evr
+    from studio.microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity as evm
+    storm=json.load(open('examples/stormglass_project/premise.json',encoding='utf8'))
+    assert evr(storm,{},[])['applies'] is False
+
+    conquest={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    arch={'sequences':[{'function':'The opening recounts the kingdom history in a quiet archive.'}], 'ending':'They defeat the Titan by force.'}
+    scenes=[{'action':'They calibrate the relic midstory.'}]
+    out=evr(conquest,arch,scenes)
+    assert out['applies'] is True
+    assert out['checks']['opening_starts_inside_active_expedition_not_exposition'] is False
+    assert out['checks']['climax_prefers_communication_or_calibration_over_conquest'] is False
+
+    base={'logline':'A billionaire CEO pretending to be poor helps a humiliated daughter start a food stall after family exclusion. Samples improve sales. They work together cooking.'}
+    assert evm(base,{'ending_payoff':'She keeps her tailoring shop open.'},[])['checks']['ending_preserves_enterprise_or_competence_inside_romance'] is True
+
+
+def test_pr9_relic_fifth_review_regressions():
+    import json
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    storm=json.load(open('examples/stormglass_project/premise.json',encoding='utf8'))
+    assert ev(storm,{},[])['applies'] is False
+    assert ev({'logline':'A relic hunt seeks a plain key to awaken an ancient mechanical guardian before raiders control it.'},{},[])['applies'] is True
+
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    neg={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':'They calibrate the seals instead of destroying the Titan. They rebuild a guardian craft and look beyond the horizon.'}
+    assert ev(base,neg,[])['checks']['climax_prefers_communication_or_calibration_over_conquest'] is True
+    destructive={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':'They listen for a signal and then destroy the Titan.'}
+    assert ev(base,destructive,[])['checks']['climax_prefers_communication_or_calibration_over_conquest'] is False
+    assert ev(base,{},[])['checks']['opening_starts_inside_active_expedition_not_exposition'] is True
+
+
+def test_pr9_relic_sixth_review_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('She refuses to destroy the Titan, but he destroys it. They calibrate the key.') is False
+    assert climax('Raiders threaten to destroy the Titan, but the crew listens and calms it.') is True
+    assert climax('They calibrate the key and destroy the ancient mechanical guardian.') is False
+    assert climax('They listen to the Titan and the conflict ends peacefully.') is True
+    assert climax('They calibrate the seals instead of destroying the Titan.') is True
+
+
+def test_ranked_conditional_kinship_rejection_integrity():
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as ev
+    p={'logline':'A shaman says Noah will be an ordinary powerless kid, so his father treats him like dirt for 18 years while his mother pays the bills and mortgage. After Noah tests S-class at the ability bureau, the father who left his mother to die claims him.'}
+    a={'ending':'Noah says he is done carrying the filthy name, refuses to share his power or success, and honors everything Mom gave up as the Ven family defense legion protects humanity.'}
+    s=[{'action':'At the awakening ceremony the crystal and bureau records prove Noah is S-class while the favored son is only B-class. Testimony exposes fraud and misconduct. The father asks to become steward and start over using his son.'},{'action':'Military privileges and assets are revoked, accounts frozen, and the false claimant is sent to prison. Noah rejects reconciliation; where was his father when he rotted in the attic?'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9
+    assert ev({'logline':'A hero awakens S-rank power and fights monsters.'},{},[])['applies'] is False
+
+
+def test_pr9_relic_seventh_review_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew destroys raider weapons and calms the Titan.') is True
+    assert climax('The Titan is not destroyed. The crew calms it by calibrating its seals.') is True
+    assert climax('The crew defeats the Titan through communication.') is True
+    assert climax('The crew stops listening and seizes control of the Titan.') is False
+
+
+def test_pr9_ranked_and_relic_eighth_review_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew defeats raiders and destroys the Titan. They calibrate the key.') is False
+    assert climax('The crew refuses to take control and calibrates the seals.') is True
+    assert climax('Raiders take control of the Titan, but the heroes undo the takeover and calm it.') is True
+    assert climax('The crew kills the Titan by listening for its weak point, then calibrates the seals.') is False
+    assert rv({'logline':'A loving father backs his F-rank blacksmith son.'},{},[])['applies'] is False
+    assert rv({'logline':'A father will love his son only if he reaches S-rank.'},{},[])['applies'] is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'He refuses to leave his father and welcomes him home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+
+
+def test_pr9_ninth_review_boundary_and_climax_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew seizes control of the Titan and listens for its command signal.') is False
+    assert climax('The crew defeats raiders and destroys the Titan’s collar, then calms it.') is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'He vows to never forgive his father.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'He rejects an apology and refuses to let his father return.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+
+
+def test_pr9_tenth_review_control_object_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew hands control of the Titan back and listens to it.') is True
+    assert climax('The crew destroys the Titan by overloading its control collar, then calibrates the relic.') is False
+    assert climax('The crew destroys the Titan’s collar, then calms it.') is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'Noah rejects a job offer and lets his father move back in.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+
+
+def test_scripted_fate_villain_alliance_integrity():
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as ev
+    p={'logline':'After hate-watching the worst ending of a tragic heroine who dies as a scapegoat, Flora wakes inside the drama world as a sacrificial wife betrayed by her cheating husband and mistress. She rewrites the script by allying with the mafia villain.'}
+    a={'ending':'The villains are arrested and sentenced for fraud and money laundering. Edgar learns the loving Flora is dead long ago. Flora freely chooses Jericho, says she wants to spend the rest of her life with him, and accepts when he says marry me.'}
+    s=[{'action':'In the plot, OG Flora tells Edgar the land bidding secret; in the series the mafia uses Jericho\'s fatal weakness. Flora uses a medical report, press conference, lawyer, DNA test, and evidence to expose the mistress. The villain ally points a gun, says convince me, and tests trust while hiding his independent revenge and vulnerability. She is a Grammy songwriter and uses company shares, board power, bidding procedure, and family repair with her parents. Even after changing the script, they are still getting married and she wonders if the timeline is unchangeable.'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.85
+    assert ev({'logline':'A betrayed wife marries a mafia boss for revenge.'},{},[])['applies'] is False
+
+
+def test_pr9_eleventh_review_edge_regressions():
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('When the captain gives the signal and takes control to win back the town, the crew calibrates the relic.') is False
+    assert climax('The crew destroys the Titan control circuit inside its collar, then frees and calms the Titan.') is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'Noah refuses to let his father return home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'Noah rejects the apology, then Noah returns home himself.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'Noah rejects his father’s offer to come home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+
+
+def test_pr9_scripted_fate_review_semantics():
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as ev
+    base={'logline':'After waking in the script as a betrayed wife whose husband has a mistress, she allies with the mafia villain to rewrite the scripted ending.'}
+    arch={'sequences':[{'function':'The original ending shows the tragic heroine as a washed-up scapegoat in prison.'}], 'ending':'The villain is arrested and sentenced for fraud. She freely chooses love.'}
+    out=ev(base,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['tragic_original_endpoint_is_dramatized_before_rewrite'] is True
+    assert ev({'logline':'A divorce lawyer reconstructs the affair timeline while her mafia husband remains the antagonist.'},{},[])['applies'] is False
+    negative=dict(base)
+    negative['logline'] += ' The land bidding and fatal weakness are canon events. She uses a medical report, DNA test, lawyer, press conference, board vote, evidence, design strategy, and company shares. The mafia villain points a gun, says convince me, and tests her claim; his revenge and fatal weakness drive him. She apologizes to her parents. Even after deviation they are still getting married because the timeline is unchangeable.'
+    end='She refuses money but reunites with her ex husband. She says yes to marry the villain to repay his help.'
+    out=ev(negative,{'sequences':arch['sequences'],'ending':end},[])
+    assert out['checks']['ex_regression_is_not_rewarded_with_reunion'] is False
+    assert out['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is False
+    unopposed=dict(base)
+    unopposed['logline'] += ' The land bidding and fatal weakness are canon events. She uses a medical report, DNA test, lawyer, press conference, board vote, evidence, design strategy, and company shares. The mafia villain points a gun, says convince me, and tests her claim; his revenge and fatal weakness drive him. She apologizes to her parents.'
+    out=ev(unopposed,{'sequences':arch['sequences'],'ending':'She changes the script and nothing interferes again. She freely chooses love.'},[])
+    assert out['checks']['canon_fate_reasserts_pressure_after_deviation'] is False
+    instant={'logline':'After waking in the script as a betrayed wife, she trusts the mafia villain immediately and he helps for free. Her father disowns her and stays estranged. She takes revenge.'}
+    out=ev(instant,{'sequences':arch['sequences'],'ending':'They marry.'},[])
+    assert out['checks']['villain_alliance_begins_transactional_and_distrustful'] is False
+    assert out['checks']['family_repair_is_independent_of_romance'] is False
+    assert out['checks']['meta_knowledge_is_specific_not_omniscient'] is False
+    assert out['checks']['villain_has_independent_vendetta_and_vulnerability'] is False
+
+
+def test_pr9_twelfth_review_kinship_relic_semantics():
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'Noah rejects the apology but invites his father to move back in.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+    assert rv(p,{'ending':'Noah refuses to let his father return home, later forgives him, and invites his father to return home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+    base={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        arch={'sequences':[{'function':'They follow tracks into the ruins.'}], 'ending':ending}
+        return ev(base,arch,[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew hands full control of the machine back, then calibrates the relic.') is True
+    assert climax('The crew destroys the vital guardian circuit, killing the guardian, then calibrates the relic.') is False
+
+
+def test_pr9_thirteenth_review_negation_and_scope():
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as sf
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    base={'logline':'After waking inside a novel and learning its original timeline, a betrayed wife joins forces with the mafia villain to rewrite the scripted ending.'}
+    out=sf(base,{'sequences':[{'function':'The original ending makes her a scapegoat.'}],'ending':'She refuses to take him back. She chooses love, not to repay a debt.'},[])
+    assert out['applies'] is True
+    assert out['checks']['ex_regression_is_not_rewarded_with_reunion'] is True
+    assert out['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is True
+    p={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(p,{'ending':'Noah rejects an apology and refuses to invite his father home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is True
+    assert rv(p,{'ending':'Noah rejects the apology but lets his father return home.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The captain takes control of the Titan and hands full control back, then the crew calibrates the relic.') is False
+    assert climax('The crew destroys the collar vital to the raiders’ plan, then frees and calms the Titan.') is True
+
+
+def test_service_dignity_institutional_repair_integrity():
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as ev
+    p={'logline':'A billionaire secretly uses a dead card at a restaurant. When his date laughs on camera, a waitress pays the check with her own money and is fired.'}
+    a={'ending':'At the diner he says this is not a test; if she says no he will still come Sunday. She holds the machine, the card went through, and she freely chooses him.'}
+    s=[{'action':'The owner pretends his card bounced because he wants to know what he is worth without the money. The waitress keeps a notebook, payroll stub, receipts, bank records, and ledger because numbers on paper do not argue. House share means tips never reached the server. He works as a dishwasher beside her, pays workers back with interest, tells the camera her name, and learns that if he wants to know something he must ask me first rather than deciding for her. The state subpoenas the payroll records.'}]
+    out=ev(p,a,s)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.75
+    assert ev({'logline':'A billionaire romances a model in Paris.'},{},[])['applies'] is False
+
+
+def test_pr9_fourteenth_review_scope_and_cross_sentence_negations():
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as sf
+    from studio.ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity as rv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+
+    import json
+    creature=json.load(open('examples/generated_creature_concepts/salt_window_garden_premise.json',encoding='utf8'))
+    assert sv(creature,{},[])['applies'] is False
+
+    p={'logline':'A waitress sees a billionaire secretly use a dead card while the camera crew laughs.'}
+    outline={'sequences':[{'function':'The declined card is filmed and the date publicly ridicules him.'}], 'ending':'The waitress pays the check with her own money. He asks first, and she freely chooses him.'}
+    out=sv(p,outline,[])
+    assert out['applies'] is True
+    assert out['checks']['opening_humiliation_is_object_specific_and_public'] is True
+    assert out['checks']['kindness_costs_the_worker_before_any_reward'] is True
+
+    novelist={'logline':'A novelist describing her book joins forces with a crime lord to expose her cheating husband.'}
+    assert sf(novelist,{},[])['applies'] is False
+    base={'logline':'After waking inside a novel, a betrayed wife joins forces with the mafia villain to rewrite the scripted ending.'}
+    free={'ending':'She refuses to take him back. She freely chooses love, not because she owes him a debt.'}
+    coerced={'ending':'Her father owed him money. So she accepts his proposal to settle the debt.'}
+    assert sf(base,free,[])['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is True
+    assert sf(base,coerced,[])['checks']['romance_is_chosen_after_autonomy_not_payment_for_revenge'] is False
+
+    kin={'logline':'A father treats him like dirt because he is powerless. He tests S-rank.'}
+    assert rv(kin,{'ending':'Noah rejects the apology and refuses to let his father control the estate, but invites him to move back in.'},[])['checks']['protagonist_refuses_reconciliation_or_access'] is False
+
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('The crew removes the collar as the signal dies, then calibrates the Titan.') is True
+    assert climax('They destroy the circuit vital to the Titan’s survival, then the ruins fall silent.') is False
+
+
+def test_pr9_fifteenth_review_subject_binding_and_negations():
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    from studio.scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity as sf
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+
+    p={'logline':'Waitresses watch a billionaire secretly use a dead card while a camera crew laughs.'}
+    arch={'sequences':[{'function':'The declined card is filmed and ridiculed publicly.'}], 'ending':'The waitress pays the check with her own money. He asks first, and she freely chooses him.'}
+    out=sv(p,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['kindness_costs_the_worker_before_any_reward'] is True
+    selfish={'ending':'The billionaire covers the check himself. The waitress only watches.'}
+    assert sv(p,{'sequences':arch['sequences'],'ending':selfish['ending']},[])['checks']['kindness_costs_the_worker_before_any_reward'] is False
+
+    inside={'logline':'A betrayed wife finds herself inside a novel and joins forces with the mafia villain to rewrite the scripted ending.'}
+    assert sf(inside,{},[])['applies'] is True
+    assert _has_coerced_romance('she owes him nothing. so she says yes.') is False
+    assert _has_coerced_romance('she says yes, not to repay what she owes him.') is False
+    assert _has_coerced_romance('she did not marry him to repay a debt, but because she owed him.') is True
+
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('They destroy the Titan’s control chip, leaving it dead, then calibrate the relic.') is False
+    assert climax('They destroy the Titan’s control chip, freeing it from the signal, then calm and calibrate it.') is True
+
+
+def test_pr9_sixteenth_review_ultimatum_signal_and_named_worker():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    assert _has_coerced_romance('no debt relief unless she accepts his proposal. she says yes.') is True
+    assert _has_coerced_romance('she owes him nothing. so she says yes.') is False
+
+    p={'logline':'Aaliyah is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+    a={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}], 'ending':'Aaliyah pays his check out of her pocket. He asks first, and she freely chooses him.'}
+    assert sv(p,a,[])['checks']['kindness_costs_the_worker_before_any_reward'] is True
+
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('They remove the control chip, leaving the Titan’s command signal dead, then free and calm the Titan.') is True
+    assert climax('They destroy the Titan’s control chip, leaving it dead, then calibrate the relic.') is False
+
+
+def test_pr9_seventeenth_review_semantic_boundaries():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    from studio.relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity as ev
+    assert _has_coerced_romance('There is no debt, so she says yes.') is False
+    assert _has_coerced_romance('There is no debt relief unless she accepts his proposal. She says yes.') is True
+
+    def service_check(text):
+        p={'logline':'Anna is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+        a={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}],'ending':text}
+        return sv(p,a,[])['checks']['kindness_costs_the_worker_before_any_reward']
+    assert service_check('Anna watches Hanna pay his check.') is False
+    assert service_check('Anna pays his check out of her pocket. Later he rewards her.') is True
+    assert service_check('He rewards Anna. Then Anna pays his check out of her pocket.') is False
+
+    relic={'logline':'A crew follows a signal to Skyforge ruins. Raiders weaponize a Titan with a relic shard.'}
+    def climax(ending):
+        return ev(relic,{'sequences':[{'function':'They follow tracks into the ruins.'}],'ending':ending},[])['checks']['climax_prefers_communication_or_calibration_over_conquest']
+    assert climax('They destroy the control chip, leaving the ancient Guardian lifeless, then calibrate the relic.') is False
+    assert climax('They remove the control chip, leaving the Titan’s command signal dead, then free and calm the Titan.') is True
+
+
+def test_pr9_eighteenth_review_chronology_and_debt_bargains():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    assert _has_coerced_romance('There is no debt forgiveness unless she accepts his proposal. She says yes.') is True
+    assert _has_coerced_romance('There is no debt, so she says yes.') is False
+
+    p={'logline':'Anna is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+    seq={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}],'ending':'Later he rewards Anna.'}
+    def check(scenes, ending=None):
+      a=dict(seq)
+      if ending is not None: a['ending']=ending
+      return sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward']
+    assert check([{'description':'Anna pays his check out of her pocket.'}]) is True
+    assert check([{'description':'Anna proposes splitting the check, then Anna pays his check.'}]) is True
+    assert check([{'description':'He rewards Anna.'},{'description':'Anna pays his check.'}]) is False
+
+
+def test_pr9_nineteenth_review_life_conditional_and_named_proposal():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    assert _has_coerced_romance('There is no debt, so she says yes to a life together.') is False
+    assert _has_coerced_romance('There is no debt forgiveness unless she accepts his proposal. She says yes.') is True
+    p={'logline':'Anna is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+    a={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}]}
+    scenes=[{'description':'He kneels and proposes to Anna. Then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is False
+    scenes=[{'description':'Anna proposes splitting the check, then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is True
+
+
+def test_pr9_twentieth_review_exchange_and_suggestion_scope():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity as sv
+    assert _has_coerced_romance('There is no debt in return for marriage. She says yes.') is True
+    assert _has_coerced_romance('There is no debt, so she says yes to a life together.') is False
+    p={'logline':'Anna is the waitress who sees a billionaire secretly use a dead card while a camera crew laughs.'}
+    a={'sequences':[{'function':'The declined card is filmed and publicly ridiculed.'}]}
+    scenes=[{'description':'He proposes to Anna that they split the bill. Then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is True
+    scenes=[{'description':'He kneels and proposes to Anna. Then Anna pays his check.'}]
+    assert sv(p,a,scenes)['checks']['kindness_costs_the_worker_before_any_reward'] is False
+
+
+def test_pr7_stale_precognitive_opening_and_television_regressions():
+    from studio.precognitive_child_kinship_integrity import evaluate_precognitive_child_kinship_integrity as ev
+    ordinary={'logline':'A girl helps her family fix a television.'}
+    assert ev(ordinary,{},[])['applies'] is False
+    p={'logline':'A child with visions seeks her real dad.'}
+    a={'sequences':[{'function':'She arrives looking for family.'},{'function':'Kinship is questioned.'},{'function':'In the finale she sees a countdown before an explosion.'}], 'ending':'Police use footage and she becomes a normal six-year-old with family.'}
+    scenes=[{'description':'She arrives at the foster home.'},{'description':'A DNA report is contested.'},{'description':'At the climax she predicts the explosion.'}]
+    assert ev(p,a,scenes)['checks']['precognition_opens_with_concrete_countdown_and_preventable_harm'] is False
+    a['sequences'][0]['function']='She sees three, two, one before the explosion and tries to stop it.'
+    assert ev(p,a,scenes)['checks']['precognition_opens_with_concrete_countdown_and_preventable_harm'] is True
+
+
+def test_pr7_stale_opening_scope_regressions_across_validators():
+    from studio.elder_remittance_care_integrity import evaluate_elder_remittance_care_integrity as elder
+    from studio.folk_ecological_reciprocity_integrity import evaluate_folk_ecological_reciprocity_integrity as folk
+    from studio.education_theft_false_poverty_integrity import evaluate_education_theft_false_poverty_integrity as edu
+
+    p={'logline':'A mother whose son sends money is exploited by a caregiver through power of attorney.'}
+    a={'sequences':[{'function':'The son works abroad.'},{'function':'Records accumulate.'},{'function':'At the end he sends money while she begs for rice.'}], 'ending':'The order is vacated and she goes home.'}
+    assert elder(p,a,[{'description':'Openingquiet.'},{'description':'Middle.'},{'description':'Ending money and rice.'}])['checks']['opening_juxtaposes_apparent_support_with_material_neglect'] is False
+    a['sequences'][0]['function']='He sends money monthly while she begs for rice.'
+    assert elder(p,a,[{'description':'Openingquiet.'},{'description':'Middle.'},{'description':'Ending money and rice.'}])['checks']['opening_juxtaposes_apparent_support_with_material_neglect'] is True
+
+    p={'logline':'A village legend of a forest guardian who heals people is threatened when hunters steal honey and strip the slope.'}
+    a={'sequences':[{'function':'A stranger arrives.'},{'function':'The violation spreads.'},{'function':'Finally charcoal, honey, and harvest labor appear.'}], 'ending':'The village remembers the spring.'}
+    assert folk(p,a,[])['checks']['opening_grounds_legend_in_ordinary_labor_and_material_culture'] is False
+    a['sequences'][0]['function']='A shepherd harvests honey and mends rope by the hearth.'
+    assert folk(p,a,[])['checks']['opening_grounds_legend_in_ordinary_labor_and_material_culture'] is True
+
+    p={'logline':'A daughter is forced to quit school by parents pretending to be poor while favoring her sister.'}
+    a={'sequences':[{'function':'She arrives home.'},{'function':'Evidence accumulates.'},{'function':'At the end she refuses dropping out and pays her own tuition.'}], 'ending':'She graduates and keeps boundaries.'}
+    assert edu(p,a,[])['checks']['opening_makes_education_coercion_and_refusal_immediately_specific'] is False
+    a['sequences'][0]['function']='She says she is not quitting school and will pay her own tuition.'
+    assert edu(p,a,[])['checks']['opening_makes_education_coercion_and_refusal_immediately_specific'] is True
+
+
+def test_pr9_twentyfirst_review_exception_and_premise_opening_scope():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    from studio.precognitive_child_kinship_integrity import evaluate_precognitive_child_kinship_integrity as ev
+    assert _has_coerced_romance('He expects nothing in return except her acceptance of his proposal. She says yes.') is True
+    assert _has_coerced_romance('He expects nothing in return, so she freely says yes.') is False
+    p={'logline':'A child with visions seeks her real dad.','opening_event':'She sees three, two, one before an explosion and tries to stop it.'}
+    a={'sequences':[{'function':'She arrives looking for family.'},{'function':'Kinship is questioned.'},{'function':'Police use footage in the resolution.'}], 'ending':'She becomes a normal six-year-old with family.'}
+    assert ev(p,a,[])['checks']['precognition_opens_with_concrete_countdown_and_preventable_harm'] is True
+
+
+def test_pr9_twentysecond_review_harmless_favors_and_settled_debts():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    assert _has_coerced_romance('He expects nothing in return except her acceptance of his apology. Later she freely accepts his proposal.') is False
+    assert _has_coerced_romance('The debt is settled and he asks only for thanks in return. She freely accepts his proposal.') is False
+    assert _has_coerced_romance('He expects nothing in return except her acceptance of his proposal. She says yes.') is True
+    assert _has_coerced_romance('The debt is settled in return for marriage. She says yes.') is True
+
+
+def test_pr9_twentythird_review_marriage_demands_through_thanks_and_wife_offer():
+    from studio.scripted_fate_villain_alliance_integrity import _has_coerced_romance
+    assert _has_coerced_romance('In return he demands her thanks and marriage. She says yes.') is True
+    assert _has_coerced_romance('His price is accepting his offer to become his wife. She says yes.') is True
+    assert _has_coerced_romance('In return he asks only for thanks. Later she freely accepts his proposal.') is False
+    assert _has_coerced_romance('In return except her thanks. Later she freely chooses him.') is False
+
+
+def test_cross_world_object_exchange_positive_and_negative():
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as ev
+    good={
+      'logline':'A portal joins a failing modern store to another world. The owner is in debt while an ancient community is starving in a siege. Food and water are sent first; a coin comes back in return and pays the debt.',
+      'opening_event':'The store is losing money and the other world has no food. The owner experiments with the portal: what happens if supplies are sent through?'
+    }
+    arch={'sequences':['Repeated object experiments reveal the portal rules. The villagers worship her as a goddess, causing priestly law and a public test; she says she is not a goddess.','Imported weapons are constrained by modern law and collateral responsibility.','The ancient visitor learns faucet, hot water, clothes, and modern law in reverse fish-out-of-water adaptation.'], 'ending':'Both carry objects from each other, can cross the boundary, and choose a mutual date without permanent separation.'}
+    scenes=[{'summary':'She initially sends food, water, medicine, and first aid before power. Letters and artifacts give back value.'},{'summary':'She corrects the misunderstanding: not a goddess, not his possession, not just a useful guard; intimacy has choice and boundaries.'}]
+    res=ev(good,arch,scenes)
+    assert res['applies'] and res['score_0_to_1']==1.0
+    bad=ev({'logline':'A magical portal to another world lets a store owner become an all-powerful goddess.'},{'sequences':['She sends unlimited weapons and is worshiped.'],'ending':'She abandons her world to be worshiped forever.'},[])
+    assert bad['applies'] and bad['score_0_to_1']<0.45 and bad['warnings']
+
+
+def test_public_humiliation_repair_autonomy_positive_and_negative():
+    from studio.public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity as ev
+    prem={'logline':'After a school homecoming prank humiliates her with a filmed video and private letter, a crush romance becomes repair. Her mother has cancer and college financial aid is at stake.'}
+    arch={'sequences':['Teachers verify facts, disciplinary action corrects the record, and she decides how much to share.','The protector has nightmares, seeks therapy, corrects his record, and learns she will not be his only support.'], 'ending':'At prom she speaks on the same stage, says college and dance are her choices, and accepts the token only because wear it if you want; both are my choice.'}
+    scenes=[{'summary':'She tells people herself, controls the evidence, refuses demanded forgiveness, and care uses boundaries: leave the door unlocked if you want, take your time, you do not have to.'}]
+    good=ev(prem,arch,scenes);assert good['applies'] and good['score_0_to_1']==1.0
+    bad=ev({'logline':'A school video humiliates a girl before a bad boy saves her.'},{'sequences':['He beats everyone up and declares she belongs to him.'],'ending':'She forgets college and becomes his possession.'},[])
+    assert bad['applies'] and bad['score_0_to_1']<0.35 and bad['warnings']
+
+
+def test_pr9_twentyfourth_cross_world_false_positive_regressions():
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as ev
+    assert not ev({'logline':'An eviction story about paying rent through an online portal.'},{},{})['applies']
+    one_way={'logline':'A magical portal to another world connects a shopkeeper in debt to a prosperous ancient village. The first shipment is weapons; food arrives later. She sends supplies once and narration explains the portal. A priest accuses her of impersonation.'}
+    r=ev(one_way,{'sequences':['She sends bread once.'],'ending':'Only he can cross; she stays behind forever.'},[])
+    assert r['applies']
+    assert not r['checks']['opening_establishes_material_pressure_in_both_worlds']
+    assert not r['checks']['first_crossing_is_small_concrete_care_before_power']
+    assert not r['checks']['exchange_is_bidirectional_and_materially_consequential']
+    assert not r['checks']['portal_rules_emerge_through_repeated_object_experiments']
+    assert not r['checks']['protagonist_corrects_false_divine_or_special_identity']
+    assert not r['checks']['ending_preserves_mutual_agency_and_world_boundary']
+
+
+def test_pr9_twentyfifth_review_semantic_scope_regressions():
+    from studio.public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity as public
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as cross
+    from studio.deprioritized_spouse_power_reversal_integrity import evaluate_deprioritized_spouse_power_reversal_integrity as spouse
+
+    no_romance={'logline':'A humiliated student records incident dates for a hearing after a public prank video.'}
+    assert public(no_romance,{},[])['applies'] is False
+    dating={'logline':'After a public prank video humiliates her at school, she dates the class president.'}
+    assert public(dating,{},[])['applies'] is True
+
+    ending={'ending_payoff':'She wins the scholarship and returns to the same stage to speak.'}
+    scenes=[{'scene_brief':'ordinary filler '*40}]
+    r=public(dating,ending,scenes)
+    assert r['checks']['protagonist_ambition_survives_independent_of_romance'] is True
+    assert r['checks']['public_reversal_replays_original_stage_with_reversed_agency'] is True
+
+    isolated=public(dating,{'ending_payoff':'She has no friends left and relies entirely on her partner. He is her only source of support.'},[])
+    assert isolated['checks']['dependency_is_distributed_not_romantic_monopoly'] is False
+
+    bakery={'logline':'A bakery owner in rent crisis steps through a portal and finds a village that is starving.'}
+    assert cross(bakery,{},[])['applies'] is True
+    web={'logline':'A village bakery cannot make rent, so the owner opens an online ordering portal.'}
+    assert cross(web,{},[])['applies'] is False
+
+    injury=spouse({'logline':'A wife whose husband ignored her bleeding blisters while choosing his mistress walks away.'},{'ending_payoff':'His regret is too late. She has authority and self-rule.'},[])
+    assert injury['checks']['deprioritization_includes_acute_bodily_or_irreversible_cost'] is True
+    refusal=spouse({'logline':'A wife whose husband chose his mistress during her hospital crisis walks away.'},{'ending_payoff':'His regret is too late. She is not ready for a new relationship and keeps independent authority.'},[])
+    assert refusal['checks']['new_romance_does_not_replace_self_reclamation'] is True
+
+
+def test_pr9_twentysixth_review_negation_and_replacement_regressions():
+    from studio.public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity as public
+    from studio.cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity as cross
+    from studio.deprioritized_spouse_power_reversal_integrity import evaluate_deprioritized_spouse_power_reversal_integrity as spouse
+
+    date_story={'logline':'After a public prank video humiliates her at school, the leads go on a date.'}
+    assert public(date_story,{},[])['applies'] is True
+    restored=public(date_story,{'ending_payoff':'She starts out with no friends. Later her friends help her heal and a teacher verifies the record.'},[])
+    assert restored['checks']['dependency_is_distributed_not_romantic_monopoly'] is True
+    abandoned=public(date_story,{'ending_payoff':'She abandons the scholarship and never returns to the stage.'},[])
+    assert abandoned['checks']['protagonist_ambition_survives_independent_of_romance'] is False
+    assert abandoned['checks']['public_reversal_replays_original_stage_with_reversed_agency'] is False
+
+    marketplace={'logline':'A village shop cannot make rent, so the owner trades through an online marketplace portal.'}
+    assert cross(marketplace,{},[])['applies'] is False
+
+    kinship=spouse({'logline':'A wife whose husband chose his mistress walks away and turns to blood relatives.'},{'ending_payoff':'His regret is too late. She has authority and self-rule.'},[])
+    assert kinship['checks']['deprioritization_includes_acute_bodily_or_irreversible_cost'] is False
+    replacement=spouse({'logline':'A wife whose husband chose his mistress during her hospital crisis walks away.'},{'ending_payoff':'She rejects one suitor but takes another new partner immediately. His regret is too late.'},[])
+    assert replacement['checks']['new_romance_does_not_replace_self_reclamation'] is False
+
+
+def test_legal_status_care_contract_chosen_kinship_regressions():
+    from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as ev
+    premise={'logline':'A mother enters a contract marriage to keep custody of her daughter and pay for surgery.'}
+    arch={'opening_event':'The written contract states no sex and separate rooms.','ending_payoff':'The daughter chose the family name and became his chosen daughter, not his blood. He did not kill the extortionist; police and court evidence ended it.'}
+    out=ev(premise,arch,[])
+    assert out['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
+    assert out['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is True
+    assert out['checks']['powerful_partner_learns_restraint_or_procedural_justice'] is True
+    surgery_only={'logline':'A mother enters a contract marriage to care for his children in exchange for her daughter surgery.'}
+    assert ev(surgery_only,arch,[])['applies'] is True
+    ending_only=ev(premise,{'ending_payoff':'No sex was part of the agreement.'},[])
+    assert ending_only['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    negated=ev(premise,{'opening_event':'The arrangement has no sexual boundaries and no separate rooms.'},[])
+    assert negated['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    forced_bed=ev(premise,{'opening_event':'He forces her out of a separate bedroom and into his bed.'},[])
+    assert forced_bed['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    forced=ev(premise,{'ending_payoff':'The adult forces a name change on a child who refuses to join the family.'},[])
+    assert forced['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+    medical={'opening_event':'The surgery deposit is due in 48 hours and the contract states no sex.','ending_payoff':'The hospital completes the surgery and recovery; the daughter refuses an inheritance and chooses to call him Dad.'}
+    medical_out=ev(surgery_only,medical,[])
+    assert medical_out['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is True
+    assert medical_out['checks']['legal_or_school_or_custody_resolution_is_visible'] is True
+    assert medical_out['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is True
+    enforced=ev(surgery_only,{'opening_event':'He enforces a no sex rule from the first contract scene.','ending_payoff':'The hospital completes surgery.'},[])
+    assert enforced['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
+    pressured_name=ev(premise,{'ending_payoff':'The voluntary name change happens even though the daughter refuses it.'},[])
+    assert pressured_name['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+    pressured_dad=ev(premise,{'ending_payoff':'The daughter calls him Dad under forceful pressure.'},[])
+    assert pressured_dad['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+    someday=ev(surgery_only,{'opening_event':'The daughter needs surgery someday.','ending_payoff':'The hospital completes surgery.'},[])
+    assert someday['checks']['opening_establishes_bureaucratic_deadline_and_material_consequence'] is False
+    unresolved=ev(surgery_only,{'opening_event':'The surgery deposit is due in 48 hours.','ending_payoff':'The child still needs surgery and the family cannot pay.'},[])
+    assert unresolved['checks']['legal_or_school_or_custody_resolution_is_visible'] is False
+    weak=ev(premise,{'ending_payoff':'He bought her jewelry and everyone admired their wealth.'},[])
+    assert weak['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is False
+    assert weak['checks']['dependent_or_stepchild_choice_converts_care_into_chosen_kinship'] is False
+
+
+def test_thumbnail_concepts_include_care_contract_family_unit():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'Contract mother protects her daughter','genre':'family drama','betrayal':'gambling husband','creature_or_child_anchor':'sick daughter'})
+    concept=next(c for c in concepts if c['concept_id']=='care_contract_family_unit')
+    assert 'child or dependent is visibly central' in concept['composition']
+    assert concept['category']=='romantic_family_betrayal'
+
+
+def test_thumbnail_concepts_include_guardian_swarm_kinship_unit():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'Wolf king lost daughter protected by alpha brothers','genre':'fantasy family drama','creature_or_child_anchor':'lost daughter'})
+    concept=next(c for c in concepts if c['concept_id']=='guardian_swarm_kinship_unit')
+    assert 'differentiated protective kinship swarm' in concept['core_mechanic']
+    assert 'portable identity-proof' in concept['composition']
+
+
+def test_magical_child_communal_restoration_integrity_regressions():
+    from studio.magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity as ev
+    premise={'logline':'A mafia boss adopts an abandoned magical little girl whose wings, sprout, animal speech, and forest magic may end the family curse.'}
+    arch={'opening_event':'The abandoned girl is alone in the snow, called a freak because of her wings and sprout, and the boss says I will be your family.','ending_payoff':'The deer, birds, tree, and squirrels help her stop enemies who try to destroy the magic source. Fruit returns for the family hotels, the forest flowers, and the family dances together at home.'}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['child_first_appears_as_vulnerable_person_not_power_solution'] is True
+    assert out['checks']['child_has_agency_and_communicates_with_nonhuman_network'] is True
+    assert out['checks']['power_solves_concrete_communal_or_business_infrastructure_problem'] is True
+    assert out['checks']['ending_restores_ecological_family_continuity'] is True
+    weak=ev(premise,{'ending_payoff':'They weaponize the child as an owned asset and sell her magic.'},[])
+    assert weak['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is False
+
+
+def test_magical_child_outcome_and_final_scene_review_regressions():
+    import json
+    from studio.magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity as ev
+    arch=json.load(open('examples/stormglass_keepers/architecture.json',encoding='utf8'))
+    premise={'logline':'A magical child and protective chosen family restore a cursed coastal village forest and water system.'}
+    storm=ev(premise,arch,[])
+    assert storm['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is True
+    rewritten=ev(premise,arch,[{'scene_number':99,'action':'The child is sent away into permanent exile, never returns, and the family remains separated forever.'}])
+    assert rewritten['checks']['ending_restores_ecological_family_continuity'] is False
+
+
+def test_magical_child_exploitation_sentence_polarity_regressions():
+    import json
+    from studio.magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity as ev
+    arch=json.load(open('examples/stormglass_keepers/architecture.json',encoding='utf8'))
+    premise={'logline':'A magical child and protective chosen family restore a cursed coastal village forest and water system.'}
+    used=ev(premise,arch,[{'scene_number':99,'action':'In the finale they use the child as a weapon.'}])
+    assert used['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is False
+    protected=ev(premise,arch,[{'scene_number':99,'action':'They kept the child safe. The child is never a weapon.'}])
+    assert protected['checks']['child_is_not_reduced_to_pet_mascot_or_weapon'] is True
+    curse=ev(premise,arch,[{'scene_number':99,'action':'The child banishes the curse forever.'}])
+    assert curse['checks']['ending_restores_ecological_family_continuity'] is True
+
+
+def test_bed_sharing_safeguard_not_mistaken_for_coercion():
+    from studio.legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity as ev
+    premise={'logline':'A contract marriage gives a mother surgery money for her daughter in exchange for caring for his child.'}
+    arch={'opening_event':'The couple agrees to separate bedrooms and forbids forced bed sharing.'}
+    out=ev(premise,arch,[])
+    assert out['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
+
+
+def test_humble_labor_hidden_power_integrity_regressions():
+    from studio.humble_labor_hidden_power_integrity import evaluate_humble_labor_hidden_power_integrity as ev
+    premise={'logline':'A supposedly useless househusband who cooks and cares for his wife family is secretly an immortal master.'}
+    arch={'opening_event':'He cooks dinner, cleans, farms the fields, and cares for the family while they mock him as useless. He hides his power because of a vow.','ending_payoff':'After protecting the family, justice exposes the villains. He chooses dignified autonomy and ordinary home care rather than status.'}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['score_0_to_1']==1.0
+    weak=ev(premise,{'opening_event':'He is secretly powerful.','ending_payoff':'Everyone is amazed.'},[])
+    assert weak['checks']['reveal_creates_concrete_accountability_not_only_awe'] is False
+
+
+def test_thumbnail_concepts_include_humble_labor_power_reveal():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'useless househusband immortal','genre':'modern family drama','emotional_promise':'hidden power reversal'})
+    concept=next(c for c in concepts if c['concept_id']=='humble_labor_power_reveal')
+    assert 'ordinary care labor' in concept['core_mechanic']
+    assert 'avoid crowd collage' in concept['composition']
+
+
+def test_humble_labor_hidden_power_review_regressions():
+    import json
+    from studio.humble_labor_hidden_power_integrity import evaluate_humble_labor_hidden_power_integrity as ev
+    storm=json.load(open('examples/stormglass_keepers/architecture.json',encoding='utf8'))
+    assert ev({},storm,[])['applies'] is False
+    premise={'logline':'A supposedly useless househusband who cooks and cares for his wife family is secretly an immortal master.'}
+    arch={'opening_event':'He cooks dinner, cleans, farms the fields, and cares for the family while they mock him as useless. He hides his power because of a vow.','ending_payoff':'After protecting the family, justice exposes the villains. He chooses dignified autonomy and ordinary home care rather than status.'}
+    assert ev(premise,arch,[]) == ev(premise,dict(reversed(list(arch.items()))),[])
+    coronation=ev(premise,{'opening_event':arch['opening_event'],'ending_payoff':'He disowns his family, takes the throne, and quits cooking forever.'},[])
+    assert coronation['checks']['ending_values_chosen_ordinary_home_or_dignified_autonomy'] is False
+    assert coronation['checks']['service_identity_survives_after_status_reveal'] is False
+
+
+def test_soul_debt_revenge_cost_integrity_regressions():
+    from studio.soul_debt_revenge_cost_integrity import evaluate_soul_debt_revenge_cost_integrity as ev
+    premise={'opening_event':{'first_10_seconds':'A demon massacres his family before he sells his soul for revenge.'}}
+    arch={'opening_event':'The demon massacres his family. He bargains his soul for revenge, one soul owed every year.','ending_payoff':'He refuses to kill an innocent child, remembers his brother, pays the debt, and finds peace at dawn.'}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['bargain_terms_price_and_deadline_are_explicit'] is True
+    assert out['checks']['violence_has_moral_boundary_not_indiscriminate_payback'] is True
+
+
+def test_thumbnail_concepts_include_tragic_bargain_memory_object():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'He sold his soul for revenge','genre':'dark fantasy','emotional_promise':'tragic vengeance bargain'})
+    concept=next(c for c in concepts if c['concept_id']=='tragic_bargain_memory_object')
+    assert 'memory object' in concept['core_mechanic']
+    assert 'creditor mark' in concept['composition']
+
+
+def test_tragic_bargain_thumbnail_requires_supernatural_terms_and_reads_logline():
+    from studio.thumbnail_concepts import generate_concepts
+    grounded=generate_concepts({'title':'A Marriage Bargain','genre':'family drama','emotional_promise':'revenge and repair'})
+    assert all(c['concept_id']!='tragic_bargain_memory_object' for c in grounded)
+    supernatural=generate_concepts({'title':'Hunter of Ashworth','genre':'fantasy drama','emotional_promise':'tragic reversal','logline':'After his family is murdered, he sells his soul for revenge.'})
+    assert any(c['concept_id']=='tragic_bargain_memory_object' for c in supernatural)
+    demon_deal=generate_concepts({'title':'The Price','genre':'fantasy drama','emotional_promise':'tragic reversal','logline':'He makes a demon deal for revenge.'})
+    assert any(c['concept_id']=='tragic_bargain_memory_object' for c in demon_deal)
+    investor=generate_concepts({'title':'The Investor','genre':'family drama','emotional_promise':'romantic reversal','logline':'She makes a deal with a devilishly charming investor.'})
+    assert all(c['concept_id']!='tragic_bargain_memory_object' for c in investor)
+    plural=generate_concepts({'title':'The Price','genre':'fantasy drama','emotional_promise':'tragic reversal','logline':'He makes a deal with demons for revenge.'})
+    assert any(c['concept_id']=='tragic_bargain_memory_object' for c in plural)
+    contractor=generate_concepts({'title':'The Builder','genre':'family drama','emotional_promise':'reversal','logline':'She hires a cursed contractor and watches a demon dealing cards.'})
+    assert all(c['concept_id']!='tragic_bargain_memory_object' for c in contractor)
+
+
+def test_terminal_static_segment_detects_trailing_filler_candidate():
+    from studio.media_analysis import terminal_static_segment
+    rows=[]
+    for t in range(130):
+        rows.append({'t':t,'shot_id':0 if t<40 else 1,'histogram_diff':0.4 if t==40 else 0.01,'brightness':0.4,'edge_density':0.1,'colorfulness':0.5})
+    out=terminal_static_segment(rows,[{'start':45,'end':80,'text':'[music]'}])
+    assert out['start_seconds']==40
+    assert out['duration_seconds']==90
+    assert out['candidate_terminal_static_segment'] is True
+    assert out['effective_narrative_end_seconds']==40
+    dialogue=terminal_static_segment(rows,[{'start':50,'end':80,'text':'this is still real story dialogue'}])
+    assert dialogue['candidate_terminal_static_segment'] is False
+    music_only=terminal_static_segment(rows,[{'start':50,'end':80,'text':'[music]'}])
+    assert music_only['candidate_terminal_static_segment'] is True
+
+    moving=[]
+    for t in range(130):
+        tail=t>=40
+        moving.append({'t':t,'shot_id':0 if not tail else 1,'histogram_diff':0.2 if tail else 0.01,'brightness':0.2+((t%20)/100) if tail else 0.3,'edge_density':0.1,'colorfulness':0.4+((t%10)/100) if tail else 0.4})
+    moving_out=terminal_static_segment(moving,[{'start':45,'end':80,'text':'[music]'}])
+    assert moving_out['candidate_terminal_static_segment'] is False
+    assert moving_out['effective_narrative_end_seconds']==130
+
+    faded=[]
+    for t in range(140):
+        tail=t>=40
+        fade=40<=t<50
+        faded.append({'t':t,'shot_id':0 if not tail else 1,'histogram_diff':0.12 if fade else (0.01 if tail else 0.02),'brightness':0.1+(t-40)*0.01 if fade else (0.4 if tail else 0.3),'edge_density':0.1,'colorfulness':0.5})
+    faded_out=terminal_static_segment(faded,[{'start':55,'end':80,'text':'[music]'}])
+    assert faded_out['start_seconds']==50
+    assert faded_out['duration_seconds']==90
+    assert faded_out['candidate_terminal_static_segment'] is True
+
+
+def test_terminal_static_segment_requires_dialogue_evidence():
+    from studio.media_analysis import terminal_static_segment
+    rows=[]
+    for t in range(130):
+        rows.append({'t':t,'shot_id':0 if t<40 else 1,'histogram_diff':0.4 if t==40 else 0.01,'brightness':0.4,'edge_density':0.1,'colorfulness':0.5})
+    no_caption_evidence=terminal_static_segment(rows,[])
+    assert no_caption_evidence['candidate_terminal_static_segment'] is False
+    assert no_caption_evidence['dialogue_evidence_available'] is False
+
+
+def test_sound_arc_modes_and_peaks():
+    from studio.sound_arc import summarize_sound_arc
+
+    timeline = []
+    for index in range(8):
+        timeline.append({
+            "start": index * 10,
+            "end": index * 10 + 10,
+            "audio_rms_mean": 0.08 if index < 3 else 0.04,
+            "audio_onsets_per_second": 7.0 if index < 3 else 3.0,
+            "audio_silence_ratio": 0.05 if index < 3 else 0.2,
+            "dialogue_word_count": 1 if index < 3 else 18,
+            "dialogue_text": "testimony" if index >= 3 else "",
+        })
+    arc = summarize_sound_arc(timeline)
+    assert arc["available"] is True
+    assert arc["mode_seconds"]["action_or_event_dense"] == 30
+    assert arc["mode_seconds"]["dialogue_forward"] == 50
+    assert arc["onset_peaks"][0]["start"] == 0
+    assert arc["quiet_dense_dialogue"]
+
+
+def test_sound_arc_unavailable_without_audio_rows():
+    from studio.sound_arc import summarize_sound_arc
+
+    assert summarize_sound_arc([{"start": 0, "end": 10}])["available"] is False
+
+
+def test_sound_arc_without_dialogue_evidence_avoids_dialogue_modes():
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": 0,
+        "end": 10,
+        "audio_rms_mean": 0.1,
+        "audio_onsets_per_second": 8.0,
+        "audio_silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+    }]
+    arc = summarize_sound_arc(rows, dialogue_evidence_available=False)
+    assert arc["dialogue_evidence_available"] is False
+    assert arc["mode_seconds"] == {}
+    assert arc["segments"] == []
+    assert arc["onset_peaks"]
+
+
+def test_sound_arc_zero_baselines_do_not_invent_action_or_reconsolidation():
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": index * 10,
+        "end": index * 10 + 10,
+        "audio_rms_mean": 0.0,
+        "audio_onsets_per_second": 0.0,
+        "audio_silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+    } for index in range(4)]
+    arc = summarize_sound_arc(rows, dialogue_evidence_available=True)
+    assert "action_or_event_dense" not in arc["mode_seconds"]
+    assert "sparse_reconsolidation" not in arc["mode_seconds"]
+
+
+def test_dialogue_word_count_excludes_sound_cues_and_counts_cjk():
+    from studio.media_analysis import dialogue_word_count
+
+    assert dialogue_word_count("[music] hello world") == 2
+    assert dialogue_word_count("你好") == 2
+    assert dialogue_word_count("안녕") == 2
+
+
+def test_sound_arc_quiet_dense_zero_rms_ranks_first():
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": index * 10,
+        "end": index * 10 + 10,
+        "audio_rms_mean": 0.0 if index == 0 else 0.05,
+        "audio_onsets_per_second": 2.0,
+        "audio_silence_ratio": 0.1,
+        "dialogue_word_count": 12,
+        "dialogue_text": "dialogue",
+    } for index in range(6)]
+    assert summarize_sound_arc(rows)["quiet_dense_dialogue"][0]["rms_mean"] == 0.0
+
+
+def test_sound_only_captions_do_not_count_as_dialogue_evidence():
+    from studio.media_analysis import dialogue_word_count
+
+    assert dialogue_word_count("[Music]") == 0
+    assert dialogue_word_count("[screaming]") == 0
+
+
+def test_sound_index_caption_speech_gate_ignores_music_only_captions():
+    from studio.media_analysis import dialogue_word_count
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": 0,
+        "end": 10,
+        "audio_rms_mean": 0.1,
+        "audio_onsets_per_second": 7.0,
+        "audio_silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_text": "[Music]",
+    }]
+    available = any(dialogue_word_count(str(row.get("dialogue_text", ""))) > 0 for row in rows)
+    arc = summarize_sound_arc(rows, dialogue_evidence_available=available)
+    assert available is False
+    assert arc["mode_seconds"] == {}
+
+
+def test_sound_index_uses_existing_metadata_fallback(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("sound_index_tool", "tools/build_sound_arc_index.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    media_dir = tmp_path / "vid1"
+    media_dir.mkdir()
+    row = {"start": 0, "end": 10, "audio_rms_mean": 0.1, "audio_onsets_per_second": 5, "audio_silence_ratio": 0.1, "dialogue_word_count": 10, "dialogue_text": "hello"}
+    (media_dir / "vid1.timeline.jsonl").write_text(json.dumps(row) + "\n", encoding="utf-8")
+    result = module.build_index(tmp_path, metadata_fallback={"vid1": {"title": "Title", "uploader": "Channel", "views": 10}})
+    assert result["videos"]["vid1"]["title"] == "Title"
+    assert result["metadata_missing"] == []
+
+
+def test_backfill_transcript_timeline_rebuilds_dialogue_and_sound_arc(tmp_path, monkeypatch):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    old = {"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}
+    (media / "vid.timeline.jsonl").write_text(json.dumps(old) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid"}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text(json.dumps({"t": 0, "end": 1.5, "text": "hello proof"}) + "\n", encoding="utf-8")
+
+    monkeypatch.setattr(module, "assess_machine_transcript", lambda rows: {"dialogue_evidence_reliable": True, "status": "usable_machine_evidence"})
+    result = module.backfill("vid", tmp_path, transcript)
+    assert result["machine_transcript_cues"] == 1
+    rows = [json.loads(line) for line in (media / "vid.timeline.jsonl").open(encoding="utf-8")]
+    assert rows[0]["dialogue_text"] == "hello proof"
+    assert rows[0]["dialogue_word_count"] == 2
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["machine_transcript_cues"] == 1
+    assert summary["sound_arc"]["dialogue_evidence_available"] is True
+
+
+def test_backfill_accepts_machine_transcript_start_key_and_refreshes_summary(tmp_path, monkeypatch):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool_start", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    (media / "vid.timeline.jsonl").write_text(json.dumps({"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid", "dialogue_cues": 0, "narrative_markers": {"cue_count": 0}}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text(json.dumps({"start": 0, "end": 1.5, "text": "hello dragon home"}) + "\n", encoding="utf-8")
+
+    monkeypatch.setattr(module, "assess_machine_transcript", lambda rows: {"dialogue_evidence_reliable": True, "status": "usable_machine_evidence"})
+    module.backfill("vid", tmp_path, transcript)
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["dialogue_cues"] == 1
+    assert summary["narrative_markers"]["cue_count"] == 1
+    assert summary["narrative_markers"]["first_power_or_identity_language"]["text"] == "hello dragon home"
+    assert summary["terminal_static_segment"]["effective_narrative_end_seconds"] == 2
+
+
+def test_transcribe_extract_audio_reextracts_when_video_bytes_change(tmp_path, monkeypatch):
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("transcribe_tool", "tools/transcribe_machine.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    video = tmp_path / "same-id.mp4"
+    wav = tmp_path / "work" / "same-id.wav"
+    video.write_bytes(b"first-video")
+
+    def fake_run(cmd, check, timeout):
+        source = module.Path(cmd[cmd.index("-i") + 1]).read_bytes()
+        output = module.Path(cmd[-1])
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_bytes(b"audio:" + source + b":" + b"x" * 1001)
+
+    monkeypatch.setattr(module.subprocess, "run", fake_run)
+    module.extract_audio(video, wav)
+    first = wav.read_bytes()
+    assert first.startswith(b"audio:first-video")
+
+    video.write_bytes(b"replacement-video")
+    module.extract_audio(video, wav)
+    assert wav.read_bytes().startswith(b"audio:replacement-video")
+    assert wav.read_bytes() != first
+
+
+def test_missing_dialogue_videos_requires_empty_modes_and_existing_media(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("missing_sound_tool", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    index = tmp_path / "index.json"
+    index.write_text(json.dumps({"videos": {
+        "empty_with_media": {"mode_seconds": {}},
+        "empty_without_media": {"mode_seconds": {}},
+        "filled": {"mode_seconds": {"mixed": 10}},
+    }}), encoding="utf-8")
+    media = tmp_path / "media"
+    media.mkdir()
+    (media / "empty_with_media.mp4").write_bytes(b"video")
+
+    assert module.missing_dialogue_videos(index, media) == ["empty_with_media"]
+
+
+def test_missing_sound_process_one_propagates_media_dir(tmp_path, monkeypatch):
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("missing_sound_process", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    calls = []
+
+    class Proc:
+        returncode = 0
+        stdout = "{}"
+        stderr = ""
+
+    def fake_run(command, **kwargs):
+        calls.append(command)
+        return Proc()
+
+    monkeypatch.setattr(module.subprocess, "run", fake_run)
+    result = module.process_one(tmp_path, "vid", "base.en", 1, tmp_path / "custom-media")
+    assert result["ok"] is True
+    assert "--media-dir" in calls[0]
+    assert str(tmp_path / "custom-media") in calls[0]
+
+
+def test_dialogue_word_count_ignores_standalone_music_cue():
+    from studio.media_analysis import dialogue_word_count
+
+    assert dialogue_word_count("Music") == 0
+    assert dialogue_word_count("music.") == 0
+    assert dialogue_word_count("The music stops") == 3
+
+
+def test_backfill_clamps_transcript_to_video_duration(tmp_path, monkeypatch):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool_clamp", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    (media / "vid.timeline.jsonl").write_text(json.dumps({"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid"}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text(json.dumps({"start": 1.5, "end": 4.0, "text": "too late"}) + "\n" + json.dumps({"start": 3.0, "end": 4.0, "text": "after end"}) + "\n", encoding="utf-8")
+
+    monkeypatch.setattr(module, "assess_machine_transcript", lambda rows: {"dialogue_evidence_reliable": True, "status": "usable_machine_evidence"})
+    module.backfill("vid", tmp_path, transcript)
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["dialogue_cues"] == 1
+    assert len(summary["narrative_markers"]["dialogue_words_per_minute"]) == 1
+
+
+def test_machine_transcript_quality_flags_repetitive_short_exclamations():
+    from studio.transcript_quality import assess_machine_transcript
+
+    rows = [{"t": i, "end": i + 1, "text": "Run fast"} for i in range(20)]
+    quality = assess_machine_transcript(rows)
+    assert quality["status"] == "low_confidence_machine_transcript"
+    assert quality["dialogue_evidence_reliable"] is False
+    assert "repetitive_short_exclamations" in quality["flags"]
+
+
+def test_backfill_suppresses_low_confidence_machine_dialogue(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool_quality", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    (media / "vid.timeline.jsonl").write_text(json.dumps({"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid"}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text("".join(json.dumps({"start": i / 10, "end": i / 10 + 0.1, "text": "No!"}) + "\n" for i in range(20)), encoding="utf-8")
+
+    result = module.backfill("vid", tmp_path, transcript)
+    assert result["machine_transcript_used_for_dialogue"] is False
+    rows = [json.loads(line) for line in (media / "vid.timeline.jsonl").open(encoding="utf-8")]
+    assert rows[0]["dialogue_word_count"] == 0
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["dialogue_cues"] == 0
+    assert summary["machine_transcript_cues"] == 20
+    assert summary["machine_transcript_quality"]["status"] == "low_confidence_machine_transcript"
+
+
+def test_repeated_interjection_cues_are_not_substantive():
+    from studio.transcript_quality import is_low_information_interjection
+
+    assert is_low_information_interjection("Oh, oh, oh.")
+    assert is_low_information_interjection("no no no")
+    assert not is_low_information_interjection("Oh no, she is leaving")
+
+
+def test_chinese_machine_transcript_counts_as_dialogue():
+    from studio.transcript_quality import assess_machine_transcript
+
+    rows = [{"t": i * 2, "end": i * 2 + 1, "text": f"我们今晚必须离开这里 {i}"} for i in range(10)]
+    quality = assess_machine_transcript(rows)
+    assert quality["dialogue_evidence_reliable"] is True
+
+
+def test_missing_dialogue_videos_skips_rejected_existing_transcript(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("missing_sound_skip", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    processed = tmp_path / "processed"
+    processed.mkdir()
+    index = processed / "index.json"
+    index.write_text(json.dumps({"videos": {"rejected": {"mode_seconds": {}}, "usable": {"mode_seconds": {}}}}), encoding="utf-8")
+    media = tmp_path / "media"
+    media.mkdir()
+    (media / "rejected.mp4").write_bytes(b"video")
+    (media / "usable.mp4").write_bytes(b"video")
+    rejected = [{"start": i, "end": i + 1, "text": "Run fast"} for i in range(20)]
+    usable = [{"start": i * 2, "end": i * 2 + 1, "text": f"we found the northern gate before dawn {i}"} for i in range(10)]
+    (processed / "rejected_machine_transcript_segments.jsonl").write_text("".join(json.dumps(r)+chr(10) for r in rejected), encoding="utf-8")
+    (processed / "usable_machine_transcript_segments.jsonl").write_text("".join(json.dumps(r)+chr(10) for r in usable), encoding="utf-8")
+
+    assert module.missing_dialogue_videos(index, media) == ["usable"]
+
+
+def test_mixed_chinese_interjection_is_substantive():
+    from studio.transcript_quality import is_low_information_interjection
+
+    assert not is_low_information_interjection("Oh, 我们今晚必须离开这里")
+    assert is_low_information_interjection("啊啊啊啊")
+
+
+def test_repeated_cjk_cries_do_not_inflate_dialogue_quality():
+    from studio.transcript_quality import assess_machine_transcript
+
+    rows = [{"start": i, "end": i + 1, "text": "啊啊啊啊"} for i in range(20)]
+    quality = assess_machine_transcript(rows)
+    assert quality["dialogue_evidence_reliable"] is False
+
+
+def test_missing_sound_model_upgrade_includes_rejected_transcript(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("missing_sound_upgrade", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    processed = tmp_path / "processed"; processed.mkdir()
+    media = tmp_path / "media"; media.mkdir(); (media / "vid.mp4").write_bytes(b"video")
+    index = processed / "index.json"
+    index.write_text(json.dumps({"videos": {"vid": {"mode_seconds": {}}}}), encoding="utf-8")
+    transcript = processed / "vid_machine_transcript_segments.jsonl"
+    transcript.write_text("".join(json.dumps({"start": i, "end": i+1, "text": "Run fast"})+chr(10) for i in range(20)), encoding="utf-8")
+    transcript.with_suffix(".meta.json").write_text(json.dumps({"model": "tiny.en", "beam_size": 1}), encoding="utf-8")
+
+    assert module.missing_dialogue_videos(index, media, model="tiny.en", beam_size=1) == []
+    assert module.missing_dialogue_videos(index, media, model="base.en", beam_size=1) == ["vid"]
+
+
+def test_anonymous_care_economic_dignity_integrity():
+    from studio.anonymous_care_economic_dignity_integrity import evaluate_anonymous_care_economic_dignity_integrity as ev
+
+    premise = {"logline": "A night cook secretly buys Angel Tree gifts with rent money while a foundation misattributes them for photo credit."}
+    architecture = {"ending": "After the report is unfounded she reads every line, takes a salaried job running a care table in every hospital with monthly receipts, and the pink robe and peppermint return as the extra plate is set tonight."}
+    scenes = [{"action": "She works the kitchen night shift with a loan deadline and rent due. Her mother received an unsigned pink robe and cornbread from the night cook. Courtney uses edited camera tape and Holt invoices for fraud. Witnesses, receipts, green ink handwriting, exact gift counts, and price records prove the truth. The hidden identity is contested: she was the last one to know and asks him to tell the truth. He apologizes, the rescue is a salaried job and fair ownership rather than a favor or plaque."}]
+    out = ev(premise, architecture, scenes)
+    assert out["applies"] is True
+    assert out["score_0_to_1"] >= 0.75
+    assert ev({"logline": "A dragon princess wins a magic tournament."}, {}, [])["applies"] is False
+
+
+def test_anonymous_care_scope_ordering_and_dependency_regressions():
+    import json
+    from studio.anonymous_care_economic_dignity_integrity import evaluate_anonymous_care_economic_dignity_integrity as ev
+
+    storm=json.load(open('examples/stormglass_keepers/premise.json',encoding='utf8'))
+    assert ev(storm,{},[])['applies'] is False
+
+    premise={'logline':'A night cook secretly buys charity gifts with rent money and is falsely accused.'}
+    dependency={'ending':'A benefactor pays every bill and the couple kisses.'}
+    out=ev(premise,dependency,[{'action':'She works the kitchen shift under a loan deadline.'},{'action':'The unsigned pink robe and green ink are evidence.'},{'action':'She kisses him before exoneration. Later he apologizes.'}])
+    assert out['applies'] is True
+    assert out['checks']['romance_waits_for_truth_or_epistemic_repair'] is False
+    assert out['checks']['rescue_preserves_economic_agency_not_dependency'] is False
+
+
+def test_vampire_visibility_oath_coexistence_integrity():
+    from studio.vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity as ev
+    premise={'logline':'A human student sees a vampire murder that police cannot verify because only she can see them; a blood oath and public exposure force vampires and humans toward coexistence.'}
+    arch={'ending':'After open coexistence, transparent audit, witness testimony, and a reparative foundation, the vampire boyfriend meets her parents in a domestic public integration scene. Quiet testimony and aftermath remain in the sound plan.'}
+    scenes=[
+      {'action':'Opening: she sees him when no one else can, police find no witnesses, and glamour/secrecy rules carry social consequences. Blood leaving the family can kill beyond resurrection; failed conversions have material cost.'},
+      {'action':'He prepares clothes, food, shelter, and safe transport but keeps restraint. She challenges protection after learning teleporting her human body gambled with her life without consent.'},
+      {'action':'Arthur forces a blood oath to obey every order. His mother was branded a sinner and his father forced into an oath by council rumor, but his revenge hurts innocents and does not equal forgiveness. Public leaks create registry panic until a boss and professor provide social proof that not all vampires are dangerous.'},
+    ]
+    out=ev(premise,arch,scenes)
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= .8
+    missing=[k for k,v in out['checks'].items() if not v]
+    assert 'antagonist_grievance_is_institutional_without_absolution' not in missing
+    assert ev({'logline':'A werewolf bakery rivalry.'},{},[])['applies'] is False
+
+
+def test_vampire_visibility_oath_review_regressions():
+    import json
+    from studio.vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity as ev
+
+    storm=json.load(open('examples/stormglass_project/premise.json',encoding='utf8'))
+    assert ev(storm,{},[])['applies'] is False
+
+    def case(opening, ending='open coexistence law, transparent audit, witness testimony, and a reparative foundation; he meets her parents at a family dinner', extra='', sound='quiet testimony and quiet oath aftermath'):
+        premise={'logline':'A vampire story where only she can see them, with a blood oath and public coexistence. '+sound}
+        arch={'sequences':[{'function':opening},{'function':'later '+extra}], 'ending':ending}
+        return ev(premise,arch,[])
+
+    lore_first=case('Centuries ago the clan history founded the covenant council. Later only she can see them.')
+    assert lore_first['checks']['opening_uses_perception_anomaly_before_lore_dump'] is False
+
+    private=case('Only she can see them at the murder scene.',ending='They reconcile in private and he becomes her boyfriend.')
+    assert private['checks']['ending_converts_romance_into_institutional_repair'] is False
+    assert private['checks']['ending_includes_domestic_or_public_integration_not_only_coupling'] is False
+
+    loud=case('Only she can see them at the murder scene.',sound='the sound plan drowns testimony in drums')
+    assert loud['checks']['sound_plan_reserves_quiet_jurisprudence_and_aftermath'] is False
+
+    costless=case('Only she can see them at the murder scene.',extra='They merely name a blood oath as tradition.')
+    assert costless['checks']['supernatural_law_has_material_cost'] is False
+
+    professor_only=case('Only she can see them at the murder scene.',extra='A professor appears in the school cast.')
+    assert professor_only['checks']['social_proof_complicates_mass_panic'] is False
+
+
+def test_vampire_opening_turn_and_ancient_character_regressions():
+    from studio.vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity as ev
+    premise={'logline':'A vampire blood oath public coexistence story.'}
+    arch={'sequences':[{'function':'A witness enters the club after the impossible murder.','turn':'Only she can see him while police find no witnesses.'}], 'ending':'open coexistence law, transparent audit, witness testimony, reparative foundation, family dinner'}
+    out=ev(premise,arch,[])
+    assert out['checks']['opening_uses_perception_anomaly_before_lore_dump'] is True
+
+    arch['sequences'][0]['function']='An ancient vampire watches the witness enter the club.'
+    out=ev(premise,arch,[])
+    assert out['checks']['opening_uses_perception_anomaly_before_lore_dump'] is True
+
+
+def test_fingerprint_anthology_modules(tmp_path):
+    from tools.fingerprint_anthology_modules import fingerprint_ids
+    def ttml(lines):
+        body=''.join(f'<p begin="00:00:{i*10:02d}.000" end="00:00:{i*10+3:02d}.000">{line}</p>' for i,line in enumerate(lines))
+        return f'<tt xmlns="http://www.w3.org/ns/ttml"><body><div>{body}</div></body></tt>'
+    a=['This opening sentence is long enough to be tracked.','A second opening sentence creates an exact contiguous module.','Then the first story continues independently.']
+    b=['This opening sentence is long enough to be tracked.','A second opening sentence creates an exact contiguous module.','The second package diverges into another anthology module.']
+    for vid, lines in [('aaa',a),('bbb',b)]:
+        (tmp_path/f'{vid}.en.ttml').write_text(ttml(lines),encoding='utf8')
+    report=fingerprint_ids(['aaa','bbb'],tmp_path)
+    pair=report['pairs'][0]
+    assert pair['opening_module_shared'] is True
+    assert pair['packaging_hypothesis']=='shared opening module'
+    assert pair['distinct_shared_long_lines']==2
+
+
+def test_hidden_company_institutional_reversal_integrity():
+    from studio.hidden_company_institutional_reversal_integrity import evaluate_hidden_company_institutional_reversal_integrity as ev
+    good={
+      'logline':'A hidden owner enters a company interview and says judge my work before status.',
+      'conflict':'Vendor fraud, duplicate invoices, conflict of interest, blacklist and retaliation abuse process.',
+      'ending':'Independent audit and forensic evidence packet lead to board referral, restitution, corrected invoice, transparent hiring, whistleblower protections, appeal process, employee dignity and procedural fairness. Ownership reveal does not erase misconduct; no automatic forgiveness, still accountable. Date only after trust must be rebuilt, no favors and no special treatment. Diana defends independent review before learning ownership.'
+    }
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert all(out['checks'].values()), out['warnings']
+
+    bad={'logline':'A hidden owner enters a company interview.','conflict':'A rude manager causes conflict of interest.','ending':'The ownership reveal erases everything and romance starts immediately.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['independent_review_or_audit_drives_truth']
+    assert not out['checks']['power_final_use_protects_employee_dignity_and_fair_process']
+
+    neutral={'logline':'A hidden dragon cares for a forest community.'}
+    assert ev(neutral,{},[])['applies'] is False
+
+
+def test_breakout_dedupe_inventory_is_not_coverage(tmp_path):
+    from tools.dedupe_breakout_candidates import dedupe
+    candidates=tmp_path/'candidates.json'
+    candidates.write_text('{"candidates":[{"video_id":"abc123xyz89","exact_title":"The Reborn Moon Goddess Married a Comatose Alpha — He Could Hear Every Thought","channel":"QueenDrama-us","subscriber_count":3260,"duration_seconds":4434,"views_per_day_estimate":17301,"candidate_strength":"strong_lead"}],"carryover_candidates":[]}',encoding='utf8')
+    knowledge=tmp_path/'knowledge'
+    knowledge.mkdir()
+    (knowledge/'recent-breakout-candidates.md').write_text('abc123xyz89 inventory only',encoding='utf8')
+    report=dedupe(candidates,knowledge)
+    row=report['rows'][0]
+    assert row['coverage_level']=='uncovered'
+    assert row['unusual_premise_marker'] is True
+    assert row['priority_score']>60
+
+
+def test_incapacitated_awareness_intimacy_integrity():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    good={
+      'logline':'A woman marries a comatose alpha husband who can hear her inner thoughts but cannot move.',
+      'care':'She gives him a sponge bath, fresh clothes, audio stimulation and medical care because he is still a person, not a body. When she thinks about having his child as an heir claim, his inner voice says she is planning a baby with a guy who cannot even answer and that is a problem.',
+      'investigation':'He is secretly awake after regaining consciousness but pretends to be in a coma because the attacker would bury evidence and kill him. When it is safe he must tell her the truth and owes the truth for hiding it.',
+      'ending':'After recovery they decide together whether to have a child; the rest can wait until both choose with consent. Hearing her thoughts makes him misjudge her, then revise his judgment when care contradicts his suspicion.'
+    }
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert all(out['checks'].values()), out['warnings']
+
+    bad={'logline':'A wife uses her comatose husband to breed an heir and the romance treats access to his body as love.','ending':'She gets pregnant and wins the estate.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['incapacitated_personhood_is_explicit']
+    assert not out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert not out['checks']['resolution_makes_future_or_child_a_mutual_choice']
+
+    neutral={'logline':'A dragon protects a mountain village.'}
+    assert ev(neutral,{},[])['applies'] is False
+
+
+def test_package_format_classifier_portrait_binge_object(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root = tmp_path
+    monkeypatch.setattr(clf, 'ROOT', root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'Short Drama mini series','description':'mini drama','tags':['short drama'],'duration':5000}),encoding='utf8')
+    (root/'evidence/media/VID/media_summary.json').write_text(json.dumps({'duration_seconds':5000,'probe':{'width':202,'height':360}}),encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='vertical_microdrama_binge_object'
+    assert out['orientation']=='portrait'
+
+
+def test_package_format_classifier_uses_probe_duration(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':3700,'width':1280,'height':720}}),encoding='utf8')
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'Original film','duration':3700}),encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['duration_seconds']==3700
+    assert out['package_type']=='standalone_longform_candidate'
+
+
+def test_package_format_classifier_unicode_separator_season():
+    import tools.classify_package_format as clf
+    terms=clf.text_terms('【DUB】Season 2丨Road survival: my broken van evolves')
+    assert terms['season_or_part'] is True
+
+
+def test_package_format_classifier_prequel_is_serialized():
+    import tools.classify_package_format as clf
+    terms=clf.text_terms('The Pale Rider – The Last Assassin Prequel | Dark Fantasy Full Movie')
+    assert terms['season_or_part'] is True
+
+
+def test_package_format_classifier_reads_vtt_cues(tmp_path):
+    import tools.classify_package_format as clf
+    path=tmp_path/'VID.en.ttml'
+    rows=['WEBVTT','','00:00:01.000 --> 00:00:03.000','We are going home together','','00:00:04.000 --> 00:00:06.000','We are going home together','']
+    path.write_text(chr(10).join(rows),encoding='utf8')
+    out=clf.cue_stats(path)
+    assert out['cue_count']==2
+    assert out['repeated_long_line_count']==1
+    assert out['terminal_closure_like'] is True
+
+
+def test_package_format_classifier_compilation_precedes_episode_chapters(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'Falling for My Boss complete series','description':'Complete series. Episode 1 00:00 Episode 2 10:00','duration':5400}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='claimed_compilation_or_binge_object'
+
+
+def test_breakout_dedupe_coverage_handles_outside_directory(tmp_path):
+    from tools.dedupe_breakout_candidates import coverage_index
+    outside=tmp_path/'outside'
+    outside.mkdir()
+    (outside/'report.md').write_text('analysis of VIDEOID123',encoding='utf8')
+    out=coverage_index(outside,['VIDEOID123'])
+    assert out['VIDEOID123']
+
+
+def test_incapacitated_validator_ignores_unrelated_creature_care_and_rejects_coercive_reproduction():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    unrelated={
+      'logline':'A conductor uses trust in vulnerable creatures and care for a moth to rescue survivors.',
+      'scene':'The injured survivors cannot move while the protagonist protects a trapped railway pigeon.'
+    }
+    assert ev(unrelated,{},[])['applies'] is False
+
+    coercive={
+      'logline':'A wife marries her comatose husband and uses his body to breed an heir while he cannot answer.',
+      'ending':'They decide together where to move after the inheritance is secured.'
+    }
+    out=ev(coercive,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert not out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
+    assert not out['checks']['resolution_makes_future_or_child_a_mutual_choice']
+
+
+def test_vehicle_coevolution_survival_integrity():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    good={
+      'logline':'In a road survival wasteland, a broken van evolves into a mobile fortress through vehicle symbiosis.',
+      'rules':'For every vehicle level the driver gains a sequence, but fortune manipulation consumes mental power. Synthesis uses damaged parts, fuel, road coins and mutually exclusive module choices.',
+      'care':'The RV interior adds a kitchen, bathroom, shower, water tank, shelter and climate control; the protagonist cooks, shares water and protects passengers.',
+      'team':'A support crowd-control sequence, archer, mechanic, scout and driver complement the armored vehicle during sandstorm route decisions and service-area trades.',
+      'ending':'They reach the safe zone, secure an upgrade and form an alliance before entering the arena hook. The villain who says a woman belongs to him is called a creep and defeated.'
+    }
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert all(out['checks'].values()),out['warnings']
+    bad={'logline':'A car survival upgrade game makes the hero stronger for free.','ending':'He wins.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not all(out['checks'].values())
+    assert ev({'logline':'A dragon protects a village.'},{},[])['applies'] is False
+
+
+def test_package_format_probe_only_is_unclassified_not_standalone(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':5400,'width':1280,'height':720}}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='unclassified_longform_video'
+
+
+def test_breakout_dedupe_cli_relative_paths_resolve_from_cwd(tmp_path):
+    from pathlib import Path
+    from tools.dedupe_breakout_candidates import resolve_cli_path
+    cwd=tmp_path/'tools'
+    cwd.mkdir()
+    target=tmp_path/'knowledge'/'market'
+    target.mkdir(parents=True)
+    assert resolve_cli_path(Path('../knowledge/market'),cwd)==target.resolve()
+
+
+def test_incapacitated_validator_cross_scene_exploitation_patient_care_and_adjacent_choice():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    direct={'logline':'She cares for an unconscious patient whose recovery depends on daily hygiene and dignity.','ending':'They discuss whether intimacy can wait. After recovery, they decide together.'}
+    out=ev(direct,{},[])
+    assert out['applies'] is True
+
+    distant={'logline':'A wife marries a comatose husband. ' + ('The estate and family politics expand. '*30) + 'She uses his body to breed an heir.','ending':'They decide together where to move.'}
+    out=ev(distant,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert not out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
+
+    good={'logline':'A woman cares for her comatose husband, still a person with dignity. When his heir is discussed, the story says using someone who cannot consent is a violation.','ending':'They discuss whether to have a child. After recovery, they decide together.'}
+    out=ev(good,{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
+    assert out['checks']['resolution_makes_future_or_child_a_mutual_choice']
+
+
+def test_vehicle_validator_ignores_nonvehicle_transformation_romance():
+    import json
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    premise=json.load(open('examples/generated_transformation_concepts/saltglass_swim_lesson_premise.json',encoding='utf8'))
+    assert ev(premise,{},[])['applies'] is False
+
+
+def test_incapacitated_validator_patient_article_and_consensual_recovery_context():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    patient={'logline':'She cares for an unconscious patient.','ending':'After recovery, with mutual consent, they have sex.'}
+    out=ev(patient,{},[])
+    assert out['applies'] is True
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+    unrelated_violation={'logline':'A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. Elsewhere a copyright violation is exposed.','ending':'They move.'}
+    out=ev(unrelated_violation,{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False
+
+
+def test_systemic_venture_progression_integrity():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    good={'logline':'Dumped, broke, and humiliated, a student activates a constrained billionaire system.','rules':'Each mission has a cost, time risk, and visible reward. The first reward is a motorcycle, then skills, a hotel company, and ownership choices.','sequences':[{'summary':'He invests, negotiates, hires a coach, protects friends, pays employee bonuses, faces fraud accusations and rival extortion, and gains professional recognition through his own ability.'}], 'ending':'He declines a buyout that would fire employees, keeps independent control, and the system becomes dormant after genuine affection and self-worth are stable.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A broke man gets a dream girl system where every dollar spent on beautiful women returns tenfold.','ending':'He becomes rich and women reward him.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['gendered_transaction_is_not_unexamined_romance_reward']
+    assert not out['checks']['system_arc_reaches_closure_or_meaningful_choice']
+    assert ev({'logline':'A dragon protects a village.'},{},[])['applies'] is False
+
+
+def test_systemic_venture_validator_ignores_institutional_wealth_romance():
+    import json
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    premise=json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json',encoding='utf8'))
+    assert ev(premise,{},[])['applies'] is False
+
+
+def test_systemic_venture_genuine_score_does_not_excuse_transaction():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    premise={'logline':'A broke man activates a billionaire system. Every purchase for a woman raises her genuine affection score and gives cashback.','ending':'He becomes rich.'}
+    out=ev(premise,{},[])
+    assert out['applies'] is True
+    assert out['checks']['gendered_transaction_is_not_unexamined_romance_reward'] is False
+
+
+def test_systemic_venture_premise_opening_event_is_not_truncated():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    premise={
+      'logline':'A student activates a constrained billionaire system that unlocks wealth and company ownership.',
+      'filler':'worldbuilding detail '*200,
+      'opening_event':{'first_60_seconds':'Dumped, broke, and humiliated on the bus, he completes a mission and unlocks a visible motorcycle reward.'},
+      'ending':'The system becomes dormant after stable independent ownership.'
+    }
+    out=ev(premise,{},[])
+    assert out['applies'] is True
+    assert out['checks']['opening_establishes_exclusion_before_system_reward'] is True
+    assert out['checks']['first_reward_is_visible_concrete_and_fast'] is True
+
+
+def test_vehicle_validator_separated_pronoun_upgrade_still_applies():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    premise={'logline':'A van is the crew shelter in a monster wasteland. ' + ('Route details and survival pressure expand. '*30) + 'It evolves through upgrade modules that cost fuel and parts.'}
+    assert ev(premise,{},[])['applies'] is True
+
+
+def test_incapacitated_validator_accepts_explicit_bodily_autonomy_condemnation():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    premise={'logline':'A wife considers using her comatose husband body to breed an heir. Her mentor calls her plan a violation of his bodily autonomy.','ending':'They decide together after recovery.'}
+    out=ev(premise,{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+
+
+
+def test_artifact_resource_ecology_integrity():
+    from studio.artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity as ev
+    good={'logline':'A mocked cultivator finds a black pot artifact that duplicates spirit herbs but cannot copy man-made pills.','rules':'Herb consumption is too high, so he studies alchemy, fails for half a year, learns refinement from a master, sells pills in a market with concrete spirit-stone prices, conceals wealth because robbery and murder are common, and faces sect resource politics.','ending':'When a suppressed senior offers spirit stones for protection, he refuses payment because purchased loyalty could be bought by a higher bidder; he promises to protect her and rescue the miners.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A cultivator artifact copies everything and makes him omnipotent. He peeps at his master in the bath and it is treated as a funny romantic reward.','ending':'He wins.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['artifact_has_explicit_limits']
+    assert not out['checks']['sexual_coercion_is_not_comic_or_romantic_reward']
+    assert ev({'logline':'A dragon protects a village.'},{},[])['applies'] is False
+
+
+def test_vehicle_validator_ignores_cable_car_transformation_romance():
+    import json
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    premise=json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json',encoding='utf8'))
+    assert ev(premise,{},[])['applies'] is False
+
+
+def test_incapacitated_validator_rejects_negated_or_unrelated_violation_language():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. '
+    for suffix in ['There is no violation of his bodily autonomy.','Someone calls about an unrelated copyright violation.']:
+      out=ev({'logline':base+suffix,'ending':'They move.'},{},[])
+      assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False, suffix
+
+
+def test_systemic_venture_upgrade_system_dramatic_question_and_affection_regressions():
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    upgrade={'logline':'An upgrade system grants company shares for deliveries.','opening_event':{'first_60_seconds':'Dumped and broke, he completes a delivery mission and unlocks a visible company share reward.','dramatic_question':'Will he be fired and lose the car reward?'},'ending':'He chooses genuine affection above fortune and independent ownership; the system becomes dormant.'}
+    out=ev(upgrade,{},[])
+    assert out['applies'] is True
+    assert out['checks']['opening_establishes_exclusion_before_system_reward'] is True
+    assert out['checks']['resolution_answers_self_worth_beyond_money'] is True
+    question_only={'logline':'An upgrade system grants company shares.','opening_event':{'dramatic_question':'Will he be fired and receive a car reward?'},'ending':'He wins.'}
+    out=ev(question_only,{},[])
+    assert not out['checks']['opening_establishes_exclusion_before_system_reward']
+    assert not out['checks']['first_reward_is_visible_concrete_and_fast']
+
+
+def test_review_regressions_vehicle_leveling_artifact_during_and_calls_it_violation():
+    import json
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity as artifact
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    vp={'logline':'A survival van becomes the crew mobile shelter.','middle':'The van gains levels and new modules while they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(vp,{},[])['applies'] is True
+    lantern=json.load(open('examples/generated_transformation_concepts/paper_lantern_understudy_premise.json',encoding='utf8'))
+    assert artifact(lantern,{},[])['applies'] is False
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. The nurse calls it a violation.'
+    out=incapacity({'logline':base,'ending':'They wait for recovery.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+
+def test_deep_time_guardian_reciprocity_integrity():
+    from studio.deep_time_guardian_reciprocity_integrity import evaluate_deep_time_guardian_reciprocity_integrity as ev
+    good={'logline':'Rowan, the last giant king, has been asleep in a stone coffin for 300 years. A dragon pearl preserved his body and memories until he was willing to wake.','middle':'A witch uses a formation to suppress his consciousness. Orcs control the huge beast Thundercrown with a chained collar; dragon fire must melt the lock. The orcs say they need the human fortress to survive, but they slaughter civilians. Rowan remembers how they let his people die. The human princess and a small dragon descendant seek him because dragons once saved his life; their bond still endures.','ending':'His people are no longer waiting, but this generation of humans can still be saved. In the name of the dragons she asks for help, and he chooses to protect the fortress before a new sea threat appears.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'An ancient giant asleep for 300 years wakes and is used to protect humans only as a mindless weapon.','ending':'A bigger monster appears.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.7
+    assert ev({'logline':'A modern couple opens a bakery.'},{},[])['applies'] is False
+
+
+def test_criminal_institution_care_legitimacy_integrity():
+    from studio.criminal_institution_care_legitimacy_integrity import evaluate_criminal_institution_care_legitimacy_integrity as ev
+    good={'logline':'A mafia family adopts Mia, a five-year-old orphan found hungry and cold in a dumpster. She can heal with touch and talk to animals.','middle':'Grandpa Turtle tells her hidden medical supplies are in the wine cellar when a rare nerve-repair drug does not exist in the city. The underworld learns she is the Costa princess, while auctions, ports, customs seizures, businesses, and the mayor shape the war. She exposes a radioactive fake gemstone, draws a dress that becomes a legitimate fashion success, and is shielded from the ugliness of violence.','ending':'The father promises the family guns will only be fired to protect family, the underground businesses will become legitimate, and he will start a foundation to protect trafficked children. They give Mia the carousel, amusement park, laughter, and childhood she missed.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A mafia family adopts a magical orphan who talks to animals.','middle':'They use her as a lucky charm while cutting off hands and feeding enemies to dogs for fun.','ending':'The empire becomes richer and more feared.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.7
+    assert ev({'logline':'A baker adopts a child.'},{},[])['applies'] is False
+
+
+def test_review_round_magic_ring_denial_and_gauge_level_regressions():
+    from studio.artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity as artifact
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    assert artifact({'logline':'A magic ring copies spirit herbs for a cultivator who learns alchemy.','ending':'They trade pills in a spirit-stone market.'},{},[])['applies'] is True
+    gauge={'logline':'A family drives a van through flood survival.','middle':'The flood gauge reaches level 2 while the van stays unchanged.','ending':'They survive.'}
+    assert vehicle(gauge,{},[])['applies'] is False
+    leveling={'logline':'A survival van becomes the crew mobile shelter.','middle':'The van gains levels while they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(leveling,{},[])['applies'] is True
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. The nurse calls it anything but a violation.'
+    out=incapacity({'logline':base,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False
+
+
+def test_review_round_vehicle_numbered_levels_and_split_consent_condemnation():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    numbered={'logline':'A survival van becomes the crew mobile shelter.','middle':'After the first upgrade, the van is at level 2 while they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(numbered,{},[])['applies'] is True
+    courier={'logline':'A courier drives an ordinary van across a dangerous road.','middle':'The courier levels up as a healer, but the van never changes.','ending':'They survive.'}
+    assert vehicle(courier,{},[])['applies'] is False
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. Alice calls it anything but a violation. Bob calls it a violation.'
+    out=incapacity({'logline':base,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+
+def test_mutual_protection_hidden_kin_integrity():
+    from studio.mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity as ev
+    good={'logline':'Opening at Black Reef maximum-security prison: Ethan, secretly the teenage warden and true head of Ghost, comes home after vanishing for years. He grew up in a children\'s home with seven non-blood sisters.','middle':'When an excavator threatens the orphanage land, the sisters protect him socially while he protects them covertly. Olivia is a CEO, Grace runs a hospital, Savannah is a concert streamer, and Scarlett is an assassin under a Bloodwolf contract. A birthmark, black VIP card, warden reputation, orders, and payment records reveal his identity procedurally. He accepts hospital rest and lets them take care of him; they say it is their turn to take care. Violence has contracts, rules, clients, retaliation, and institutional costs.','ending':'Scarlett leaves Bloodwolf, is free and safe, and comes home for an ordinary life before Ethan reveals that his parents and little sister were murdered 15 years ago by the Reed family. The sisters choose to go together as the revenge hook begins.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A secretly deadly man returns home to seven non-blood sisters who are really his harem.','middle':'He beats everyone while the sisters only praise him.','ending':'He leaves for a bigger war because he is bored.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.65
+    assert ev({'logline':'A baker returns to his village.'},{},[])['applies'] is False
+
+
+def test_review_round_structural_vehicle_consent_and_hidden_kin_regressions():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    from studio.mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity as kin
+    water={'logline':'A family uses a van during flood survival.','middle':'The van is packed while the water level reaches level 2.','ending':'They survive.'}
+    assert vehicle(water,{},[])['applies'] is False
+    hover={'logline':'A survival hoverboard becomes the crew mobile shelter.','middle':'The hoverboard levels up as they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(hover,{},[])['applies'] is True
+    slow={'logline':'A survival van becomes the crew mobile shelter.','middle':'The van slowly levels up as they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(slow,{},[])['applies'] is True
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30)
+    prohibition=base+'She uses his body to breed an heir. Never without consent. They wait.'
+    out=incapacity({'logline':prohibition,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+    unrelated=base+'She uses his body to breed an heir. The nurse says stealing medicine is a violation. They move on.'
+    out=incapacity({'logline':unrelated,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False
+    storm={'logline':'Mira secretly protects a creature and returns to a hostile kingdom.','middle':'She saves it.','ending':'She returns home.'}
+    assert kin(storm,{},[])['applies'] is False
+    harem={'logline':'A secretly deadly man comes home to seven non-blood sisters in a chosen family orphanage.','middle':'He protected them once. They become his harem.','ending':'The family harem praises him as he leaves for revenge.'}
+    out=kin(harem,{},[])
+    assert out['applies'] is True
+    assert out['checks']['sibling_or_nonblood_tease_does_not_become_harem_reward'] is False
+    assert out['checks']['protection_is_reciprocal_not_one_way_rescue'] is False
+
+
+def test_alien_gift_ecology_validator_rewards_reciprocal_planetary_economy() -> None:
+    from studio.alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+
+    result = evaluate_alien_gift_ecology_integrity(
+        {"premise": "Thirty years after first contact, alien visitors return your gift to thank the colony. They chose not to strike."},
+        {"ending": "The gift is given back to all of us, everyone shares it, but the foreman leaves the rules unfinished and the aliens will decide before they go home."},
+        [{"scene": "The stone lamp makes a carrier age slowly for forty days, cannot be empty, and the keeper controls tokens."},
+         {"scene": "Workers buy crates with tin tokens; the quartermaster defends the market, ledger, fund, and application gate."},
+         {"scene": "The visitors never eat, only earth plants grow in the crater, white cells clean infection, and they ask for songs, voice, memory, and old stories."},
+         {"scene": "The lantern moves hand to hand as one line, a communal ritual where everyone shares light."}],
+    )
+    assert result["applies"] is True
+    assert result["score_0_to_1"] > 0.75
+
+def test_alien_gift_ecology_validator_flags_generic_alien_resource_attack() -> None:
+    from studio.alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+
+    result = evaluate_alien_gift_ecology_integrity(
+        {"premise": "An alien planet monster attacks miners and soldiers for colony resources."},
+        {"ending": "The hero owns the power after the monsters leave forever."},
+        [{"scene": "A huge alien monster roars and the colony destroys it."}],
+    )
+    assert result["applies"] is True
+    assert result["warnings"]
+
+
+def test_review_round_adjacent_consent_and_vehicle_kin_directionality_regressions():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    from studio.mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity as kin
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+
+    preceding = {
+        'logline': 'A wife cares for her comatose husband. She uses his body to breed an heir. He cannot consent.',
+        'ending': 'They wait for recovery.'
+    }
+    assert incapacity(preceding, {}, [])['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+    deferred = {
+        'logline': 'A wife cares for her comatose husband. The family asks her to have his child. They decide to wait until he is recovered and can consent.',
+        'ending': 'They wait.'
+    }
+    assert incapacity(deferred, {}, [])['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+    one_way = {
+        'logline': 'A secretly deadly bodyguard returns home to his foster sisters. The sisters protect their brother.',
+        'ending': 'They are safe at home.'
+    }
+    assert kin(one_way, {}, [])['checks']['protection_is_reciprocal_not_one_way_rescue'] is False
+
+    reciprocal = {
+        'logline': 'A secretly deadly bodyguard returns home to the foster sisters who raised him. The sisters save him from an ambush and he protects them from eviction.',
+        'ending': 'They are safe at home.'
+    }
+    kin_result = kin(reciprocal, {}, [])
+    assert kin_result['applies'] is True
+    assert kin_result['checks']['protection_is_reciprocal_not_one_way_rescue'] is True
+
+    numbered = {'logline': 'A survival van becomes the crew mobile shelter.', 'middle': 'The van finally reaches level 2 while they cross the wasteland.', 'ending': 'They survive.'}
+    assert vehicle(numbered, {}, [])['applies'] is True
+    aligned = {'logline': 'A survival hoverboard is only transport.', 'middle': 'The hoverboard is level with the truck bed while they cross the wasteland.', 'ending': 'They survive.'}
+    assert vehicle(aligned, {}, [])['applies'] is False
+
+
+def test_package_format_classifier_full_movie_alone_is_not_compilation(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'An original sci-fi full movie','duration':2900}),encoding='utf8')
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':2900,'width':640,'height':360}}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='standalone_longform_candidate'
+
+
+def test_package_format_classifier_terminal_hook_short_is_fragment(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'They Thought They Were Alone','duration':343}),encoding='utf8')
+    (root/'data/raw/piped/VID.en.ttml').write_text('<tt><body><div><p begin="00:05:20.000" end="00:05:22.000">What\'s inside?</p></div></body></tt>',encoding='utf8')
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':343,'width':640,'height':360}}),encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='serialized_fragment_or_hook'
+    assert out['subtitle_repetition']['terminal_hook_like'] is True
+
+
+def test_review_round_korean_compilation_terminal_resolution_and_grounded_gift_regressions(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    from studio.alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+
+    assert clf.text_terms('CODENAME J Season 2 통합본')['compilation_claim'] is True
+
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'A short survival film','duration':700}),encoding='utf8')
+    (root/'data/raw/piped/VID.en.ttml').write_text('<tt><body><div><p begin="00:10:00.000" end="00:10:02.000">What was that?</p><p begin="00:10:03.000" end="00:10:05.000">We are safe.</p></div></body></tt>',encoding='utf8')
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':700,'width':640,'height':360}}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='compressed_standalone_or_special'
+
+    grounded={'logline':'An ordinary hotel guest leaves a gift for the concierge and returns home to thank her.'}
+    assert evaluate_alien_gift_ecology_integrity(grounded,{},[])['applies'] is False
+
+
+def test_consensual_family_romance_integrity():
+    from studio.consensual_family_romance_integrity import evaluate_consensual_family_romance_integrity as ev
+    good={'logline':'Zoha works in a small shop and lives with her mother. Zain returns again, they talk, tease, exchange messages, and attraction slowly grows. Before an outing she tells her mother and can refuse or leave; he applies no pressure. When grief and hospital trauma emerge he offers care without demanding repayment. His parents arrange an engagement with a business partner daughter, but he explicitly refuses and says he will not marry her because Zoha is his choice.','ending':'His family brings a proposal and asks whether she agrees. At the nikah both say I accept/qabool. The families give blessing, forgive the misunderstanding, and the couple shares ordinary breakfast at home.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.75, out['warnings']
+    bad={'logline':'A man kidnaps an unconscious woman, threatens her family if she refuses, forces a wedding, then cares for her until she falls in love.','ending':'She forgives him because he is kind now.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert 'coercion_or_abduction_is_not_redeemed_by_care_alone' in out['checks']
+    assert not out['checks']['coercion_or_abduction_is_not_redeemed_by_care_alone']
+    assert ev({'logline':'A dragon guards a mountain.'},{},[])['applies'] is False
+
+
+def test_creature_heir_consent_guardianship_integrity():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    good={'logline':'A woman finds a dragon egg, protects and raises the hatchling as a feeling child before ancient lore arrives. She protects him but says the choice is yours and does not own his destiny. The darkness was abandoned and afraid, not born evil. The seal requires light, shadow, consent, and free choice rather than sacrifice. They separate hunger from soul so both worlds can live in peace.','ending':'The dragon heir chooses a future, humans and dragons live in peace, and he is free to live beyond prophecy.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.75, out['warnings']
+    bad={'logline':'A dragon child is only the key and weapon. The guardian controls his destiny and sacrifices his blood because prophecy requires it. The darkness is evil and must be destroyed.','ending':'The child dies completing the prophecy and the king wins.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    assert ev({'logline':'Two rivals open a restaurant.'},{},[])['applies'] is False
+
+
+def test_consensual_family_romance_review_regressions():
+    from studio.consensual_family_romance_integrity import evaluate_consensual_family_romance_integrity as ev
+    base={'logline':'A couple falls in love with family involvement, work routines, repeated meetings, permission, care without debt, and explicit refusal of arranged pressure.','ending':'The families agree.'}
+    one=dict(base); one['ending']='At the wedding he says I accept.'
+    assert not ev(one,{},[])['checks']['marriage_or_commitment_has_explicit_mutual_verbal_consent']
+    two=dict(base); two['ending']='At the wedding she says I do, and then he says I do.'
+    assert ev(two,{},[])['checks']['marriage_or_commitment_has_explicit_mutual_verbal_consent']
+    captor={'logline':'A man kidnaps a woman and forces marriage despite her family refusal. He apologizes, cares for her, and later offers a choice about intimacy, but she remains his captive wife.','ending':'She accepts her life with him.'}
+    assert not ev(captor,{},[])['checks']['coercion_or_abduction_is_not_redeemed_by_care_alone']
+    fantasy={'logline':'A keeper rescues a dragon egg and protects the creature with love, courage, and care.','ending':'The dragon flies free and the valley is safe.'}
+    assert ev(fantasy,{},[])['applies'] is False
+
+
+def test_creature_heir_forced_sacrifice_does_not_pass_as_choice():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    bad={'logline':'A king chooses to sacrifice the dragon child because only heir blood can seal the gate. The child is a key and weapon.','ending':'The child dies completing the ritual.'}
+    assert not ev(bad,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    good={'logline':'A woman protects a dragon child. The king demands sacrifice, but they refuse to sacrifice him and find another way. The seal requires free choice and the child freely chooses to help.','ending':'The child chooses freely and both worlds live in peace.'}
+    assert ev(good,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_bloodless_and_named_choice_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    bloodless={'logline':'A dragon child is pressured as required blood for the gate, but the guardians refuse the sacrifice and use a song instead of blood. The child freely chooses to sing.','ending':'She freely seals the gate with a song without blood and lives in peace.'}
+    assert ev(bloodless,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    named={'logline':'Ember, a dragon child and hatchling, is threatened because only heir blood can seal the gate. His guardian refuses to sacrifice him and finds another way.','ending':'Ember freely chooses the seal and the two worlds live in peace.'}
+    assert ev(named,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_fatal_song_and_guardian_choice_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    fatal={'logline':'A dragon child named Ember is required blood for the gate. His guardian refuses to sacrifice him, but Ember chooses to die in the ritual while a farewell song plays.','ending':'Ember dies to seal the gate.'}
+    assert not ev(fatal,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    guardian={'logline':'A queen is the guardian of a dragon child. The ritual demands the child as blood, but the queen finds another way and chooses it alone.','ending':'The queen chooses the seal and the child survives.'}
+    assert not ev(guardian,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_threat_bloodmoon_and_adverb_choice_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    threat={'logline':'A king says the dragon child must die, but the guardians refuse to sacrifice her and find a bloodless way. The child freely chooses to close the gate without blood.','ending':'The child closes the gate without blood and survives in peace.'}
+    assert ev(threat,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    moon={'logline':'A hatchling dragon guardian protects the gate during a blood moon. There is no sacrifice; she freely chooses to close it with a song instead of blood.','ending':'The hatchling freely chooses to sing, closes the gate without blood, and survives.'}
+    assert ev(moon,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    adverb={'logline':'A dragon child faces required blood for the ritual, but the guardians refuse to sacrifice him and use a song instead of blood.','ending':'The child finally chooses to sing and closes the gate without blood.'}
+    assert ev(adverb,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_structural_sacrifice_semantics_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    blood={'logline':'A dragon child named Ember protects the gate. The queen seals the gate with the child\'s blood against his will.','ending':'Ember survives but never chooses.'}
+    assert not ev(blood,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    coerced={'logline':'A dragon child faces required blood for the ritual. The guardians use a song instead of blood, but the child unwillingly chooses under orders.','ending':'The gate closes without blood.'}
+    assert not ev(coerced,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    fatal={'logline':'A dragon child freely sings to avoid a blood ritual, using a song instead of blood.','ending':'The child and her guardian die as the gate closes.'}
+    assert not ev(fatal,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    mother={'logline':'A dragon child carries her dead mother\'s lantern. The ritual demands blood, but guardians refuse sacrifice and use a song instead of blood.','ending':'The child freely chooses to sing, closes the gate without blood, and survives.'}
+    assert ev(mother,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    routine={'logline':'A dragon child guardian protects a gate. A healer needs the child\'s blood for a routine test. The gate later closes peacefully.','ending':'The child survives and the kingdom is at peace.'}
+    assert ev(routine,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_consent_direct_and_blood_light_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    heir_blood={'logline':'A dragon heir appears. Only heir blood can seal the gate. The queen draws blood from the heir against his will.','ending':'The heir survives but never agrees.'}
+    assert not ev(heir_blood,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    defied={'logline':'A dragon child faces required blood for the ritual. The guardians use a song instead of blood. Defying orders, the child freely chooses to sing.','ending':'The gate closes without blood and the child survives.'}
+    assert ev(defied,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    direct={'logline':'A dragon child faces required blood for the ritual. The guardians use a song instead of blood.','ending':'The child consents to sing, closes the gate without blood, and survives.'}
+    assert ev(direct,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    light={'logline':'A dragon child protects the kingdom with ancient magic. The gate glows with blood-red light as dawn returns.','ending':'The child survives and the kingdom is at peace.'}
+    assert ev(light,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_coercion_scope_and_named_blood_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    forced={'logline':'A dragon child faces required blood for the ritual. The guardians use a song instead of blood, but the child is forced to sing and has no free choice.','ending':'The gate closes without blood.'}
+    assert not ev(forced,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    named={'logline':'A dragon child named Ember protects the gate. The queen seals the gate with Ember\'s blood against his will.','ending':'Ember survives but never chooses.'}
+    assert not ev(named,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    unrelated={'logline':'A dragon child faces required blood for the ritual. The child consents to an exam. The queen later forces the sealing song.','ending':'The gate closes without blood.'}
+    assert not ev(unrelated,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    ruled_out={'logline':'A dragon child protects the kingdom with ancient magic. The queen seals the gate without a blood ritual.','ending':'The child freely helps and survives.'}
+    assert ev(ruled_out,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_mpreg_reproductive_autonomy_integrity_positive_negative_and_scope():
+    from studio.mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity as ev
+    positive={
+      'logline':'A lowly seahorse sanitation worker with dignity and dreams becomes pregnant with a dragon hybrid after a heat-crisis violation. The story names the violation; the dragon king apologizes, accepts punishment, asks again when sober, and the worker freely chooses whether to keep the pregnancy. Physicians treat morning sickness, pain, drainage risk, labor and recovery. The king loves him even without the heir, publicly challenges low bloodline stigma, and the ending makes them equal partners with an ordinary family future.',
+      'ending':'After a costly birth in the infirmary, he rests, chooses to keep the child, rules as an equal in his own name, and returns to ordinary family care.'
+    }
+    out=ev(positive,{},[])
+    assert out['applies']
+    assert out['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    assert out['checks']['reproductive_choice_is_explicit_and_continuing']
+    negative={'logline':'A dragon king drugs a virgin seahorse and takes him without consent because the kingdom needs an heir. The brood pouch matters more than the person. There is no apology, no renewed choice, no medical care, and the ending rewards him as romantic property.','ending':'The slave belongs to the king happily ever after.'}
+    bad=ev(negative,{},[])
+    assert bad['applies']
+    assert not bad['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    assert not bad['checks']['partner_loves_person_beyond_womb_egg_heir_or_bloodline']
+    ordinary={'logline':'A corporate employee is pregnant and her husband denies her role at the company.'}
+    assert not ev(ordinary,{},[])['applies']
+
+
+def test_mpreg_applicability_negation_and_unconscious_regressions():
+    from studio.mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity as ev
+    heir_only={'logline':'A dragon guardian protects their heir through a kingdom war, and raises the child through the siege.'}
+    assert not ev(heir_only,{},[])['applies']
+    negated={'logline':'A dragon king drugs a seahorse and impregnates him without consent. The story admits coercion, but there is no apology and no renewed consent.','ending':'He remains royal property.'}
+    out=ev(negated,{},[])
+    assert out['applies']
+    assert not out['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    unconscious={'logline':'A seahorse is unconscious when the dragon king impregnates him, and no one treats it as a violation or asks later consent.','ending':'He becomes queen.'}
+    out2=ev(unconscious,{},[])
+    assert out2['applies']
+    assert not out2['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+
+
+def test_mpreg_unconscious_regex_scope_and_not_only_affirmatives():
+    from studio.mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity as ev
+    innocent={'logline':'A dragon husband uses a lantern to find a sleeping child. His freely consenting mate is expecting their baby after informed consent, and he not only apologizes for the panic but not only allowed to refuse the ritual.','ending':'They freely choose family equality.'}
+    out=ev(innocent,{},[])
+    assert out['applies']
+    assert out['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    coerced={'logline':'A dragon king impregnates a seahorse mate while he is unconscious and nobody names the violation.','ending':'He is trapped.'}
+    assert not ev(coerced,{},[])['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+
+
+def test_wordless_creature_survival_legibility_scope_positive_negative():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    assert not ev({'logline':'A dragon romance with dialogue'}, {}, [])['applies']
+    good={'logline':'A near-wordless object-driven visual survival film on an island: a woman finds a fossil artifact, hides a dinosaur from soldiers, ties red cloth as a token, feeds it, uses map flare wreck SOS and boat escape, and releases it free.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.5
+    bad={'logline':'A wordless visual survival film where a creature waits on an island and is kept as a pet reward.'}
+    badout=ev(bad,{},[])
+    assert badout['applies'] and badout['warnings']
+
+
+def test_wordless_creature_survival_ending_boolean_and_negation_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    hook={'logline':base,'ending':'They are safe together. What is station 9 hiding?'}
+    out=ev(hook,{},[])
+    assert out['applies']
+    assert isinstance(out['checks']['ending_answers_protection_arc_before_franchise_hook'],bool)
+    assert out['checks']['ending_answers_protection_arc_before_franchise_hook']
+    unsafe={'logline':base,'ending':'The dinosaur is not safe.'}
+    assert not ev(unsafe,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    hook_first={'logline':base,'ending':'Not yet safe. Later they escape.'}
+    assert not ev(hook_first,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_wordless_creature_survival_resolution_order_station_location_and_safely():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    arch={'ending':'They rescue the hatchling and reach sanctuary safely.'}
+    teaser_scenes=[{'action':'A final teaser asks what is station 9 hiding next.'}]
+    out=ev({'logline':base},arch,teaser_scenes)
+    assert out['checks']['ending_answers_protection_arc_before_franchise_hook']
+    station_location={'logline':base,'ending':'At Station 9 they rescue the hatchling and escape home together.'}
+    assert ev(station_location,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    sanctuary={'logline':base,'ending':'The hatchling reaches sanctuary safely.'}
+    assert ev(sanctuary,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_sea_sacrifice_ecological_reciprocity_scope_positive_negative():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as ev
+    assert not ev({'logline':'A dragon heir fantasy'}, {}, [])['applies']
+    good={'logline':'A woman is thrown into the ocean as an unwilling sea god bride so her family can steal her inheritance. The sea god calls her a liar and tests gold and power, but she refuses humiliation, finds healing herbs in the dangerous deep sea, exposes the willing-sacrifice lie, asks sea creatures for help despite their distrust of human slaughter, and wins through a behemoth alliance.','ending':'The black sea and tsunami are over. She chooses the ocean because it suits her, trusts her brother with the land, and freely chooses her beloved.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    bad={'logline':'A family sacrifices an unwilling bride to the sea god for inheritance and he instantly makes her queen.'}
+    badout=ev(bad,{},[])
+    assert badout['applies'] and badout['warnings']
+
+
+def test_wordless_creature_survival_rephrased_hook_and_modal_closure_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    hook_first={'logline':base,'ending':'Who runs Station 9? Later they rescue the hatchling and reach home.'}
+    assert not ev(hook_first,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    unreached={'logline':base,'ending':'The hatchling cannot reach sanctuary.'}
+    assert not ev(unreached,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    question={'logline':base,'ending':'Can the hatchling land safely? What is Station 9 hiding?'}
+    assert not ev(question,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_sea_sacrifice_applicability_queenhood_and_climax_scope_regressions():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as ev
+    storm={'logline':'An audience at Stormglass watches a dragon guardian protect an heir by the sea.'}
+    assert not ev(storm,{},[])['applies']
+    coerced={'logline':'A sea god bride is coerced into the offering by her family for inheritance.','ending':'She becomes queen and stays beside her beloved.'}
+    out=ev(coerced,{},[])
+    assert out['applies']
+    assert not out['checks']['ending_lets_victim_choose_realm_or_vocation_beyond_being_queen']
+    assert not out['checks']['romance_or_power_does_not_erase_initial_coercion']
+    solo={'logline':'A sea god bride is forced into the offering for inheritance. Early villagers build a raft together. Later the sea god wins alone.','ending':'The sea god wins alone and crowns his beloved queen.'}
+    assert not ev(solo,{},[])['checks']['climax_is_won_through_coalition_or_reciprocal_trust']
+
+
+def test_wordless_answered_station_mystery_and_observed_escape_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    answered={'logline':base,'ending':'They find out who runs Station 9. They rescue the hatchling and reach sanctuary.'}
+    assert ev(answered,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    observed={'logline':base,'ending':'The rescuers can see the hatchling escape.'}
+    assert ev(observed,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_sea_and_creature_review_edge_cases_epilogue_force_negation_route():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    taskforce={'logline':'A mermaid bride joins a naval task force to study the ocean.'}
+    assert not sev(taskforce,{},[])['applies']
+    explicit={'logline':'A sea god bride is coerced into the offering by her family for inheritance.'}
+    assert sev(explicit,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+    epilogue={'logline':'A sea god bride is coerced into the offering for inheritance.','sequences':[{'event':'The behemoth alliance helps them win together.'},{'event':'Years later they share a quiet meal.'}]}
+    assert sev(epilogue['logline'] and {'logline':epilogue['logline']},{'sequences':epilogue['sequences']},[])['checks']['climax_is_won_through_coalition_or_reciprocal_trust']
+
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    unresolved={'logline':base,'ending':'They never find out who runs Station 9. Later they rescue the hatchling and reach sanctuary.'}
+    assert not wev(unresolved,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    blocked={'logline':base,'ending':'The rescuers can see the blocked escape route.'}
+    assert not wev(blocked,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_surveillance_epistemology_scope_positive_negative():
+    from studio.surveillance_epistemology_care_protection_integrity import evaluate_surveillance_epistemology_care_protection_integrity as ev
+    assert not ev({'logline':'A dragon island survival story'}, {}, [])['applies']
+    good={'logline':'A nanny is accused after the nursery camera is switched off. A teddy bear backup camera and kitchen security system show her stepping in front of a hand at 11:40 every night. White thread, black thread, a ring, witnesses, and a care log prove protection, but the father needs judge-admissible evidence.','ending':'The theft charge is gone. Wages and spring semester are repaired, she returns to nursing school, he apologizes for watching through a screen, and they agree he will come home and stand in it. Somebody is watching together.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.55
+    bad={'logline':'A nanny is accused after camera footage and is instantly believed innocent because the billionaire loves her.'}
+    assert ev(bad,{},[])['warnings']
+
+
+def test_sea_creature_second_review_semantic_edge_cases():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    named={'logline':'A priest forces Mira to become the sea god bride and take her place as the offering for inheritance.'}
+    assert sev(named,{},[])['applies']
+    denial={'logline':'A sea bride says there was no coercion and she volunteered as the offering.'}
+    assert not sev({'logline':'A sea god bride is offered for inheritance. There was no coercion; she volunteered.'}, {}, [])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+    collapsed={'logline':'A sea god bride is coerced into the offering for inheritance.','sequences':[{'event':'The alliance collapses before the battle.'},{'event':'The sea god wins alone and makes her queen.'}]}
+    assert not sev({'logline':collapsed['logline']},{'sequences':collapsed['sequences']},[])['checks']['climax_is_won_through_coalition_or_reciprocal_trust']
+
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    nb={'logline':base,'ending':'They learn who runs Station 9 from a notebook. They rescue the hatchling and reach sanctuary.'}
+    assert wev(nb,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    gate={'logline':base,'ending':'The rescuers can see the hatchling escape from behind a closed gate.'}
+    assert wev(gate,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_review_control_byte_and_named_force_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    assert not wev({'logline':base,'ending':'They do not learn who runs Station 9. They reach sanctuary.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    assert not wev({'logline':base,'ending':'The rescuers can only see a closed escape route.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    out=sev({'logline':'A priest forces Mira to become the sea god bride as an offering for inheritance.'}, {}, [])
+    assert out['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+
+
+def test_disguised_family_selection_labor_competence_scope():
+    from studio.disguised_family_selection_labor_competence_integrity import evaluate_disguised_family_selection_labor_competence_integrity as ev
+    assert not ev({'logline':'A dragon island survival film'}, {}, [])['applies']
+    good={'logline':'A hidden billionaire uses a beggar costume and pretends to be a broke mover so his daughter can choose a sincere stepmother. A truck driver with independent income criticizes the careless dad for letting the child go out in rags, gives shoes and band-aids, rejects family mortgage extraction, and later spots a bill of lading lie using port records.','ending':'After the truth and anger, he publicly introduces her as fiance and mother. She keeps her truck work, they marry, and the chosen family shares breakfast at home.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.65
+    bad={'logline':'A hidden billionaire pretends to be a broke mover to find a stepmother for his daughter while a truck driver watches.'}
+    assert ev(bad,{},[])['warnings']
+
+
+def test_review_third_round_negation_route_and_force_denials():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    assert wev({'logline':base,'ending':'They learn not only who runs Station 9 but why. They rescue the hatchling and reach sanctuary.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    assert wev({'logline':base,'ending':'The hatchling reaches sanctuary way up in the mountains.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    denied={'logline':'A sea god bride is offered for inheritance. No one forces Mira; she volunteers.'}
+    assert not sev(denied,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+    shelter={'logline':'A sea god bride is offered for inheritance. A storm forces her to take shelter, but she volunteers.'}
+    assert not sev(shelter,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+
+
+def test_ember_new_validator_scopes_positive_negative():
+    from studio.care_archive_institutional_stewardship_integrity import evaluate_care_archive_institutional_stewardship_integrity as care
+    assert not care({'logline':'A dragon island survival story'}, {}, [])['applies']
+    good={'logline':'A waitress gives her only shoes to a barefoot foster child and is fired. A billionaire investigating his family foundation pretends to be a handyman. The foster home wall records every child name and shoe size while the books say the home receives $6,000 a month. Paper children, copied names, weed lots, bank phone records, receipt ledgers, and grown witnesses expose fraud.','ending':'The foundation owes the house restitution. She becomes director of homes with salary and requires in-person visits every August. He comes to the front door, they count feet on the wall, children return home for pancakes, and he kneels to give shoes.'}
+    out=care(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    assert care({'logline':'A foundation foster home archive fraud exists'}, {}, [])['warnings']
+
+    from studio.music_mediated_testimony_care_integrity import evaluate_music_mediated_testimony_care_integrity as music
+    assert not music({'logline':'A dragon island survival story'}, {}, [])['applies']
+    mg={'logline':'A stroke patient has not said a word but taps on the beat when a caregiver sings at the piano. The caregiver listens longer, asks consent, and finds a jeweler letter hidden under low F strings. A stopped watch, emergency log, witness memory, and photograph corroborate the theft accusation. She refuses to be bought after being sold into marriage.','ending':'The judge hears her answer in a tune. The family member comes home, singing hour includes patients and families, and he asks properly because nobody paid for this smile.'}
+    out=music(mg,{},[])
+    assert out['applies'] and out['score_0_to_1']>.55
+    assert music({'logline':'A stroke patient sings at a piano while theft is accused'}, {}, [])['warnings']
+
+    from studio.handwriting_forensics_service_autonomy_integrity import evaluate_handwriting_forensics_service_autonomy_integrity as hand
+    assert not hand({'logline':'A dragon island survival story'}, {}, [])['applies']
+    hg={'logline':'A father pretends to be a bartender after hearing a groom humiliate service staff. The daughter is an independent lettering artist. A forged deed takes her mother house as loan collateral. Her hidden memorial initial and backward handwriting habit expose that vows and a copied thank-you card share the same hand. A notary journal, thumbprint, public records, witness, and detective corroborate.','ending':'She leads the wedding evidence event. He apologizes for absence and surveillance, asks to her face every day, pays full price for her lettering label, nobody gives her away, and he walks her home.'}
+    out=hand(hg,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    minimal=hand({'logline':'A father bartender sees a forged signature at a wedding'}, {}, [])
+    assert (not minimal['applies']) or minimal['warnings']
+
+
+def test_compressed_craft_and_civic_validator_scopes_positive_negative():
+    from studio.undervalued_craft_leverage_restoration_integrity import evaluate_undervalued_craft_leverage_restoration_integrity as craft
+    assert not craft({'logline':'A dragon island survival story'}, {}, [])['applies']
+    good={'logline':'A rich shop owner calls a Black seamstress thrift junk and sends her to the staff entrance. The seamstress made every couture gown in the shop under a hidden label learned from her grandmother. A 22-petal stitch, signatures, email contracts, buyer records, and witnesses prove authorship when the owner tries a bribe and calls her a thief.','ending':'The buyer awards the license to the designer. The powerless partner stands up, the mother apologizes out loud, the contract says no staff entrance for anyone, the shop keeps the label under fair written terms, and the fountain gown enters the window.'}
+    out=craft(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    assert craft({'logline':'A poor carpenter inherits a rusty toolbox containing land deeds'}, {}, [])['warnings']
+
+    from studio.civic_procedure_reciprocity_integrity import evaluate_civic_procedure_reciprocity_integrity as civic
+    assert not civic({'logline':'A dragon island survival story'}, {}, [])['applies']
+    cg={'logline':'An HOA president illegally dumps yard debris over a delivery driver fence and fines him under section 11.2. He knows the ordinance, photographs the truck, uses timestamps, invoices, proof of delivery, registered office records, board minutes, and a sheriff report, then lawfully returns the labeled bags after notice.','ending':'At the public board meeting the recording and invoices prove fourteen loads came from her house. She repays $1,330, owes $3,360 in exact fines, is recalled, the Community Standards wall comes down, she apologizes, and they repair the sod together.'}
+    out=civic(cg,{},[])
+    assert out['applies'] and out['score_0_to_1']>.65
+    minimal_civic=civic({'logline':'An HOA debris dumping fine is reversed'}, {}, [])
+    assert (not minimal_civic['applies']) or minimal_civic['warnings']
+
+
+def test_validator_index_covers_production_wiring():
+    import json,re
+    prod=open('studio/production.py',encoding='utf8').read()
+    wired=len(dict.fromkeys(re.findall(r'"([a-z0-9_]+)"\s*:\s*(evaluate_[a-z0-9_]+)\(',prod)))
+    idx=json.load(open('data/processed/validator_index.json',encoding='utf8'))
+    assert idx['validator_count']==wired
+    assert len(idx['rows'])==wired
+    assert sum(1 for row in idx['rows'] if row.get('craft_rule'))>=100
+    assert {row['key'] for row in idx['rows']}==set(dict.fromkeys(re.findall(r'"([a-z0-9_]+)"\s*:\s*evaluate_[a-z0-9_]+\(',prod)))
+
+
+def test_dialogue_craft_flags_cross_scene_template_repetition():
+    from studio.dialogue_craft import evaluate_scenes_dialogue
+    turn=lambda i:{"beat":"external_pressure","speaker":"A","line":"Move.","action":"A blocks the door.","subtext":"control","room_sound":"crowd texture, ledger paper, coin/metal","delivery":"clipped, public"}
+    scenes=[{"scene_id":f"S{i:02d}","dialogue_design":{"key_lines":[],"scene_rhythm":"same rhythm","spoken_exchange":[turn(i)],"opposition_beats":[{"beat":"external_pressure"},{"beat":"witness_objection"},{"beat":"protagonist_decision"},{"beat":"evidence_or_cost"}]}} for i in range(1,5)]
+    out=evaluate_scenes_dialogue(scenes)
+    assert any('scene rhythm template' in w for w in out['project_warnings'])
+    assert any('room-sound description repeats' in w for w in out['project_warnings'])
+    assert any('delivery/parenthetical pattern repeats' in w for w in out['project_warnings'])
+
+
+def test_sound_envelope_planning_flags_monotone_action_and_missing_aftermath():
+    from studio.sound_envelope_planning import evaluate_sound_envelope_plan as ev
+    def scene(i):
+        return {"scene_id":f"S{i:02d}","objective":"battle attack rescue","conflict":"monster fight","visual_action":{"first_image":"army attacks","final_image":"creature crashes"},"sound_design":{"music_function":"loud percussion","silence_or_negative_space":"impact hits"},"dialogue_design":{"spoken_exchange":[]}}
+    out=ev({'channel_contract':'creature_economic_melodrama'},{},[scene(i) for i in range(1,6)])
+    assert any('one inferred sound mode' in w for w in out['warnings'])
+    assert any('more dialogue/mixed sonic space' in w for w in out['warnings'])
+    assert any('aftermath' in w or 'reconsolidation' in w for w in out['warnings'])
+
+
+def test_sound_envelope_planning_accepts_creature_economic_alternation():
+    import json,glob
+    from studio.sound_envelope_planning import evaluate_sound_envelope_plan as ev
+    scenes=[json.load(open(p,encoding='utf8')) for p in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    premise=json.load(open('examples/generated_creature_concepts/emberseed_oven_cart_premise.json',encoding='utf8'))
+    out=ev(premise,{},scenes)
+    assert out['dialogue_or_mixed_ratio']>=.6
+    assert not any('one inferred sound mode' in w for w in out['warnings'])
+
+
+def test_storyboard_seed_pacing_follows_sound_mode_intent():
+    import json
+    from studio.storyboard_seed import build_seed_board
+    base=json.load(open('examples/generated_creature_concepts/emberseed_oven_cart_scenes/S01.json',encoding='utf8'))
+    mixed=dict(base)
+    mixed['sound_design']=dict(base['sound_design'],mode_intent='mixed')
+    sparse=dict(base)
+    sparse['sound_design']=dict(base['sound_design'],mode_intent='sparse_reconsolidation')
+    action=dict(base)
+    action['sound_design']=dict(base['sound_design'],mode_intent='action_or_event_dense')
+    bm=build_seed_board(mixed);bs=build_seed_board(sparse);ba=build_seed_board(action)
+    assert len(ba['shots'])>len(bm['shots'])>len(bs['shots'])
+    assert 8<=sum(x['duration_seconds'] for x in ba['shots'])/len(ba['shots'])<=13
+    assert all(abs((float(x['timecode'].split('-')[1])-float(x['timecode'].split('-')[0]))-x['duration_seconds'])<.03 for x in bm['shots'])
+
+
+def test_storyboard_pacing_flags_slow_dialogue_without_detail_coverage():
+    from studio.storyboard_pacing import evaluate_storyboard_pacing as ev
+    scene={"scene_id":"S01","sound_design":{"mode_intent":"dialogue_forward"}}
+    shots=[{"duration_seconds":30,"shot_size":"wide","dialogue":"line"} for _ in range(5)]
+    out=ev([scene],{"S01":{"shots":shots}})
+    assert any('too slow' in w for w in out['warnings'])
+    assert any('insert/reaction/detail' in w for w in out['warnings'])
+
+
+def test_storyboard_pacing_accepts_regenerated_creature_boards():
+    import json,glob
+    from pathlib import Path
+    from studio.production import load_storyboards
+    from studio.storyboard_pacing import evaluate_storyboard_pacing as ev
+    scenes=[json.load(open(p,encoding='utf8')) for p in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    boards=load_storyboards(Path('examples/generated_creature_concepts/emberseed_oven_cart_storyboards'))
+    out=ev(scenes,boards)
+    assert not out['warnings'],out['warnings']
+    assert out['rows'][0]['detail_or_reaction_ratio']>=.25
+
+
+def test_character_psychology_integrity_requires_behavioral_change_and_antagonist_interiority():
+    from studio.character_psychology_integrity import evaluate_character_psychology_integrity as ev
+    bad={'protagonist':{'identity':'A'},'emotional_engine':{'wound':'hurt','injustice':'a villain harms her','protective_counterforce':'a child'}}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert any('protagonist psychology matrix' in w for w in out['warnings'])
+    assert any('antagonist lacks' in w for w in out['warnings'])
+    assert any('child/creature anchor' in w for w in out['warnings'])
+
+
+def test_character_psychology_integrity_generated_creature_examples_pass():
+    import json,glob
+    from studio.character_psychology_integrity import evaluate_character_psychology_integrity as ev
+    p=json.load(open('examples/generated_creature_concepts/emberseed_oven_cart_premise.json',encoding='utf8'))
+    scenes=[json.load(open(x,encoding='utf8')) for x in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    out=ev(p,{},scenes)
+    assert out['score_0_to_1']==1.0,out['warnings']
+
+
+def test_emotional_retention_loops_flags_generic_monotone_architecture():
+    from studio.emotional_retention_loops_integrity import evaluate_emotional_retention_loops as ev
+    premise={'release_format':'standalone','opening_event':{'first_10_seconds':'a debt ledger is burned in public'},'emotional_engine':{'wound':'debt and home insecurity'}}
+    seq=[]
+    for i in range(8):
+      seq.append({'sequence':i+1,'turn':'things become worse','emotional_shift':'fear to despair','retention_hook':'what happens next?','function':'generic jeopardy'})
+    arch={'central_dramatic_question':'can she save her home without selling the creature?','sequences':seq,'midpoint_reversal':'a larger problem appears','ending_payoff':{'belonging':'a crowd applauds'}}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.5
+    assert any('generic cliffhanger' in w for w in out['warnings'])
+    assert any('polarity' in w for w in out['warnings'])
+    assert any('central dramatic question' in w for w in out['warnings'])
+
+
+def test_emotional_retention_loops_generated_contracts_pass():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.emotional_retention_loops_integrity import evaluate_emotional_retention_loops as ev
+    for contract in ['social_test_melodrama','creature_economic_melodrama','compressed_creature_survival','transformation_romance']:
+      premise=generate_premises(contract,1)[0]
+      architecture=generate_architecture(premise)
+      out=ev(premise,architecture,[])
+      assert out['score_0_to_1']==1.0,(contract,out['warnings'])
+
+
+def test_dialogue_power_turns_generated_creature_scenes_pass():
+    import json,glob
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    scenes=[json.load(open(x,encoding='utf8')) for x in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    out=ev(scenes)
+    assert out['score_0_to_1']==1.0,(out['project_warnings'],out['warnings_by_scene'])
+
+
+def test_dialogue_power_turns_flags_abstract_unlistened_exchange():
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    scene={'scene_id':'S01','power_position_start':'weak','power_position_end':'weak','dialogue_design':{'spoken_exchange':[
+      {'beat':'external_pressure','speaker':'villain','line':'I am angry and power is everything because power matters.','action':'talks','subtext':'power matters','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+      {'beat':'witness_objection','speaker':'friend','line':'You must be brave because courage is important.','action':'talks','subtext':'courage is important','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+      {'beat':'protagonist_decision','speaker':'hero','line':'I feel afraid but I understand dignity is important.','action':'talks','subtext':'dignity is important','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+      {'beat':'evidence_or_cost','speaker':'hero','line':'The truth is important and I will explain everything now.','action':'talks','subtext':'truth is important','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+    ]}}
+    out=ev([scene])
+    assert out['score_0_to_1'] < 0.7
+    warnings=' '.join(out['warnings'])
+    assert 'listening responses' in warnings
+    assert 'abstract' in warnings or 'behavioral' in warnings
+    assert 'power position' in warnings
+
+
+def test_dialogue_power_turns_sparse_visual_scene_not_forced_into_talk():
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    premise={'channel_contract':'compressed_creature_survival'}
+    scene={
+      'scene_id':'S04','power_position_start':'escape-focused and exposed','power_position_end':'emotionally committed protector',
+      'visual_action':{'first_image':'the animal trembles in wire while the predator remains audible','final_image':'the protagonist frees it and notices the path'},
+      'sound_design':{'mode_intent':'sparse_reconsolidation'},
+      'dialogue_design':{
+        'spoken_exchange':[],
+        'opposition_beats':[
+          {'beat':'external_pressure','voice':'predator terrain','dramatic_job':'predator proximity makes every second spent caring dangerous'},
+          {'beat':'witness_objection','voice':'small animal','dramatic_job':'slowing down may cost escape and the animal cannot yet repay rescue'},
+          {'beat':'protagonist_decision','voice':'protagonist','dramatic_job':'she frees and protects the animal anyway'},
+          {'beat':'evidence_or_cost','voice':'object/path','dramatic_job':'the animal reveals a visible path sign toward survivors'},
+        ]
+      }
+    }
+    out=ev([scene],premise)
+    assert out['warnings_by_scene']=={},out
+    assert out['score_0_to_1']==1.0
+
+
+def test_dialogue_power_turns_generated_contract_scaffolds_pass():
+    import json,glob,os
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    for directory in ['generated_concepts','generated_creature_concepts','generated_survival_concepts','generated_transformation_concepts']:
+      premise_path=sorted(glob.glob(f'examples/{directory}/*_premise.json'))[0]
+      premise=json.load(open(premise_path,encoding='utf8'))
+      stem=os.path.basename(premise_path).replace('_premise.json','')
+      scenes=[json.load(open(path,encoding='utf8')) for path in sorted(glob.glob(f'examples/{directory}/{stem}_scenes/*.json'))]
+      out=ev(scenes,premise)
+      assert out['score_0_to_1']==1.0,(directory,out['warnings_by_scene'],out['project_warnings'])
+
+
+def test_sound_music_arc_generated_contract_scaffolds_pass():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    premise = generate_premises("social_test_melodrama", count=1)[0]
+    architecture = generate_architecture(premise)
+    scenes = generate_scenes(premise, architecture)
+    evaluation = evaluate_sound_music_arc(premise, scenes)
+    assert evaluation["score_0_to_1"] >= 0.95
+    assert evaluation["warnings"] == []
+    assert evaluation["checks"]["motif_recurs_and_transforms_in_the_ending"]
+
+    for contract in ["compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        architecture = generate_architecture(premise)
+        scenes = generate_scenes(premise, architecture)
+        evaluation = evaluate_sound_music_arc(premise, scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_sound_music_arc_flags_template_wallpaper_and_no_resolution():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    scene = {"scene_id": "S00", "sound_design": {"mode_intent": "mixed", "music_function": "triumphant music throughout", "silence_or_negative_space": "epic sound", "motif": "generic motif", "dialogue_priority": "music", "objective": "test", "conflict": "test", "turn": "test", "visual_action": {"first_image": "", "final_image": ""}}}
+    evaluation = evaluate_sound_music_arc({"channel_contract": "default"}, [scene])
+    assert evaluation["score_0_to_1"] < 0.55
+    assert evaluation["warnings"]
+
+
+def test_visual_causality_continuity_generated_contract_scaffolds_pass():
+    from studio.visual_causality_continuity_integrity import evaluate_visual_causality_continuity
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_visual_causality_continuity(scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_visual_causality_flags_power_shift_labels_and_template_geography():
+    from studio.visual_causality_continuity_integrity import evaluate_visual_causality_continuity
+    scene = {"scene_id": "S00", "turn": "power changes", "visual_action": {"first_image": "crowd watches", "final_image": "object visible after the power shift, its meaning altered by clue", "face_reaction": "she feels controlled attention", "vertical_composition": "power occupies height"}}
+    evaluation = evaluate_visual_causality_continuity([scene])
+    assert evaluation["score_0_to_1"] < 0.7
+    assert evaluation["warnings"]
+
+
+def test_full_runtime_pacing_generated_contract_scaffolds_pass():
+    from studio.full_runtime_pacing_integrity import evaluate_full_runtime_pacing
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_full_runtime_pacing(premise, scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_full_runtime_pacing_flags_flat_monotone_minute_map():
+    from studio.full_runtime_pacing_integrity import evaluate_full_runtime_pacing
+    scenes = [{"scene_id": f"S{i:02d}", "time_range": f"{i*5}-{(i+1)*5} minutes", "objective": "continue", "turn": "continue", "sound_design": {"mode_intent": "mixed", "music_function": "", "silence_or_negative_space": "", "motif": "", "dialogue_priority": ""}, "dialogue_design": {"spoken_exchange": []}, "visual_action": {"first_image": "", "final_image": ""}} for i in range(8)]
+    evaluation = evaluate_full_runtime_pacing({}, scenes)
+    assert evaluation["score_0_to_1"] < 0.7
+    assert evaluation["warnings"]
+
+
+def test_lighting_color_arc_generated_contract_scaffolds_pass():
+    from studio.lighting_color_arc_integrity import evaluate_lighting_color_arc
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_lighting_color_arc(scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_lighting_color_arc_flags_decorative_template_lighting():
+    from studio.lighting_color_arc_integrity import evaluate_lighting_color_arc
+    scene = {"scene_id": "S00", "visual_action": {"lighting_color_design": {"key_light": "dark", "color_temperature": "moody", "contrast": "dramatic", "visibility_motivation": "style", "final_light_change": "nice colors"}}}
+    evaluation = evaluate_lighting_color_arc([scene])
+    assert evaluation["score_0_to_1"] < 0.7
+    assert evaluation["warnings"]
+
+
+def test_edit_hook_causality_generated_contract_scaffolds_pass():
+    from studio.edit_hook_causality_integrity import evaluate_edit_hook_causality
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_edit_hook_causality(scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_edit_hook_causality_flags_generic_cliffhangers_and_sequel_bait():
+    from studio.edit_hook_causality_integrity import evaluate_edit_hook_causality
+    scenes = [{"scene_id": f"S{i:02d}", "objective": "continue", "turn": "continue", "visual_action": {"first_image": "room", "final_image": "room"}, "edit_hook": {"entry_hook": "scene starts", "exit_hook": "what happens next?"}} for i in range(1, 8)] + [{"scene_id": "S08", "objective": "end", "turn": "end", "visual_action": {"first_image": "room", "final_image": "room"}, "edit_hook": {"entry_hook": "scene starts", "exit_hook": "to be continued"}}]
+    evaluation = evaluate_edit_hook_causality(scenes)
+    assert evaluation["score_0_to_1"] < 0.65
+    assert evaluation["warnings"]
+
+
+def test_storyboard_continuity_dependencies_generated_seed_boards_pass():
+    from studio.storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.storyboard_seed import build_seed_board
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        boards = {scene["scene_id"]: {"data": build_seed_board(scene)} for scene in scenes}
+        evaluation = evaluate_storyboard_continuity_dependencies(boards)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_storyboard_continuity_dependencies_flags_generic_paste_list():
+    from studio.storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
+    shots = [{"shot_id": f"x{i}", "shot_size": "proof insert" if i % 2 else "wide establishing", "visual_action": "proof object detail", "dialogue": "line" if i % 2 else "", "sound_design": "motif", "continuity_dependencies": ["protagonist_face_costume", "location_geography", "relationship_continuity", "meaning_carrier_continuity", "sound_motif_continuity"]} for i in range(1, 8)]
+    evaluation = evaluate_storyboard_continuity_dependencies({"S01": {"data": {"shots": shots}}})
+    assert evaluation["score_0_to_1"] < 0.8
+    assert evaluation["warnings"]
+
+
+def test_board_prompt_dependency_integrity_generated_examples_pass():
+    from pathlib import Path
+    from studio.production import load_storyboards
+    from studio.board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity, load_prompt_shots
+    for root in [Path("examples/generated_concepts"), Path("examples/generated_creature_concepts"), Path("examples/generated_survival_concepts"), Path("examples/generated_transformation_concepts")]:
+        boards_dir = sorted(root.glob("*_storyboards"))[0]
+        stem = boards_dir.name.replace("_storyboards", "")
+        boards = load_storyboards(boards_dir)
+        prompts = load_prompt_shots(root / f"{stem}_production_prompts")
+        evaluation = evaluate_board_prompt_dependency_integrity(boards, prompts)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_board_prompt_dependency_integrity_flags_generic_asset_prompts():
+    from studio.board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity
+    dep = "meaning_carrier:blue cup"
+    boards = {"S01": {"data": {"shots": [{"shot_id": "x", "continuity_dependencies": [dep]}]}}}
+    prompts = {"x": {"shot_id": "x", "continuity_dependencies": [dep], "required_reference_assets": [{"dependency": dep, "asset_prompt": "continuity reference asset for meaning_carrier:blue cup"}], "qa_checks": ["a", "b", "c", "d"]}}
+    evaluation = evaluate_board_prompt_dependency_integrity(boards, prompts)
+    assert evaluation["score_0_to_1"] < 0.9
+    assert evaluation["warnings"]
+
+
+def test_screenplay_prose_integrity_generated_contract_scaffolds_pass():
+    from studio.screenplay_prose_integrity import evaluate_screenplay_prose_integrity
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    for contract in ["social_test_melodrama", "creature_economic_melodrama", "compressed_creature_survival", "transformation_romance"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        evaluation = evaluate_screenplay_prose_integrity(premise, scenes)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_screenplay_prose_integrity_flags_template_sound_and_action():
+    from studio.screenplay_prose_integrity import evaluate_screenplay_prose_integrity
+    turn = {"beat": "external_pressure", "speaker": "Authority", "line": "Do it.", "action": "power shifts meaningfully", "subtext": "x", "voice_signature": "x", "withheld_need": "x", "power_move": "x", "listening_response": "x", "delivery": "flat", "status_shift": "x", "room_sound": "generic room tone"}
+    scenes = [{"scene_id": f"S{i:02d}", "time_range": "0-1 minutes", "objective": "x", "power_position_start": "a", "power_position_end": "b", "subtext": "x", "visual_action": {"first_image": "x", "final_image": "y"}, "sound_design": {"silence_or_negative_space": "quiet"}, "edit_hook": {"exit_hook": "specific proof question"}, "dialogue_design": {"scene_rhythm": "same rhythm", "spoken_exchange": [turn]}} for i in range(1, 9)]
+    evaluation = evaluate_screenplay_prose_integrity({"title_candidates": ["Test"], "premise_id": "test"}, scenes)
+    assert evaluation["score_0_to_1"] < 0.75
+    assert evaluation["warnings"]
+
+
+def test_visual_sound_export_consistency_generated_seed_chain_passes(tmp_path):
+    from studio.visual_sound_export_consistency import evaluate_visual_sound_export_consistency
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes, write_scenes
+    from studio.storyboard_seed import build_seed_board
+    from studio.storyboard_production import shot_prompt
+    for contract in ["social_test_melodrama", "compressed_creature_survival"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        boards = {scene["scene_id"]: {"data": build_seed_board(scene)} for scene in scenes}
+        prompts = {}
+        for scene in scenes:
+            for shot in boards[scene["scene_id"]]["data"]["shots"]:
+                row = shot_prompt(shot, scene["scene_id"])
+                prompts[row["shot_id"]] = row
+        evaluation = evaluate_visual_sound_export_consistency(scenes, boards, prompts)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_visual_sound_export_consistency_flags_dropped_lighting_and_audio():
+    from studio.visual_sound_export_consistency import evaluate_visual_sound_export_consistency
+    scene = {"scene_id": "S01", "visual_action": {"lighting_color_design": {"key_light": "cold"}}, "dialogue_design": {"spoken_exchange": [{"line": "No.", "room_sound": "metal click"}]}}
+    boards = {"S01": {"data": {"shots": [{"shot_id": "x", "dialogue": "No.", "sound_design": "dialogue first"}]}}}
+    prompts = {"x": {"shot_id": "x", "audio_direction": "other", "lighting_color_direction": ""}}
+    evaluation = evaluate_visual_sound_export_consistency([scene], boards, prompts)
+    assert evaluation["score_0_to_1"] < 0.8
+    assert evaluation["warnings"]
+
+
+def test_handoff_package_integrity_generated_examples_pass():
+    from studio.handoff_package_integrity import evaluate_handoff_package
+    rows = [
+        ("examples/generated_concepts", "clockwork_orphan_bench"),
+        ("examples/generated_creature_concepts", "salt_window_garden"),
+        ("examples/generated_survival_concepts", "brakelight_moth_depths"),
+        ("examples/generated_transformation_concepts", "paper_lantern_understudy"),
+    ]
+    for root, stem in rows:
+        evaluation = evaluate_handoff_package(root, stem)
+        assert evaluation["score_0_to_1"] >= 0.95, (stem, evaluation["warnings"])
+        assert evaluation["warnings"] == []
+
+
+def test_handoff_package_integrity_flags_incomplete_package(tmp_path):
+    from studio.handoff_package_integrity import evaluate_handoff_package
+    evaluation = evaluate_handoff_package(tmp_path, "missing_project")
+    assert evaluation["score_0_to_1"] < 0.4
+    assert "core handoff artifacts are missing" in evaluation["warnings"]
+
+
+def test_creature_civic_reciprocity_integrity_accepts_subject_centered_civic_creature_story():
+    from studio.creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
+    premise = {
+        "title_candidates": ["The Last Dragon Egg"],
+        "summary": "After soldiers kill a mother dragon and order hunters to take the egg alive, a village woman hides the last dragon egg and raises the hatchling in secret while the kingdom suffers forced labor, no water, and prisoners under a corrupt crown.",
+    }
+    architecture = {
+        "structure": [
+            {"beat": "opening", "summary": "The army attack and dying mother transfer the egg through material rescue; feeding, cleaning, play, and hiding build trust before any public power use."},
+            {"beat": "middle", "summary": "The dragon has grief and fear because the kingdom killed his mother, yet chooses to protect villagers who organize a council, map a plan, free prisoners, and prove the crown's extraction ritual."},
+            {"beat": "ending", "summary": "The climax mirrors the opening captivity wound as the dragon is chained again; the protagonist publicly confesses 'It was me, I called the people together' and accepts cost. The creature is not a weapon or pet, belongs to no one, chooses coexistence, and the village rebuilds in open sky."},
+        ]
+    }
+    scenes = [{"scene_id": "S01", "summary": "The creature chooses to help after care; the community alliance uses proof and procedure; supernatural power has cost and trust limits."}]
+    evaluation = evaluate_creature_civic_reciprocity_integrity(premise, architecture, scenes)
+    assert evaluation["applies"] is True
+    assert evaluation["score_0_to_1"] >= 0.9
+    assert evaluation["warnings"] == []
+
+
+def test_creature_civic_reciprocity_integrity_flags_power_up_creature_story():
+    from studio.creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
+    premise = {"title_candidates": ["Frost Crown"], "summary": "A hidden royal blacksmith in a village finds a magic sword and commands a spectral dragon army."}
+    architecture = {"structure": [{"beat": "all", "summary": "She learns she is royal, receives the creature army, wins a battle, and becomes ruler."}]}
+    scenes = [{"scene_id": "S01", "summary": "A generic evil lord attacks; she uses the creature power and wins."}]
+    evaluation = evaluate_creature_civic_reciprocity_integrity(premise, architecture, scenes)
+    assert evaluation["applies"] is True
+    assert evaluation["score_0_to_1"] < 0.55
+    assert evaluation["warnings"]
+
+
+def test_time_jump_reorientation_flags_exposition_only_jump():
+    from studio.time_jump_reorientation_integrity import evaluate_time_jump_reorientation
+    scenes=[{"scene_id":"S01","summary":"start"},{"scene_id":"S02","summary":"Years later she returns.","edit_hook":{"entry_hook":"she arrives"},"visual_action":{"first_image":"she walks"}}]
+    r=evaluate_time_jump_reorientation({}, {}, scenes)
+    assert r["applies"] is True and r["score_0_to_1"] < .7 and r["warnings"]
+
+
+def test_time_jump_reorientation_accepts_consequence_question_anchor():
+    from studio.time_jump_reorientation_integrity import evaluate_time_jump_reorientation
+    scenes=[{"scene_id":"S01","summary":"start"},{"scene_id":"S02","summary":"Years later in the same village.","edit_hook":{"entry_hook":"after the ruined harvest, the same village well is still empty; what proof will force the council to act before winter?"},"visual_action":{"first_image":"winter light on the damaged well and her older scarred hands"}}]
+    r=evaluate_time_jump_reorientation({}, {}, scenes)
+    assert r["applies"] is True and r["score_0_to_1"] == 1.0 and not r["warnings"]
+
+
+def test_shot_semantic_coverage_generated_seed_passes():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.storyboard_seed import build_seed_board
+    from studio.shot_semantic_coverage_integrity import evaluate_shot_semantic_coverage
+    premise=generate_premises('creature_economic_melodrama',count=1)[0]
+    scenes=generate_scenes(premise,generate_architecture(premise))
+    boards={s['scene_id']:{'data':build_seed_board(s)} for s in scenes}
+    r=evaluate_shot_semantic_coverage(scenes,boards)
+    assert r['applies'] is True and r['score_0_to_1']>=.8
+
+
+def test_shot_semantic_coverage_flags_dialogue_wall():
+    from studio.shot_semantic_coverage_integrity import evaluate_shot_semantic_coverage
+    scene={'scene_id':'S01','meaning_carrier':{'object_or_space':'blue cup'}}
+    shots=[{'shot_id':str(i),'shot_size':'medium','camera_intent':'static','visual_action':'two people talk','dialogue':'line','director_note':'dialogue'} for i in range(5)]
+    r=evaluate_shot_semantic_coverage([scene],{'S01':{'data':{'shots':shots}}})
+    assert r['score_0_to_1']<.7 and r['warnings']
+
+
+def test_production_lane_allocation_generated_seed_has_valid_lanes():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.storyboard_seed import build_seed_board
+    from studio.production_lane_allocation_integrity import evaluate_production_lane_allocation
+    premise=generate_premises('compressed_creature_survival',count=1)[0]
+    scenes=generate_scenes(premise,generate_architecture(premise))
+    boards={s['scene_id']:{'data':build_seed_board(s)} for s in scenes}
+    r=evaluate_production_lane_allocation(boards,{})
+    assert r['applies'] is True and r['checks']['lane_values_are_valid'] is True
+
+
+def test_production_lane_allocation_flags_hero_dialogue_wall():
+    from studio.production_lane_allocation_integrity import evaluate_production_lane_allocation
+    shots=[{'shot_id':str(i),'generation_lane':'hero','dialogue':'talk','visual_action':'reaction closeup of face','continuity_dependencies':['a','b','c']} for i in range(8)]
+    r=evaluate_production_lane_allocation({'S01':{'data':{'shots':shots}}},{})
+    assert r['score_0_to_1']<.75 and r['warnings']
+
+
+def test_production_lane_allocation_uses_seconds_not_only_shot_counts():
+    from studio.production_lane_allocation_integrity import evaluate_production_lane_allocation
+    shots=[
+      {'shot_id':'h1','generation_lane':'hero','duration_seconds':40,'visual_action':'creature transformation payoff final image','continuity_dependencies':['a','b','c']},
+      {'shot_id':'m1','generation_lane':'mid','duration_seconds':4,'visual_action':'dialogue coverage','continuity_dependencies':['a']},
+      {'shot_id':'d1','generation_lane':'draft','duration_seconds':4,'visual_action':'blocking','continuity_dependencies':['a']},
+    ]
+    r=evaluate_production_lane_allocation({'S01':{'data':{'shots':shots}}},{})
+    assert r['lane_seconds']['hero']==40
+    assert r['checks']['hero_lane_seconds_are_not_default'] is False
+
+
+def test_export_browser_cookies_netscape_row_redacts_and_formats():
+    from tools.export_browser_cookies_cdp import netscape_row
+    row=netscape_row({'domain':'.youtube.com','path':'/','secure':True,'expires':-1,'name':'YSC','value':'secret','httpOnly':False})
+    assert row is not None and row.startswith('.youtube.com') and '\t0\tYSC\tsecret' in row
+    assert netscape_row({'domain':'.example.com','name':'x','value':'y'}) is None
+
+
+def test_package_format_classifier_vertical_terminal_fragment_and_closure(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path; monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True); (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'short drama','duration':5000}),encoding='utf8')
+    (root/'evidence/media/VID/media_summary.json').write_text(json.dumps({'probe':{'duration':5000,'width':202,'height':360}}),encoding='utf8')
+    (root/'data/raw/piped/VID.en.ttml').write_text("<tt><body><div><p begin=\"01:20:00.000\" end=\"01:20:02.000\">Ms. Sylvia Stone, your husband, what's</p></div></body></tt>",encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='fragmented_vertical_microdrama_binge_object'
+    assert out['subtitle_repetition']['closure_evidence']=='fragment_or_truncation_signal'
+    (root/'data/raw/piped/VID.en.ttml').write_text("<tt><body><div><p begin=\"01:20:00.000\" end=\"01:20:02.000\">Why don't we take a family photo? Smile.</p></div></body></tt>",encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='closed_vertical_microdrama_binge_object'
+    assert out['subtitle_repetition']['closure_evidence']=='closed_resolution_language'
+
+
+def test_material_proof_chain_integrity_positive_negative_and_neutral():
+    from studio.material_proof_chain_integrity import evaluate_material_proof_chain_integrity as ev
+    good={'logline':'A child asks whether she is the billionaire heir biological daughter after the family publicly accuses her mother of stealing inheritance money. She carries a teddy, map, DNA test, birth certificate, medical record, security footage, witness testimony, and broken recorder. The recorder does not prove everything, so a doctor verifies DNA, a lawyer checks chain of custody, and the family contests forgery. The antagonist deletes security footage, bribes the witness, and discredits documents.','ending':'At the public wedding truth is exposed, confession vindicates the mother, court strips the fraudster of position and assets, and the family photo answers the opening paternity question with restored chosen belonging.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= .85, out['warnings']
+    bad={'logline':'A child says a billionaire is her father amid inheritance accusations and secret fraud. Evidence is mentioned.','ending':'A stranger suddenly announces the truth and everyone believes it.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < .6
+    neutral={'logline':'Two astronomers race a comet to save an observatory using orbital calculations.'}
+    assert ev(neutral,{},[])['applies'] is False
+
+
+def test_seed_board_infers_sound_mode_for_pacing():
+    from studio.storyboard_seed import build_seed_board
+    base={'scene_id':'S99','time_range':'0:00-3:20','objective':'survive','conflict':'fight battle chase attack','turn':'escape','visual_action':{},'sound_design':{}}
+    action=build_seed_board(dict(base))
+    dialogue_scene=dict(base)
+    dialogue_scene['conflict']='negotiate the evidence'
+    dialogue_scene['dialogue_design']={'spoken_exchange':[{'beat':'a','line':'one'},{'beat':'b','line':'two'},{'beat':'c','line':'three'}]}
+    dialogue=build_seed_board(dialogue_scene)
+    assert len(action['shots'])>len(dialogue['shots'])
+
+
+def test_package_format_classifier_roman_numeral_installment():
+    import tools.classify_package_format as clf
+    assert clf.text_terms('The Last Assassin IV | Dark Fantasy AI Film')['season_or_part'] is True
+    assert clf.text_terms('A standalone dark fantasy film')['season_or_part'] is False
+
+
+def test_package_format_classifier_detects_meta_outro(tmp_path):
+    import tools.classify_package_format as clf
+    path=tmp_path/'VID.en.ttml'
+    path.write_text('WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nYour debts are closed\n\n00:00:04.000 --> 00:00:06.000\nThat is a wrap. Like the film, subscribe\n',encoding='utf8')
+    assert clf.cue_stats(path)['non_narrative_outro_like'] is True
+
+
+
+def test_validator_result_triage_prioritizes_applicable_warnings():
+    from studio.validator_result_triage import triage_validator_results
+    result={
+      'creature_civic_reciprocity_integrity':{'applies':True,'score_0_to_1':.4,'warnings':['public care is missing','creature power has no civic consequence']},
+      'mpreg_reproductive_autonomy_integrity':{'applies':False,'score_0_to_1':.1,'warnings':['irrelevant warning']},
+      'sound_music_arc':{'score_0_to_1':1,'warnings':[]},
+    }
+    out=triage_validator_results(result)
+    attention=[row['key'] for row in out['attention_validators']]
+    assert 'creature_civic_reciprocity_integrity' in attention
+    assert 'mpreg_reproductive_autonomy_integrity' not in attention
+    assert 'sound_music_arc' in out['passing_applicable_keys']
+    assert out['reading_order'][0]=='creature_civic_reciprocity_integrity'
+
+
+def test_production_evaluation_includes_validator_triage():
+    import json
+    from pathlib import Path
+    from studio.production import evaluate_project
+    root=Path('examples/generated_creature_concepts')
+    out=evaluate_project(root/'emberseed_oven_cart_premise.json',root/'emberseed_oven_cart_architecture.json',root/'emberseed_oven_cart_scenes',[],root/'emberseed_oven_cart_storyboards')
+    triage=out['validator_triage']
+    assert triage['validator_count']==json.load(open('data/processed/validator_index.json',encoding='utf8'))['validator_count']
+    assert triage['evaluated_count']==triage['validator_count']
+    assert triage['attention_count'] < triage['applicable_count']
+
+
+
+def test_knowledge_search_returns_line_cited_doctrine_results():
+    from tools.search_knowledge import search
+    dialogue=search('dialogue power turn witness objection',limit=4)
+    assert dialogue and dialogue[0]['file'].endswith('professional-dialogue-power-turn-doctrine.md')
+    assert dialogue[0]['line_start'] < dialogue[0]['line_end']
+    assert 'witness objection' in dialogue[0]['snippet']
+    creature=search('creature care civic power release',limit=4)
+    assert any(row['file'].endswith('fatebound-dragon-care-hit-hit-low-comparison.md') for row in creature)
+    assert all(row['file'].endswith('production-validator-index.md') is False for row in creature)
+
+
+def test_knowledge_search_can_include_generated_validator_index():
+    from tools.search_knowledge import search
+    rows=search('creature civic reciprocity',limit=8,include_index=True)
+    assert any(row['file'].endswith('production-validator-index.md') for row in rows)

@@ -8,30 +8,141 @@
   "turn": "the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally",
   "protagonist_decision": "after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness",
   "subtext": "Forgiveness is not owed before conduct changes.",
+  "meaning_carrier": {
+    "object_or_space": "hairline-cracked lantern lens",
+    "opening_meaning": "the lens is evidence of the flood that killed Ari's father and is treated as superstition",
+    "closing_reversal": "the same lens projects the pressure signature that proves sabotage",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal in the service tunnel floor where survivors and officials share the first dry meal"
+  },
+  "character_psychology": {
+    "mask_pressure": "control must give way to trust",
+    "misbelief_test": "winning alone feels safer than repair",
+    "defensive_behavior": "wants confession/victory before restitution",
+    "change_seed": "waits for consent and makes restitution precede trust"
+  },
   "visual_action": {
     "first_image": "preparation for the same-audience confrontation, with the original space reset as a trap for truth",
-    "face_reaction": "the protagonist's expression shifts from fear toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
-    "final_image": "hairline-cracked lantern lens visible after the power shift, its meaning altered by: all layers of the proof chain align through hairline-cracked lantern lens: object, craft knowledge, timeline, witness, and motive"
+    "face_reaction": "tears reach her eyes without collapse; she keeps the object visible and waits for others to choose",
+    "vertical_composition": "the original audience geometry returns, but the protagonist controls placement, distance, and timing",
+    "lighting_color_design": {
+      "key_light": "controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable",
+      "color_temperature": "restrained near-monochrome with one recurring warm/cold motif color",
+      "contrast": "quiet narrowed contrast",
+      "visibility_motivation": "reconsolidation and irreversible choice",
+      "final_light_change": "the decisive object/proof/relationship remains visible without triumph lighting"
+    },
+    "final_image": "she places hairline-cracked lantern lens openly before the same audience and steps back rather than claiming ownership of the truth"
   },
   "dialogue_design": {
     "function": "make choices, objections, and proof implications audible rather than explaining theme",
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "I choose the room, the witnesses, and the questions.",
-      "If you want forgiveness, change what you do before you ask for trust.",
-      "Give me back the proof and I will show you the truth."
+      "Return the name you erased first.",
+      "Repair isn't a favor.",
+      "I heard what was said when the doors were closed."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "antagonist or social crowd",
+        "dramatic_job": "the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally",
+        "writing_note": "pressure must be specific behavior, not generic cruelty"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "caregiver, worker, or vulnerable witness",
+        "dramatic_job": "former doubters change behavior before asking forgiveness",
+        "writing_note": "the objection should make the safe choice reasonable"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness",
+        "writing_note": "the answer is a choice or refusal, not a theme statement"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "object, proof, or consequence",
+        "dramatic_job": "all layers of the proof chain align through hairline-cracked lantern lens: object, craft knowledge, timeline, witness, and motive",
+        "writing_note": "the scene must leave a visible cost or proof implication"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "chief engineer",
+        "line": "I can reinstate you. Isn't that what you came for?",
+        "action": "chief engineer offers status restoration before restitution",
+        "subtext": "restoration without admission lets the institution keep authorship of the harm",
+        "voice_signature": "procedural extraction: rules, licenses, seating, confessions, restoration offers, and controlled permission",
+        "withheld_need": "preserve institutional authorship and prevent worker competence from exposing dependence or theft",
+        "power_move": "restoration offered without admission; procedural exclusion, coercive offer, accusation, or status demand",
+        "listening_response": "image repair answers exposure before restitution; answers the immediate threat before the room can hear the larger truth",
+        "delivery": "clipped, public, procedural; power sounds impersonal rather than emotionally loud",
+        "status_shift": "restoration language threatens to erase admission; authority controls the room, paperwork, or resource threshold",
+        "room_sound": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "a canteen cook",
+        "line": "A title is easier than admitting who broke it.",
+        "action": "a canteen cook refuses to let restoration replace accountability",
+        "subtext": "repair must name what was broken before status can mean anything",
+        "voice_signature": "practical sensory risk: work, food, shelter, timing, survival, and the price of sheltering someone vulnerable",
+        "withheld_need": "help without letting charity become ownership or a safer betrayal",
+        "power_move": "repair demanded before restored status; reasonable protective objection or testimony that makes the cost legible",
+        "listening_response": "the child/witness answers restoration with the need for repair; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low, practical, specific; care and evidence sound observed rather than inspirational",
+        "status_shift": "repair becomes prerequisite to status; fear or truth moves from abstraction into relational and material consequence",
+        "room_sound": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; breath, object contact, work rhythm, and nearby movement replace public certainty"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Ari",
+        "line": "Return the name you erased first.",
+        "action": "Ari keeps the demand material and specific",
+        "subtext": "the protagonist demands restitution in concrete form rather than revenge",
+        "voice_signature": "short embodied boundary: what she will test, carry, refuse, repay, or open with her hands now",
+        "withheld_need": "survive without accepting dignity as a gift controlled by the people who harmed her",
+        "power_move": "demands restitution before trust; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers apology by requiring restored names and conduct; answers the objection by changing behavior rather than winning the argument",
+        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she redefines forgiveness as changed conduct; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "the mayor's mute nephew",
+        "line": "[repeats the lamp signal: short, short, long]",
+        "action": "the mayor's mute nephew steps forward as witness rather than mascot",
+        "subtext": "the vulnerable witness becomes an agent whose testimony cannot be reduced to innocence symbolism",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "closed-door testimony becomes public evidence; material proof, witness choice, or irreversible social cost escapes verbal control",
+        "listening_response": "the witness reacts to testimony that can no longer remain private; the final speaker reacts to what the room/object/proof has made undeniable",
+        "delivery": "observational and restrained; do not explain what the image or evidence already proves",
+        "status_shift": "private testimony becomes public consequence; truth becomes harder for the institution or crowd to erase",
+        "room_sound": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; object resonance, public silence, or communal movement carries the reversal"
+      }
+    ],
+    "scene_rhythm": "thin the pace into reconsolidation and consent before the public reversal; enter inside a procedural status move, let a witness or caregiver make the safe cost reasonable, answer through embodied refusal/work, then end on material proof or changed access",
+    "rewrite_directives": [
+      "keep each line short enough to be interrupted by labor, crowd noise, or object movement",
+      "make every answer respond to the previous speaker's concrete pressure rather than restating theme",
+      "let tools, seating, doors, ledgers, witnesses, and work rhythms carry meaning between lines",
+      "avoid naming feelings that spatial action or evidence has already proven"
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
+    "mode_intent": "sparse_reconsolidation",
+    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "music_function": "a restrained care motif may answer earlier kindness but must not become triumph before restitution",
     "silence_or_negative_space": "near-silent resolve and restrained breathing rather than triumphant music",
-    "motif": "a restrained tactile sound motif"
+    "motif": "hairline-cracked lantern lens contact, material resonance, and restrained breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: former doubters change behavior before asking forgiveness",
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist refuses passive rescue and begins reading the evidence through established competence — while the unanswered question remains: which small detail will collapse the antagonist's timeline?",
     "exit_hook": "will public proof repair social shame or only expose guilt?"
   },
   "failure_checks": [

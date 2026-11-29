@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:02.619" end="00:00:04.639" style="s2">[music]</p>
+<p begin="00:00:45.800" end="00:00:49.800" style="s2">&gt;&gt; I&#39;ll organize a search expedition.</p>
+<p begin="00:00:48.400" end="00:00:51.500" style="s2">We&#39;ll start at the ship&#39;s last known</p>
+<p begin="00:00:49.800" end="00:00:53.300" style="s2">coordinates.</p>
+<p begin="00:00:51.500" end="00:00:56.500" style="s2">&gt;&gt; How soon can we leave?</p>
+<p begin="00:00:53.300" end="00:00:56.500" style="s2">&gt;&gt; I&#39;ll have a crew ready shortly.</p>
+<p begin="00:00:57.900" end="00:01:00.900" style="s2">We&#39;re coming with you.</p>
+<p begin="00:00:59.600" end="00:01:02.000" style="s2">&gt;&gt; Our experience might be useful out</p>
+<p begin="00:01:00.900" end="00:01:03.100" style="s2">there.</p>
+<p begin="00:01:02.000" end="00:01:06.600" style="s2">&gt;&gt; Of course.</p>
+<p begin="00:01:03.100" end="00:01:06.600" style="s2">I&#39;ll inform the expedition commander.</p>
+<p begin="00:01:36.400" end="00:01:39.500" style="s2">Let&#39;s hope we find something.</p>
+<p begin="00:02:01.200" end="00:02:05.692" style="s2">&gt;&gt; All operational.</p>
+<p begin="00:02:03.092" end="00:02:07.292" style="s2">Departure clearance received.</p>
+<p begin="00:02:05.692" end="00:02:08.892" style="s2">&gt;&gt; Set course for the last known</p>
+<p begin="00:02:07.292" end="00:02:11.992" style="s2">coordinates.</p>
+<p begin="00:02:08.892" end="00:02:11.992" style="s2">Let&#39;s get underway.</p>
+<p begin="00:02:31.892" end="00:02:34.692" style="s2">This is where the last transmission</p>
+<p begin="00:02:33.192" end="00:02:37.192" style="s2">originated.</p>
+<p begin="00:02:34.692" end="00:02:38.492" style="s2">Is there anything in that region?</p>
+<p begin="00:02:37.192" end="00:02:41.092" style="s2">Nothing in our current navigation</p>
+<p begin="00:02:38.492" end="00:02:41.092" style="s2">records.</p>
+<p begin="00:02:51.792" end="00:02:54.892" style="s2">&gt;&gt; Commander, we&#39;ve reached the designation</p>
+<p begin="00:02:53.692" end="00:02:57.192" style="s2">coordinates.</p>
+<p begin="00:02:54.892" end="00:02:58.292" style="s2">Maintain position. Begin a full spectrum</p>
+<p begin="00:02:57.192" end="00:03:01.992" style="s2">scan.</p>
+<p begin="00:02:58.292" end="00:03:01.992" style="s2">&gt;&gt; Activating long range sensors.</p>
+<p begin="00:03:14.892" end="00:03:18.392" style="s2">No distress signals.</p>
+<p begin="00:03:16.692" end="00:03:21.192" style="s2">No debris.</p>
+<p begin="00:03:18.392" end="00:03:24.492" style="s2">No engine traces.</p>
+<p begin="00:03:21.192" end="00:03:24.492" style="s2">&gt;&gt; Expand the search radius.</p>
+<p begin="00:03:24.792" end="00:03:28.792" style="s2">&gt;&gt; A ship that size can&#39;t just disappear.</p>
+<p begin="00:03:29.592" end="00:03:33.492" style="s2">&gt;&gt; If something destroyed it, there would</p>
+<p begin="00:03:30.892" end="00:03:33.492" style="s2">be debris.</p>
+<p begin="00:03:34.092" end="00:03:37.892" style="s2">Unless it was never destroyed.</p>
+<p begin="00:03:36.292" end="00:03:39.292" style="s2">&gt;&gt; Commander,</p>
+<p begin="00:03:37.892" end="00:03:41.292" style="s2">I&#39;m detecting a gravitational</p>
+<p begin="00:03:39.292" end="00:03:43.392" style="s2">irregularity.</p>
+<p begin="00:03:41.292" end="00:03:47.192" style="s2">&gt;&gt; There shouldn&#39;t be anything there.</p>
+<p begin="00:03:43.392" end="00:03:47.192" style="s2">&gt;&gt; Focus all sensors on that sector.</p>
+<p begin="00:04:03.692" end="00:04:07.094" style="s2">&gt;&gt; There it is again, exactly the same</p>
+<p begin="00:04:05.494" end="00:04:08.794" style="s2">signature.</p>
+<p begin="00:04:07.094" end="00:04:11.794" style="s2">&gt;&gt; Can you determine its source?</p>
+<p begin="00:04:08.794" end="00:04:11.794" style="s2">&gt;&gt; Not from this distance.</p>
+<p begin="00:04:32.194" end="00:04:34.894" style="s2">&gt;&gt; What is it, little?</p>
+<p begin="00:04:43.394" end="00:04:48.294" style="s2">&gt;&gt; Rain,</p>
+<p begin="00:04:45.294" end="00:04:48.294" style="s2">come and look at this.</p>
+<p begin="00:04:48.494" end="00:04:53.494" style="s2">Look at those stars.</p>
+<p begin="00:04:50.794" end="00:04:53.494" style="s2">Do you see it?</p>
+<p begin="00:04:55.794" end="00:05:00.794" style="s2">&gt;&gt; That looks like a face.</p>
+<p begin="00:04:57.994" end="00:05:00.794" style="s2">&gt;&gt; Exactly.</p>
+<p begin="00:05:03.394" end="00:05:06.094" style="s2">&gt;&gt; Ultra,</p>
+<p begin="00:05:04.694" end="00:05:07.994" style="s2">what are we looking at?</p>
+<p begin="00:05:06.094" end="00:05:09.094" style="s2">Those stars are separated by enormous</p>
+<p begin="00:05:07.994" end="00:05:11.294" style="s2">distances.</p>
+<p begin="00:05:09.094" end="00:05:13.794" style="s2">&gt;&gt; Then how is this possible?</p>
+<p begin="00:05:11.294" end="00:05:13.794" style="s2">&gt;&gt; Unknown.</p>
+<p begin="00:05:20.294" end="00:05:24.194" style="s2">&gt;&gt; Commander, you need to see this.</p>
+<p begin="00:05:27.094" end="00:05:32.694" style="s2">&gt;&gt; The formation is changing.</p>
+<p begin="00:05:29.994" end="00:05:32.694" style="s2">Record everything.</p>
+<p begin="00:05:34.594" end="00:05:38.094" style="s2">&gt;&gt; The changes aren&#39;t random.</p>
+<p begin="00:05:36.494" end="00:05:40.094" style="s2">&gt;&gt; The pattern is responding to our</p>
+<p begin="00:05:38.094" end="00:05:42.294" style="s2">presence.</p>
+<p begin="00:05:40.094" end="00:05:44.794" style="s2">Are you suggesting it&#39;s intelligent?</p>
+<p begin="00:05:42.294" end="00:05:44.794" style="s2">&gt;&gt; Possibly.</p>
+<p begin="00:06:00.094" end="00:06:04.794" style="s2">&gt;&gt; Commander, space around us is beginning</p>
+<p begin="00:06:02.094" end="00:06:04.794" style="s2">to distort.</p>
+<p begin="00:06:05.494" end="00:06:08.095" style="s2">&gt;&gt; Helm,</p>
+<p begin="00:06:06.495" end="00:06:10.095" style="s2">reverse course.</p>
+<p begin="00:06:08.095" end="00:06:13.095" style="s2">Take us out of here.</p>
+<p begin="00:06:10.095" end="00:06:13.095" style="s2">Reversing thrust.</p>
+<p begin="00:06:25.895" end="00:06:28.295" style="s2">&gt;&gt; Thing,</p>
+<p begin="00:06:26.695" end="00:06:29.995" style="s2">engines are responding, but we&#39;re not</p>
+<p begin="00:06:28.295" end="00:06:32.795" style="s2">moving.</p>
+<p begin="00:06:29.995" end="00:06:32.795" style="s2">&gt;&gt; What&#39;s holding us?</p>
+<p begin="00:06:34.195" end="00:06:39.395" style="s2">We are not being held.</p>
+<p begin="00:06:35.995" end="00:06:41.195" style="s2">Space itself is moving.</p>
+<p begin="00:06:39.395" end="00:06:43.495" style="s2">&gt;&gt; Commander, we&#39;ve lost all external</p>
+<p begin="00:06:41.195" end="00:06:46.595" style="s2">communications.</p>
+<p begin="00:06:43.495" end="00:06:49.995" style="s2">&gt;&gt; Switch to the emergency transmitter.</p>
+<p begin="00:06:46.595" end="00:06:49.995" style="s2">&gt;&gt; We&#39;re completely isolated.</p>
+<p begin="00:06:53.495" end="00:06:56.195" style="s2">It&#39;s okay, Little.</p>
+<p begin="00:07:01.595" end="00:07:04.195" style="s2">&gt;&gt; Where are we?</p>
+<p begin="00:07:46.495" end="00:07:50.895" style="s2">&gt;&gt; These stars aren&#39;t in any of our</p>
+<p begin="00:07:47.895" end="00:07:53.495" style="s2">navigation records.</p>
+<p begin="00:07:50.895" end="00:07:55.295" style="s2">&gt;&gt; Can you establish our position?</p>
+<p begin="00:07:53.495" end="00:07:58.895" style="s2">&gt;&gt; No.</p>
+<p begin="00:07:55.295" end="00:07:58.895" style="s2">I have no idea where we are.</p>
+<p begin="00:08:02.895" end="00:08:06.495" style="s2">&gt;&gt; Commander,</p>
+<p begin="00:08:04.095" end="00:08:08.195" style="s2">we&#39;re receiving a transmission.</p>
+<p begin="00:08:06.495" end="00:08:09.997" style="s2">&gt;&gt; Welcome to Orenth.</p>
+<p begin="00:08:08.195" end="00:08:11.697" style="s2">Your vessel is safe.</p>
+<p begin="00:08:09.997" end="00:08:14.297" style="s2">Please follow the transmitted landing</p>
+<p begin="00:08:11.697" end="00:08:14.297" style="s2">coordinates.</p>
+<p begin="00:09:26.197" end="00:09:30.497" style="s2">&gt;&gt; Commander,</p>
+<p begin="00:09:27.297" end="00:09:32.497" style="s2">we have established two-way contact.</p>
+<p begin="00:09:30.497" end="00:09:36.397" style="s2">&gt;&gt; This is a search expedition.</p>
+<p begin="00:09:32.497" end="00:09:38.197" style="s2">Who brought us here and why?</p>
+<p begin="00:09:36.397" end="00:09:39.697" style="s2">Your questions will be answered after</p>
+<p begin="00:09:38.197" end="00:09:41.797" style="s2">landing.</p>
+<p begin="00:09:39.697" end="00:09:43.997" style="s2">A reception team is already waiting for</p>
+<p begin="00:09:41.797" end="00:09:43.997" style="s2">you.</p>
+<p begin="00:09:45.197" end="00:09:49.097" style="s2">What about the ship we&#39;re searching for?</p>
+<p begin="00:09:47.297" end="00:09:50.497" style="s2">&gt;&gt; The people you are searching for are</p>
+<p begin="00:09:49.097" end="00:09:52.497" style="s2">here.</p>
+<p begin="00:09:50.497" end="00:09:53.497" style="s2">They are safe.</p>
+<p begin="00:09:52.497" end="00:09:54.997" style="s2">&gt;&gt; They&#39;re alive?</p>
+<p begin="00:09:53.497" end="00:09:57.997" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:09:54.997" end="00:09:57.997" style="s2">You will see them soon.</p>
+<p begin="00:11:01.898" end="00:11:03.998" style="s2">&gt;&gt; Yeah.</p>
+<p begin="00:12:49.299" end="00:12:54.699" style="s2">&gt;&gt; Landing.</p>
+<p begin="00:12:51.199" end="00:12:54.699" style="s2">Landing coordinates confirmed.</p>
+<p begin="00:12:55.499" end="00:12:58.499" style="s2">Proceed with the landing.</p>
+<p begin="00:13:15.699" end="00:13:18.799" style="s2">I believe you would like to see your</p>
+<p begin="00:13:16.999" end="00:13:20.999" style="s2">people.</p>
+<p begin="00:13:18.799" end="00:13:22.899" style="s2">That&#39;s why we came.</p>
+<p begin="00:13:20.999" end="00:13:25.499" style="s2">They are already waiting for you at the</p>
+<p begin="00:13:22.899" end="00:13:25.499" style="s2">spaceport.</p>
+<p begin="00:13:26.999" end="00:13:30.499" style="s2">&gt;&gt; Do they already know we&#39;ve arrived?</p>
+<p begin="00:13:28.899" end="00:13:33.299" style="s2">&gt;&gt; We informed them that a search</p>
+<p begin="00:13:30.499" end="00:13:34.599" style="s2">expedition from Earth was arriving.</p>
+<p begin="00:13:33.299" end="00:13:35.799" style="s2">Take us to them, please.</p>
+<p begin="00:13:34.599" end="00:13:38.199" style="s2">&gt;&gt; Of course.</p>
+<p begin="00:13:35.799" end="00:13:38.199" style="s2">Follow me.</p>
+<p begin="00:13:44.499" end="00:13:47.099" style="s2">&gt;&gt; Are all members of the crew accounted</p>
+<p begin="00:13:46.099" end="00:13:49.599" style="s2">for?</p>
+<p begin="00:13:47.099" end="00:13:50.999" style="s2">&gt;&gt; Every one of them. No one was harmed.</p>
+<p begin="00:13:49.599" end="00:13:52.399" style="s2">&gt;&gt; And their ship?</p>
+<p begin="00:13:50.999" end="00:13:55.599" style="s2">&gt;&gt; It is here as well.</p>
+<p begin="00:13:52.399" end="00:13:55.599" style="s2">Completely intact.</p>
+<p begin="00:14:07.199" end="00:14:10.699" style="s2">&gt;&gt; They&#39;re here.</p>
+<p begin="00:14:09.399" end="00:14:12.099" style="s2">&gt;&gt; You brought these people here without</p>
+<p begin="00:14:10.699" end="00:14:13.499" style="s2">their consent.</p>
+<p begin="00:14:12.099" end="00:14:15.099" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:14:13.499" end="00:14:15.501" style="s2">&gt;&gt; We did.</p>
+<p begin="00:14:15.099" end="00:14:18.601" style="s2">&gt;&gt; Then I think</p>
+<p begin="00:14:15.501" end="00:14:19.801" style="s2">&gt;&gt; we deserve an explanation, of course.</p>
+<p begin="00:14:18.601" end="00:14:22.301" style="s2">Please,</p>
+<p begin="00:14:19.801" end="00:14:22.301" style="s2">come with me.</p>
+<p begin="00:14:47.501" end="00:14:51.701" style="s2">&gt;&gt; If you need more people, why not invite</p>
+<p begin="00:14:49.501" end="00:14:51.701" style="s2">them?</p>
+<p begin="00:14:51.901" end="00:14:56.601" style="s2">&gt;&gt; would leave everything they know for a</p>
+<p begin="00:14:54.001" end="00:14:59.401" style="s2">world they have never seen.</p>
+<p begin="00:14:56.601" end="00:15:01.401" style="s2">&gt;&gt; But that should be their decision.</p>
+<p begin="00:14:59.401" end="00:15:03.301" style="s2">&gt;&gt; Every arrival is given three months to</p>
+<p begin="00:15:01.401" end="00:15:05.701" style="s2">experience our world.</p>
+<p begin="00:15:03.301" end="00:15:07.301" style="s2">We provide housing, medical care, and</p>
+<p begin="00:15:05.701" end="00:15:10.501" style="s2">everything they need.</p>
+<p begin="00:15:07.301" end="00:15:12.501" style="s2">And after those three months,</p>
+<p begin="00:15:10.501" end="00:15:13.401" style="s2">they decide whether to stay or return</p>
+<p begin="00:15:12.501" end="00:15:15.301" style="s2">home.</p>
+<p begin="00:15:13.401" end="00:15:17.601" style="s2">And our families,</p>
+<p begin="00:15:15.301" end="00:15:19.301" style="s2">they have no idea where we are.</p>
+<p begin="00:15:17.601" end="00:15:20.401" style="s2">After three months, you may contact</p>
+<p begin="00:15:19.301" end="00:15:22.101" style="s2">them.</p>
+<p begin="00:15:20.401" end="00:15:23.801" style="s2">Those who choose to remain may invite</p>
+<p begin="00:15:22.101" end="00:15:25.801" style="s2">their loved ones to join them.</p>
+<p begin="00:15:23.801" end="00:15:28.901" style="s2">&gt;&gt; Three months is a long time for someone</p>
+<p begin="00:15:25.801" end="00:15:28.901" style="s2">waiting for you at home.</p>
+<p begin="00:15:29.501" end="00:15:33.501" style="s2">&gt;&gt; Our civilization has existed for</p>
+<p begin="00:15:31.601" end="00:15:35.701" style="s2">thousands of years.</p>
+<p begin="00:15:33.501" end="00:15:38.901" style="s2">Our technology has advanced beyond what</p>
+<p begin="00:15:35.701" end="00:15:41.001" style="s2">our ancestors could have imagined.</p>
+<p begin="00:15:38.901" end="00:15:43.201" style="s2">But our population remains remarkably</p>
+<p begin="00:15:41.001" end="00:15:45.501" style="s2">small.</p>
+<p begin="00:15:43.201" end="00:15:47.001" style="s2">We have mastered space, matter, and</p>
+<p begin="00:15:45.501" end="00:15:49.201" style="s2">energy.</p>
+<p begin="00:15:47.001" end="00:15:51.701" style="s2">But technology alone cannot give our</p>
+<p begin="00:15:49.201" end="00:15:53.601" style="s2">civilization a future.</p>
+<p begin="00:15:51.701" end="00:15:55.101" style="s2">Our world needs people,</p>
+<p begin="00:15:53.601" end="00:15:57.701" style="s2">families,</p>
+<p begin="00:15:55.101" end="00:15:59.901" style="s2">and new generations.</p>
+<p begin="00:15:57.701" end="00:16:01.701" style="s2">&gt;&gt; Is this intelligence controlling your</p>
+<p begin="00:15:59.901" end="00:16:04.301" style="s2">entire world?</p>
+<p begin="00:16:01.701" end="00:16:05.601" style="s2">&gt;&gt; It helps us understand, create, and</p>
+<p begin="00:16:04.301" end="00:16:08.601" style="s2">protect.</p>
+<p begin="00:16:05.601" end="00:16:11.401" style="s2">It serves our civilization.</p>
+<p begin="00:16:08.601" end="00:16:13.101" style="s2">It does not rule it.</p>
+<p begin="00:16:11.401" end="00:16:15.201" style="s2">And you can actually return us to our</p>
+<p begin="00:16:13.101" end="00:16:17.601" style="s2">home world? Of course.</p>
+<p begin="00:16:15.201" end="00:16:20.002" style="s2">After three months, anyone who wishes to</p>
+<p begin="00:16:17.601" end="00:16:21.402" style="s2">leave will be returned safely.</p>
+<p begin="00:16:20.002" end="00:16:24.002" style="s2">With our ships?</p>
+<p begin="00:16:21.402" end="00:16:24.002" style="s2">Absolutely.</p>
+<p begin="00:16:25.102" end="00:16:28.002" style="s2">What happens to our equipment and</p>
+<p begin="00:16:26.602" end="00:16:30.602" style="s2">possessions?</p>
+<p begin="00:16:28.002" end="00:16:32.202" style="s2">Everything remains yours. Your ships,</p>
+<p begin="00:16:30.602" end="00:16:33.502" style="s2">your belongings, and your personal</p>
+<p begin="00:16:32.202" end="00:16:35.902" style="s2">property.</p>
+<p begin="00:16:33.502" end="00:16:38.402" style="s2">Nothing will be taken from you.</p>
+<p begin="00:16:35.902" end="00:16:39.802" style="s2">Everyone receives a home,</p>
+<p begin="00:16:38.402" end="00:16:41.502" style="s2">medical care,</p>
+<p begin="00:16:39.802" end="00:16:43.102" style="s2">and the opportunity to pursue their</p>
+<p begin="00:16:41.502" end="00:16:45.002" style="s2">interests.</p>
+<p begin="00:16:43.102" end="00:16:46.202" style="s2">Those who stay may also invite their</p>
+<p begin="00:16:45.002" end="00:16:48.202" style="s2">loved ones.</p>
+<p begin="00:16:46.202" end="00:16:50.602" style="s2">&gt;&gt; Even from other worlds?</p>
+<p begin="00:16:48.202" end="00:16:50.602" style="s2">&gt;&gt; Of course.</p>
+<p begin="00:16:54.502" end="00:16:57.102" style="s2">&gt;&gt; Come on, Little.</p>
+<p begin="00:17:00.902" end="00:17:04.902" style="s2">&gt;&gt; Mom,</p>
+<p begin="00:17:02.402" end="00:17:08.002" style="s2">are they from Earth?</p>
+<p begin="00:17:04.902" end="00:17:11.302" style="s2">&gt;&gt; Yes, sweetheart.</p>
+<p begin="00:17:08.002" end="00:17:11.302" style="s2">They came looking for us.</p>
+<p begin="00:17:12.502" end="00:17:15.902" style="s2">&gt;&gt; Is that your robot?</p>
+<p begin="00:17:14.702" end="00:17:18.502" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:17:15.902" end="00:17:19.902" style="s2">His name is Little.</p>
+<p begin="00:17:18.502" end="00:17:23.702" style="s2">It&#39;s nice to meet you.</p>
+<p begin="00:17:19.902" end="00:17:23.702" style="s2">I&#39;m Kyra. Nice to meet you, too.</p>
+<p begin="00:17:35.002" end="00:17:38.402" style="s2">How have you been managing here?</p>
+<p begin="00:17:38.602" end="00:17:45.202" style="s2">&gt;&gt; At first, I was frightened.</p>
+<p begin="00:17:41.702" end="00:17:45.202" style="s2">I didn&#39;t know what would happen to us.</p>
+<p begin="00:17:45.402" end="00:17:52.002" style="s2">But everyone has been so kind to us.</p>
+<p begin="00:17:49.402" end="00:17:54.002" style="s2">&gt;&gt; Have you thought about going back?</p>
+<p begin="00:17:52.002" end="00:17:57.402" style="s2">&gt;&gt; Every day.</p>
+<p begin="00:17:54.002" end="00:18:01.002" style="s2">But I see how happy she is here.</p>
+<p begin="00:17:57.402" end="00:18:04.402" style="s2">Perhaps this could become our home.</p>
+<p begin="00:18:01.002" end="00:18:06.202" style="s2">We still have time to decide.</p>
+<p begin="00:18:04.402" end="00:18:07.702" style="s2">&gt;&gt; We have prepared accommodation for</p>
+<p begin="00:18:06.202" end="00:18:09.602" style="s2">everyone.</p>
+<p begin="00:18:07.702" end="00:18:11.802" style="s2">You are welcome to live together if you</p>
+<p begin="00:18:09.602" end="00:18:13.602" style="s2">wish.</p>
+<p begin="00:18:11.802" end="00:18:15.302" style="s2">&gt;&gt; All of us?</p>
+<p begin="00:18:13.602" end="00:18:18.402" style="s2">&gt;&gt; Of course.</p>
+<p begin="00:18:15.302" end="00:18:20.503" style="s2">We want you to feel at home.</p>
+<p begin="00:18:18.402" end="00:18:22.403" style="s2">During your stay, our research and</p>
+<p begin="00:18:20.503" end="00:18:23.603" style="s2">engineering institutions are open to</p>
+<p begin="00:18:22.403" end="00:18:27.503" style="s2">you.</p>
+<p begin="00:18:23.603" end="00:18:31.103" style="s2">&gt;&gt; Even your advanced navigation research?</p>
+<p begin="00:18:27.503" end="00:18:31.103" style="s2">&gt;&gt; Knowledge is meant to be shared.</p>
+<p begin="00:18:37.403" end="00:18:41.703" style="s2">&gt;&gt; You calculate routes through other</p>
+<p begin="00:18:39.903" end="00:18:43.503" style="s2">dimensions.</p>
+<p begin="00:18:41.703" end="00:18:45.703" style="s2">We calculate the relationship between</p>
+<p begin="00:18:43.503" end="00:18:45.703" style="s2">them.</p>
+<p begin="00:18:51.803" end="00:18:56.403" style="s2">&gt;&gt; There&#39;s no mechanical connection between</p>
+<p begin="00:18:53.603" end="00:18:58.503" style="s2">those sections.</p>
+<p begin="00:18:56.403" end="00:19:01.203" style="s2">The field maintains their structural</p>
+<p begin="00:18:58.503" end="00:19:01.203" style="s2">relationship.</p>
+<p begin="00:19:08.103" end="00:19:11.103" style="s2">&gt;&gt; Your Androids are unlike anything I&#39;ve</p>
+<p begin="00:19:09.803" end="00:19:13.503" style="s2">worked on.</p>
+<p begin="00:19:11.103" end="00:19:16.203" style="s2">&gt;&gt; Their architecture exceeds known Unrocky</p>
+<p begin="00:19:13.503" end="00:19:16.203" style="s2">technology.</p>
+<p begin="00:19:17.003" end="00:19:22.403" style="s2">&gt;&gt; Welcome, Ultra.</p>
+<p begin="00:19:19.003" end="00:19:25.503" style="s2">Your architecture is remarkable.</p>
+<p begin="00:19:22.403" end="00:19:26.903" style="s2">&gt;&gt; You recognize Anunnaki technology?</p>
+<p begin="00:19:25.503" end="00:19:28.703" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:19:26.903" end="00:19:31.103" style="s2">There is much we can learn from one</p>
+<p begin="00:19:28.703" end="00:19:31.103" style="s2">another.</p>
+<p begin="00:19:44.403" end="00:19:48.203" style="s2">I wonder what our lives could be [music]</p>
+<p begin="00:19:45.703" end="00:19:51.403" style="s2">like here.</p>
+<p begin="00:19:48.203" end="00:19:52.703" style="s2">&gt;&gt; We certainly have a lot to discover.</p>
+<p begin="00:19:51.403" end="00:19:54.803" style="s2">&gt;&gt; And we have three months [music] to find</p>
+<p begin="00:19:52.703" end="00:19:54.803" style="s2">out.</p>
+<p begin="00:19:59.973" end="00:20:01.993" style="s2">[music]</p>
+<p begin="00:20:07.003" end="00:20:10.003" style="s2">I think even their kitchen [music] is</p>
+<p begin="00:20:08.203" end="00:20:12.418" style="s2">smarter than mine.</p>
+<p begin="00:20:10.003" end="00:20:14.438" style="s2">Give me a few days. I&#39;ll figure it out.</p>
+<p begin="00:20:12.418" end="00:20:14.438" style="s2">[laughter]</p>
+<p begin="00:20:24.703" end="00:20:27.205" style="s2">Their research center [music] is</p>
+<p begin="00:20:25.905" end="00:20:29.105" style="s2">incredible.</p>
+<p begin="00:20:27.205" end="00:20:31.605" style="s2">Everything I studied about navigation is</p>
+<p begin="00:20:29.105" end="00:20:33.705" style="s2">only the beginning here.</p>
+<p begin="00:20:31.605" end="00:20:35.105" style="s2">&gt;&gt; I know the feeling.</p>
+<p begin="00:20:33.705" end="00:20:39.205" style="s2">Their engineers make [music] everything</p>
+<p begin="00:20:35.105" end="00:20:39.205" style="s2">I&#39;ve learned look like ancient history.</p>
+<p begin="00:20:40.005" end="00:20:43.605" style="s2">&gt;&gt; What did you think [music] of their</p>
+<p begin="00:20:40.905" end="00:20:43.605" style="s2">intelligence?</p>
+<p begin="00:20:45.105" end="00:20:49.805" style="s2">&gt;&gt; I encountered knowledge [music] beyond</p>
+<p begin="00:20:46.705" end="00:20:52.905" style="s2">my original design parameters.</p>
+<p begin="00:20:49.805" end="00:20:52.905" style="s2">I would like to learn more.</p>
+<p begin="00:20:53.705" end="00:20:58.405" style="s2">&gt;&gt; Since the war, I&#39;ve been on my own.</p>
+<p begin="00:20:56.605" end="00:21:01.205" style="s2">I&#39;d almost forgotten what evenings like</p>
+<p begin="00:20:58.405" end="00:21:01.205" style="s2">this feel like.</p>
+<p begin="00:21:02.105" end="00:21:05.405" style="s2">Well, you&#39;re not on your own tonight.</p>
+<p begin="00:21:12.105" end="00:21:15.505" style="s2">Quite a journey, wasn&#39;t it, little?</p>
+<p begin="00:21:17.505" end="00:21:21.249" style="s2">Let&#39;s see what tomorrow brings.</p>
+<p begin="00:21:19.229" end="00:21:21.249" style="s2">&gt;&gt; [music]</p>
+</div>
+</body>
+</tt>

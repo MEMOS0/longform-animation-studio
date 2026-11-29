@@ -1,0 +1,1043 @@
+{
+  "video_id": "0ofXaXWcfi0",
+  "probe": {
+    "duration": 4973.001367,
+    "size": 124985481,
+    "width": 144,
+    "height": 256,
+    "fps": "30000/1001",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_004.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_005.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_006.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_007.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_008.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_009.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_010.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_011.jpg",
+    "evidence\\media\\0ofXaXWcfi0\\contact_sheets\\contact_012.jpg"
+  ],
+  "seconds_indexed": 4973,
+  "shot_count": 151,
+  "shot_length_mean_seconds": 32.93377483443709,
+  "shot_length_median_seconds": 6.0,
+  "shot_length_p90_seconds": 103.0,
+  "visual_motion_mean": 0.12478455447011473,
+  "visual_brightness_mean": 0.27748484155037695,
+  "dialogue_cues": 2231,
+  "terminal_static_segment": {
+    "start_seconds": 4961,
+    "duration_seconds": 12,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 4973,
+    "trailing_dialogue_cues": 4,
+    "trailing_dialogue_words": 14,
+    "mean_histogram_diff": 0.2590898979642631,
+    "p90_histogram_diff": 0.5360047718978894,
+    "brightness_range": 0.19938871264457703,
+    "edge_density_range": 0.02831191197037697,
+    "colorfulness_range": 0.19630694389343262,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 6.7,
+      "text": "Go to die, you little leech. >> AUNT KATE, NO."
+    },
+    "first_power_or_identity_language": {
+      "time": 162.392,
+      "text": "In the name [music] of God, a diamond. A real diamond."
+    },
+    "first_care_or_belonging_language": {
+      "time": 14.8,
+      "text": "SOMEONE SAVE ME."
+    },
+    "dialogue_words_per_minute": [
+      78,
+      130,
+      96,
+      115,
+      131,
+      187,
+      210,
+      110,
+      156,
+      191,
+      172,
+      119,
+      185,
+      149,
+      160,
+      129,
+      166,
+      83,
+      203,
+      127,
+      158,
+      131,
+      136,
+      134,
+      163,
+      131,
+      201,
+      125,
+      144,
+      148,
+      138,
+      199,
+      120,
+      145,
+      123,
+      210,
+      187,
+      155,
+      197,
+      131,
+      87,
+      55,
+      133,
+      89,
+      139,
+      125,
+      159,
+      170,
+      173,
+      86,
+      169,
+      203,
+      154,
+      184,
+      175,
+      158,
+      169,
+      165,
+      180,
+      179,
+      184,
+      158,
+      141,
+      172,
+      156,
+      136,
+      151,
+      141,
+      148,
+      165,
+      172,
+      165,
+      194,
+      160,
+      187,
+      190,
+      195,
+      191,
+      231,
+      193,
+      184,
+      187,
+      88
+    ],
+    "cue_count": 2231
+  },
+  "sound_arc": {
+    "available": true,
+    "dialogue_evidence_available": true,
+    "window_count": 498,
+    "mode_seconds": {
+      "sparse_reconsolidation": 700,
+      "action_or_event_dense": 83,
+      "mixed": 2100,
+      "dialogue_forward": 2090
+    },
+    "segments": [
+      {
+        "start": 0,
+        "end": 20,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 14.5,
+        "mean_rms": 0.10276,
+        "mean_onsets_per_second": 6.65,
+        "mean_silence_ratio": 0.3498
+      },
+      {
+        "start": 40,
+        "end": 80,
+        "duration_seconds": 40,
+        "mode": "mixed",
+        "mean_dialogue_words": 28.75,
+        "mean_rms": 0.15092,
+        "mean_onsets_per_second": 7.2,
+        "mean_silence_ratio": 0.0192
+      },
+      {
+        "start": 90,
+        "end": 110,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 27.0,
+        "mean_rms": 0.15225,
+        "mean_onsets_per_second": 9.6,
+        "mean_silence_ratio": 0.0256
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 20.333,
+        "mean_rms": 0.15916,
+        "mean_onsets_per_second": 8.733,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 160,
+        "end": 190,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 17.333,
+        "mean_rms": 0.15036,
+        "mean_onsets_per_second": 6.733,
+        "mean_silence_ratio": 0.0043
+      },
+      {
+        "start": 210,
+        "end": 370,
+        "duration_seconds": 160,
+        "mode": "mixed",
+        "mean_dialogue_words": 29.75,
+        "mean_rms": 0.16313,
+        "mean_onsets_per_second": 7.438,
+        "mean_silence_ratio": 0.009
+      },
+      {
+        "start": 380,
+        "end": 440,
+        "duration_seconds": 60,
+        "mode": "mixed",
+        "mean_dialogue_words": 34.5,
+        "mean_rms": 0.15219,
+        "mean_onsets_per_second": 7.433,
+        "mean_silence_ratio": 0.0639
+      },
+      {
+        "start": 450,
+        "end": 480,
+        "duration_seconds": 30,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 18.0,
+        "mean_rms": 0.08487,
+        "mean_onsets_per_second": 7.2,
+        "mean_silence_ratio": 0.4941
+      },
+      {
+        "start": 480,
+        "end": 530,
+        "duration_seconds": 50,
+        "mode": "mixed",
+        "mean_dialogue_words": 28.0,
+        "mean_rms": 0.15319,
+        "mean_onsets_per_second": 8.8,
+        "mean_silence_ratio": 0.0006
+      },
+      {
+        "start": 530,
+        "end": 550,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 30.5,
+        "mean_rms": 0.1231,
+        "mean_onsets_per_second": 6.05,
+        "mean_silence_ratio": 0.2029
+      },
+      {
+        "start": 560,
+        "end": 630,
+        "duration_seconds": 70,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 40.143,
+        "mean_rms": 0.1099,
+        "mean_onsets_per_second": 7.529,
+        "mean_silence_ratio": 0.2729
+      },
+      {
+        "start": 640,
+        "end": 670,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 32.333,
+        "mean_rms": 0.11935,
+        "mean_onsets_per_second": 7.767,
+        "mean_silence_ratio": 0.1949
+      },
+      {
+        "start": 710,
+        "end": 730,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 37.0,
+        "mean_rms": 0.13883,
+        "mean_onsets_per_second": 7.6,
+        "mean_silence_ratio": 0.1118
+      },
+      {
+        "start": 740,
+        "end": 770,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 31.333,
+        "mean_rms": 0.09153,
+        "mean_onsets_per_second": 6.533,
+        "mean_silence_ratio": 0.345
+      },
+      {
+        "start": 780,
+        "end": 830,
+        "duration_seconds": 50,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 29.6,
+        "mean_rms": 0.10148,
+        "mean_onsets_per_second": 6.74,
+        "mean_silence_ratio": 0.2805
+      },
+      {
+        "start": 860,
+        "end": 890,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 34.667,
+        "mean_rms": 0.12591,
+        "mean_onsets_per_second": 8.067,
+        "mean_silence_ratio": 0.0852
+      },
+      {
+        "start": 900,
+        "end": 940,
+        "duration_seconds": 40,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 32.0,
+        "mean_rms": 0.09195,
+        "mean_onsets_per_second": 6.75,
+        "mean_silence_ratio": 0.2827
+      },
+      {
+        "start": 960,
+        "end": 1000,
+        "duration_seconds": 40,
+        "mode": "mixed",
+        "mean_dialogue_words": 29.5,
+        "mean_rms": 0.14466,
+        "mean_onsets_per_second": 7.225,
+        "mean_silence_ratio": 0.028
+      },
+      {
+        "start": 1010,
+        "end": 1060,
+        "duration_seconds": 50,
+        "mode": "mixed",
+        "mean_dialogue_words": 20.4,
+        "mean_rms": 0.15296,
+        "mean_onsets_per_second": 7.02,
+        "mean_silence_ratio": 0.0096
+      },
+      {
+        "start": 1070,
+        "end": 1140,
+        "duration_seconds": 70,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 40.286,
+        "mean_rms": 0.11543,
+        "mean_onsets_per_second": 7.757,
+        "mean_silence_ratio": 0.1351
+      },
+      {
+        "start": 1150,
+        "end": 1170,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 34.0,
+        "mean_rms": 0.09571,
+        "mean_onsets_per_second": 6.25,
+        "mean_silence_ratio": 0.1773
+      },
+      {
+        "start": 1190,
+        "end": 1220,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 30.0,
+        "mean_rms": 0.1099,
+        "mean_onsets_per_second": 6.733,
+        "mean_silence_ratio": 0.2055
+      },
+      {
+        "start": 1220,
+        "end": 1280,
+        "duration_seconds": 60,
+        "mode": "mixed",
+        "mean_dialogue_words": 28.167,
+        "mean_rms": 0.14321,
+        "mean_onsets_per_second": 8.117,
+        "mean_silence_ratio": 0.0043
+      },
+      {
+        "start": 1320,
+        "end": 1340,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 10.0,
+        "mean_rms": 0.0577,
+        "mean_onsets_per_second": 5.5,
+        "mean_silence_ratio": 0.6518
+      },
+      {
+        "start": 1340,
+        "end": 1370,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 30.333,
+        "mean_rms": 0.09827,
+        "mean_onsets_per_second": 7.5,
+        "mean_silence_ratio": 0.41
+      },
+      {
+        "start": 1370,
+        "end": 1390,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 36.5,
+        "mean_rms": 0.15248,
+        "mean_onsets_per_second": 8.2,
+        "mean_silence_ratio": 0.0016
+      },
+      {
+        "start": 1390,
+        "end": 1420,
+        "duration_seconds": 30,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 16.667,
+        "mean_rms": 0.08806,
+        "mean_onsets_per_second": 4.5,
+        "mean_silence_ratio": 0.4068
+      },
+      {
+        "start": 1420,
+        "end": 1470,
+        "duration_seconds": 50,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 35.4,
+        "mean_rms": 0.09024,
+        "mean_onsets_per_second": 7.64,
+        "mean_silence_ratio": 0.3112
+      },
+      {
+        "start": 1480,
+        "end": 1500,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 29.5,
+        "mean_rms": 0.0976,
+        "mean_onsets_per_second": 7.75,
+        "mean_silence_ratio": 0.3291
+      },
+      {
+        "start": 1500,
+        "end": 1530,
+        "duration_seconds": 30,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 16.0,
+        "mean_rms": 0.07341,
+        "mean_onsets_per_second": 4.433,
+        "mean_silence_ratio": 0.4505
+      },
+      {
+        "start": 1530,
+        "end": 1550,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 37.5,
+        "mean_rms": 0.0903,
+        "mean_onsets_per_second": 7.7,
+        "mean_silence_ratio": 0.2476
+      },
+      {
+        "start": 1560,
+        "end": 1610,
+        "duration_seconds": 50,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 43.8,
+        "mean_rms": 0.09134,
+        "mean_onsets_per_second": 7.58,
+        "mean_silence_ratio": 0.2575
+      },
+      {
+        "start": 1620,
+        "end": 1690,
+        "duration_seconds": 70,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 27.286,
+        "mean_rms": 0.08214,
+        "mean_onsets_per_second": 6.443,
+        "mean_silence_ratio": 0.4254
+      },
+      {
+        "start": 1690,
+        "end": 1710,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 14.0,
+        "mean_rms": 0.07578,
+        "mean_onsets_per_second": 6.05,
+        "mean_silence_ratio": 0.4872
+      },
+      {
+        "start": 1710,
+        "end": 1800,
+        "duration_seconds": 90,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 30.778,
+        "mean_rms": 0.07883,
+        "mean_onsets_per_second": 6.867,
+        "mean_silence_ratio": 0.3937
+      },
+      {
+        "start": 1810,
+        "end": 1900,
+        "duration_seconds": 90,
+        "mode": "mixed",
+        "mean_dialogue_words": 33.667,
+        "mean_rms": 0.14904,
+        "mean_onsets_per_second": 7.522,
+        "mean_silence_ratio": 0.0103
+      },
+      {
+        "start": 1910,
+        "end": 1950,
+        "duration_seconds": 40,
+        "mode": "mixed",
+        "mean_dialogue_words": 23.0,
+        "mean_rms": 0.14175,
+        "mean_onsets_per_second": 6.7,
+        "mean_silence_ratio": 0.028
+      },
+      {
+        "start": 1970,
+        "end": 2000,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 31.333,
+        "mean_rms": 0.10985,
+        "mean_onsets_per_second": 7.1,
+        "mean_silence_ratio": 0.1171
+      },
+      {
+        "start": 2020,
+        "end": 2050,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 26.333,
+        "mean_rms": 0.11374,
+        "mean_onsets_per_second": 7.967,
+        "mean_silence_ratio": 0.1331
+      },
+      {
+        "start": 2050,
+        "end": 2070,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 12.0,
+        "mean_rms": 0.09468,
+        "mean_onsets_per_second": 6.3,
+        "mean_silence_ratio": 0.345
+      },
+      {
+        "start": 2070,
+        "end": 2090,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 25.0,
+        "mean_rms": 0.12348,
+        "mean_onsets_per_second": 4.95,
+        "mean_silence_ratio": 0.0958
+      },
+      {
+        "start": 2100,
+        "end": 2140,
+        "duration_seconds": 40,
+        "mode": "mixed",
+        "mean_dialogue_words": 45.0,
+        "mean_rms": 0.16681,
+        "mean_onsets_per_second": 8.325,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 2150,
+        "end": 2270,
+        "duration_seconds": 120,
+        "mode": "mixed",
+        "mean_dialogue_words": 32.167,
+        "mean_rms": 0.14518,
+        "mean_onsets_per_second": 7.675,
+        "mean_silence_ratio": 0.0343
+      },
+      {
+        "start": 2280,
+        "end": 2340,
+        "duration_seconds": 60,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 37.333,
+        "mean_rms": 0.09618,
+        "mean_onsets_per_second": 7.05,
+        "mean_silence_ratio": 0.2833
+      },
+      {
+        "start": 2350,
+        "end": 2370,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 39.5,
+        "mean_rms": 0.10992,
+        "mean_onsets_per_second": 7.45,
+        "mean_silence_ratio": 0.1118
+      },
+      {
+        "start": 2420,
+        "end": 2440,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 10.0,
+        "mean_rms": 0.0768,
+        "mean_onsets_per_second": 4.5,
+        "mean_silence_ratio": 0.4728
+      },
+      {
+        "start": 2450,
+        "end": 2500,
+        "duration_seconds": 50,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 8.2,
+        "mean_rms": 0.02093,
+        "mean_onsets_per_second": 0.92,
+        "mean_silence_ratio": 0.8441
+      },
+      {
+        "start": 2520,
+        "end": 2560,
+        "duration_seconds": 40,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 33.5,
+        "mean_rms": 0.10316,
+        "mean_onsets_per_second": 7.175,
+        "mean_silence_ratio": 0.1398
+      },
+      {
+        "start": 2560,
+        "end": 2610,
+        "duration_seconds": 50,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 9.0,
+        "mean_rms": 0.01679,
+        "mean_onsets_per_second": 1.12,
+        "mean_silence_ratio": 0.8492
+      },
+      {
+        "start": 2620,
+        "end": 2670,
+        "duration_seconds": 50,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 28.0,
+        "mean_rms": 0.08519,
+        "mean_onsets_per_second": 6.42,
+        "mean_silence_ratio": 0.3514
+      },
+      {
+        "start": 2740,
+        "end": 2810,
+        "duration_seconds": 70,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 32.429,
+        "mean_rms": 0.0773,
+        "mean_onsets_per_second": 5.657,
+        "mean_silence_ratio": 0.4167
+      },
+      {
+        "start": 2830,
+        "end": 2880,
+        "duration_seconds": 50,
+        "mode": "mixed",
+        "mean_dialogue_words": 33.2,
+        "mean_rms": 0.15028,
+        "mean_onsets_per_second": 7.38,
+        "mean_silence_ratio": 0.0198
+      },
+      {
+        "start": 2890,
+        "end": 2910,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 44.0,
+        "mean_rms": 0.11583,
+        "mean_onsets_per_second": 7.55,
+        "mean_silence_ratio": 0.2875
+      },
+      {
+        "start": 2920,
+        "end": 2940,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 37.5,
+        "mean_rms": 0.06816,
+        "mean_onsets_per_second": 7.0,
+        "mean_silence_ratio": 0.4681
+      },
+      {
+        "start": 2940,
+        "end": 2960,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 16.0,
+        "mean_rms": 0.0619,
+        "mean_onsets_per_second": 6.05,
+        "mean_silence_ratio": 0.6342
+      },
+      {
+        "start": 3000,
+        "end": 3110,
+        "duration_seconds": 110,
+        "mode": "mixed",
+        "mean_dialogue_words": 35.273,
+        "mean_rms": 0.15456,
+        "mean_onsets_per_second": 8.291,
+        "mean_silence_ratio": 0.0073
+      },
+      {
+        "start": 3120,
+        "end": 3140,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 30.0,
+        "mean_rms": 0.14237,
+        "mean_onsets_per_second": 7.85,
+        "mean_silence_ratio": 0.0591
+      },
+      {
+        "start": 3170,
+        "end": 3350,
+        "duration_seconds": 180,
+        "mode": "mixed",
+        "mean_dialogue_words": 31.611,
+        "mean_rms": 0.14939,
+        "mean_onsets_per_second": 8.061,
+        "mean_silence_ratio": 0.0177
+      },
+      {
+        "start": 3350,
+        "end": 3590,
+        "duration_seconds": 240,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 33.667,
+        "mean_rms": 0.08735,
+        "mean_onsets_per_second": 6.729,
+        "mean_silence_ratio": 0.3281
+      },
+      {
+        "start": 3600,
+        "end": 3720,
+        "duration_seconds": 120,
+        "mode": "mixed",
+        "mean_dialogue_words": 32.0,
+        "mean_rms": 0.15208,
+        "mean_onsets_per_second": 7.5,
+        "mean_silence_ratio": 0.0343
+      },
+      {
+        "start": 3720,
+        "end": 3750,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 29.0,
+        "mean_rms": 0.07681,
+        "mean_onsets_per_second": 5.567,
+        "mean_silence_ratio": 0.4835
+      },
+      {
+        "start": 3760,
+        "end": 3880,
+        "duration_seconds": 120,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 33.5,
+        "mean_rms": 0.08486,
+        "mean_onsets_per_second": 6.575,
+        "mean_silence_ratio": 0.3328
+      },
+      {
+        "start": 3890,
+        "end": 3910,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 31.0,
+        "mean_rms": 0.08934,
+        "mean_onsets_per_second": 8.0,
+        "mean_silence_ratio": 0.2061
+      },
+      {
+        "start": 3930,
+        "end": 3980,
+        "duration_seconds": 50,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 27.0,
+        "mean_rms": 0.08572,
+        "mean_onsets_per_second": 7.04,
+        "mean_silence_ratio": 0.3144
+      },
+      {
+        "start": 3990,
+        "end": 4020,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 28.333,
+        "mean_rms": 0.08679,
+        "mean_onsets_per_second": 7.867,
+        "mean_silence_ratio": 0.3589
+      },
+      {
+        "start": 4030,
+        "end": 4100,
+        "duration_seconds": 70,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 29.857,
+        "mean_rms": 0.10258,
+        "mean_onsets_per_second": 6.143,
+        "mean_silence_ratio": 0.1985
+      },
+      {
+        "start": 4100,
+        "end": 4130,
+        "duration_seconds": 30,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 20.0,
+        "mean_rms": 0.07796,
+        "mean_onsets_per_second": 3.033,
+        "mean_silence_ratio": 0.4707
+      },
+      {
+        "start": 4130,
+        "end": 4150,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 31.5,
+        "mean_rms": 0.0931,
+        "mean_onsets_per_second": 6.15,
+        "mean_silence_ratio": 0.2668
+      },
+      {
+        "start": 4160,
+        "end": 4260,
+        "duration_seconds": 100,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 33.3,
+        "mean_rms": 0.08957,
+        "mean_onsets_per_second": 6.6,
+        "mean_silence_ratio": 0.3032
+      },
+      {
+        "start": 4270,
+        "end": 4340,
+        "duration_seconds": 70,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 30.571,
+        "mean_rms": 0.10103,
+        "mean_onsets_per_second": 5.9,
+        "mean_silence_ratio": 0.1447
+      },
+      {
+        "start": 4340,
+        "end": 4440,
+        "duration_seconds": 100,
+        "mode": "mixed",
+        "mean_dialogue_words": 34.5,
+        "mean_rms": 0.15716,
+        "mean_onsets_per_second": 8.17,
+        "mean_silence_ratio": 0.0201
+      },
+      {
+        "start": 4450,
+        "end": 4580,
+        "duration_seconds": 130,
+        "mode": "mixed",
+        "mean_dialogue_words": 33.154,
+        "mean_rms": 0.1458,
+        "mean_onsets_per_second": 6.977,
+        "mean_silence_ratio": 0.0285
+      },
+      {
+        "start": 4590,
+        "end": 4850,
+        "duration_seconds": 260,
+        "mode": "mixed",
+        "mean_dialogue_words": 38.269,
+        "mean_rms": 0.15132,
+        "mean_onsets_per_second": 8.112,
+        "mean_silence_ratio": 0.021
+      },
+      {
+        "start": 4860,
+        "end": 4970,
+        "duration_seconds": 110,
+        "mode": "mixed",
+        "mean_dialogue_words": 26.545,
+        "mean_rms": 0.15231,
+        "mean_onsets_per_second": 6.918,
+        "mean_silence_ratio": 0.0134
+      }
+    ],
+    "onset_peaks": [
+      {
+        "start": 1260,
+        "end": 1270,
+        "rms_mean": 0.15575,
+        "onsets_per_second": 10.1,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 28,
+        "dialogue_excerpt": "BOY'S making it UP AS HE GOES. >> MY HAND. [music] IT BEEN cold since the manner. manner. >> You think this is funny, boy? You think you can scare me?"
+      },
+      {
+        "start": 440,
+        "end": 450,
+        "rms_mean": 0.13059,
+        "onsets_per_second": 10.0,
+        "silence_ratio": 0.1757,
+        "dialogue_word_count": 44,
+        "dialogue_excerpt": ">> Where on earth did you dig these up? >> Mind your business and count the gold. 600 sovereigns or we walk. >> My wife has a fiery temper, Master Tobias, but y"
+      },
+      {
+        "start": 2200,
+        "end": 2210,
+        "rms_mean": 0.16183,
+        "onsets_per_second": 9.9,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 45,
+        "dialogue_excerpt": "A boy and a fish demon, 100 gold. >> Fish demon? [music] That's rude. >> It's 100 gold. Nobody cares if it's rude. Every cart gets >> checked. Lord's orders. I'"
+      },
+      {
+        "start": 4370,
+        "end": 4380,
+        "rms_mean": 0.17233,
+        "onsets_per_second": 9.8,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 57,
+        "dialogue_excerpt": "rot all by [music] yourself. Please, your scale. I give it back now. Fix me. >> You're giving back what you stole, one scale? scale? >> It's all I HAVE LEFT. >>"
+      },
+      {
+        "start": 4610,
+        "end": 4620,
+        "rms_mean": 0.16038,
+        "onsets_per_second": 9.8,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 44,
+        "dialogue_excerpt": "My vault full of diamonds turned to rotten fish in one night. If that's not witchcraft, what is? >> She's a witch. >> [music] >> [music] >> You took me in so yo"
+      }
+    ],
+    "loudness_peaks": [
+      {
+        "start": 3300,
+        "end": 3310,
+        "rms_mean": 0.18392,
+        "onsets_per_second": 8.3,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 42,
+        "dialogue_excerpt": "the face. >> And he stole our diamonds to defeat behind my back. He cried like a baby when the Lord >> tried to cut my throat with a broken plate. plate. >> BEC"
+      },
+      {
+        "start": 4360,
+        "end": 4370,
+        "rms_mean": 0.18169,
+        "onsets_per_second": 9.5,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 49,
+        "dialogue_excerpt": "coward. >> Cedric, you said the fish threw him overboard. overboard. >> Your Majesty, the chaos, I couldn't see. You saw fine when you poisoned my cup. >> Is th"
+      },
+      {
+        "start": 350,
+        "end": 360,
+        "rms_mean": 0.18101,
+        "onsets_per_second": 9.3,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 55,
+        "dialogue_excerpt": "right now. right now. >> Let go OF ME. UNCLE THOMAS, LOOK AT THE STORM. You are dragging this WHOLE HOUSE TO HELL. TO HELL. >> Listen to me, Leo. Your uncle is "
+      },
+      {
+        "start": 130,
+        "end": 140,
+        "rms_mean": 0.1764,
+        "onsets_per_second": 7.9,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 17,
+        "dialogue_excerpt": "Get out right now. You are not welcome under MY ROOF. OH, MY EYES. >> I CANNOT SEE."
+      },
+      {
+        "start": 290,
+        "end": 300,
+        "rms_mean": 0.17441,
+        "onsets_per_second": 5.2,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 24,
+        "dialogue_excerpt": ">> STOP, UNCLE [music] THOMAS. Leave her alone. >> If you desecrate the children of the deep, deep, the wrath of the sea god will rind your"
+      }
+    ],
+    "quiet_dense_dialogue": [
+      {
+        "start": 2660,
+        "end": 2670,
+        "rms_mean": 0.05212,
+        "onsets_per_second": 5.6,
+        "silence_ratio": 0.6869,
+        "dialogue_word_count": 25,
+        "dialogue_excerpt": ">> 3 [music] days. Maybe less. >> Sea salt? That's two silver a sack now. It was two pennies last [music] week. Last week the gate was open, kid. No"
+      },
+      {
+        "start": 2740,
+        "end": 2750,
+        "rms_mean": 0.05635,
+        "onsets_per_second": 1.3,
+        "silence_ratio": 0.6198,
+        "dialogue_word_count": 24,
+        "dialogue_excerpt": "for a fish. >> He knows. >> [music] >> The sea. >> The sea. I can see it from here. >> You said you wanted to see it, so here"
+      },
+      {
+        "start": 2920,
+        "end": 2930,
+        "rms_mean": 0.05727,
+        "onsets_per_second": 4.6,
+        "silence_ratio": 0.6102,
+        "dialogue_word_count": 33,
+        "dialogue_excerpt": ">> Yeah? >> Come back soon. >> Small one, tight seal. That's three silver. silver. >> Deal. Can you wrap it? >> At this hour? You in a hurry, son? >> My aunt's "
+      },
+      {
+        "start": 3470,
+        "end": 3480,
+        "rms_mean": 0.06018,
+        "onsets_per_second": 5.6,
+        "silence_ratio": 0.5911,
+        "dialogue_word_count": 27,
+        "dialogue_excerpt": "on it too. Do we both want him gone? Sit, boy. You're not a peasant tonight. >> I'd rather stand, your Majesty. >> Suit yourself. You know what Thomas"
+      },
+      {
+        "start": 2800,
+        "end": 2810,
+        "rms_mean": 0.06046,
+        "onsets_per_second": 5.6,
+        "silence_ratio": 0.6486,
+        "dialogue_word_count": 26,
+        "dialogue_excerpt": "We've walked this street three times. You two are wasting my time. Give us one more hour. >> Shut up, >> Shut up, both of you. >> What now?"
+      }
+    ],
+    "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  }
+}

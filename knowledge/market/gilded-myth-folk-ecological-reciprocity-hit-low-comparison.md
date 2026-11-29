@@ -133,3 +133,22 @@ Thumbnail observations are packaging evidence, not CTR proof. Reusable hypothesi
 10. Do not treat low discovery as proof of weak story; Kanlaon and Half-Orc are counterexamples with real craft.
 
 Implemented validator: `studio/folk_ecological_reciprocity_integrity.py` / `folk_ecological_reciprocity_integrity`.
+
+## Sound-arc evidence after machine-transcript backfill
+
+The two hit films had no uploaded subtitle tracks. They were therefore machine-transcribed locally with faster-whisper `base.en` and backfilled into the 10-second sound timelines. These transcripts are machine-assisted evidence, not independently verified verbatim. Sound-arc modes are descriptive within-video categories, not retention causality.
+
+| Video | Mode distribution after backfill | Interpretation boundary |
+|---|---|---|
+| Hit `JGJqirpmMyI` — The Serpent's Oath | mixed 680s, dialogue-forward 470s, action/event-dense 330s, sparse 210s | Healing, oath, and extraction dialogue occupy substantial sonic space even when imagery is mythic |
+| Hit `kKyxvpnKnHw` — The Giants' Wall | mixed 890s, dialogue-forward 580s, action/event-dense 290s, sparse 143s | Commons/boundary/extraction procedure dominates over pure action |
+| Low/medium `vYFKZBuHo_0` | action/event-dense 45.8%, mixed 28.5%, dialogue-forward 12.9%, sparse 12.8% | More action-forward on paper, but this is not proof of weaker writing or the reason for lower discovery |
+| Near-zero `zBu7YoN5-GM` | action/event-dense 39.0%, mixed 29.6%, dialogue-forward 17.1%, sparse 14.4% | Also not weak-craft proof; sample is too small for genre prevalence claims |
+
+The Giants' Wall quiet dense windows carry the causal and institutional mechanism: proof that the father moved boundary stones around 21.8m, the slope/root causality around 22.2m, and inherited/older wall testimony around 15.2m. Loud windows support consequence rather than replacing it: “Leave it father” at the slope emergency around 25.8m and the grief/absence turn around 20.3m.
+
+The Serpent's Oath quiet dense windows carry reciprocity and protection: “He kept his word / now I keep mine” around 19.2–19.5m and the instruction to hide in the hills around 19.7m. Loud windows are not only spectacle; they include sanctuary entry around 5.0–5.8m and healing/extraction pressure around 17.7m.
+
+### Folk ecological sound doctrine
+
+For folk ecological fantasy, loudness should make extraction and physical consequence felt, while quiet dense dialogue carries proof, boundary testimony, ecological causality, and reciprocity. A hit does not need constant action/event density; procedural land conflict and communal testimony can occupy most of the sonic runtime. Machine transcript quality and sparse narration should always be checked before comparing mode distributions across videos.

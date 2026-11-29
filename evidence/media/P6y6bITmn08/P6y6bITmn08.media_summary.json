@@ -1,0 +1,71 @@
+{
+  "video_id": "P6y6bITmn08",
+  "probe": {
+    "duration": 949.765805,
+    "size": 59877522,
+    "width": 640,
+    "height": 274,
+    "fps": "24/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\P6y6bITmn08\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\P6y6bITmn08\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\P6y6bITmn08\\contact_sheets\\contact_002.jpg"
+  ],
+  "seconds_indexed": 950,
+  "shot_count": 30,
+  "shot_length_mean_seconds": 31.666666666666668,
+  "shot_length_median_seconds": 15.0,
+  "shot_length_p90_seconds": 86.70000000000002,
+  "visual_motion_mean": 0.11755296002681317,
+  "visual_brightness_mean": 0.30517330388930675,
+  "dialogue_cues": 156,
+  "terminal_static_segment": {
+    "start_seconds": 949,
+    "duration_seconds": 1,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 950,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": null,
+    "p90_histogram_diff": null,
+    "brightness_range": 0.0,
+    "edge_density_range": 0.0,
+    "colorfulness_range": 0.0,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 187.892,
+      "text": "The writ says your men killed 50 people"
+    },
+    "first_power_or_identity_language": {
+      "time": 780.099,
+      "text": "Made her living selling her magic to men"
+    },
+    "first_care_or_belonging_language": {
+      "time": 734.198,
+      "text": "You'd say anything to [music] save your"
+    },
+    "dialogue_words_per_minute": [
+      76,
+      51,
+      5,
+      59,
+      124,
+      31,
+      19,
+      11,
+      22,
+      3,
+      6,
+      21,
+      77,
+      104,
+      12,
+      32
+    ],
+    "cue_count": 156
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "video_id": "WTi0wlArTVY",
+      "package_type": "vertical_microdrama_binge_object",
+      "orientation": "portrait",
+      "width": 202,
+      "height": 360,
+      "duration_seconds": 3449.695782,
+      "title": "TAQDEER ❤️ | Full Romantic Emotional Short Film | Ek Mulaqat Ne Badal Di Do Zindagiyan.. 💔🥹 #taqdeer",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "full_movie_claim": true,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 0,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "portrait frame plus long binge-scale runtime"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "Ukhv5WLPYPc",
+      "package_type": "serialized_installment",
+      "orientation": "portrait",
+      "width": 202,
+      "height": 360,
+      "duration_seconds": 895.059592,
+      "title": "ZID | Short Film | Ek Zidd Ka Khubsurat Anjaam ❤️ | Asal zindagi | Adnan & Hira | Imotional Story",
+      "metadata_terms": {
+        "season_or_part": true,
+        "compilation_claim": false,
+        "full_movie_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 0,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "explicit season/part/episode marker"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    }
+  ]
+}

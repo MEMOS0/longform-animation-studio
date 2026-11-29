@@ -8,30 +8,141 @@
   "turn": "the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist",
   "protagonist_decision": "protect the vulnerable ally or preserve dignity before protecting personal safety",
   "subtext": "Care is meaningful only when it crosses a social boundary at cost.",
+  "meaning_carrier": {
+    "object_or_space": "hairline-cracked lantern lens",
+    "opening_meaning": "the lens is evidence of the flood that killed Ari's father and is treated as superstition",
+    "closing_reversal": "the same lens projects the pressure signature that proves sabotage",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal in the service tunnel floor where survivors and officials share the first dry meal"
+  },
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
     "first_image": "Ari is made to eat in the flooded service tunnel while officials dine in the dry observation car",
-    "face_reaction": "the protagonist's expression shifts from shame toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
-    "final_image": "hairline-cracked lantern lens visible after the power shift, its meaning altered by: hairline-cracked lantern lens is introduced as emotionally and practically significant"
+    "face_reaction": "her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces",
+    "vertical_composition": "status height stays above the grease-pit floor, but the vulnerable figures remain larger in the moral foreground",
+    "lighting_color_design": {
+      "key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable",
+      "color_temperature": "cold/neutral public light with one small warm or saturated object glint",
+      "contrast": "hard vertical contrast",
+      "visibility_motivation": "status spectacle and exposure",
+      "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"
+    },
+    "final_image": "she closes a protective hand around hairline-cracked lantern lens while the audience above misreads labor as shame"
   },
   "dialogue_design": {
     "function": "make choices, objections, and proof implications audible rather than explaining theme",
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "Sit here if you choose. No one eats beneath us again.",
-      "I will protect her before I protect myself.",
-      "Let them laugh; I won't leave her alone."
+      "Your floor is below. Guests eat above.",
+      "Then my plate goes down there too.",
+      "Don't make yourself small because they're watching."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "antagonist or social crowd",
+        "dramatic_job": "the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist",
+        "writing_note": "pressure must be specific behavior, not generic cruelty"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "caregiver, worker, or vulnerable witness",
+        "dramatic_job": "the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes creates the first morally trustworthy bond",
+        "writing_note": "the objection should make the safe choice reasonable"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "protect the vulnerable ally or preserve dignity before protecting personal safety",
+        "writing_note": "the answer is a choice or refusal, not a theme statement"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "object, proof, or consequence",
+        "dramatic_job": "hairline-cracked lantern lens is introduced as emotionally and practically significant",
+        "writing_note": "the scene must leave a visible cost or proof implication"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "chief engineer",
+        "line": "Your floor is below. Guests eat above.",
+        "action": "chief engineer uses the room arrangement to make exclusion feel procedural",
+        "subtext": "public exclusion depends on making status geography look like neutral procedure",
+        "voice_signature": "procedural extraction: rules, licenses, seating, confessions, restoration offers, and controlled permission",
+        "withheld_need": "preserve institutional authorship and prevent worker competence from exposing dependence or theft",
+        "power_move": "seating geography converted into caste procedure; procedural exclusion, coercive offer, accusation, or status demand",
+        "listening_response": "the room hears seating law before hunger or shame; answers the immediate threat before the room can hear the larger truth",
+        "delivery": "clipped, public, procedural; power sounds impersonal rather than emotionally loud",
+        "status_shift": "authority owns height, seating, and permission; authority controls the room, paperwork, or resource threshold",
+        "room_sound": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "the mayor's mute nephew",
+        "line": "[signals with the plate: down here]",
+        "action": "the mayor's mute nephew lifts a plate and crosses toward Ari",
+        "subtext": "the child refuses the premise that dignity is allocated by height, wealth, or permission",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "child refusal of spatial caste; reasonable protective objection or testimony that makes the cost legible",
+        "listening_response": "the child answers exclusion by changing where she sits; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low, practical, specific; care and evidence sound observed rather than inspirational",
+        "status_shift": "a child rewrites who the shame-space belongs to; fear or truth moves from abstraction into relational and material consequence",
+        "room_sound": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; breath, object contact, work rhythm, and nearby movement replace public certainty"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Ari",
+        "line": "Don't make yourself small because they're watching.",
+        "action": "Ari tries to stop the child without rejecting the kindness",
+        "subtext": "the protagonist protects the child's dignity even while needing the protection herself",
+        "voice_signature": "short embodied boundary: what she will test, carry, refuse, repay, or open with her hands now",
+        "withheld_need": "survive without accepting dignity as a gift controlled by the people who harmed her",
+        "power_move": "protects the child's dignity while needing protection herself; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers the child's risk by protecting dignity rather than accepting shame geography; answers the objection by changing behavior rather than winning the argument",
+        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she gains moral initiative while protecting another vulnerable person; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "the mayor's mute nephew",
+        "line": "[points from shared bread to heart]",
+        "action": "the mayor's mute nephew sits beside Ari in full view",
+        "subtext": "kindness becomes evidence because it repeats behavior that predates public advantage",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "kindness becomes public counter-evidence; material proof, witness choice, or irreversible social cost escapes verbal control",
+        "listening_response": "the room reacts to kindness repeated before advantage; the final speaker reacts to what the room/object/proof has made undeniable",
+        "delivery": "observational and restrained; do not explain what the image or evidence already proves",
+        "status_shift": "kindness becomes hard to dismiss as performance; truth becomes harder for the institution or crowd to erase",
+        "room_sound": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; object resonance, public silence, or communal movement carries the reversal"
+      }
+    ],
+    "scene_rhythm": "enter inside the status/threat procedure before exposition and let protection become spatial; enter inside a procedural status move, let a witness or caregiver make the safe cost reasonable, answer through embodied refusal/work, then end on material proof or changed access",
+    "rewrite_directives": [
+      "keep each line short enough to be interrupted by labor, crowd noise, or object movement",
+      "make every answer respond to the previous speaker's concrete pressure rather than restating theme",
+      "let tools, seating, doors, ledgers, witnesses, and work rhythms carry meaning between lines",
+      "avoid naming feelings that spatial action or evidence has already proven"
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
+    "mode_intent": "dialogue_forward",
+    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "music_function": "no heroic score yet; public laughter and room geometry must expose the status ritual before music comments",
     "silence_or_negative_space": "public laughter and clatter thin into close breath/contact silence at the moment of alliance",
-    "motif": "a restrained tactile sound motif"
+    "motif": "hairline-cracked lantern lens contact, material resonance, and restrained breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes creates the first morally trustworthy bond",
+    "entry_hook": "enter inside Ari is made to eat in the flooded service tunnel while officials dine in the dry observation car; establish hairline-cracked lantern lens, power geography, and the cost of attention before explanation",
     "exit_hook": "why does the powerless ally trust the person every powerful adult rejects?"
   },
   "failure_checks": [

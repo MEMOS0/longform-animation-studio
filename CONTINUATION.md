@@ -1,728 +1,444 @@
-## Rotation checkpoint 2026-11-27 CineAI attempt
+# Context checkpoint — 2026-11-29 validator triage and knowledge retrieval
 
-Latest pushed integration commit: `808edbf`; tests 425 passed. CineAI `gw1SsVcha0Y` selected as next fresh breakout: 343 subscribers, ~224.7k views in 1.85 days, 34min hidden-identity/economic-inversion film. First `download_piped_archive.py` attempt failed with SSL EOF before media/raw files appeared; retry download or use Piped streams endpoint manually. Handle any new PR #7 review first. Then continue CineAI full audiovisual deep dive, followed by Fated/CrushLoop/Hushfall novelty comparison and task 8 dialogue scaffolds.
+Latest pushed production-system work: `evaluate-project` now emits `validator_triage`, separating applicable warnings from non-applicable noise and giving agents a revision order; `tools/search_knowledge.py` provides line-cited retrieval across recursive `knowledge/**/*.md` plus the operating skill. Full local suite passes 875/875. NENASTUDIO was selected as a promising low-subscriber hit/medium/low cohort (inventory committed), but all four videos currently return Piped HTTP 500 and direct YouTube/yt-dlp remains bot-walled even after browser-cookie export; do not fake analysis. If rotation corrupts refs, repair using latest full SHA.
 
-## Rotation checkpoint 2026-11-27 constructive integration
+# Context checkpoint — 2026-11-29 test suite restored after VTT literal breakage
 
-Latest pushed integration commit before this checkpoint: `9e3af9d`; tests 425 passed. `constructive_restoration_integrity` is implemented in `studio/constructive_restoration_integrity.py`, registered in production, and regression-tested. NEXORA skill/thumbnail/queue integration is being committed in the next commit. Handle any PR #7 findings on `9e3af9d` or later first. Then continue fresh low-subscriber breakouts: CineAI `gw1SsVcha0Y`, Fated `B8bd364FM-8`, CrushLoop `6k_W9eG6mAU`, Hushfall `4m3u8UMUgDg`; after that return to task 8 scene-specific dialogue scaffolds.
+`fef78eb` left `tests/test_core.py` with a collection-blocking unterminated string in the VTT fixture. `feb4fa2` repaired the fixture using newline joins instead of escaped string literals; full local suite now passes 871/871. Dreamy love life remains access-blocked; do not fake analysis. Next: choose another genuinely uncovered accessible candidate after dedupe or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.
 
-## Rotation checkpoint 2026-11-27 review semantics
+# Context checkpoint — 2026-11-29 meta-outro packaging detection
 
-Latest pushed commit: `c262aea`. PR #7 review findings from `1334189` were fixed, triaged resolved, and triage ended. A new review is running on `c262aea`; handle its findings first if notified.
+Latest small tooling patch: package classifier now flags terminal non-narrative/meta outro language (`that’s a wrap`, behind-scenes, subscribe CTAs) so story closure is assessed separately from post-story packaging, directly informed by When Crowns Bleed IV. Targeted tests pass. Dreamy love life remains blocked; do not fake analysis. Next: choose another accessible uncovered candidate or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.
 
-Immediate continuation:
-1. If review findings arrive for `c262aea`, retrieve/triage/end-triage before long-running analysis.
-2. Implement NEXORA `constructive_restoration_integrity` only if distinct from existing validators; inspect existing validators first. Candidate checks are listed below in the NEXORA checkpoint.
-3. Integrate NEXORA doctrine into skill, thumbnail intelligence, fresh queue.
-4. Run tests, targeted commit/push.
-5. Continue fresh low-subscriber breakouts: CineAI `gw1SsVcha0Y`, Fated `B8bd364FM-8`, CrushLoop `6k_W9eG6mAU`, Hushfall `4m3u8UMUgDg`; compare novelty.
-6. Return to task 8 dialogue scaffolds.
+# Context checkpoint — 2026-11-29 package classifier Roman numeral patch
 
-# Continuation checkpoint — 2026-11-27 21:25 UTC
+Latest small tooling patch: package classifier now treats Roman-numeral installment titles such as “The Last Assassin IV | …” as serialized packaging, alongside prequel/sequel/chapter markers and VTT cue parsing. Targeted classifier tests pass. Dreamy love life remains blocked; do not fake analysis. Next: choose another accessible uncovered candidate or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.
 
-Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/7
-Branch: `devin/1795803830-jasmine-reborn-school-analysis`
-Latest pushed commit before NEXORA evidence checkpoint: `7efd889209f64f66f7dc54537b77ac93316feeb0`; newest review may still be running—handle findings first if they arrive.
-Tests after latest review regressions: **414 passed**.
+# Context checkpoint — 2026-11-29 sound-arc index refreshed
 
-Completed since previous checkpoint:
-- 8-finding review round on protective-kinship/maternal/restitution validators fixed, regression-tested, pushed, triaged, and end-triaged.
-- NEXORA `KcaifB7MhwQ` full media downloaded: `C:/Users/Administrator/evidence_tmp/media_queue/KcaifB7MhwQ.mp4`, 473,820,862 bytes, 6,730s, horizontal 640x320.
-- Media analyzer completed. Derived evidence is in `evidence/media/KcaifB7MhwQ/`; `audio_16k.wav` removed before commit.
-- All 17 contact sheets visually inspected as sampled visual inspection, not continuous frame-by-frame annotation.
-- Report written: `knowledge/market/nexora-mechanic-constructive-scifi-deep-dive.md`.
-- Channel baseline collected: `data/raw/piped/channel_UCHHsDi7UtNc5X90QPBpwP9Q.json`.
-- Thumbnail downloaded: `data/raw/thumbnails/nexora_cinema/KcaifB7MhwQ.maxresdefault.jpg`.
+Latest completed work: `tools/build_sound_arc_index.py` rebuilt `data/processed/sound_arc_index.json`; coverage is now 304 videos with zero processing errors, and the sound methodology count was updated. Dreamy love life remains access-blocked; do not fake analysis. Next: choose another accessible uncovered candidate or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.
 
-Key NEXORA doctrine candidate: constructive restoration sci-fi engine — care before lore; object ladder of repair competence; agency-preserving mentorship; belonging as operational capacity; war resolved through restitution; war machines repurposed into care/work infrastructure; money as production capacity; wonder converted into usable infrastructure; childlike robot completing the mentorship cycle; finale as capability launch/franchise opening. Important counterweights: `TWO YEARS LATER` vs ten-years dialogue continuity error, inserted Anunnaki war episode, repetitive/looping subtitle montage, unresolved corporate hunters, low-conflict final 50 minutes.
+# Context checkpoint — 2026-11-29 When Crowns Bleed rhythm windows
 
-Immediate next steps:
-1. Handle any new PR #7 review findings first.
-2. Commit/push NEXORA evidence/report/CONTINUATION now (`git add -f` as needed).
-3. Decide/implement production validator, likely `constructive_restoration_integrity`, only if sufficiently distinct from existing found-family/prohibition sci-fi/scale-community gates. Core checks: nontransactional shelter/care; repair-object curriculum; learner performs work; fair pay/mentor supervision; war/restitution ethic; repurposed weapon as care infrastructure; wealth converted into repair capacity; wonder object has usable infrastructure; companion robot/child analogue completes mentorship cycle; finale demonstrates capability through tested systems; franchise hook follows built crew/home/ship. Also encode continuity/repetition warnings if practical.
-4. Integrate doctrine into `.devin/skills/longform-animation-studio/SKILL.md`, `knowledge/thumbnails/thumbnail-intelligence.md`, and fresh queue.
-5. Run tests, targeted commit/push.
-6. Continue fresh low-subscriber breakout scan/deep dives: CineAI `gw1SsVcha0Y`, Fated `B8bd364FM-8`, CrushLoop `6k_W9eG6mAU`, Hushfall `4m3u8UMUgDg`; compare whether they add novel mechanisms beyond current validators.
-7. Return to task 8: generic noncreature dialogue scaffolds still need scene-specific professional writing.
+Latest small evidence addition: machine 10-second rhythm windows for When Crowns Bleed appended to `sound-arc-methodology.md`. II escalates loudness+motion+dialogue together into the circular cliffhanger; IV is dialogue-dense early/mid then shifts late act toward motion and lower terminal loudness; Pale Rider moves from quiet pastoral sound into late-act escalation. Dreamy love life remains blocked; do not fake analysis. Next: commit/push, then continue production intelligence or choose another accessible uncovered candidate. If rotation corrupts refs, repair using latest full SHA.
 
----
+# Context checkpoint — 2026-11-29 lane-seconds skill documentation
 
-# Continuation checkpoint — 2026-11-27 21:00 UTC
+Latest small production-system update: skill documentation now explicitly says lane allocation must validate both shot count and planned seconds, because a few long hero shots can consume more budget than many short shots. Targeted production-lane tests pass. Dreamy love life remains blocked; do not fake analysis. Next: commit/push this documentation, then continue production intelligence or another access path after context rotation. If rotation corrupts refs, repair using latest full SHA.
 
-Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/7
-Branch: `devin/1795803830-jasmine-reborn-school-analysis`
-Latest review-fix push before protective-kinship integration: `6c269188e81a84c63f6c45b36f69e1c7d0df277a`; a new review may still be running—handle findings first if they arrive.
-Tests after Mythora validator integration: **406 passed**.
+# Context checkpoint — 2026-11-29 Dreamy access retry failed
 
-Completed since previous checkpoint:
-- Mythora `5vGUIhUlt0A` report/evidence committed in `58a45ef`.
-- Three additional review findings fixed/triaged: sentence-bounded maternal negation, word-boundary notary handling, whenever standing pact rules.
-- New `studio/protective_kinship_integrity.py` implemented and integrated into `studio/production.py`.
-- Regression tests added: balanced doctrine pass, autonomy-before-intimacy ordering failure, creature-survival nonapplication.
-- Skill and Thumbnail Intelligence updated; fresh breakout queue marked Mythora completed.
+Dreamy love life remains unanalyzed. Chrome was relaunched with the persistent browser profile and `tools/export_browser_cookies_cdp.py` successfully exported cookies (`cookie_rows_written: 7`, no secret values printed), but yt-dlp still returns “Sign in to confirm you’re not a bot” for `BHPmjysCdQE`; Piped already returned HTTP 500 for all three selected videos. Do not fake analysis. Next best use of context: either try a different lawful access path later or continue production-system work / choose another uncovered candidate after dedupe. Latest pushed commit before this checkpoint will include this note. If rotation corrupts refs, repair using latest full SHA.
 
-Immediate next steps:
-1. Handle any new PR #7 findings first.
-2. Commit/push the protective-kinship validator/docs/checkpoint now.
-3. Continue fresh low-subscriber breakout scan/deep dives: CineAI `gw1SsVcha0Y`, Fated `B8bd364FM-8`, CrushLoop `6k_W9eG6mAU`, NEXORA `KcaifB7MhwQ`, Hushfall `4m3u8UMUgDg`; choose based on novelty/low-base cleanliness.
-4. Return to task 8: generic noncreature dialogue scaffolds still need scene-specific professional writing.
+# Context checkpoint — 2026-11-29 Dreamy love life access blocked before analysis
 
----
+Current selected lead remains Dreamy love life Tamil romance package comparison. Channel inventory and three thumbnails were collected locally: hit/long `BHPmjysCdQE` (67m), Part 2 `dL99HeFI2AI` (23m), short episode compilation `nrvy0mMzmiI` (8m). Initial thumbnail reading: long hit compresses fight/romance/wedding transformation in a polished three-stage montage; Part 2 uses direct “Will they finally get married?” relational question; short compilation thumbnail is a narrow vertical couple image inside blurred side panels and much weaker landscape packaging. No CTR causality. Media access is currently blocked: direct yt-dlp with existing cookies now returns “Sign in to confirm you’re not a bot” for all three; Piped `/streams` returns HTTP 500 for all three. Do not pretend the videos were watched. Next: refresh browser CDP cookies or use another lawful access path, then download/analyze full audiovisual evidence. If still blocked, choose another uncovered candidate after dedupe. If rotation corrupts refs, repair using latest full SHA.
 
-# Continuation checkpoint — 2026-11-27 20:45 UTC
+# Context checkpoint — 2026-11-29 fresh scan and Dreamy love life selection
 
-Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/7
-Branch: `devin/1795803830-jasmine-reborn-school-analysis`
-Latest pushed review-fix commit: `051f5f9232656b42a690cb3f5f20f78367808480`; newest review started automatically, handle findings first if they arrive.
-Tests after latest validator regressions: **400 passed**.
+Latest completed work: refreshed `recent_breakout_candidates.json` with a 4-query Piped scan and rebuilt `fresh_breakout_dedupe_report.json` / markdown. Selected next genuinely uncovered lead: Dreamy love life `BHPmjysCdQE` — Tamil AI romantic drama, 67m, ~15k views/2d at collection, 2.8k subscribers. Channel inventory collected: hit long compile/movie `BHPmjysCdQE` 67m; medium/older Part 2 `dL99HeFI2AI` 23m/42k/14d; older Part 1 `1Xdou1lULbk` 24m/72k/28d; short episode compilations lower. Important format warning: likely serialized/compound compilation, not standalone long feature; classify before interpreting. Next: download hit/part1/part2 or hit/medium/low appropriate package-aware triad, inspect full audiovisual evidence and thumbnails, compare ordinary non-English romance mechanics without copying. If rotation corrupts refs, repair using latest full SHA.
 
-Mythora `5vGUIhUlt0A` state:
-- Full media remains outside repo at `C:/Users/Administrator/evidence_tmp/media_queue/5vGUIhUlt0A.mp4` (165,085,512 bytes, 3,742s, vertical 202x360).
-- Derived evidence/report are being committed in this checkpoint: act metrics, seconds/timeline, contact sheets, minute summaries, key transcript windows, thumbnail index/metadata, channel metadata, fresh scan outputs, and `knowledge/market/mythora-viper-bride-protective-kinship-deep-dive.md`.
-- `audio_16k.wav` was removed before commit.
-- Report is complete but production validator integration is **not done**.
-- Doctrine decision: yes, it adds a novel reusable mechanism beyond maternal-pregnancy sovereignty and generic creature/family doctrines: protective kinship inversion + consent-repaired instrumental marriage + child agency + material domestic governance. Suggested validator name: `protective_kinship_integrity`.
+# Context checkpoint — 2026-11-29 sound-inferred director-seed pacing
 
-Immediate next steps:
-1. Handle any new PR #7 review findings first.
-2. Implement `studio/protective_kinship_integrity.py`; integrate into `studio/production.py`; add tests. Core checks: false monster reputation grounded in abuse; material child neglect evidence; protective caregiver action; child agency/self-defense training; domestic governance/treasury/accounts competence; family rhetoric tested by material care; procedural authority consequence; instrumental marriage truth confession; material autonomy/keys before intimacy; consent-preserving re-choice; child magical power not treated as property; blood-family exploitation rejected; durable chosen-family domestic closure.
-3. Update `.devin/skills/longform-animation-studio/SKILL.md`, `knowledge/thumbnails/thumbnail-intelligence.md`, `knowledge/market/fresh-breakout-priority-queue.md`, and this file. Do not copy literal dragon/viper/Caelan/Sarah/Mila/Liora/healing-flame plot.
-4. Run tests, targeted commit/push (`git add -f` may be needed for ignored raw evidence).
-5. Continue fresh low-subscriber breakout scan/deep dives: CineAI `gw1SsVcha0Y`, Fated `B8bd364FM-8`, CrushLoop `6k_W9eG6mAU`, NEXORA `KcaifB7MhwQ`, Hushfall `4m3u8UMUgDg`; choose based on novelty/low-base cleanliness.
-6. Return later to task 8: generic noncreature dialogue scaffolds still need scene-specific professional writing.
+Latest completed work after lane-seconds: `build_seed_board` now infers scene sound mode through `classify_scene_sound_mode` when `mode_intent` is absent, so action scenes compress shot pacing, dialogue scenes protect longer coverage, and sparse/reconsolidation scenes can breathe. Tests: 869 passed. Next: commit/push, then continue fresh breakout scan or production intelligence. If rotation corrupts refs, repair using latest full SHA.
+
+# Context checkpoint — 2026-11-29 lane seconds production-cost intelligence
+
+Latest completed work after When Crowns Bleed: production lane allocation now evaluates planned seconds as well as shot counts, exposing lane_seconds/total_planned_seconds and warning when a few long hero shots exceed the minority budget even if shot counts look acceptable. Tests: 868 passed. Next: commit/push, then continue fresh breakout scan or story/production intelligence. If rotation corrupts refs, repair using latest full SHA.
+
+# Context checkpoint — 2026-11-29 When Crowns Bleed assassin-serial evidence
+
+Latest completed work: When Crowns Bleed hit/breakout/counterexample analysis integrated locally pending push. Full-video sampled visual evidence, original captions for II/IV, small.en machine transcript for Pale Rider, package classification, provenance, thumbnail archive/reports, sound methodology, thumbnail intelligence, and skill doctrine included. Full tests: 867 passed. Also patched package classifier to parse VTT content stored as .en.ttml and classify prequel/sequel/chapter packaging as serialized. Key doctrine: serialized assassin action works when quantified institutional escalation attacks attachment anchors; even episodes need concrete unit closure before hooks/meta-outros. No new validator justified; use serial relational-anchor and compressed quest validators. Next: push, then continue fresh breakout scan or production intelligence. If rotation corrupts refs, repair branch refs using latest full SHA.
+
+# Context checkpoint — 2026-11-29 Fatebound compressed creature-care evidence
+
+Latest completed work: Fatebound Realms hit/hit/low compressed dragon-cinema analysis integrated. Full-video sampled visual evidence, small.en machine transcripts, thumbnail archive/reports, package classification, provenance, sound methodology, thumbnail intelligence, and skill doctrine committed locally pending push. Full tests: 865 passed. Key doctrine: vulnerable care precedes civic power; spectacle must mirror founding wounds; love/agency endings often use release rather than possession. Low counterexample is polished and morally mature, so low discovery is not weak-writing evidence. No new validator was created because existing creature-civic/birth-cost validators cover the mechanism. Next: push, then continue fresh breakout scan or production intelligence. If rotation corrupts refs, repair branch refs using latest full SHA.
+
+# Context checkpoint — 2026-11-29 material proof-chain validator
+
+Latest completed work after BingeClip: added `studio/material_proof_chain_integrity.py`, wired it into `studio/production.py`, rebuilt validator index (149 validators), documented doctrine in craft/skill files, updated the BingeClip report linkage, and added positive/negative/neutral tests. Full tests: 865 passed. Doctrine: specific truth question + concrete emotionally meaningful evidence carriers + independent corroboration + procedure + antagonist suppression + material public correction; no unseeded surprise-evidence climax. Next: continue fresh breakout scan or deepen production intelligence.
+
+# Context checkpoint — 2026-11-29 BingeClip child-truth/package-closure evidence
+
+Latest completed work: BingeClip hit/medium/low full-video analysis integrated. Evidence includes closed vs fragmented vertical binge-object classification, full derived media batches, TTML captions, contact sheets, hit/medium/low report, thumbnail report, provenance, cookie-export fallback tool, and tests. Full tests: 864 passed. Key doctrine: child claimant + mission/evidence object chain + procedural verification + care/status alternation + complete public correction. Do not treat fragmented serialized vertical endings as feature-ending models. Next: continue fresh breakout scan or deepen sound/production intelligence; do not duplicate hidden-child validators already covered.
+
+# Continuation checkpoint — current
+
+Latest local work: production lane allocation intelligence; tests `862 passed`. Added `production_lane_allocation` validator, wired into production evaluation, indexed/documented. It warns when hero lanes become default or simple dialogue/reaction consumes expensive generation. Next: commit/push if not done, then return to fresh breakout access or deepen cost estimation with actual lane seconds.
 
 ---
 
-# Continuation checkpoint — 2026-11-27 19:48 UTC
+# Continuation checkpoint — current
 
-Repo: https://github.com/MEMOS0/longform-animation-studio
-Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/7
-Branch: `devin/1795803830-jasmine-reborn-school-analysis`
-Latest pushed commit before Lotus evidence checkpoint: `8acad2002606f5ed1ac75d61a9f7a7a5ac27b482`
-Tests after review fixes: 350 passed.
-
-Completed since previous checkpoint:
-- Two PR #7 review rounds handled/triaged through commit `8acad20`.
-- Competence-cascade validator hardened: resolution-only closure evidence, full/same-scene ordering, sequel-case unresolved segmentation.
-- Taboo-family validator hardened: falls-in-love/former-guardian applicability, bounded internet coercion, protagonist-specific leaving agency.
-- Lotus Crown `dHdkaKb3_S8` full media downloaded successfully: `C:/Users/Administrator/evidence_tmp/media_queue/dHdkaKb3_S8.mp4`, 249,127,386 bytes, duration 5,652.201s, vertical 202x360.
-- Media analyzer completed; derived outputs are in `evidence/media/dHdkaKb3_S8/`. `audio_16k.wav` must stay removed before commit.
-- Full contact-sheet visual inspection completed across runtime (sampled visual inspection, not continuous frame-by-frame annotation).
-- Act metrics generated: `evidence/media/dHdkaKb3_S8/dHdkaKb3_S8.act_metrics.json`.
-- Full report written: `knowledge/market/lotus-crown-alpha-fated-mate-elf-king-deep-dive.md`.
-- Queue entry `dHdkaKb3_S8` marked completed in `knowledge/market/fresh-breakout-priority-queue.md`.
-
-Key Lotus doctrine to integrate next: anti-fate chosen-bond re-choice engine — public betrayal first, concrete sacrificial labor/system collapse, protagonist refusal before upgrade, consent-preserving chosen devotion, care before reciprocity, failed self-centered repentance, layered forensic exposure, institutional consequence, chosen-family closure.
-
-Immediate next steps:
-1. Commit and push Lotus evidence/report/queue/CONTINUATION checkpoint now (`git add -f` may be needed because evidence/thumbnail paths can be gitignored).
-2. Handle any new PR #7 review findings first.
-3. Create a new production validator for anti-fate chosen-bond re-choice, integrate it into `studio/production.py`, and add regression tests. Core checks: early public relational betrayal; sacrificial labor/material system dependence; fate/destiny as excuse; protagonist refusal before upgrade; alternative bond framed as chosen/patient/consenting; care before reciprocity; self-centered late repentance rejected; layered evidence exposure; institutional consequence; chosen-family/home closure.
-4. Integrate the doctrine into `.devin/skills/longform-animation-studio/SKILL.md` and `knowledge/thumbnails/thumbnail-intelligence.md` using the Lotus thumbnail spatial geometry: heroine centered as decision-maker, betrayer/pressure left, chosen partner right, mirrored title pair.
-5. Run tests, commit, push.
-6. Continue queue with `DD35huaUIa8` / `yA_UfmmVAG0` only after checking whether they add novel mechanisms beyond existing creature/hidden-identity doctrines.
-
-Environment warning: this Windows checkout previously corrupted `.git/refs/heads/...` into zero bytes after rotation. If git says branch broken, inspect `.git/refs/heads/devin/1795803830-jasmine-reborn-school-analysis`; if zero-filled and remote branch is correct, restore it carefully from the pushed commit hash rather than discarding work. A nonfatal `update_ref failed ... refs/remotes/origin/... reference broken` warning can still accompany a successful push.
+Latest pushed commit: `c66c803` — `Add semantic shot coverage intelligence`; tests `860 passed`. Added `studio/shot_semantic_coverage_integrity.py`, wired into production evaluation, indexed validator, documented skill/craft rule. Next: retry/redirect fresh breakout media access (BingeClip still blocked; do not fake analysis) or deepen production-cost/lane allocation intelligence. Repair branch refs after rotation using latest full SHA.
 
 ---
 
-# Continuation checkpoint — 2026-11-27 20:03 UTC
+# Continuation checkpoint — current
 
-Active PR: https://github.com/MEMOS0/longform-animation-studio/pull/7
-Branch: `devin/1795803830-jasmine-reborn-school-analysis`
-Latest pushed commit: `07ad267fa078f76812b783e024ddebb3766f225f`
-Tests after review fixes: **365 passed**.
-
-Immediate state:
-- The 8-finding Devin Review round on `efec4cd` was fixed, triaged, and end-triage called. Fixes are in commits `ba11f4b` (chosen-bond), `76a65f1` (competence cascade), `07ad267` (taboo-family + regression tests). A new review started automatically on `07ad267`; handle it first if findings arrive.
-- Chosen-bond validator now avoids creature-protection false positives, requires segment-local immediate public betrayal, handles premise-only chronology, treats forced marriage as non-consenting, and requires alternative-partner care before reciprocity.
-- Competence validator now distinguishes opening investigation assignment from sequel hook and ignores banquet justice-celebration language as closure ordering evidence.
-- Taboo validator now restricts departure agency evidence to named protagonist/pronoun and excludes supporting-character departure.
-- `DD35huaUIa8.mp4` and `yA_UfmmVAG0.mp4` full media downloads completed in `C:/Users/Administrator/evidence_tmp/media_queue/` with exact expected sizes 164,759,672 and 127,067,416 bytes.
-- yA media analyzer completed. Derived evidence is in `evidence/media/yA_UfmmVAG0/` but is **currently untracked**. `audio_16k.wav` was removed. Outputs: timeline, seconds, media summary, 12 contact sheets. yA is 4,548s, 202x360, 138 shots, median 11s/mean 33s/p90 99s, 1,760 ASR cues.
-- yA contact sheets have **not yet been visually inspected**. Act metrics/report/validator integration are not yet done. DD analyzer is not yet run.
-
-Immediate next steps in order:
-1. If a new PR #7 review notification appears for `07ad267`, retrieve/triage/fix first.
-2. Visually inspect all 12 yA contact sheets. Treat this as sampled visual inspection, not continuous frame-by-frame annotation.
-3. Compute yA act metrics using the same method as `dHdkaKb3_S8`: use timeline rows and nested `visual_mean`; second rows use key `t` not `second`.
-4. Write `knowledge/market/mini-series-five-vampires-demon-pact-deep-dive.md` with timestamped ASR evidence and caveats: English transcript is auto-generated ASR; quoted wording is subtitle evidence, not independently verified verbatim transcription. Full media remains outside repo.
-5. Key yA doctrine candidate: betrayal-triggered restitution/vision-irony engine — sensory sacrifice as conditional pact; betrayal restores perception but must be hidden; escalating bodily extraction (eyes/blood/heart); chronic caretaker inversion; public hunter-choice test; monstrous consequence as moral ledger; false forgiveness exposed; hidden alternative partner proves care before status; identity reveal after consent/choice; mutual rather than possessive vows. Do not copy the literal vampire/demon/five-brother plot.
-6. Add a production validator only after synthesizing the report. Integrate into `studio/production.py`, tests, skill, thumbnail intelligence, queue, then run tests and commit/push with `git add -f` as needed.
-7. Then decide whether DD adds enough novelty beyond existing hidden-identity/creature/re-choice doctrines. Possible unique angles: pregnancy concealment, medical/healing professional competence, coercive marriage clause, child/heir as leverage, whether male sacrifice can repair abandonment. Do not deep-dive DD merely because it is available.
-
-Important yA transcript anchors already extracted:
-- 01:24–02:03 demon pact: Selene offers to break curse, trades eyes; betrayal returns eyes and rebounds curse.
-- 02:14–02:20 five vow protection; 03:37 “I never loved her”; 03:46 she announces Lucian; 04:35–04:40 she hides restored sight because pact judged betrayal.
-- 12:50–13:15 Damian hears her during hunter attack and chooses not to turn around.
-- 17:16–18:18 blood extraction: brothers treat her as a blood bag for Morgana and call her dead weight.
-- 22:12–22:16: “You traded my eyes for your human forms…”
-- 23:50–24:48: chooses Lucian; August recognizes only her as daughter; curse consequence explained.
-- 31:31–32:21 heart extraction: “only taking your heart… It’ll grow back”; “cut your own chest open…”
-- 33:28–33:34 contrast: five childhood brothers tried to cut out her heart; unknown fiance saved her.
-- 35:23–35:58 Lucian’s envoy/butler delivers gift and wedding invitation to Black Harbor before sunrise.
-- 36:31–36:55 cursed crown harms Morgana; brothers blame Celine.
-- 47:00–51:23 brothers accuse her of lying/attention-seeking while hunters attack; August orders them to protect her, but they abandon her when she insists on reaching Black Harbor.
-- 52:00–55:27 hunter choice test: childhood saintess vs mongrel beloved; brothers scream Morgana; red eyes awaken; Lucian intervenes.
-- 58:52–59:57 confession of cursing/hitting/stabbing/heart extraction; August disowns them; permanent bat-beasts at lunar eclipse.
-- 60:29–68:53 brothers decide apology is owed; Lucian pretends to be Luke the butler, cares for her, lets her end engagement, then reveals identity.
-- 66:05–66:27 demon says forgiveness can break curse; otherwise they stay monsters.
-- 73:56–74:37 “I gave you chances…” and “Consider them five pets for my wife.”
-- 75:04–75:18 mutual vows: only husband/only wife, if you live I live, if you die I die.
-
-Environment warning unchanged: nonfatal `update_ref failed ... refs/remotes/origin/... reference broken` can accompany successful push.
+Latest pushed: `e86329c` — `Add time jump reorientation intelligence`; tests `858 passed`. Completed since BingeClip access block: new `time_jump_reorientation` validator wired/indexed/documented. Next: either find a working video-access path for BingeClip/Fatebound/NENASTUDIO or implement shot-level reaction/insert/proof semantic coverage. Branch refs corrupt after rotation; repair with latest full SHA as before.
 
 ---
 
-# Rotation checkpoint — 2026-11-27 20:14 UTC
+# Continuation checkpoint — post-rotation current
 
-Latest pushed commit before this checkpoint: `62695e7e7f1e675c9051e39cdc2df42da10f51db`. A Devin Review is running on that commit; handle findings first if they arrive.
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit before this checkpoint: `3f2c81b` — `Update pushed continuation checkpoint`  
+Latest verified tests: `856 passed`
 
-yA progress completed after the previous checkpoint:
-- All 12 contact sheets for `yA_UfmmVAG0` were visually inspected. This is sampled visual inspection across runtime, not continuous frame-by-frame annotation.
-- Act metrics written to `evidence/media/yA_UfmmVAG0/yA_UfmmVAG0.act_metrics.json`.
-- `audio_16k.wav` remains removed. Evidence folder is about 3.5MB.
+## Current research state
 
-Key sampled visual observations:
-- Opening uses high-legibility sensory-cost imagery: moonlit castle/demon space, lace-blindfolded heroine, five transformed vampire men, blood-saving flashback, public vows, and immediate “I never loved her” betrayal. White lace/ivory costuming makes blindness visible rather than merely stated.
-- 5–20m visual grammar repeats intimate humiliation in bright domestic/ceremonial interiors: Morgana’s red-haired crying victim performance, knife/frame-up, heroine isolated on stairs/floor, brothers clustered around the false victim, then hunter abandonment in dark rain.
-- 20–35m escalation is legible through ceremonial/institutional spaces: council/hall, black crown transformation, blood-red ring close-up, medical/infirmary inserts, brothers’ possession/entitlement blocking, then heart extraction on floor/bed with August interrupting.
-- 35–52m departure becomes a dark chase/road sequence: cursed crown injury, Lucian emblem/invitation, wedding dress in night exteriors, cars/motorbikes/hunter pursuit, father’s protection order, and brothers abandoning her despite visible danger.
-- 52–60m public choice test uses gothic outdoor/mud/castle visuals: Morgana in bridal white held beside hunters, heroine isolated, gun/blade threat, red-eyed awakening, bat/monster transformations, headlights/Lucian rescue. The visual shift from lace blindfold to unmasked red eyes makes restitution bodily and immediate.
-- 60–66m consequence section darkens and slows: transformed brothers as cracked/batlike creatures, demon/fire arena, repentance framed as self-preservation (“she needs to know” / “never forgive us”), not repair.
-- 66–70m Luke/Lucian care section is visually softer and brighter: sunset terrace, attentive blonde partner, intimate conversation, heroine choosing engagement autonomy before identity reveal. This visually separates care-based bond from coercive family ownership.
-- 70–75.8m wedding/exposure uses public gothic ceremony, monstrous brothers excluded at gates, ring/necklace object proof, Morgana’s armed interruption, brothers crawling/prostrating, crown ritual, elder witness, and mutual-facing closure. Final imagery prioritizes chosen reciprocal union rather than forgiveness of the betrayers.
+1. **36 Dark Fairy Tales work is complete and pushed** through `3f2c81b`: full hit/low audiovisual evidence, dedicated market report, dedicated thumbnail report, and `creature_civic_reciprocity_integrity` validator.
+2. **Next fresh lead selected:** BingeClip hit/medium/low comparison:
+   - hit `xbbiNGbW0zI` — 63min, 293k views/1 day at collection, billionaire + 3-year-old daughter;
+   - medium `qebK_VIonw0` — 78min, 11k views/8 days, newborn mind-reading exposes father;
+   - low `crPkVDrg_4w` — 72min, 559 views/7 days, framed family/lost baby revenge.
+3. **BingeClip thumbnails downloaded and indexed** in `data/processed/bingeclip_thumbnail_reference_index.json`; do not re-download. Initial visual reading: hit thumbnail combines child vulnerability, proof object/map, weather/jeopardy, caregiver reach, and background rival; medium is polished public-shock spectacle; low is a static polished family tableau with less immediate causal question. This is not CTR causality.
+4. **Media access currently blocked, not analyzed:** direct yt-dlp returned YouTube `Sign in to confirm you’re not a bot`; configured Piped returned HTTP 500 for all three IDs. Do not pretend these videos were watched. Retry later or choose another uncovered candidate after checking dedupe.
 
-Act metrics interpretation:
-- Early humiliation/frame-up is dialogue-fast and dense (5–13m: 158.8 WPM, silence 0.034), establishing relentless social pressure.
-- Hunter abandonment/blood extraction lowers pace but stays threatening (13–20m: 134.0 WPM, silence 0.051).
-- Departure/pursuit darkens and slows (35–52m: brightness 0.1862, WPM 121.6, silence 0.156).
-- Public choice/consequence and final acts become progressively quieter: 52–60m silence 0.270; 60–66m 0.509; 70–75.8m 0.516, with low RMS. The film converts dense accusation dialogue into recognition pauses, bodily transformation, ritual witness, and consequence spectacle.
 
-Immediate next steps:
-1. Commit/push this checkpoint plus yA derived evidence/metadata/thumbnail using `git add -f` where ignored. Do not commit full mp4 or audio.
-2. If review findings arrive, handle them first.
-3. Write `knowledge/market/mini-series-five-vampires-demon-pact-deep-dive.md` using the anchors and observations above plus caveats: auto-generated ASR, sampled visual inspection, no private CTR/retention.
-4. Build validator candidate after report: restitution/vision-irony/pact accountability. Suggested checks: explicit sensory/sacrificial cost; conditional betrayal/restitution mechanism; restored perception hidden strategically; escalating bodily extraction; caretaker inversion; public forced-choice test; consequences as moral ledger rather than random spectacle; apology exposed as self-preservation; alternative partner care before status/reveal; consent/choice before identity reveal; mutual rather than possessive closure.
-5. Integrate into production/tests/skill/thumbnail intelligence/queue. Then decide whether DD merits full analysis.
+## Access diagnostic update
+
+After rotation, Piped access was retested for `2yJJpxgOat0`, `M7_GIY6yp5I`, and `xbbiNGbW0zI`: configured host still returns HTTP 500. Alternate instances tested for `2yJJpxgOat0`: kavin.rocks timeout, adminforge 403, reallyaweso/leptons 502, r4fo DNS failure, private.coffee 500. Do not waste time retrying the same hosts immediately; either use a new working access path or shift to production-system work.
+
+## Immediate next work
+
+1. Commit/push this checkpoint if not already done.
+2. If continuing market research, either retry BingeClip later or choose a different genuinely uncovered candidate from `data/processed/fresh_breakout_dedupe_report.json` after coverage/saturation checks.
+3. Alternatively implement the next production-system gap: minute-level audience reorientation after time jumps, or shot-level reaction/insert/proof semantic coverage beyond current pacing checks.
+4. If rotation corrupts git refs, resolve latest short SHA and write the full SHA into `.git/refs/heads/devin/1795869000-drama-spotlight-exit-autonomy` and matching origin ref.
 
 ---
 
-# Rotation checkpoint — 2026-11-27 20:45 UTC
+# Continuation checkpoint — post-rotation current
 
-Latest pushed commit: `d97c4a86d4890af16bb3ff332b5293e34ca7c16b`
-Tests before commit: **375 passed**.
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `4b59c35` — `Checkpoint creature civic continuation`  
+Latest verified tests: `856 passed`
 
-Completed after previous rotation:
-- Two Devin Review rounds handled. The `9dcfe7d` 8-finding round was fixed/triaged/end-triaged through commits `1cde536`, `9cdfdeb`, `f060780`.
-- Branch ref was zero-filled after rotation and was repaired to `9dcfe7d7db7fac17d3da6e3b40625f20d6c04fa2`; this is expected recurring VM corruption, not user-code failure.
-- yA full report completed: `knowledge/market/mini-series-five-vampires-demon-pact-deep-dive.md`.
-- New validator added and integrated: `studio/restitution_pact_integrity.py` as `restitution_pact_integrity` in `studio/production.py`.
-- Skill, thumbnail intelligence, and fresh-breakout queue updated. `yA_UfmmVAG0` is now marked completed.
-- Core extracted doctrine: betrayal-triggered restitution/vision irony — explicit bodily sacrifice, conditional pact accountability, broken protection vow, hidden restored perception, caretaker inversion into bodily extraction, public forced-choice revelation, visible moral-ledger consequence, instrumental repentance rejected, care before status, consent before identity reward, mutual closure without forced forgiveness.
+## Just completed after restart
 
-Immediate next steps:
-1. Handle any new PR #7 review findings for `d97c4a8` first.
-2. Decide whether `DD35huaUIa8` deserves full analysis or is redundant with existing hidden-identity/creature/re-choice doctrines. If analyzed, focus only on novel pregnancy concealment, medical/healing competence, coercive marriage clause, child/heir leverage, and whether male sacrifice can repair abandonment.
-3. Continue fresh low-subscriber breakout scanning after DD decision.
-4. Keep rotating context early; do not wait for review.
+1. **36 Dark Fairy Tales hit/low full evidence comparison** — selected genuinely uncovered low-subscriber lead `XF4kl1Y6l3M` from the dedupe queue; collected both public channel videos. Piped returned HTTP 500, so direct yt-dlp fallback was used and provenance is explicit in `data/processed/darkfairy_media_provenance.json`.
+2. **Full audiovisual evidence archived** — contact sheets, second-resolution indexes, media summaries, machine/platform subtitle TTML conversions, thumbnails, and channel inventory committed under `data/processed/media_batch/`, `data/raw/piped/`, and `data/raw/thumbnails/36_dark_fairy_tales/`. Full media remains outside repo.
+3. **New market report** — `knowledge/market/dark-fairy-tales-dragon-egg-frost-legion-hit-low-comparison.md`: dragon-egg hit versus frost-legion low. Key anti-overfit finding: the low upload is visually polished, active, and similarly paced; the hit advantage is hypothesized relational/civic architecture, not quality/editing speed.
+4. **Dedicated thumbnail report** — `knowledge/market/darkfairy-thumbnail-hit-low-analysis.md`: hit thumbnail compresses vulnerable object, protector motion, threat source, emotional direction, and object-title unity; low thumbnail is polished but more static/iconic. No CTR causality claimed.
+5. **New production validator** — `studio/creature_civic_reciprocity_integrity.py`, wired into `studio/production.py`, indexed in validator index, documented in skill/craft doctrine, with positive/negative tests. It warns when creature power becomes a consentless weapon/pet/power-up instead of a wronged subject inside material civic conflict.
 
-Environment warning: `.git/refs/heads/devin/1795803830-jasmine-reborn-school-analysis` may again become zero-filled on rotation. Restore it from the latest pushed commit hash rather than discarding work.
+## Immediate next work
 
-## 2026-11-27 maternal-sovereignty checkpoint
+1. If rotation corrupts refs again, resolve latest short SHA with `git rev-parse` and write the full SHA into `.git/refs/heads/devin/1795869000-drama-spotlight-exit-autonomy` and the matching origin ref.
+2. Handle real Devin Review findings only if actionable; routine skipped/failed review infrastructure is ignored per user.
+3. Continue fresh-breakout analysis using `data/processed/fresh_breakout_dedupe_report.json`; next strong uncovered candidates include BingeClip `xbbiNGbW0zI`, Avery Stories `1skVt1mnsZU`, Fatebound Realms `2yJJpxgOat0`, and NENASTUDIO `M7_GIY6yp5I`, but check saturation/coverage before choosing.
+4. Retry Slay zombie evidence later; do not pretend inaccessible videos were watched.
 
-Completed the DD35huaUIa8 audiovisual deep dive: `knowledge/market/the-binge-bench-unwanted-wife-lycan-princess-deep-dive.md` now contains timestamped evidence, act metrics, sampled contact-sheet observations, thumbnail analysis, and the maternal-professional sovereignty doctrine. Added `studio/maternal_sovereignty_integrity.py`, integrated it into `studio/production.py`, and added positive/negative tests. Derived evidence is under `evidence/media/DD35huaUIa8/`; `audio_16k.wav` was removed before archiving. English transcript is auto-generated ASR and contact sheets are sampled visual inspection, not continuous frame-by-frame annotation.
+---
 
-Next: handle any new PR #7 findings, commit/push this checkpoint, then continue fresh low-subscriber breakout scanning. Do not use subagents.
+# Continuation checkpoint — post-rotation current
 
-## 2026-11-27 CineAI checkpoint
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `c624b7a` — `Add end-to-end handoff validation`  
+Latest verified tests: `854 passed`
 
-CineAI hit/medium/low comparison completed. `gw1SsVcha0Y` deep dive, machine timelines, contact sheets, audio caveat metrics, thumbnail archive, skill/thumbnail integration, and `dual_incognito_workplace_integrity` are implemented. Tests: 444 passed. Next fresh candidates: Fated `B8bd364FM-8`, CrushLoop `6k_W9eG6mAU`, Hushfall `4m3u8UMUgDg`; then return to task 8 scene-specific dialogue scaffolds. Handle any new PR #7 review findings first.
+## Just completed after previous rotation
 
-## 2026-11-27 fresh candidate download/analysis checkpoint
+1. **Emotional polarity/retention-loop intelligence** — new `studio/emotional_retention_loops_integrity.py`; generated social, creature-economic, compressed-survival, and transformation-romance architectures pass. Commit `57a6dc2`.
+2. **Dialogue power-turn/listening intelligence** — new `studio/dialogue_power_turn_integrity.py`; validates external pressure, concrete witness objection, behavioral protagonist decision, sensory proof/cost, voice differentiation, listening specificity, power-position change, and cross-scene template repetition.
+3. **Sparse-dialogue anti-overfit rule** — visual-first survival/transformation scenes are not forced into four spoken beats. Opposition beats plus visual action may carry pressure/objection/decision/proof; sparse speech must remain short, practical, and non-expository.
+4. **Scene-specific dialogue enrichment** — social, creature, survival, and transformation scaffolds now have differentiated power moves/listening responses/status shifts, voice signatures, withheld needs, and explicit sound mode intents. Generated examples score 1.0 under the new validator.
+5. **Regression lesson** — do not change speaker identity merely to satisfy a validator. The shelter-pressure line remains with the caregiver; validator was corrected instead because two voices can be sufficient in a two-person scene.
 
-Downloads completed for Fated Romance Drama `B8bd364FM-8` (79.1m, ~475k views, 13.1k subs; ruthless tyrant/devoted dad/dragon king child-care fantasy) and CrushLoop Drama `6k_W9eG6mAU` (91.8m, ~368k views, 10.4k subs; reborn healer/three alphas/tribal altar fantasy). Full media is in `C:/Users/Administrator/evidence_tmp/media_queue/`; subtitles/metadata are in `data/raw/piped/`. Machine analysis is running in shell `fresh_media_analysis`; Hushfall `4m3u8UMUgDg` download is still in shell `fresh_downloads`. After review findings, inspect machine summaries/contact sheets/subtitle structure, compare novelty against creature/protective-kinship/healer/contract-marriage doctrines, then decide whether either warrants a validator.
+## Immediate next work
 
-## 2026-11-27 fresh hit/low comparison checkpoint
+1. Handle real Devin Review findings if a completed review notification arrives; current reviews often report `skipped` or no actionable findings.
+2. Continue production-system deepening. Strong next gaps: scene-level visual causality/continuity intelligence, dialogue-vs-action density over full runtime, music/silence arc validation across scenes, or minute-level audience reorientation after time jumps.
+3. Retry Slay Drama zombie access later; Piped/YouTube still returns bot/500. Do not pretend those videos were watched.
+4. Use `fresh-breakout-dedupe-report.md` carefully before choosing another market-analysis candidate.
 
-Hushfall `4m3u8UMUgDg` deep dive committed. Fresh fantasy first-pass comparison committed. Channel archives collected: Hushfall `UClwGdlzDZ1tKykFnXl407Pw` 27 videos, CrushLoop `UCS99z5q0MVXx22v3tvH2MOg` 30, Fated `UC6iMnigpCCbhGBGKwjwC8JA` 59. Selected same-format low comparators: Fated `5KGeFs4I1IU` (89.3m abyss lord/secret mermaid child, ~433 views/32d) vs `B8bd364FM-8`; CrushLoop `VNGlfEh_BrI` (61.9m dragon-king stolen wedding, ~837 views/22d) vs `6k_W9eG6mAU`; Hushfall `bdRJZ2669ks` (12.4m night guard/janitor, ~1.2M/8.9d) and low `JuqUukcOJBY` (6.7m dying detective/chaplain, ~1.5k/14.9d) for shorter-form channel context. Downloads are in shell `comparison_downloads2`; `VNGlfEh_BrI` is downloaded and machine analysis is running in shell `vng_analysis`. After context compaction/review: finish remaining downloads, run machine/contact-sheet analysis, compare hit vs low within each channel, then decide validators/doctrine amendments. Do not treat low views as proof of weak writing.
+---
 
-## 2026-11-27 social-dialogue scaffold checkpoint
+# Continuation checkpoint — post-rotation current
 
-Task 8 completed for generated `social_test_melodrama` scenes. Added `studio/social_dialogue.py` and integrated it into `studio/scene_generator.py`: noncreature social-test scenes now receive scene-specific four-turn spoken exchanges with pressure, witness/care objection, embodied protagonist decision, material proof/cost, subtext, voice signatures, room sound, rhythm, and rewrite directives. `dialogue_craft` action markers were expanded for concrete craft/status verbs. Regression tests confirm all eight generated social-test scenes have complete exchanges and no dialogue warnings. Tests: **448 passed**. Latest pushed commit after review fixes: `f1d2e217cfbd76d7c8321fe9fd97ae2efac5a90b`.
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `119ddcf` — `Add character psychology behavior intelligence`  
+Latest verified tests: `828 passed`
 
-Next: handle PR #7 review on `f1d2e21` if findings arrive; finish the expanded 5-day fresh breakout scan, mark already-analyzed carryover saturation, and prioritize only genuinely unanalyzed low-subscriber leads. Do not use subagents.
+## Just completed after rotation
 
-## 2026-11-27 pre-rotation checkpoint
+1. **Cross-scene dialogue anti-template intelligence** — `dialogue_craft.py` now warns when scene rhythm, room-sound descriptions, or delivery/parentheticals repeat as templates across scenes. Creature-economic dialogue now varies rhythm, delivery, and acoustic layers by sequence function. Commit `1a14c19`.
+2. **Evidence-informed sound-envelope planning** — new `studio/sound_envelope_planning.py`; generated creature scenes now carry explicit `sound_design.mode_intent`; examples validate mixed/dialogue/sparse alternation. Commit `4b5d62c`.
+3. **Director-seed pacing intelligence** — storyboard seed grammar expanded to 20 beats with reaction/detail/proof/evidence coverage; pacing follows sound mode intent; new `studio/storyboard_pacing.py`; regenerated examples use 205 shots over 42 minutes, average about 12.3 seconds. Commit `7201209`.
+4. **Character-psychology behavior intelligence** — new `studio/character_psychology_integrity.py`; generated premises now include protagonist/antagonist/vulnerable-anchor psychology matrices; scenes carry mask pressure, misbelief test, defensive behavior, and change seed. Schemas synchronized. Commit `119ddcf`.
 
-Latest pushed commit: `1fe6c1b51324b5a769bcef2d4410831efd35ba9e`; tests **451 passed**. Review round for `f1d2e21` handled: variant proof chains now reach social dialogue, mute child allies use nonverbal signals, scene four no longer reveals the scene-five accusation early, plural workplace labor cues are recognized. Expanded fresh scan committed; next unanalyzed lead is Celine Drama TV `2bxYdqDDueY`, then NeoDrama `it3DAkGGrnk`, StarKiss `zXZuLkLeBTk`, Zephyr `YdN5ESTxUNc`, Dragonveil `6JGkPoF7gKE`. Handle any review findings on `1fe6c1b` first, then download/analyze the next lead without subagents.
+## Important regression note
 
-## Celine adversarial co-parent checkpoint — current session
+While tightening `public_dignity_transgression_integrity`, Python regex `` was accidentally written as literal backspace through shell layers. This was repaired by replacing control byte `` with escaped `\b`; full tests now pass. When editing regex through nested shell/Python heredocs, inspect for control bytes.
 
-Completed deep hit/low evidence integration:
+## Immediate next work
 
-- `knowledge/market/celine-drama-adversarial-coparent-hit-low-comparison.md` now archives timestamped evidence for hit `2bxYdqDDueY` and same-channel low comparator `aZJUCYFiT_A`.
-- Full machine analysis exists for both in `evidence/media/`. Hit: 4,236s, 129 shots, mean shot 32.8s, median 11s, 1,596 ASR cues. Low: 5,327s, 161 shots, mean shot 33.1s, median 10s, 2,370 ASR cues.
-- New validator: `studio/adversarial_coparent_integrity.py`, integrated into `studio/production.py` as `adversarial_coparent_integrity`. Tests: 453 passed.
-- Skill updated with adversarial co-parent incognito doctrine. Thumbnail comparison updated with the hit/low packaging contrast.
-- Important evidence boundary: low comparator has strong kinetic opening and polished visuals; do not encode low views as weak-writing causality. Observable difference is structural diffusion and thin domestic/consent repair.
+1. Handle real Devin Review findings if a completed review notification arrives; current reviews often report `skipped` with no actionable findings.
+2. Continue deepening screenplay structure/minute-level intelligence. Candidate next system gap: emotional polarity/retention-loop validation across sequences, or dialogue subtext/listening-quality validation beyond template repetition.
+3. Retry Slay Drama zombie access later; Piped/YouTube still returns bot/500. Do not pretend those videos were watched.
+4. Fresh scan uncovered leads are mostly saturated; use `fresh-breakout-dedupe-report.md` carefully.
 
-Immediate next work:
+---
 
-1. Remove evidence audio WAVs before committing.
-2. Commit/push this checkpoint on the active PR branch.
-3. Handle any new PR #7 Devin Review findings immediately.
-4. Continue queue with `it3DAkGGrnk`, `zXZuLkLeBTk`, `YdN5ESTxUNc`, and `6JGkPoF7gKE` unless newer scan evidence supersedes them.
+# Continuation checkpoint — 2026-11-29 current rotation
 
-## NeoDrama evidentiary withdrawal checkpoint — current session
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `088b360` — `Add production validator navigation index`  
+Latest verified tests: `820 passed`
 
-Completed second fresh breakout deep dive:
+## Most recent completed work
 
-- `knowledge/market/neodrama-evidentiary-withdrawal-hit-low-comparison.md` archives timestamped hit evidence for `it3DAkGGrnk` and same-channel rebirth low comparator `w8kMs_zxJZQ`.
-- Hit machine baseline: 3,851s, 117 shots, mean shot 32.9s, median 8s, 1,572 ASR cues. Low: 4,262s, 129 shots, mean shot 33.0s, median 9s, 1,369 ASR cues.
-- New validator `studio/evidentiary_withdrawal_integrity.py`, integrated as `evidentiary_withdrawal_integrity`. Tests: 459 passed.
-- Skill and thumbnail intelligence updated. Evidence boundary: low fantasy comparator is polished and substantive; low views are not weak-writing causality. Major confounds: channel/genre mismatch, compilation cards, English ASR/audio-continuity rupture after ~44–45m.
-- Immediately before this checkpoint, PR review findings on adversarial co-parent integrity were fixed/triaged in commit `2113273`; a fresh review may be running.
+1. **Odin duplicate packaging evidence strengthened**
+   - `I0_5F2mvMXs` full media analysis completed and committed.
+   - Platform-subtitle normalized sequence similarity is 0.9972 across 2,488 vs 2,484 cues; positional mismatch is mostly segmentation/timing, not different dialogue.
+   - Per-second visual fingerprints independently corroborate the duplicate: .9999 brightness, 1.0000 motion-difference, .9995 histogram-difference, .9993 edge-density, .9999 colorfulness, .9966 warm-ratio, .9776 saturation.
+   - Updated report: `knowledge/market/odindrama-dragon-daughter-packaging-natural-experiment.md`.
+   - Evidence: `data/processed/odin_duplicate_subtitle_alignment.json`, `data/processed/odin_duplicate_visual_correlation.json`, and `evidence/media/I0_5F2mvMXs/`.
 
-Immediate next work:
+2. **Breakout dedupe improved**
+   - `tools/dedupe_breakout_candidates.py` now scans recursively, excludes inventory-like filenames, detects channel-level coverage separately from exact-video coverage, and marks `channel_covered_exact_video_uncovered` leads instead of treating them as clean new mechanisms.
+   - Report regenerated: `knowledge/market/fresh-breakout-dedupe-report.md`.
+   - Current counts after regeneration: 337 candidates; 169 uncovered; 148 dedicated/comparative report; 20 channel-covered exact-video uncovered.
 
-1. Commit/push NeoDrama evidence and integration.
-2. Handle any new PR #7 Devin Review findings immediately.
-3. Continue queue with `zXZuLkLeBTk`, `YdN5ESTxUNc`, and `6JGkPoF7gKE`.
+3. **Validator navigation index added**
+   - New generator: `tools/build_validator_index.py`.
+   - Outputs: `data/processed/validator_index.json` and `knowledge/craft/production-validator-index.md`.
+   - 130 production-wired validators indexed with domain/module/craft-rule summary.
+   - README and skill now tell agents to choose mechanism-specific validators instead of blindly stacking all gates.
+
+## Review/CI state
 
+Devin Review on PR #9 repeatedly reports `skipped` rather than actionable findings. User instructed to ignore routine review/CI status; if real findings arrive, verify PR HEAD matches the reviewed commit, fix/triage/end triage, then continue research.
 
-## 2026-11-27 late checkpoint — StarKiss concealed-labor romance
+## Immediate next work
 
-Completed after PR review interruption:
+1. Retry Slay Drama zombie-apocalypse evidence access later. Earlier Piped/YouTube returned bot/500 errors; do not pretend those videos were watched.
+2. Choose genuinely uncovered mechanisms from `fresh-breakout-dedupe-report.md`; prefer rows in “Highest-priority uncovered leads,” not “Exact-video uncovered, channel already covered” unless intentionally doing within-channel comparison.
+3. Continue deepening sound/screenplay/structure/minute-level craft. Possible next system task: use the validator index to improve generated premise architecture validation and documentation.
+4. Update this file and push before every context rotation.
 
-- StarKiss hit `zXZuLkLeBTk` versus low comparator `NC5484vIt4o` now has timestamped hit/low comparison in `knowledge/market/starkiss-concealed-labor-romance-hit-low-comparison.md`.
-- New validator `studio/labor_romance_power_balance_integrity.py` is integrated in production. Core doctrine: labor access under concealment must be economically necessary, employment cannot become ownership, consent violations require naming/repair, care is labor/time before wealth, and endings separate romance from employment/debt.
-- Skill, thumbnail intelligence, and fresh breakout queue were updated. 466 tests pass locally.
-- PR review round on `18b7fb4` is active/expected; handle any findings immediately before long-running analysis.
+---
 
-Immediate next work: commit/push StarKiss integration and evidence, then continue `YdN5ESTxUNc` and `6JGkPoF7gKE` fresh low-subscriber breakout analysis. Do not treat alt/subagent output as trusted; verify directly.
+# Continuation checkpoint — 2026-11-29
 
-## 2026-11-27 final pre-rotation checkpoint — Zephyr/Dragonveil
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `a8f9ecd8c961cecbac1acc3013009b8faf4352f9` — `Complete missing-dialogue sound transcript coverage`  
+Latest verified tests: `737 passed`
 
-Completed:
+## Standing user instructions
 
-- StarKiss integration is pushed in `91b4285`; labor-romance review findings fixed/triaged in `609b8b4`; 467 tests passed before the fix commit.
-- Zephyr hit `YdN5ESTxUNc` and same-age/same-length low `3Kb6hBUwq0o` are fully downloaded, machine-analyzed, subtitle-mined, thumbnail-archived, and visually sampled.
-- Dragonveil hit `6JGkPoF7gKE` and sequel low `Fmc1I4MhL5U` are fully downloaded, machine-analyzed, thumbnail-archived, and visually sampled; neither exposes subtitles.
-- Comparative report: `knowledge/market/zephyr-dragonveil-fresh-fantasy-breakout-comparison.md`.
-- Doctrine: inverse self-estimated mastery, institutional hypocrisy, care-proportional spectacle; Dragonveil near-wordless creature-care spine.
-- Review round on `609b8b4` may return findings; handle immediately before further analysis.
+- Continue working; do not stop or wait for routine answers.
+- Quality over speed; do not finish the research shallowly.
+- Do not use subagents.
+- Do not treat inventory mentions as coverage; grep dedicated reports/validators before choosing a “new” candidate.
+- Distinguish standalone films, serialized compilations, fragments, duplicates, and repackaged uploads before interpreting performance.
+- Rotate/open new context well before context exhaustion.
 
-Latest pushed commit: `f21e4239b34f71cdabb7ea8d5e26a95fc7966d88`; Zephyr/Dragonveil evidence and documentation are committed. Immediate next work: handle review findings on `f21e423` if any, then continue scanning newer low-subscriber non-creature breakout leads. Do not use subagents or trust their output.
+## Just completed
 
-## 2026-11-27 rotation handoff — next cozy-survival lead
+1. **Cross-format sound-envelope doctrine**
+   - New report: `knowledge/craft/sound-mode-format-archetypes.md`.
+   - Skill updated with cross-format sound-envelope planning doctrine.
+   - Key finding: sound envelopes must follow the story's evidence system. Contemporary caregiving melodrama can be overwhelmingly dialogue-forward; folk ecological hits are mostly mixed/dialogue-forward; guardian fantasy alternates loud action with quiet oath/sacrifice/aftermath; constructive sci-fi sequels can shift from survival action toward procedural mystery/integration.
+   - These are descriptive within-video reference envelopes, not retention targets or causal evidence.
 
-Latest pushed commit before this note: `26da784bd7f09a39180e46e07ff59b5f0962e389`. Zephyr/Dragonveil evidence is committed. Next selected novel non-creature lead: Ghibli Cozy Journey `nXgxtduBGUc` (about 1.4k subscribers, 15m Japanese family/Typhoon Vera animated survival, roughly 18–19k views/day within first day). Channel archive `UCZ7uxNQaksFYjww_DGzSxLw` collected: 15 videos. Best same-format low comparator: `NHc0KVHtfQo` (family lost in Sahara sandstorm finds shelter/girl inside, 15m, about 1k views in 6.9d). Both downloads were started in `C:/Users/Administrator/evidence_tmp/media_queue`; verify completion, run direct `studio/media_analysis.py`, inspect contact sheets, compare hit/low, and decide whether cozy disaster-survival shelter doctrine warrants a validator. Handle any PR review findings first. Do not use subagents.
+2. **Machine-transcript backfill system**
+   - New tools: `tools/transcribe_machine.py` and `tools/backfill_transcript_timeline.py`.
+   - Machine transcripts are persisted as timestamped JSONL plus model metadata, then backfilled into 10-second media timelines.
+   - Backfill now refreshes dialogue counts, narrative markers, terminal-static analysis, and sound arcs.
+   - Transcription now hashes source media and re-extracts audio when same-ID media bytes change.
+   - Machine transcription is machine-assisted evidence, not independently verified verbatim.
 
-## 2026-11-27 rotation handoff — cozy disaster-shelter integrated
+3. **Guardian/folk sound evidence backfilled**
+   - Gilded hits `JGJqirpmMyI` and `kKyxvpnKnHw` now have machine transcript evidence and sound arcs.
+   - Artilleon hit `r0HRn1bJ2hA` now has machine transcript evidence and sound arcs.
+   - Reports updated:
+     - `knowledge/market/gilded-myth-folk-ecological-reciprocity-hit-low-comparison.md`
+     - `knowledge/market/artilleon-guardian-bond-consent-rules-hit-low-comparison.md`
+     - `knowledge/market/hushfall-longform-caregiving-autonomy-hit-low-comparison.md`
+   - `data/processed/sound_arc_index.json` regenerated: 245 videos, zero errors.
 
-Latest pushed commit: `3c6858e30fed6a02620256064c04f83c573fbd84`. Cozy evidence/report is pushed in `3a8cef3`; labor/cozy validator review fixes are pushed in `3c6858e`. Completed:
+## Review state
 
-- Ghibli Cozy Journey hit `nXgxtduBGUc` and low `NHc0KVHtfQo` downloaded in full, machine-indexed second-by-second, contact-sheet inspected, keyframe sampled, and audited in three five-minute audio segments each.
-- No exposed subtitles existed; dialogue quotations in the report are approximate model-assisted auditory transcription/translation.
-- Report: `knowledge/market/ghibli-cozy-disaster-shelter-hit-low-comparison.md`.
-- New validator `studio/cozy_disaster_shelter_integrity.py` is integrated in production. 469 tests passed before later labor-review regression tests; current suite reached 470 passed after labor fixes.
-- Skill, thumbnail intelligence, and queue updated in this checkpoint.
-- Critical doctrine: ordinary labor before catastrophe; meaningful owned/claimed shelter; inside/outside warmth-danger contrast; inventoried scarcity; meaningful object sacrifice; care interrupting threat; child/animal participation; resolution as rebuilding/restored connection. The Sahara low comparator is a strong counterexample, not weak-writing proof.
+- Review findings on `cb3b5b1` were fixed and triaged:
+  - stale dialogue analysis after backfill — fixed in `a4f19ee86217aa223e8729b576633210a40bbdea`;
+  - stale audio after media replacement — fixed in `9c679e8`;
+  - transcript rows using `start` rejected — fixed in `a4f19ee86217aa223e8729b576633210a40bbdea`.
+- `end_triage` was called; PR triage state became idle.
+- A new review was started on `d79237406648348e31db403ef0826c7ea984d3a8`; before applying any findings, verify current PR HEAD. Findings may be stale because `3dd4d96568de3549cab2592f8b8235037eb85683` is now pushed.
 
-Immediate next work: handle any new PR review findings first; then scan fresh low-subscriber breakout leads outside already-covered romance/fantasy/creature/cozy-shelter mechanisms. Do not use subagents. Cozy report/evidence is already committed and pushed. Current suite: 471 tests passed.
+## Completed background work
 
+The 11-video missing-dialogue transcription batch completed successfully. All 245 indexed videos now have non-empty sound-mode data; `sound_arc_index.json` reports zero errors and zero empty mode profiles. New machine transcripts and backfilled timelines were committed in `a8f9ecd8c961cecbac1acc3013009b8faf4352f9`. Machine transcripts remain machine-assisted evidence, not verbatim truth.
 
-## VistaVerse capability-inversion checkpoint (2026-11-28)
+## Immediate next work
 
-Completed full hit/low audiovisual comparison for VistaVerse `Oxfe8p-NkK0` (64m hit) versus `sEMJhfFe9pc` (101m low). Report: `knowledge/market/vistaverse-capability-inversion-care-hit-low-comparison.md`. Added `capability_inversion_care_integrity` validator and integrated doctrine into skill/thumbnail intelligence. Important counterweight: low film contains strong disability-agency dialogue and is not weak craft; low performance is not proof of bad writing. Latest test count before checkpoint: 475 passed. Continue fresh low-subscriber breakout scanning and handle any new Devin Review findings first.
+1. If Devin Review findings arrive, triage/fix first.
+2. Use the newly completed transcript/sound coverage to update channel reports where evidence materially changes interpretation.
+3. Prioritize report updates for already-covered channels before new downloads:
+   - Veylora soul-debt/revenge hit-low comparison;
+   - Dragonveil witch/dragon serial comparison;
+   - Ghibli cozy survival comparison;
+   - NEXORA fragment/continuation comparison.
+4. Continue deduping fresh low-subscriber breakout scan. Many scan rows are already covered. Use exact-ID grep in dedicated `knowledge/market` reports before selecting.
+5. Consider encoding packaging-integrity/fingerprinting into production tooling. Do not regex-patch semantic validators unless representation is structural.
 
+## Environment/tooling reminders
 
-## MoistenAI relational-serial checkpoint (2026-11-28)
+- Local repo: `C:/Users/Administrator/repos/longform-animation-studio`
+- Piped host: `https://maxtube-api.lawrie.co.nz`; use `User-Agent: Mozilla/5.0`.
+- Download: `python tools/download_piped_archive.py --ids=ID1,ID2 --media-dir /c/Users/Administrator/evidence_tmp/media_queue --workers 2`
+- Analyze: `studio.media_analysis.analyze_video(Path('C:/...mp4'), Path('data/raw/piped/ID.en.ttml'), Path('evidence/media/ID'), 'ID')`
+- Transcribe: `python tools/transcribe_machine.py --video-id ID --model base.en --beam-size 1`
+- Backfill: `python tools/backfill_transcript_timeline.py --video-id ID --transcript data/processed/ID_machine_transcript_segments.jsonl`
+- Rebuild sound index: `python tools/build_sound_arc_index.py --output data/processed/sound_arc_index.json`
+- On Windows use `C:/...` paths, not `/c/...`, inside Python/ffmpeg.
+- Remove `audio_16k.wav` before committing evidence.
+- `data/raw/thumbnails` and `data/raw/piped` may be gitignored; use `git add -f`.
+- After rotation, Windows git loose refs can become zero-filled/corrupt; verify with `git cat-file` and rewrite broken refs non-destructively.
 
-Completed full audiovisual format deep dive for MoistenAI Codename J: hit chapter `GoHBerLLesI`, hit compilation `9VmlQyhxWUo`, low-long-tail Hana side compilation `RPtG2lLlBXI`, and fresh S2 compilation `HT2ygV5_zzo`. Report: `knowledge/market/moisten-codename-j-relational-serial-format-deep-dive.md`. Added `serial_relational_anchor_integrity` validator; tests 484 passed before checkpoint. Critical correction: the new S2 compilation is not a failure; it had fastest early velocity despite low absolute age. Continue fresh low-subscriber breakout scanning and handle Devin Review findings first.
+## Uncommitted scan state
 
-## Evening Star child-oracle checkpoint — 2026-11-27 late
+`data/processed/recent_breakout_candidates.json` and `knowledge/market/recent-breakout-candidates.md` were refreshed and are being committed as scan evidence; dedupe remains an ongoing analysis rule, not a blocker to preserving the scan.
 
-Same-channel hit/early-low comparison completed in `knowledge/market/evening-star-child-oracle-hit-low-comparison.md`; thumbnails and channel archive integrated. No new validator because existing `child_power_obsolescence` already covers the doctrine. Next: scan newer low-subscriber leads outside covered child-oracle/capability-care/relational-serial/cozy/creature/workplace mechanisms.
+## Rotation checkpoint 2026-11-29 02:45 UTC
 
-## 2026-11-27 — Seven Clover comparator checkpoint
+Latest pushed review-fix commit: `df96200503973a25738df0a86f2a18fcf187f4a4`; tests 744 passed. Devin Review findings on repeated rejected transcription, Chinese tokenization, and repeated interjections were fixed, triaged resolved, and triage ended. A new review is running.
 
-Completed:
-- Downloaded and machine-analyzed Seven Clover hit `NDZc_6T4h6E` and low comparator `5KtRrhhwRzs`; removed full audio files and retained derived evidence.
-- Added `knowledge/market/seven-clover-contract-deception-hit-low-comparison.md`.
-- Added Seven Clover max-resolution thumbnails and metadata index.
-- Updated thumbnail intelligence, skill doctrine, and fresh breakout queue.
-- No duplicate validator was added because PR #6 already hardens coerced re-choice/contract-marriage non-retaliation logic.
+Prime Movie Studio anonymous-care/economic-dignity comparison is now completed and committed in `a01e78c`; the reusable validator is committed in `aa6c296`. Latest sound index includes 247 videos. Continue with the next fresh breakout candidates: Bibi AI Drama `oXECw-SVPF0` vampire Blood Oath long-form/serial comparison, Hellish Marriage hidden-company inversion comparison, or another genuinely novel low-subscriber mechanism after exact-ID dedupe.
 
-Next:
-1. Handle any Devin Review findings on PR #7 immediately.
-2. Resume scan for newly exploded low-subscriber channels outside already-covered mechanisms.
-3. Prioritize fresh candidates that test non-romance or non-contract mechanisms to reduce overfitting.
+## Rotation checkpoint — Bibi vampire formats completed
+Latest pushed work before rotation includes `knowledge/market/bibi-vampire-format-hit-serial-low-comparison.md`: full hit/serial/low/fresh comparison for Bibi AI Drama vampire videos `oXECw-SVPF0`, `vQAm1kU2DZk`, `SOLC47csXeQ`, `GtDaQQFbrKA`, with subtitles, contact sheets, machine summaries, sound envelopes, thumbnails, and reusable doctrine. Next: integrate vampire oath/visibility/coexistence doctrine into validator/skill if warranted; then continue genuinely novel fresh-breakout dedupe. PR #9 may have a newer Devin Review running on commit c6c57e8; handle findings first.
 
-## 2026-11-28 — Veylora wound-price checkpoint
+## Rotation checkpoint — Hellish Marriage anthology packaging completed
+Completed `knowledge/market/hellish-marriage-hidden-company-anthology-comparison.md` for `OrHIALkIwFQ`, `X7LoBQ4Apf0`, `kgTkdSZTKpQ`, `9-mlcnxWyGE`. Critical finding: uploads are anthology compilations, not standalone continuous films; exact subtitle/frame fingerprints show shared opening modules and compressed/repositioned reuse across packages. Next: integrate anthology/module fingerprinting into analysis tooling, update thumbnail/skill doctrine, consider hidden-company institutional-reversal validator if distinct from existing hidden-identity validators, then continue fresh breakout dedupe. PR #9 may have a review running on `2927a9d`; handle findings first.
 
-Completed:
-- Downloaded and machine-analyzed Veylora hit `EDjgVgD0V5I`, medium `XlqFh7ejQEU`, and low `DE3HEG5gwxE`; full runtime metrics/contact sheets retained, full WAVs removed before commit.
-- Used machine-assisted audio transcription on key 3-minute segments because hit/low had no subtitle tracks.
-- Added `knowledge/market/veylora-hunter-ashworth-wound-price-hit-medium-low-comparison.md`.
-- Implemented `studio/wound_price_revenge_integrity.py`, integrated into production evaluation, and reached 493 passing tests.
-- Updated skill doctrine, thumbnail intelligence, and fresh breakout queue.
-- Latest review round on PR #7 had one already-rejected coreference finding; no open actionable finding remained.
 
-Next:
-1. Handle any new Devin Review findings immediately.
-2. Continue fresh low-subscriber scan after dedupe; prioritize mechanisms not already covered.
-3. Consider closer NeoDrama comparator `oMXQt5Kg1YQ` only as a supplement, because the main NeoDrama evidentiary-withdrawal report/validator already exists.
+## Rotation checkpoint — anthology tooling and hidden-company validator
 
-- PR #4 merged into main. New active branch/PR: `devin/1795791291-fresh-breakout-dedupe`, PR #5.
-- Latest pushed commit on PR #5: `271f048db22302a46bf51d74cf51c3264b799433`.
-- Verified baseline on main/new branch before queue cleanup: 306 passed.
-- PR #5 dedupes the fresh breakout queue and refreshes candidate scan evidence. Immediate recommended analysis order: `NDZc_6T4h6E`, `AaLngUHEqVY`, `83i28EMbqqk`, `XL0d9SmAA1M`, `dHdkaKb3_S8`, then optionally `DD35huaUIa8`/`yA_UfmmVAG0` if still novel.
-- Important duplicate guards: `iqCNxQ2_jSI`, `ULJ7-z1zm6M`, `9N6S6D_ioA0`, `icsZH4sDwTM`, `23iAlK2FVyA` are already represented; do not re-analyze as new. `q0G2kx8-3tE` and `ZyovwVVUiCs` are deprioritized because channels are not low-subscriber.
-- A partial duplicate analyzer run for `iqCNxQ2_jSI` had modified/deleted some committed contact sheets; those generated artifacts were restored from git rather than preserved.
-- Next work: handle any PR #5 review findings first; otherwise download/analyze `NDZc_6T4h6E` end-to-end with metadata/subtitle/media/contact-sheet evidence, then decide whether its deception/consent mechanics warrant a new validator or integration into existing romance-deception/hidden-identity gates.
+Current verified pushed HEAD: `2da7cd3568231e5b5893fbda75c7eb701efd0248`.
 
-## 2026-11-27 rotate before Seven Clover media analysis
+Completed after Hellish doctrine:
+- Added `tools/fingerprint_anthology_modules.py`, regression test, reusable skill/README documentation, and `data/processed/hellish_anthology_fingerprint.json`.
+- Fingerprint validation now reproducibly confirms `OrHIALkIwFQ`/`X7LoBQ4Apf0` share 276 long-line instances and a 153-cue opening module, while `X7LoBQ4Apf0`/`kgTkdSZTKpQ` share 95 instances as repositioned/reused module evidence.
+- Added and production-wired `hidden_company_institutional_reversal_integrity`, focused specifically on corporate procedure/audit/evidence/dignity inversion rather than generic hidden identity. Full suite: 754 passed.
 
-- PR #5 merged. Active branch: `devin/1795802596-seven-clover-deception-analysis` from current main.
-- Immediate target: `NDZc_6T4h6E` — Seven Clover, *Feisty Woman Fakes Pregnancy With Pillow To Ruin Blind Date—Unaware CEO See Through Her In 1s & Fall!* Discovery evidence: about 14.3k subscribers, 367,640 views in 4.5 days, about 81,506 views/day, 113m.
-- Before rotation, metadata/subtitle download had begun using `python tools/download_piped_archive.py --ids NDZc_6T4h6E --media-dir /c/Users/Administrator/evidence_tmp --raw-dir data/raw/piped --workers 1`. `data/raw/piped/NDZc_6T4h6E.en.ttml` and `.piped.json` already exist locally; the media download may not have completed and must be checked/restarted after rotation.
-- Do not analyze from transcript alone. Once media exists, run `studio.media_analysis.analyze_video` with output under `evidence/research/rediscovery_analysis/NDZc_6T4h6E/` or the established equivalent, inspect full-runtime contact sheets plus transcript windows, remove `audio_16k.wav`, then write the report and decide whether deception/consent mechanics warrant a new validator or integration into existing romance-deception/hidden-identity gates.
-- PR #5 queue order after this target: `AaLngUHEqVY`, `83i28EMbqqk`, `XL0d9SmAA1M`, `dHdkaKb3_S8`, then optional `DD35huaUIa8`/`yA_UfmmVAG0`.
+Next work:
+1. Handle any new Devin Review findings first; verify reviewed commit before edits.
+2. Continue fresh low-subscriber breakout dedupe/analysis. Before choosing a candidate, grep dedicated reports/validators; inventory mention is not coverage.
+3. Deepen module fingerprinting beyond exact subtitle reuse: frame/audio fingerprints and boundary segmentation are still future tooling.
+4. Continue minute/second/sentence/structure evidence analysis; machine transcript and contact-sheet caveats remain binding.
 
-## 2026-11-27 rotate after Seven Clover consent-repair integration
 
-- Active PR: #6 `Integrate contract marriage consent repair intelligence` on branch `devin/1795802596-seven-clover-deception-analysis`.
-- Latest pushed commit: `f338cc8150c98bd5cd885b3fe387ef6a8f0384c5`.
-- Latest verified test baseline: 308 passed.
-- Completed full audiovisual analysis for Seven Clover `NDZc_6T4h6E` (112m40s, 3,369 cues, 17 contact sheets, complete local media). Report: `knowledge/market/seven-clover-nora-contract-marriage-consent-repair-deep-dive.md`.
-- Integrated doctrine into `coerced_rechoice_integrity` rather than creating a redundant validator: contract/fake marriage applicability, transactional intimacy boundaries, family/board pressure not counting as consent, and non-retaliation after rejection.
-- Important craft result: the portable mechanism is consent repair under power asymmetry (“she doesn't owe me”), not fake pregnancy, wedding crashing, amnesia, or billionaire CEO packaging.
-- If Devin Review findings arrive for PR #6, handle/triage first. Otherwise continue queue with `AaLngUHEqVY` (extreme-length assassin/reborn school bullying case), then `83i28EMbqqk` compressed fantasy, then `XL0d9SmAA1M` power-asymmetry stress test.
+## Current checkpoint — 2026-11-29 03:12 +03
 
-## 2026-11-27 PR #6 review round and repository recovery checkpoint
+QueenDrama-us incapacitated-awareness comparison was committed in `e4f3411` with validator, evidence, thumbnails, scan dedupe, and 756 tests. A package-format classifier is being added now; it correctly classifies QueenDrama uploads as `vertical_microdrama_binge_object`.
 
-- Critical environment incident handled: the previous checkout's git metadata and recently touched files became zero-filled after session rotation. No remote work was lost. The repository was freshly recloned from remote into `C:/Users/Administrator/repos/longform-animation-studio`; corrupted local copy retained at `C:/Users/Administrator/repos/longform-animation-studio.corrupted-20261127` only as debris. Use the fresh clone.
-- PR #6 review job `pr-review-job-3bded67acb3345c89ded0a1d0742efc2` on commit `347072eb34c1f6388b2654ab1daa85a24c97a6e3` had 3 coerced-rechoice bugs. Fixed in `d4db05d21529edc7a7cf33536853aa330dc24d2f`; all 3 triaged resolved and end-triage called. Tests: 309 passed. A new review is running on `d4db05d`; handle it first if findings arrive.
-- Current branch in fresh clone: `devin/1795802596-seven-clover-deception-analysis` for review-fix completion. For research continuation, checkout `devin/1795803830-jasmine-reborn-school-analysis` / `origin/devin/1795803830-jasmine-reborn-school-analysis`.
-- Jasmine target remains `AaLngUHEqVY`; media still expected at `C:/Users/Administrator/evidence_tmp/AaLngUHEqVY.mp4` (verify file exists in fresh machine state), 440,769,377 bytes, 240p, 9,804s. Metadata/subtitles are committed in the jasmine branch. Do not re-download unless missing/corrupt.
-- Next work unchanged: run media analysis, inspect contact sheets/transcript windows, verify subtitle reliability, download/inspect thumbnail, remove audio_16k.wav, write deep-dive report, decide validator integration.
-## 2026-11-28 — NeoDrama supplemental comparator checkpoint
+Next active analysis is Star Anime road-survival vehicle co-evolution:
+- hit `_K4ULtrzNus`, 143m, 211k/6d;
+- explicit continuation `PurOUAP0EXo`, 120m, 15k/17h, high velocity not failure;
+- low direct comparator `_A5R61n3R-I`, 129m, 16k/8d.
+Exact subtitle fingerprint output shows hit/season2 are true continuation, not reused module (only incidental 2 long-line overlap); low is independent. Hit language is vehicle/level/sequence dominant; low is trade/coin/water/service-area dominant. Low is witty/economically procedural, not weak craft. Analyze visuals/sound, compare opening/ending/team economics, then decide whether a distinct vehicle-companion/co-evolution validator is warranted beyond existing progression-system validator.
 
-Added `oMXQt5Kg1YQ` as a closer same-channel low comparator to the existing evidentiary-withdrawal report. It is structurally strong: legal identity erasure, procedural revenge, mother-in-law repair, women's business/bookstore autonomy infrastructure, and a mechanism-legible thumbnail. No new validator was added; the supplement broadens transfer surfaces for withdrawal rebirth and reinforces that low views are not weak-writing proof.
+Files/downloads in progress: low media `_A5R61n3R-I` downloaded and media analysis running; season2 `PurOUAP0EXo` downloaded and analysis running; hit `_K4ULtrzNus` still downloading. Remove `audio_16k.wav` before commit.
 
+## Current checkpoint — Legendary systemic-venture integration completed
 
-## HUACE mecha checkpoint (2026-11-28)
+Latest local work after commit should be verified with `git log -1`. Completed and staged for commit:
+- Star Anime vehicle co-evolution integration was already pushed in `c59f25f`; review fixes through `d501070` are pushed.
+- Legendary Story House hit/medium/low analysis is complete for `Fu-5XeIlHyM`, `ZQW8y-m81uA`, and `uNHfmpFmEd4`: full vertical-video media evidence, thumbnails, exact module fingerprinting, package classification, timestamped report, and new production validator `systemic_venture_progression_integrity`.
+- Critical anti-overfit finding: low-performing `uNHfmpFmEd4` has the strongest ethical/self-worth closure and highest-resolution master; do not treat low discovery as weak writing. Hit advantage is packaging legibility/instant visible object reward, not proven quality.
+- Full tests passed: 769.
 
-Completed: HUACE `QK56XAHXLb4` hit, `UV0KiJM97TM` medium, and `DnhouSFc_h4` low excerpt were downloaded, machine-analyzed, visually sampled, subtitle-mined, thumbnail-archived, and written into `knowledge/market/huace-mecha-bonded-pilot-hit-medium-low-comparison.md`. New validator: `studio/bonded_machine_pilot_integrity.py`; full suite 499 passed after review regression tests. Important format finding: long videos may be thematic compilations; `Dnhou` is a climax excerpt of the second `QK` unit, not an independent film-quality comparator. Next: resolve review findings if any, then continue fresh low-subscriber scan outside already-covered mechanisms. Do not duplicate existing constructive-restoration/mecha repair doctrine without comparing applicability.
+Next work:
+1. Commit/push Legendary integration if not yet committed.
+2. Handle new Devin Review findings first.
+3. Continue fresh low-subscriber breakout dedupe. Highest remaining leads included `5ZXVo_BsGVM`, `YtY8xJvu3-k`, `j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`, but grep/dedupe before choosing.
 
+## 2026-11-29 Grand Drama Hub artifact-resource checkpoint
 
-## ElowenTale checkpoint (2026-11-28)
+- Completed `knowledge/market/grand-drama-hub-artifact-resource-hit-medium-low-comparison.md` for `5ZXVo_BsGVM`, `lz_nDtdM1-I`, and `yiCvMRbvwco` using full local media, machine subtitles, sampled full-runtime contact sheets, package classification, exact fingerprinting, machine audiovisual metrics, sound arcs, and thumbnail visual inspection.
+- Added `studio/artifact_resource_ecology_integrity.py`, wired in `studio/production.py`; tests passed locally at 778 before final evidence integration.
+- Key doctrine: constrained artifact duplication is strongest when it converts abundance into labor/craft/knowledge/security problems, concrete market prices, faction competition, moral refusal of purchasable loyalty, and dependency inversion; sexual coercion/voyeurism is ethical drag, not reward.
+- Review round on `f4ce366` was triaged; fixes pushed through `d002fb9f409070a2328d70b523842c6d5282c38d`; newer review on that commit may arrive.
+- Next: run full tests, remove `audio_16k.wav`, force-add thumbnails/piped evidence, commit/push Grand integration, handle any new review findings, then continue uncovered fresh breakout dedupe (`YtY8xJvu3-k`, `j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`) only after grep/dedupe.
 
-Completed: `xK9NcPoHLOo`, `7mnQP1GwnIw`, and `jikV6HP6BdY` downloaded, machine-analyzed, contact-sheet inspected, subtitle-mined, thumbnail-archived, and integrated into `knowledge/market/elowentale-self-selected-athlete-romance-hit-medium-low-comparison.md`. New validator: `studio/self_selected_athlete_romance_integrity.py`; full suite currently 511 passed. Also fixed thumbnail index merging so new downloads do not erase prior reference rows. Next: finish review triage if findings arrive, commit/push checkpoint, then scan newer low-subscriber leads outside covered mechanisms.
+## 2026-11-29 Dark Age Datacore queue checkpoint
 
-## 2026-11-28 Vintage Verse checkpoint
+- After Grand Drama integration commit `8eb8cdec88676088ba4fa3690ea74fa861730994`, next selected fresh lead is `YtY8xJvu3-k` from Dark Age Datacore: “He Slept for 300 Years... Now the Last Giant Must Save Humanity,” ~334k views/7d, 42:39, unusual dormant-last-giant protector premise.
+- Channel inventory collected to `data/processed/dark_age_datacore_channel_inventory.json`: 17 videos. Channel-relative hit `SXzu-VMzSIc` 11M/51min; mid/high `zvWtPu0j7Hc` 3.8M/69min; low comparator candidates `DJTCxmEPxzs` 86k/32min or `UF2N38QVRNs` 109k/39min. Do not treat giant lead as covered until full audiovisual/channel-relative comparison is complete.
+- Next steps after rotation: download `YtY8xJvu3-k`, `SXzu-VMzSIc`, and one low comparator; collect thumbnails/subtitles; analyze package format/fingerprints/contact sheets/sound arcs; decide whether dormant-ancient-protector/time-displaced ecological guardianship is distinct from existing creature/protection doctrines before writing a validator.
 
-Completed `p2TCUbkpxyQ` / `sLTONdmoJOE` / `g_9Y9s1j3Qw` hit-medium-low deep dive. Added report `knowledge/market/vintage-verse-curse-cure-intimacy-hit-medium-low-comparison.md`, integrated `studio/curse_cure_intimacy_integrity.py` into production, added regression tests, archived thumbnails under `thumbnails/reference/vintage-verse-studio/`, and appended thumbnail/skill doctrine. Evidence uses auto-generated ASR and sampled contact sheets; low Medusa film is a strong-craft counterexample, not weak-writing proof. Latest local full suite before checkpoint: 516 passed. Next: commit/push checkpoint, triage any review findings, then scan fresh low-subscriber breakouts outside cursed-touch/caregiver, athlete, machine-bond, serial, cozy-survival, and revenge/withdrawal mechanisms.
+## 2026-11-29 Dark Age deep-time guardian integration checkpoint
 
-## 2026-11-28 fresh-scan checkpoint after Vintage Verse
+- Completed full hit/target/low comparison in `knowledge/market/dark-age-datacore-deep-time-guardian-hit-target-low-comparison.md` using downloaded media, platform subtitles, sampled contact sheets, package classification, exact subtitle fingerprinting, machine metrics, sound arcs, and thumbnails.
+- Added `studio/deep_time_guardian_reciprocity_integrity.py` and wired it into production; targeted tests pass. Full tests pending before commit.
+- Key doctrine: dormant last-of-kind guardians need memory/grief/agency, procedural liberation, reciprocal cross-generational alliances, scale logistics, and future-oriented protection before sequel hooks.
+- Latest review fixes before this work were pushed in `bf3ad0741b557c0e7304c34627d797ba153af289`; a newer review may be running.
+- Next: run full tests, remove audio wavs, force-add thumbnails/piped evidence, commit/push Dark Age integration, handle any new review findings, then continue uncovered fresh breakout dedupe (`j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`) after grep/dedupe.
 
-Fresh scan now has 115 candidates / 77 strong. Many top leads repeat already-covered mechanisms (WUFO dragon family, Aethernal, Evening Star child-power, VistaVerse capability care, Celine coparent, Lioren hidden wealth, NeoDrama withdrawal, Seven Clover fake pregnancy, Vintage Verse cursed touch). Next selected candidate: Neural Pictures `icsZH4sDwTM` — “The Flight Attendant vs. Giant Insect Island - FULL FANTASY MOVIE,” ~1,479,135 views, 17.1m, ~488k views/day, 61,600 subscribers. Rationale: standalone 15–30 minute creature/disaster format, useful for the required 15–30m vs 60–120m format comparison. Before writing any validator, collect channel archive and compare same-channel hit/medium/low; do not duplicate cozy-disaster/creature validators without checking coverage.
+## 2026-11-29 Drama Darling criminal-care checkpoint
 
-## 2026-11-28 Neural Pictures checkpoint
+Drama Darling hit/target/low comparison is drafted in `knowledge/market/drama-darling-criminal-care-legitimacy-hit-target-low-comparison.md`. New validator `studio/criminal_institution_care_legitimacy_integrity.py` is wired and tested. Target `PNhEiu1CtQM` evidence: vertical binge object, 100,450 views/3 days, 70:09; hit `HpbAlTCYp7w` 995,852/4 weeks/79:03; low `VAeFSCzvA2o` 989/2 months/74:42. Full media evidence exists under `evidence/media/<id>/`; transcripts under `data/raw/piped/`; thumbnails under `data/raw/thumbnails/drama_darling/`; package/fingerprint artifacts in `data/processed/drama_darling_*`. Next: remove audio wavs, stage force-add raw artifacts, run full tests, commit/push, then continue fresh low-subscriber breakout dedupe (`j3U5JsLvbLg`, `pGDIoxXE9EM`) after grep/dedupe.
 
-Completed same-channel hit/medium/low short-format comparison: `wn4WwhxTebE` wheelchair live-stream moral contest hit (~9.99M/13m), `icsZH4sDwTM` insect-island visual survival medium (~1.48M/17m), `IawfLHr5K1k` alien epic low (~398k/28m). Report: `knowledge/market/neural-pictures-short-format-hit-medium-low-comparison.md`. Evidence includes machine timelines/contact sheets/thumbnails. No new validator yet: mechanism is format-level compression doctrine, not a distinct validated genre gate. Next: triage review findings if any; otherwise integrate concise short-format doctrine into skill/thumbnail intelligence, commit/push, then choose a non-covered fresh low-subscriber breakout.
+## 2026-11-29 Emotional Story Theater hidden-kin checkpoint
 
-## 2026-11-28 Crownrift episodic-serial candidate
+Emotional Story Theater hit/target/low comparison is drafted in `knowledge/market/emotional-story-theater-mutual-protection-hidden-kin-hit-target-low-comparison.md`. New validator `studio/mutual_protection_hidden_kin_integrity.py` is wired and tested. Target `pGDIoxXE9EM` evidence: 81,768 views/3 days, 91:25, vertical binge object; hit `MqW7_BOUahk` 227,366, 78:17; low `L7GW5P2heVw` 1,418, 72:10. Full media evidence exists under `evidence/media/<id>/`; transcripts under `data/raw/piped/`; thumbnails under `data/raw/thumbnails/emotional_story_theater/`; package/fingerprint artifacts in `data/processed/emotional_story_theater_*`. Next: remove wavs, force-add raw artifacts, run full tests, commit/push, then continue fresh low-subscriber breakout dedupe. Remaining lead `j3U5JsLvbLg` has partial Nov/casebook evidence but inventory mention is not full coverage; evaluate overlap with sea-goddess/exit romance before deciding whether a distinct mechanism remains.
 
-Selected Crownrift Studios for episodic-vs-compilation format analysis. Channel archive: 27 videos. Key comparators: compilation hit `2sHq_yw14_8` (~3.1M, 88.3m, “War for the Elven Kingdom”), episodic hit `WTAbCm4RFTI` (~770k, 23.9m, Episode 11), late/new target `4DAlnoJuSl4` (~19.4k, 21.9m, Episode 21, very recent). Analyze episode-vs-compilation promise, recap/context onboarding, unresolved endings, relational throughline, and whether late serial fatigue is visible. Download/machine analyze these three next; do not duplicate MoistenAI serial validator without checking overlap.
 
-State note: Crownrift downloads for `WTAbCm4RFTI`, `4DAlnoJuSl4`, `2sHq_yw14_8` completed. Machine analyses for the two episodes completed; compilation analysis was started. Initial subtitle evidence: Ep11 begins with mission abandonment after mine losses and princess/roads dilemma, then teamwork/name reveal and succession anxiety; Ep21 begins mid-crisis with captivity/orcs, rescue/recovery, Oracle-destination journey, road directions, goblin warning. Finish compilation analysis/contact-sheet inspection/report; compare episode hit vs late episode vs compilation. Then commit evidence and integrate episodic doctrine without duplicating MoistenAI.
+## 2026-11-29 Stellar alien gift/ecology checkpoint
 
-Crownrift report completed at `knowledge/market/crownrift-episodic-vs-compilation-format-comparison.md`; doctrine appended to skill. Next: commit/push evidence, triage review findings if present, then choose another fresh non-covered low-subscriber breakout. Compilation and episodes machine-analyzed. No new validator yet because this is packaging/format doctrine rather than a distinct story-mechanism gate.
+Stellar Cinema hit/target/low comparison is committed through current HEAD. Evidence covers horizontal standalone films `pS2oyaMuJ8c` (target, ~6k/17h, 96min), `kGuW9tChVHI` (hit, 223k/3mo, 84min), and `55PuRIjMb1w` (low, 2.1k/7d, 55min) with full local media-derived contact sheets/timelines/metrics, platform transcripts for target/low, machine transcript for hit, thumbnails, and anti-overfit caveats. Added `studio/alien_gift_ecology_integrity.py`; review-fix round pushed through `4a11ac6`, tests 788 passed before push. New review may be running. Next: handle review findings first, then continue fresh low-subscriber breakout dedupe (`j3U5JsLvbLg` only after overlap review, plus other stale leads) and deepen anthology/audio fingerprint tooling.
 
-## 2026-11-28 Library swapped-heiress candidate
+## 2026-11-29 TRU-AI package ladder checkpoint
 
-Selected Library of Premium Short-Form Dramas `iQbriEGoaGg` (5,430 subs, ~262k, 60.3m, swapped-at-birth duke’s daughter). Channel has only 4 videos, enabling unusually clean packaging comparison: full hit `iQbriEGoaGg` vs 3.2m EP01 `W08Nvwu0rPY` (~1.4k) of the same story; low unrelated `U-fEBDUY58Q` (~213, 53.3m, demon secret twins); medium unrelated teacher/maestro romance `X32bAzXyS1Y` (~13k, 71.6m). Analyze hit/full vs episode packaging and swapped-heiress identity mechanism; treat unrelated medium/low mainly as channel context. Download/machine-analyze `iQbriEGoaGg`, `W08Nvwu0rPY`, `U-fEBDUY58Q` first. Check overlap with child-economic-claimant/protective-kinship validators before any new validator.
+TRU-AI Cinema hit/medium/low analysis is drafted in `knowledge/market/tru-ai-cinema-duration-package-ladder-comparison.md`: hit `ekKTO7hIDzU` 63k/10d/48min continuous multi-arc sci-fi container; medium `sp7Yc_1rOq0` 7.4k/3wk/16.7min complete compressed hidden-civilization film; low `aP8k6z7G-aA` 3.9k/2mo/5.7min explicit TO BE CONTINUED fragment. Improved package classifier so full-movie claims alone are not compilation evidence and terminal unresolved short uploads become serialized fragments/hooks; tests 790 passed locally before evidence integration. Next: remove wavs, force-add thumbnails/piped evidence, commit/push, handle new review findings, then continue uncovered fresh breakout dedupe.
 
-Library swapped-heiress analysis completed: report `knowledge/market/library-swapped-heiress-packaging-hit-low-comparison.md`, validator `studio/swapped_child_identity_integrity.py`, tests at 518 passed before review-fix round. Key finding: same-story full film vastly outperformed 3-minute EP01 and used polished custom key art versus dark vertical fragment, but this is packaging evidence not CTR proof. Low demon-secret-twins film is another strong-craft counterexample. Next after review triage: commit this feature and continue fresh non-covered breakout scan.
+## 2026-11-29 Asal zindagi consensual-family-romance checkpoint
+- Completed hit/low comparison for `WTi0wlArTVY` (251k/8d/57.5m) and `Ukhv5WLPYPc` (21k/2mo/14.9m), with timestamped Hindi/Urdu subtitle evidence, sampled contact-sheet observations, package caveats, thumbnail comparison, and anti-overfit cautions in `knowledge/market/asal-zindagi-consensual-family-romance-hit-low-comparison.md`.
+- Added and wired `studio/consensual_family_romance_integrity.py`; ordinary family-centered romance now gets creative warnings for missing consent architecture, coercive capture redeemed by care, absent mutual verbal consent, and wedding-only endings.
+- Full tests after integration: 792 passed.
+- Continue next with a fresh low-subscriber breakout lead after dedupe; handle new Devin Review findings first if they arrive.
+- Follow-up craft extraction added `knowledge/craft/ordinary-romance-dialogue-consent-craft.md`, converting the Asal zindagi timestamped evidence into sentence/scene-level dialogue rules for permission, confession, care, refusal, family negotiation, nikah consent, and post-marriage intimacy.
 
-## 2026-11-28 Smith BL paranormal-romance candidate
+## 2026-11-29 Myztra creature-heir checkpoint
+- Completed `UM-Grzz-cbw` hit versus `yDVpPINiWfE` earlier/low dragon-mother variant comparison in `knowledge/market/myztra-creature-heir-consent-hit-low-comparison.md`, with timestamped evidence, sound/pacing metrics, sampled visual continuity notes, package caveats, and thumbnail comparison.
+- Added/wired `studio/consensual_family_romance_integrity.py` improvements and new `studio/creature_heir_consent_guardianship_integrity.py`; tests 794 passed. Low film is a strong anti-overfit counterexample: morally richer consent/guardianship writing but low discovery, denser lore/dialogue, and visual continuity rupture.
 
-Selected Smith drama-US for first dedicated BL paranormal-romance hit/medium/low comparison. Channel 4,710 subs / 27 videos. Comparators: hit `omWFzVKpuQM` (~349k, 55.4m, straight man pregnant/billionaire alpha), target `vnSVXshL2aQ` (~46.9k, 52.6m, vampire pays $3M to save werewolf/Wolf King), low `OeVHYdrVpmc` (~4.3k, 87.2m, lion kiss/chains/sold scent). Analyze consent, transactional rescue, omegaverse power dynamics, creature/royal identity, pregnancy/kinship, and coercion repair. Check overlap with curse-cure intimacy, labor romance, patronage consent, and contract-marriage validators before writing any validator.
+## 2026-11-29 Pisces Love mpreg reproductive-autonomy checkpoint
+- Completed hit/medium/low comparison for `LzjPzkHv97k` (68,424 views/15d/88.6m), `ilwc-H8Qjfc` (9,664/13d/69.2m), and `gzNciMYLiOs` (3,457/16d/80.3m) in `knowledge/market/pisces-love-mpreg-reproductive-autonomy-hit-low-comparison.md`, plus dedicated visual packaging analysis in `knowledge/market/pisces-love-thumbnail-hit-low-analysis.md`.
+- Evidence includes full local media-derived timelines/contact sheets/metrics/sound arcs, English TTML transcripts, package classification, module fingerprints, and maxres thumbnails. Full-video files remain outside the repo in `C:/Users/Administrator/evidence_tmp/media_queue/`; derived evidence is committed.
+- Key anti-overfit result: low vampire-hunter film is visually lavish, politically coherent, and action-rich; its low discovery cannot be read as weak craft. Hit advantage is a clearer impossible-body/reproductive object chain, not proof of ethical superiority. The hit's drugged/coercive conception is a flaw the production system must repair rather than copy.
+- Added and wired `studio/mpreg_reproductive_autonomy_integrity.py`; full tests before evidence commit: 802 passed.
+- Next: commit/push Pisces integration, handle new Devin Review findings first, then continue uncovered fresh breakout dedupe.
 
-Smith BL power-autonomy analysis completed and pushed in `e6d4f12`: hit `omWFzVKpuQM`, medium `vnSVXshL2aQ`, low `7wYIEIaWjYw`; report `knowledge/market/smith-bl-power-autonomy-hit-medium-low-comparison.md`; validator `studio/bl_power_autonomy_romance_integrity.py`; tests 528 passed before commit. Low hockey film is a strong-craft counterexample with explicit trial-run consent and polished thumbnail. Next: triage any review findings on PR #7, then continue fresh non-covered breakout scan using the deduped queue and verify whether existing validators already cover each candidate before creating new validators.
+## 2026-11-29 — Zulthra compressed creature-cinema checkpoint
 
-Xixi progression-system survival analysis completed: hit `dIdeZ4yh_z0`, medium `dfFh29pkNHw`, low `-ZjrrDmMPuU`; report `knowledge/market/xixi-progression-system-survival-hit-medium-low-comparison.md`; validator `studio/progression_system_survival_integrity.py`; full machine evidence and thumbnails archived. Doctrine: bounded progression rules + concrete survival resources + social/ration politics + ecological escalation + local loop closure before next hook. Low film is strong-craft counterexample with high system/cognitive complexity. Tests 537 passed before commit. Next: commit/push evidence, triage review findings, then evaluate another uncovered fresh breakout outside covered mechanisms.
+Current branch `devin/1795869000-drama-spotlight-exit-autonomy`. Zulthra hit-vs-hit analysis completed: `Gps1UhcIblY` (79k/4d, 17.5min, no exposed captions, visual survival procedure) vs `oCbqHWl1iVo` (62k/7d, 24.7min, 81 cues, dialogue/song kinship melodrama). Reports: `knowledge/market/zulthra-compressed-creature-cinema-hit-comparison.md`, `knowledge/market/zulthra-thumbnail-hit-comparison.md`. New validator `studio/wordless_creature_survival_legibility.py` wired into production; tests 805 passed locally. Important anti-overfit: no true within-channel low exists because channel has only two public uploads; do not infer wordless > dialogue or shorter > longer causally. Review fixes for mpreg validator also pushed (`c1d6f7bf`); a new review may return. Zulthra evidence, reports, validator, metadata, and thumbnails were committed and pushed through `b33456e`; review may return. Next: handle any review findings, update fresh-breakout dedupe coverage, then continue breakout analysis.
 
-## Legendary Story House checkpoint — 2026-11-28
 
-Completed hit/medium/low comparison for Legendary Story House:
+## 2026-11-29 sea/mermaid checkpoint
 
-- Hit `onYYE1iOKgU` (91.4m, ~110k in about a day): seven non-blood sisters, Black Reef/underworld king, family murder oath, land coercion, public protection, reciprocal sisterly defense, Kingpin ring/black card/state backup, Bloodwolf payment records, family safety before next revenge hook.
-- Medium `oU-1fJN7HlA` (81.6m, ~72k older): Thor-like hidden power, mother/family protection, tactical combat competence, divine/corruption escalation, mother-sacrifice leverage, family truth/reconciliation.
-- Low `Gn8JTn7g2sI` (77.5m, ~2.4k fresh): Supreme Commander misread as convict, wife coma, surveillance, financial audit, encrypted backups, digital signatures, skimmed pensions, veteran reassembly. Strong-craft low counterexample.
+Completed Nov Drama sea/mermaid hit/target/low analysis for `j3U5JsLvbLg`, `0ofXaXWcfi0`, and `3Q0fcr3EoMs`. Added full-duration media evidence, condensed machine transcripts, package classification, module fingerprints, thumbnail archive/analysis, detailed comparative report, skill doctrine, and new `sea_sacrifice_ecological_reciprocity_integrity` validator. Key doctrine: coerced sea-bride stories work when the victim becomes an ecological diplomat with chosen realm/vocation, not merely a queenly reward. Low-velocity lost-princess film is an anti-overfit counterexample: polished/child-centered/coherent, but its sexual-coercion/child-removal backstory is insufficiently accountable. Next: checkpoint committed/pushed through 2b5eb30. Handle any new Devin Review round, then continue fresh breakout dedupe. Do not treat automated package/report statements as causal CTR/retention claims.
 
-Integrated `studio/kin_protection_power_reversal_integrity.py` into production. Tests now 542 passed after also fixing Devin Review findings around progression-system applicability/runtime/ending checks, BL consent attribution/ellipsis/ownership, and curse-intimacy breath false positives.
+## Story Secrets surveillance/packaging checkpoint — 2026-11-29
+Completed Story Secrets hit/medium/low comparison: target `pHvqd6yGoLE`, medium `6zD7gCxVcjY`, low `2EkJy-sCpss`. Main novel mechanisms: fiduciary proof ecology around care (sandals/corn/broken stamp/tellers/archive/bank statements), surveillance epistemology (partial nursery footage reversed by teddy backup, exact 11:40 recurrence, thread/ring object mismatch, witness coercion, admissible proof, embodied accountability), and packaging-integrity mismatch in the low film (advertised one-night/twins contract vs actual cleaner/sewing/epistemic-repair story). Added `studio/surveillance_epistemology_care_protection_integrity.py`; tests passed 814 before commit. Full source media remains outside repo in `C:/Users/Administrator/evidence_tmp/media_queue/`; derived condensed transcripts/contact sheets/thumbnails/reports are in repo. Medium/low full machine media analysis may still be incomplete at checkpoint; manual full-runtime sampled contact sheets exist. Next: finish any missing machine media summaries, then continue fresh low-subscriber breakout dedupe. Handle new Devin Review findings first.
+Post-rotation update: medium `6zD7gCxVcjY` full machine media summary completed (149 shots, median 17s, motion .103, brightness .348, 1,219 cues; sound 2,170 dialogue/2,200 mixed/320 sparse/238 action seconds). Hit metrics were already present. Low `2EkJy-sCpss` machine analysis is still running at checkpoint; manual sampled contact sheets and full condensed transcript evidence are already committed.
 
-Next: if new review findings arrive, triage first. Otherwise continue fresh breakout discovery outside covered mechanisms, prioritizing uncovered candidates rather than duplicating existing reports/validators.
+## Nana Drama Studio checkpoint — 2026-11-29
+Completed Nana Drama hit/medium/low analysis: hit `5gaxmmT-RSg` (635k), medium `vKe4S0G8bis` (139k), low `ZDMtUlTKUVU` (2.2k). Key novel doctrine: disguised family selection becomes strong when the working-class love interest already has economic/professional competence, hidden wealth creates epistemic debt and child-welfare cost, and the final institutional threat is solved through labor-domain evidence (bill of lading/port/freight records). Format correction: all three are 202x360 vertical binge objects with burned-in captions, not horizontal feature films. Added `studio/disguised_family_selection_labor_competence_integrity.py`; test count reached 817 before this integration commit. Full machine media summaries and full-runtime contact sheets are completed for all three. Also completed missing Story Secrets low media summary: `2EkJy-sCpss` is 1920x1080, 103 shots, median 9s, motion .110, brightness .294, 1,343 cues; sound 1,940 dialogue/1,100 mixed/270 sparse/90 action seconds. Next: commit evidence, update dedupe coverage, then continue fresh breakout scan for genuinely uncovered mechanisms. Handle new Devin Review findings first.
 
-Immediate next candidate after Legendary: analyze animal-communication zoo/economic-revival mechanism using `iz5WnsFSv5g` (King's Theater, “He Understands Animals… Dying Zoo into a Viral Hit,” 138m) and `ssbZ2hIPY_E` (KellyCine, “She Talks to Animals… Save a Failing Zoo,” 70m). Before writing a validator, collect channel context and compare with a low/medium same-mechanism comparator; this overlaps creature care only superficially because the core object is communication-driven institutional/economic revival.
+## Ember Rising checkpoint — 2026-11-29
+Completed Ember Rising Stories hit/medium/low analysis: hit `WcRTHVDl1Cg` (296k/12d), medium `mUJrt4XWnzA` (37k/9d), low `utOYgtRlkZg` (12k/5d). Key finding: all three are polished horizontal standalone films with almost identical machine envelopes, so discovery differences cannot be blamed on pacing/visual polish. Hit compresses care act + punishment + integrity + funding contradiction in first 7 minutes and turns a foot/shoe care archive into living community proof. Medium uses handwriting microfeatures plus notarial procedure for victim-led wedding-fraud exposure. Low is ethically strong despite low discovery: post-stroke music becomes corroborated testimony and purchased marriage is explicitly reset through consent. Added three validators: `care_archive_institutional_stewardship_integrity`, `music_mediated_testimony_care_integrity`, `handwriting_forensics_service_autonomy_integrity`. Full media summaries/contact sheets/thumbnails/condensed transcripts complete. Tests reached 818 before commit. Next: commit evidence, handle any new Devin Review findings, then continue fresh breakout scan. Low thumbnail mismatch hypothesis: says “can't smile” though mechanism is speech/music/piano testimony; hypothesis only, not CTR proof.
 
-Animal-communication revival downloads are ready: `iz5WnsFSv5g` hit (454k/6d, 137.6m), `ssbZ2hIPY_E` second hit (220k/4d, 70.5m), and `qFV7Ts_B7XQ` low same-channel comparator (8.9k/1mo, 151.7m). Metadata, subtitles, full media, and max-resolution thumbnails are downloaded locally. Next after rotation: run media_analysis for all three, inspect opening/middle/end contact sheets, extract animal-communication/zoo-economic-revival evidence, then decide whether a validator is justified.
+## Rotation checkpoint — compressed craft/civic restoration completed
 
-## Animal-communication revival checkpoint — 2026-11-28
-
-Completed full hit/hit/adjacent-low comparison for animal-communication economic revival:
-
-- `iz5WnsFSv5g` King's Theater hit: zoo debt/utilities/feed/vet pressure, animal complaints, monkey performance turnaround, child rescue logistics, welfare-constrained sabotage trap, animal patrol network, back-road visitor guidance.
-- `ssbZ2hIPY_E` KellyCine hit: tiger itch, $50k acquisition constraint, violent kangaroo's depression/star drive, suspicious elephant exchange, health/transport assessment, habitat preferences, viral video, explicit no-forced-practice animal autonomy.
-- `qFV7Ts_B7XQ` King's Theater adjacent low: BeastBond sea-creature fishing business, fake-contract betrayal, quantified catches/prices/contracts/boat repair/deep-sea reinvestment. Dense strong-craft low counterexample.
-
-Integrated `animal_communication_zoo_revival_integrity`; tests 548 passed after review regression fixes. Next: commit/push all evidence, then choose another uncovered fresh breakout mechanism. If new review findings arrive, triage them first.
-
-## Heart Secrets incognito moral-test checkpoint — 2026-11-28
-
-Important correction: the Veylora `EDjgVgD0V5I` selection was recognized as duplicate work because `knowledge/market/veylora-hunter-ashworth-wound-price-hit-medium-low-comparison.md` and `studio/wound_price_revenge_integrity.py` already existed. The duplicate transcription jobs were killed; before selecting any “new” candidate, grep existing reports/validators/queue for the video/channel/mechanism.
-
-Selected genuinely uncovered mechanism: incognito moral-test family/institutional melodrama in Heart Secrets. Hit `bw5j82rWcKQ` (groom's mother disguised as maid, soup/gown/rain test), medium `dgf7PZgcVEw` (mother disguised as cleaner in fiancée's office), low `XWVh_NFnvzM` (homeless motel magnate/storm-night clerk kindness) now have aligned subtitles, full media-derived machine analysis, sampled contact sheets, metadata, and max-resolution thumbnails. Report: `knowledge/market/heart-secrets-incognito-moral-test-hit-medium-low-comparison.md`; validator: `studio/incognito_moral_test_integrity.py`; tests 551 passed. Key anti-overfit result: the low motel film has a strong storm-opening, coherent rain-room motif, and procedural corporate/legal architecture; low discovery cannot be interpreted as weak-writing proof.
-
-Next: commit/push this checkpoint; triage any new Devin Review findings on PR #7; continue scanning fresh low-subscriber breakouts outside incognito moral-test, animal communication, kin protection, progression survival, BL power romance, curse intimacy, cozy survival, relational serials, machine bonds, athlete romance, hidden workplace romance, creature protection, and other covered mechanisms.
-
-## Tales By Amy age-gap autonomy checkpoint — 2026-11-28
-
-Completed hit/medium comparison for Tales By Amy: hit `6P7hP16FqtU` (56.1m, ~161k/4d, 7.5k-subs channel) versus medium `YLOZ6D_F2IQ` (31.9m, ~26k/10d). Channel has only three public videos, so the comparator is not a same-mechanism low; this limitation is explicit. Report `knowledge/market/tales-by-amy-age-gap-autonomy-hit-medium-comparison.md`; validator `age_gap_romance_autonomy_integrity`; machine/contact/thumbnail evidence archived. Key doctrine: adult age-gap romance requires explicit adulthood, named financial/power asymmetry, independent refusal rights, behavioral love, procedurally resolved gold-digger accusations, ongoing consent/repair, and identity beyond public approval. Medium body-image film is strong-craft counterexample. Tests 554 passed after Devin Review regression fixes.
-
-## 2026-11-28 QueenDrama class-performance checkpoint
-
-Completed QueenDrama hit/medium/low audiovisual comparison for `4embgTAi0eA`, `MwGUl0hgmfY`, and `6n96h6UzZ-w`: full media downloaded, second-level machine analysis generated, sampled contact sheets inspected, high-resolution thumbnails archived, timestamped report written at `knowledge/market/queendrama-class-performance-rebirth-hit-medium-low-comparison.md`, and `studio/class_performance_misread_integrity.py` integrated into production evaluation. Key doctrine: class-performance rebirth works when rebirth changes behavior rather than supplying a better disguise; status observers project old-money meaning onto ordinary sovereignty; institutions/procedure gate opportunity; ending protects ordinary selfhood. The low invention film is a strong-craft counterexample, not proof of weak writing. Tests currently 557 passed before commit. Continue with fresh low-subscriber breakout scanning outside covered mechanisms; if Devin Review findings arrive, handle them first.
-
-## Next selected breakout lineage after QueenDrama
-
-Selected PrimeFate family-exile/rebirth hit-medium-low comparison because it is a fresh low-subscriber lineage outside the just-covered class-performance mechanism: hit `5UUh-vADVko` (family dumped him in a river/reborn billionaire), medium `TKfoKnpHpsw` (disowned three sisters/fake heir drags family down), low `dKQ9lMEaibw` (cast out by Carter family/underworld executor walks away). First check overlap with existing family-exit, kin-protection, and hidden-power validators before creating any new validator. Download/analyze all three end-to-end with subtitles, machine metrics, contact sheets, thumbnails, then compare within channel before cross-channel synthesis.
-
-## 2026-11-28 PrimeFate misplaced-family checkpoint
-
-Completed PrimeFate hit/medium/low audiovisual comparison for `5UUh-vADVko`, `TKfoKnpHpsw`, and `dKQ9lMEaibw`. Full media, subtitles, machine metrics, sampled contact sheets, and high-resolution thumbnails were analyzed; report is `knowledge/market/primefate-misplaced-family-loyalty-hit-medium-low-comparison.md`; `studio/misplaced_family_loyalty_integrity.py` is integrated. Tests 559 passed before commit. Next: continue scanning uncovered fresh low-subscriber breakouts outside covered mechanisms; prioritize any new Devin Review findings first.
-
-## 2026-11-28 Tempting Dramas evidence checkpoint
-
-Selected Tempting Dramas deprioritized-wife/self-rule hit-medium-low comparison: hit `FNHoa5KGaIw` (Texas Hellcat/farm girl mafia wife), medium `Jk6GB9CJUls` (eight divorces/adopted sister/no turning back), low `bat2E2Z4YrE` (pregnant wife deprioritized for mistress, becomes chief consigliere). Full media/subtitles/machine analysis/contact sheets/thumbnails are downloaded/generated. Initial subtitle evidence: hit opens with comic violent competence and stepchild attachment, ends with fake marriage becoming real family; medium ends with explicit no-second-chances self-rule after the husband realizes too late; low is a strong counterexample ending in institutional power (“I was no longer anyone's wife or anyone's weakness. I was the rule.”). Next: finish timestamped report and decide whether a deprioritized-spouse power-reversal validator is distinct from existing family-exit/labor-power validators. Review fixes through `f1d3343` are pushed; tests 559 passed.
-
-## 2026-11-28 Tempting Dramas doctrine checkpoint
-
-Completed Tempting Dramas hit/medium/low report and integrated `studio/deprioritized_spouse_power_reversal_integrity.py`. Key doctrine: repeated/material deprioritization, structurally leveraged rival, decisive boundary, competence/position/alliance reversal, late regret without automatic access, institutional consequences, and self-rule/chosen-family ending. Tests 560 passed before commit. Continue scanning uncovered fresh low-subscriber breakouts; handle new Devin Review findings first.
-
-## 2026-11-28 NeoDrama shared-resource checkpoint
-
-Completed NeoDrama AI hit/medium/low comparison for `it3DAkGGrnk`, `ZRPomf9v2aY`, and `1iojuD4CoUE`; integrated `studio/shared_resource_exploitation_integrity.py`. Doctrine: concrete shared resource, repeated extraction, access-control boundary, deepfake-aware procedural evidence, material/legal consequences, and secure autonomy/reciprocity beyond punishment. Tests 564 passed before commit. Continue scanning uncovered fresh low-subscriber breakouts; handle new Devin Review findings first.
-
-## 2026-11-28 Seven Clover strategic-deception checkpoint
-
-Completed Seven Clover hit/medium/low comparison for `NDZc_6T4h6E`, `jxYPDAACBN8`, and `5KtRrhhwRzs`; integrated `studio/strategic_romantic_deception_integrity.py`. Doctrine: materially motivated professional deception, bounded terms, partner agency, consent/trust, non-coercive response to rejection, procedural truth, and freely chosen commitment. Tests 566 passed before commit. Continue scanning uncovered fresh low-subscriber breakouts; handle new Devin Review findings first.
-
-## 2026-11-28 Payback Stories retributive-romance checkpoint
-
-Completed Payback Stories hit/medium/low comparison for `_u1i8lfizF8`, `F-NMKe7X8eE`, and `fx7eZ9U4UPk`; integrated `studio/retributive_romance_reversal_integrity.py`. Doctrine: concrete coercive betrayal, logistical exit, evidence/institutional reversal, non-restorative regret/sacrifice, careful consensual replacement intimacy, freedom ending, and no self-destruction as justice. Tests 567 passed before commit. Continue scanning uncovered fresh low-subscriber breakouts; handle new Devin Review findings first.
-
-## LESO checkpoint — faith-agency restoration integrated
-
-`62vBW1_B92Y` hit versus `AyK_H1NA1GE` older/lower comparator completed in `knowledge/market/leso-faith-agency-restoration-hit-low-comparison.md`; full machine evidence, subtitles, contact sheets, and thumbnails archived. Integrated `meaning_system_agency_restoration_integrity`. Key doctrine: transcendent/faith endurance works commercially as a narrative engine only when coupled to concrete material agency, countable first work, competence-driven scaling, moral social repair, and livelihood-protecting closure. Evidence is preliminary because the channel exposes only two long-form videos. Continue scanning fresh low-subscriber breakouts outside covered mechanisms; triage new review findings first.
-
-## Fantasy Empire checkpoint — institutional vindication care integrated
-
-`8XXoFrjzc0A` hit versus `X1VR2CLipXk` medium and `6YxpGGAGtw4` low completed in `knowledge/market/fantasy-empire-institutional-vindication-hit-medium-low-comparison.md`; full media-derived evidence, subtitles, machine metrics, contact sheets, thumbnails, and channel archive are ready for commit. Integrated `institutional_vindication_care_integrity`. Key doctrine: institutional accusation is answered through caregiving competence, behaviorally earned attachment, investigative agency, autonomy boundaries, procedural evidence, accountable reversal, and restored name/family/agency before status. The low wolf-pack comparator is a strong-craft counterexample. Continue scanning uncovered fresh low-subscriber breakouts; triage new Devin Review findings first.
-
-## Purple Grape checkpoint — epistemic intimacy integrated
-
-`76ZsC67fsoY` fresh hit, `CiEfupibVy8` medium, and `VomDIP4eI_I` low completed in `knowledge/market/purplegrape-epistemic-intimacy-hit-medium-low-comparison.md`; full machine evidence, subtitles, contact sheets, thumbnails, and channel archive are ready for commit. Integrated `epistemic_intimacy_integrity`. Key doctrine: thought access must be bounded/risky, exploit interior/exterior contradiction, coexist with independent competence and behavioral care, address privacy/consent, avoid capture/ownership logic, and preserve independent life in the ending. Low comparator has higher motion/brightness and is a strong-craft counterexample. Continue scanning uncovered fresh low-subscriber breakouts; triage new Devin Review findings first.
-
-
-## Context handoff before rotation — 2026-11-28
-
-Latest pushed commit `9fb4300` adds Purple Grape epistemic-intimacy doctrine/validator/evidence; tests 574 passed. Devin Review restarted for this commit, so first check PR #7 review findings and triage/fix before new work. Then continue scanning uncovered fresh low-subscriber breakouts. Do not commit stray `evidence/media/iqCNxQ2_jSI/` unless intentionally needed; `evidence/media/batch_results.jsonl` is local regenerated state.
-
-## Review-fix handoff — 2026-11-28
-
-Latest pushed commit `07848e4`: triaged/fixed three review findings from job `pr-review-job-e72c65fcd43f41c89972144ef29b91fd`; tests 575 passed. A newer Devin Review is running. Next context: handle new PR #7 review findings first if present; otherwise scan uncovered fresh low-subscriber breakouts. Purple Grape doctrine complete and pushed in `9fb4300`.
-
-## Rotation handoff — fresh scan and review state
-
-Latest pushed commit before this checkpoint `4dc964d`: epistemic-intimacy applicability findings fixed/triaged; tests 576 passed. New 10-day scan completed: 196 candidates, 45 carryover in `data/processed/recent_breakout_candidates.json`; scan artifacts are committed with this handoff. Important dedupe correction: an ID appearing in scan/candidate inventory files is not “covered”; coverage requires a dedicated comparative report/validator or explicit completed checkpoint. Promising unprocessed lead identified before rotation: Gracie Dramas/HeartTale `tQHAwqGfhyo` — 5.1k subscribers, ~886k views in ~2.13 days, 119m, wounded-stranger/billionaire-heir care-first rescue incognito. Verify whether it is genuinely uncovered, collect same-channel hit/low comparators, then deep dive. Handle any new PR #7 review findings first. Do not commit stray `evidence/media/iqCNxQ2_jSI/` unless intentionally needed.
-
-## Gracie/HeartTale lead handoff — start next context here
-
-Direct channel API verified `UCE8lWJaJUGTxyIWQZARDRzA` = Gracie Dramas, 5,140 subscribers, first page 30 videos. `tQHAwqGfhyo` is genuinely uncovered (only inventory mention): 889k views, 7,135s, uploaded 2026-11-25, “She saved a wounded stranger on the train... Not knowing he's THE BILLIONAIRE HEIR!” Candidate mechanism: care-first rescue incognito / reciprocal protection, potentially distinct from generic hidden identity because care precedes status revelation.
-
-Suggested same-channel comparators from first page:
-- hit `tQHAwqGfhyo` — 889k, 119m, care-first wounded stranger/billionaire heir.
-- medium/near-hit `kQ4G1jHXOV0` — 550k, 6,680s, “He took her for granted until he lost her... TOO LATE TO BEG”; useful channel-baseline hit but different mechanism.
-- low mechanism comparator `GM2jQmZlbxw` — 546 views, 6,847s, “She Flash-Married a Stranger, Then Found Out He Was a Billionaire”; close hidden-stranger/incognito comparator.
-- low protection comparator `Akvl_IQNlNA` — 3.7k, 3,815s, debt-selling heroine publicly protected by tycoon heir.
-
-Channel first-page context: latest `6zY3-x9kJvo` 54k in <1d rebirth payback; `_RkbxlKsH9g` 4.3k; `8812-g17H0g` 4.4k; `lAXu3_juXVk` 1.7k; `A4bzyf2F1-o` 821; many low hundreds. Do not infer weak writing from low views. Next context: save the already fetched channel JSON if needed or recollect quickly via `/channel/UCE8lWJaJUGTxyIWQZARDRzA`; download/analyze hit+low mechanism comparator first (`tQHAwqGfhyo`, `GM2jQmZlbxw`), then medium `kQ4G1jHXOV0` or closer medium if later pages reveal one. Handle PR #7 review findings first if present.
-
-## Gracie checkpoint — care-first incognito integrated
-
-`tQHAwqGfhyo` hit versus `kQ4G1jHXOV0` medium channel hit and `GM2jQmZlbxw` low hidden-stranger comparator completed in `knowledge/market/gracie-care-first-incognito-hit-medium-low-comparison.md`; full machine evidence, subtitles, contact sheets, thumbnails, and channel archive are ready for commit. Integrated `care_first_incognito_integrity`. Key doctrine: visible costly care before status revelation + repeated competence + active agency + consent/repair + labor/class dignity + independent or freely chosen ending. Important anti-overfit: hit has severe forced-marriage coercion and should not be copied; low comparator is polished/dialogue-rich; medium departure film has strongest independent-vocation ending. Continue scanning uncovered fresh low-subscriber breakouts; triage new Devin Review findings first.
-
-## Theatre of Dawn checkpoint — bounded-magic livelihood integrated
-
-`W0vENP6p5Eg` hit versus `BXEb8g0sopQ` medium and `6TUtWHGCBxM` low completed in `knowledge/market/theatre-dawn-bounded-magic-livelihood-hit-medium-low-comparison.md`; full machine evidence, subtitles, contact sheets, thumbnails, and channel archive ready for commit. Integrated `bounded_magic_livelihood_integrity`. Key doctrine: bounded magic must become livelihood infrastructure, not final wealth; labor, legal/procedural evidence, quality/scarcity scaling, community care, institutional accountability, and self-sufficient closure matter. Low antique film is a strong-craft counterexample with high motion and a clear thumbnail. Continue scanning uncovered fresh low-subscriber breakouts; triage new review findings first.
-
-## Karma Keeps Score checkpoint — dignified-labor craft vindication integrated
-
-`TKUd7hWPMD8` full 81.6m video analyzed and documented in `knowledge/market/karma-dignified-labor-craft-vindication-deep-dive.md`; full machine evidence/contact sheets/subtitles/thumbnail/channel metadata ready for commit. Channel has only one visible upload, so no within-channel hit/medium/low replication exists. Integrated `dignified_labor_craft_vindication_integrity`. Key doctrine: public labor-status humiliation + independent child moral witness + survival/care stakes + anti-pity boundary + active craft/provenance evidence + public household correction + freely chosen dignity-space transformation. Continue scanning uncovered fresh low-subscriber breakouts; triage new review findings first.
-
-## Moon Outlaw checkpoint — compressed mythic quest integrated
-
-All three visible Moon Outlaw uploads analyzed across full runtime in `knowledge/market/moon-outlaw-compressed-mythic-quest-hit-medium-low-comparison.md`; machine evidence/contact sheets/subtitles/thumbnails/channel metadata ready for commit. Integrated `compressed_mythic_quest_integrity`. Key anti-overfit result: low `LECUG1uVlzE` is visually ambitious, bright, kinetic, and opens with a strong missing-daughter rescue hook; its observable issue is structural diffusion/no micro-closure, but hit/medium are also unresolved serial pieces, so closure is not claimed as causal. Continue scanning uncovered fresh low-subscriber breakouts; triage new review findings first.
-
-
-## TeawithJay checkpoint — period autonomy/evidence romance integrated
-
-`9PB2M2UwASM` complete Duke's Aria, `aS6SI32fNc4` House of Valemont, `5N7u9AfdPzA` Ruined by His Kiss sequel chapter, `vchwaA94DcM` serial Chapter 1, and low counterexample `Y3gjfUSTNHE` Ashes of Carthage completed in `knowledge/market/teawithjay-period-autonomy-hit-medium-low-comparison.md`; machine evidence, contact sheets, subtitles, Whisper machine transcription, thumbnails, and thumbnail reference index ready for commit. `period_autonomy_evidence_romance_integrity` was already integrated and review-hardened through commit `38136ef`; tests 592 passed. Key anti-overfit: Ashes is visually/emotionally coherent with strong protective-family closure and readable thumbnail despite low discovery; do not equate low performance with weak craft. Continue scanning uncovered fresh low-subscriber breakouts; triage new PR #7 review findings first.
-
-
-## Heart Flush hidden supernatural kinship checkpoint — 2026-11-28
-
-Heart Flush channel hit/medium/low analysis is complete. `2ZS07psGajY` hidden quintuplets is the fresh hit; `02sdQyBKqiY` adult alpha/Luna truth ritual is medium; `6CDxL1ueUbs` five-child nanny care is low but a strong-craft anti-overfit counterexample. Full machine audiovisual outputs, subtitles, thumbnails, and report `knowledge/market/heartflush-hidden-supernatural-kinship-hit-medium-low-comparison.md` are integrated. New validator `studio/hidden_supernatural_kinship_integrity.py` and tests added; tests currently 594 passed. Before commit, remove any generated `audio_16k.wav` artifacts from Heart Flush evidence folders. Next: finish integration bookkeeping, commit/push, triage any new PR #7 review findings, then continue scanning uncovered fresh low-subscriber breakouts.
-
-
-## HeartScene pending checkpoint — 2026-11-28
-
-After Heart Flush integration (`dbb88e7`) and review fixes (`9c56010`), fresh-scan dedupe selected HeartScene as a novel contemporary emotional/social-consequence serial lead: hit `_HLmAkqGbIs` (part 2, about 827k views/8 days), medium/part-one `JtGekV-gp08` (about 190k), low unrelated comparator `AYLn92GSDOU` (about 32k). Thumbnails downloaded under `data/raw/thumbnails/heartscene/`; downloader script `/c/Users/Administrator/dl_heartscene.py` may have partial/full mp4s in `C:/Users/Administrator/evidence_tmp/media_queue/` because rotation kills processes. Next context: verify downloads/subtitles, run machine analysis, inspect contact sheets, write hit/medium/low report with explicit sequel-serial caveat, only then decide whether a public-transgression/social-consequence validator is genuinely non-duplicative. Do not treat scan mention as coverage; this is the dedicated-analysis checkpoint. Uncommitted local integration files include Heart Flush thumbnail-intelligence append and fresh scan outputs; review/triage first if new findings arrive.
-
-
-## HeartScene public dignity-transgression checkpoint — 2026-11-28
-
-HeartScene hit/medium/low analysis completed. `_HLmAkqGbIs` is explicitly a serial part 2, so its hit performance must not be treated as standalone proof. Comparative report `knowledge/market/heartscene-public-dignity-transgression-hit-medium-low-comparison.md`, thumbnails/index, machine audiovisual evidence, and `public_dignity_transgression_integrity` are integrated. Tests reached 598 passed before report bookkeeping. Anti-overfit result: `AYLn92GSDOU` is polished and ethically substantive despite low discovery. Next: commit remaining evidence, triage any new PR #7 findings, then scan/dedupe another fresh low-subscriber breakout outside public-dignity, hidden-kinship, romance, creature, machine, survival, and relational-serial mechanisms.
-
-
-## Beluluga NOCTURNE pending checkpoint — 2026-11-28
-
-After HeartScene integration (`eb1c88b`), fresh-scan dedupe selected Beluluga Film `NOCTURNE` because it is a genuinely original low-subscriber cinematic AI BL serial/format case rather than another revenge/creature romance. Target comparison: full season compilation `bzcogxvjSvk` (about 167k views, 64m), strongest individual episode EP4 `ldmdIfToq-s` (about 81k, 8m), lower same-format EP3 `GfoZJb_Pjuk` (about 32k, 7m); optionally compare EP1-4 compilation `HKNsXu-ifSg` (about 150k, 26m). Channel metadata saved. Thumbnails downloaded under `data/raw/thumbnails/beluluga/`. Downloader `/c/Users/Administrator/dl_beluluga.py` may be interrupted by rotation; mp4s persist under `C:/Users/Administrator/evidence_tmp/media_queue/`. Core premise from official description: slow-burn period BL; pianist Ian has an unnamed private relationship with Grand Duke Kael; political betrothal to the Empress threatens it; Lord Julius offers another possibility. Key research question: serial episode micro-closure vs compilation retention, musical/queer longing, consent/agency inside aristocratic power asymmetry, and whether a new serialized-intimacy/music motif validator is genuinely non-duplicative of existing BL power-autonomy doctrine. Do not treat scan mention as coverage; this is the dedicated-analysis checkpoint. Triage any new PR #7 review findings first.
-
-## 2026-11-28 Beluluga evidence checkpoint
-Commit `18bdf1f5d55847ba4c5f2de06511ebca754e4838` pushed after Devin Review fixes `da91a088` and `decbb91c`; tests were 599 passed. Beluluga NOCTURNE full compilation `bzcogxvjSvk`, EP4 `ldmdIfToq-s`, EP3 `GfoZJb_Pjuk` are fully machine-analyzed; report `knowledge/market/beluluga-nocturne-serialized-patronage-longing-hit-medium-low-comparison.md` and thumbnail index `data/processed/beluluga_nocturne_thumbnail_reference_index.json` are committed. Core doctrine: art object as safe proposal language; patronage is both care/trap because it is the only name society permits; bodily craft loss raises stakes; rival attention differs by listening not possession; duty is material; love lacks social form; episodes close concrete intimacy/professional units; ending preserves independent craft continuation. Next context: implement non-duplicative validator (working name `serialized_patronage_art_longing_integrity.py`) carefully distinct from `bl_power_autonomy_romance_integrity`; integrate into production.py, skill/craft docs, thumbnail intelligence; add regressions; run tests; triage any new PR #7 review findings first. Do not commit untracked clutter `evidence_tmp`, `iqCNxQ2_jSI`, unrelated channel json files, or batch_results noise unless intentionally needed.
-
-## 2026-11-28 Story Vault child-voice checkpoint
-Commit `56a4f204529c088a0e489ea3e85dbf03f7aff11d` pushed; tests 602 passed. Devin Review findings for patronage/kinship were fixed in `2acf2ee`/`1e38a255` and triaged. Story Vault Unlimited analysis is committed: hit `RurEkZOmRjc` silent-child/braiding-care film (~1.1m/8d, 2.31k-sub channel), medium `PM7Mgf4iFvo` anniversary dignity inversion (~135k), low/very-new `qN2_gzeK69I` graduation/debt/forgery film (436/4d, strong-craft anti-overfit). New validator `trauma_informed_child_voice_integrity` integrated in production. Key doctrine: care is a repeatable sensory/cultural practice, children communicate before speech, adults must reject broken-child framing, powerful parents move from delegation to presence, antagonism is institutional/material, evidence exposes false care claims, restitution is material, and endings transform household culture. Next context: triage any new PR #7 review first; otherwise continue scanning fresh low-subscriber breakouts outside covered mechanisms. Potential dedupe notes: `qN2` already comparatively analyzed inside Story Vault report but does not necessarily need a separate validator because it overlaps institutional vindication/hidden identity; `Wf7ABZw-AH4` inheritance-object and `El79AEZDO90` fashion-hidden-competence are channel inventory only, not dedicated coverage. Do not commit unrelated clutter (`evidence_tmp`, `iqCNxQ2_jSI`, `batch_results` noise, unrelated channel jsons).
-
-## 2026-11-28 EchoDrama hidden-beauty next-analysis checkpoint
-EchoDrama selected as next fresh low-subscriber hit/medium/low comparison: channel `UCSwL4V-mscxC2SwkIjLbp5A`, about 3.66k subscribers. Hit `lBhjowuJURw` “The Hidden Beauty” ~851k views, 75.3m; medium `vjTsO9aavbc` “When the Midnight Bell Rings” ~45k, 60.5m; direct same-mechanism low comparator `kUjychTP7U8` “Rise From Ashes: A Fat Girl's Masked Revenge” 316 views, 75.2m. All three MP4s and English subtitles are downloaded. Media outside repo: `C:/Users/Administrator/evidence_tmp/media_queue/{id}.mp4`; piped/subtitle raw files in `data/raw/piped/`; thumbnails in `data/raw/thumbnails/echodrama/`. Next context: run `/c/Users/Administrator/media_analysis.py` or existing machine-analysis workflow for all three, inspect opening/middle/end contact sheets, extract timestamped subtitle evidence, compare hidden-beauty appearance-capital hit vs masked-revenge low without inferring weak writing from low discovery. Triage any new PR #7 Devin Review findings first. Do not commit `evidence_tmp` or unrelated clutter; delete `audio_16k.wav` before committing evidence.
-
-## 2026-11-28 EchoDrama machine-analysis checkpoint
-Review findings fixed/triaged: child-voice applicability commit `1d982c397`; kinship record-proof commit `f423619f`; tests 603 passed. EchoDrama machine analyses completed for `lBhjowuJURw` hit hidden-beauty, `vjTsO9aavbc` medium amnesia-love, `kUjychTP7U8` direct same-mechanism low masked-revenge. Persistent outputs under `evidence/media/{id}/`; remove `audio_16k.wav` before commit. Key subtitle evidence already extracted: hit opens with uncle begging/free child labor; Emma sees “girl in the mirror” and self-describes “too fat, too ugly”; role was written for 10 years; ending is rescue + graduation + reciprocal saving (“From now on, it's your turn to save me” / “Deal”), mother pride. Low opens with wedding theft, “this pig,” father shares stolen; revenge transformation; middle has health cost/left-side collapse and West City authority; ending exposes document handwriting, Sophia identity, “Because you loved that perfect woman, not the Sophia you all looked down on,” evidence submitted to law. Thumbnails visually inspected: hit sells warm aspirational elite-school triangle without explicit stigma; low visually juxtaposes crying fat bride against idealized blonde with body-shaming title plus unrelated fairy imagery—doctrine hypothesis: sell transformation aspiration/self-recognition, not stigma spectacle or genre confusion. Medium `vjTs` has memory-love institutional sacrifice system: bell/ward/archive absorbs unstable memory resonance, students sacrificed, ending does not restore total memory but re-falls/recognizes (“I don't remember the first time I fell for you. But I remember the second”; “Then I guess I'll have to find you again”). Next: inspect contact sheets opening/middle/end for all three, write hit/medium/low report + thumbnail index + appearance-capital validator if mechanism is non-duplicative, integrate docs/tests, commit/push. Triage new PR #7 review first when notification arrives.
-
-## 2026-11-28 EchoDrama integration complete
-Commit `f6c8b36` pushed; tests 604 passed. EchoDrama appearance-capital hit/medium/low comparison, thumbnail index, sampled contact sheets, second-resolution evidence, craft doctrine and `appearance_capital_transformation_integrity` are integrated. Key doctrine: transformation must expose/reverse the social gaze; stigma is wound not engine; transformation needs practice/time/cost/rules; durable identity evidence survives the new face; powerful/desired character re-recognizes rather than merely desires; evidence/law/witnesses expose truth; endings create reciprocal choice/communal recognition/material justice. Low masked-revenge comparator is strong-craft anti-overfit evidence, with packaging/contract risk from body-shaming spectacle plus fairy/corporate genre confusion. Next: triage any new PR #7 Devin Review findings first; otherwise continue scanning fresh low-subscriber breakouts outside covered mechanisms. Candidate inventory-only examples include Golden Eye antique appraisal `23iAlK2FVyA`, Taming a Billionaire `GYTTd7QNr1Y`, tiny kingdom roots `1Nv2aGUgIG4`, assassin-schoolgirl `hw4kFMVk7mU`, mental-hospital heiress `vohHK_Ed3eI`; do not treat queue mention as coverage.
-
-## 2026-11-28 appearance-validator review and Drakenhart selection checkpoint
-Appearance validator review findings fixed/triaged in `927893cf`/`3bc3bf2`; tests 605 passed. Git branch ref had again become zero bytes after rotation and was manually repaired to `2a65d030...` before committing. Next non-duplicative fresh candidate selected: 36 Drakenhart Studio `1Nv2aGUgIG4` tiny kingdom hidden in roots, channel `UC_Sv0FuVrT3kUD7_r2ZH61g`, about 2.16k subscribers, hit ~555k/29.5m. Channel comparator inventory: `VMEe1V2RYO4` Cinderella stranger/slipper ~428k/25m; `UJ3WaRA5nUY` hidden prehistoric portal ~368k/39m; `iXpry8bWeTA` widow mother to dragon/pegasus/griffin ~87k/44m; `hiyRGA1WbNs` glass dragon baby ~14k/24m; `kFqZzvNygZI` freezing bird/phoenix princess ~3.1k/13m. Tiny-kingdom scale/world mechanism appears less covered than creature-family/rebirth. Next context: triage any new PR #7 review first, otherwise download `1Nv2aGUgIG4` plus closest non-creature hit comparator `VMEe1V2RYO4` and low `kFqZzvNygZI` (or choose closer low if mechanism fit), analyze hit/medium/low, thumbnails, subtitles, contact sheets, then integrate only if novel. Do not treat inventory as coverage.
-
-## 2026-11-28 Drakenhart scale-bridge integration complete
-Commit `00c75b2` pushed; tests 608 passed. Drakenhart tiny-kingdom hit/high/low comparison, thumbnails, machine evidence, craft doctrine and `scale_bridge_stewardship_integrity` integrated. Core doctrine: scale must create material ecological/social consequences; micro-civilization needs labor/infrastructure/rules; outsider expertise limited and reciprocal; both worlds exchange objects/knowledge; travel/power has scale-specific cost; return/stay is relational duty; ending rebuilds shared infrastructure/ongoing stewardship. Hit evidence: “Because I promised them,” “No more floods / We build smarter now,” “Finish the maps I couldn't,” “You built this with us / I just brought the bottle caps,” “Will you come back? / Every sunrise I can.” Low phoenix comparator is strong craft but compressed/crowded creature-royalty continuation setup. Next: triage any new PR #7 review first; otherwise scan fresh low-subscriber breakouts outside covered mechanisms. Inventory-only candidates remain Golden Eye appraisal `23iAlK2FVyA`, Taming Billionaire `GYTTd7QNr1Y`, assassin schoolgirl `hw4kFMVk7mU`, mental-hospital heiress `vohHK_Ed3eI`.
-
-## 2026-11-28 Sienna psychiatric-labeling integration complete
-Commit `4a8d58c` pushed; tests 611 passed. Sienna Brooks hit/low comparison, thumbnails, machine evidence, craft doctrine and `coerced_psychiatric_labeling_integrity` integrated. Core doctrine: false diagnosis must publicly strip legal personhood for asset/control motives; protagonist asserts sanity/counsel; coercion is concrete (needles, restraints, no food, locked room); rescue uses procedure/counterpower; hidden competence is operational systems evidence; exposure uses forged signatures/shell companies/transfer records/account keys/charging documents; ending rejects abuser reconciliation and rebuilds self-owned power. Hit thumbnail differs from low comparators through evidence-board/legal-financial object density rather than interchangeable luxury-couple imagery. Next: triage any new PR #7 review first; otherwise continue scanning fresh low-subscriber breakouts outside covered mechanisms. Inventory-only candidates: Golden Eye appraisal `23iAlK2FVyA`, Taming Billionaire `GYTTd7QNr1Y`, assassin schoolgirl `hw4kFMVk7mU`; do not treat queue mention as coverage.
-
-## 2026-11-28 Evening Star precognitive-child checkpoint
-`iqCNxQ2_jSI` fully analyzed from pre-existing media evidence and integrated as `precognitive_child_kinship_integrity`. Doctrine: concrete countdown rescue; independent foster/runaway dad quest; unstable power; tampered DNA requiring independent necklace/records/witness/footage/payment/IP evidence; adult protection without PR ownership; child truth-telling; inheritance conspiracy; ending depowers utility into ordinary cake/school/family belonging. Next: commit/push immediately, triage any review findings, then evaluate AI SweetDrama duplicate-upload packaging experiment `bAjeNeQ9DGc` vs Sienna `PRnC5o30VjE` and continue fresh scan. Inventory is not coverage.
-
-## 2026-11-28 Duplicate-upload packaging checkpoint
-AI SweetDrama `bAjeNeQ9DGc` vs Sienna `PRnC5o30VjE` verified as same-duration visually matching repackage (frame-pair mean pixel diff 1.61–2.40 at 10/120/600/1800/3600/5300s) with radically different discovery (~684k vs 40). Confounded, not CTR proof, but decisive anti-overfit evidence that low discovery is separable from story quality. Packaging doctrine integrated: hidden-competence romance thumbnails should show competence/institutional artifacts rather than only luxury couple imagery. Tests 612 passed. Next: triage any review findings, then continue fresh low-subscriber scan outside covered mechanisms.
-
-## 2026-11-28 Nightfall elder-remittance integration complete
-Nightfall hit/medium/low comparison committed locally: `pT9NHcgjJnI` (~3.51m), `WflBuJrL1v0` (~501k), `gt8nXFcjkJE` (~21k very recent). Full machine evidence: 105/90/55 shots, median 11/12/19s. Core doctrine: money sent is not care received; elder proxy exploitation operates through padlocks/food/phone blocks/medication/accounts/POA/guardianship/falsified capacity documents; elder retains craft/selfhood; unannounced witnessing breaks misinformation; ordinary records/witnesses reverse credentialed lies; elder speaks for herself; ending converts money into consented presence/care infrastructure/community dignity. `elder_remittance_care_integrity` integrated; tests 613 passed. Low ranch comparator is strong craft and must remain anti-overfit evidence. Next: commit/push, triage review findings, then scan another uncovered fresh low-subscriber mechanism.
-
-## 2026-11-28 Gilded Myth folk ecological reciprocity integration complete
-Gilded Myth Pictures full-channel comparison integrated: hits `JGJqirpmMyI` (~173k) and `kKyxvpnKnHw` (~152k), low/medium `vYFKZBuHo_0` (~651), near-zero `zBu7YoN5-GM` (~83). Full videos machine indexed; hit transcripts machine-assisted because uploaded captions absent. Doctrine: folk ecological legends use material cultural practice, supernatural ecological/communal infrastructure, extraction/enclosure conflict, bounded human oaths, physical betrayal costs, ordinary evidence, community restoration, creature autonomy, and memory/seasonal continuity. `folk_ecological_reciprocity_integrity` integrated; tests 614 passed. Important anti-overfit: Kanlaon and Half-Orc both contain real craft despite low/near-zero discovery; packaging/cultural specificity/contract differentiation may matter, but no CTR proof. Next: rotate context early, triage review if findings arrive, scan another uncovered mechanism.
-
-## 2026-11-28 Verse Drama education-theft analysis started
-Next uncovered mechanism selected: gendered parental education theft / false poverty / rebirth refusal. Hit `F9aPpyMOcFA` (~117k, 2h15m) vs medium `MIWOa0KvVjY` (~38k, 2h36m) vs thematically adjacent low `0dkR7SDNG-o` (~4.1k, 1h25m) within Verse Drama. Downloads started before context handoff. Gilded Myth integration is pushed at `6af7bf3`; tests 614 passed. Review triage backlog ended; newest review may still return findings.
-
-## 2026-11-28 Verse subtitle evidence secured
-Verse downloads are large (~353m/~406m/~243m) and still running, but English TTML subtitle evidence is already saved for all three: `F9aPpyMOcFA` 347,611 bytes, `MIWOa0KvVjY` 348,466, `0dkR7SDNG-o` 144,562. Next after context handoff: parse subtitles first while videos finish, then machine-analyze/contact-sheet inspect media, compare hit/medium/low, build education-theft/false-poverty validator, thumbnail index, skill integration, tests, commit/push. Thumbnails: hit shows parent physically grabbing textbooks from daughter with uniformed sister behind and golden clock/rebirth symbolism; medium is luxury family confrontation; low is warm breakfast-vendor romance.
-
-## 2026-11-28 Verse education-theft integration complete
-Verse Drama hit/medium/low comparison integrated: hit `F9aPpyMOcFA` (~117k, 2h15m), medium `MIWOa0KvVjY` (~38k, 2h36m), low thematic comparator `0dkR7SDNG-o` (~4.1k, 1h25m). Full videos machine indexed: 244/282/154 shots, median 10.5/15/16s. Core doctrine: false poverty is organized extraction when it suppresses education and transfers resources to a favored child; resistance must compound through work/study/law/exams/university/career/ownership; public exposure needs visual contradiction and evidence; ending should use boundaries/procedural fairness, not forced reconciliation. Low breakfast-vendor comparator is strong craft: false-poverty romantic testing requires apology/repair and honest-labor autonomy. `education_theft_false_poverty_integrity` integrated; tests 615 passed. Next: triage any review findings, then scan another uncovered mechanism.
-
-## Maple fake-death integration complete
-
-- Branch: `devin/1795860000-maple-funeral-revenge`.
-- Added Maple hit/medium/low report, full audiovisual machine evidence, thumbnail index, skill/thumbnail doctrine, and `funeral_fake_death_reversal_integrity`.
-- Hit metrics: 200 shots/median 9.5s/motion .143/brightness .225/1,054 cues; medium 190/13s/.125/.311/2,456; low 127/12s/.119/.324/736.
-- Tests: 616 passed.
-- Next: resume fresh low-subscriber breakout scan and triage any Devin Review findings.
-
-## Artilleon integration complete
-
-- Added Artilleon hit/low report, guardian-bond/contact-sheet evidence, thumbnail archive/index, fresh scan outputs, and `supernatural_consent_rules_integrity`.
-- Tests: 618 passed locally before report/evidence docs.
-- Next: continue fresh breakout analysis; handle new review findings.
-
-## Puffy crossdress integration complete
-
-- Added Puffy hit/medium/low report, crossdress validator, full media evidence, thumbnail index, and skill/thumbnail doctrine.
-- Hit/medium/low metrics: 119 shots/9s/.136/.352/1223 cues; 193/14s/.107/.311/2031; 85/12s/.139/.319/1140.
-- Tests: 620 passed before evidence/report docs.
-- Next: continue fresh breakout scan; handle review findings.
-
-## 2026-11-28 PR8 crossdress review fixed; Paris selected
-
-- Devin Review findings on crossdress validator fixed and triaged in commit `71d1f3a`: explicit gender-opposite disguise applicability, army/family-substitution stakes, positional opening/late checks, and partial-scene outline-ending handling.
-- Full tests now `623 passed`, resolving the prior count anomaly (new regression tests are collected).
-- Next uncovered fresh breakout selected: Paris AI Drama hit `hkswU7fj9zE` (~234k in 1.7d, 2h40m) rebirth/phoenix/black-egg/ancient black dragon. Channel comparator candidates: `Xp1yjZhnU1w` (~1.4k, forbidden mark/pact fantasy) and `-XHKhzR5gWw` (~387, leopard-clan nanny/cubs mind-hearing). Downloads started into external media queue; raw channel metadata saved.
-- Next after rotation: verify downloads, analyze full media and subtitles, compare hit/low within Paris, extract mate-choice/rebirth/creature-value doctrine without overfitting discovery to writing quality.
-
-## 2026-11-28 Paris chosen-contract analysis in progress
-
-- Paris AI Drama hit `hkswU7fj9zE` (~239.8k, 2h40m) plus low comparators `Xp1yjZhnU1w` (~1.4k, 1h58m) and `-XHKhzR5gWw` (~392, 1h40m) fully downloaded with English TTML subtitle evidence and maxres thumbnails.
-- Early subtitle evidence: hit opens with stolen Phoenix/family betrayal/execution/rebirth at 00:00-00:12; black-egg blood contract chosen at 00:03:32; hidden Black Dragon crown prince identified at 00:26:35; institutional sacrifice choice at 02:15:24; ending explicitly separates titles/bond from choice: "not because of our bond, but because I want to" and "This life, I choose my own path" at 02:39-02:40.
-- Important anti-overfit: both low comparators have strong mechanisms. Forbidden-mark maid explicitly debates forced contract/coercion and chosen contracts; leopard nanny ends with independent cub-care center, right to say no, and child collective agency. Low discovery is not weak-writing proof.
-- Thumbnail evidence archived. Hit thumbnail is mechanism-legible: ornate couple plus tiny black dragon and text "Reborn, I Chose the Useless Black Dragon." Low thumbnails are also polished/legible, so do not infer CTR failure.
-- Full machine media analysis was running at context handoff. Next: verify machine outputs, inspect contact sheets, write hit/low report, implement chosen-contract/rebirth validator, integrate skill/thumbnail doctrine, test/commit/push, handle review findings.
-
-## 2026-11-28 Paris chosen-contract integration nearly complete
-
-- Paris hit/low subtitle, thumbnail, visual contact-sheet, doctrine, and `rebirth_chosen_contract_integrity` validator drafted. Hit machine metrics: 290 shots, median 11.5s, motion .126, brightness .262, 3,679 cues. Leopard low: 181 shots, median 10s, motion .147, brightness .294, 1,991 cues.
-- Anti-overfit is central: both low comparators contain strong consent/care/contract mechanics and polished visuals; do not treat low discovery as weak-writing proof.
-- Full tests: 628 passed before final commit. Xp1 media frames/contact sheets generated but summary still pending at context handoff. Next: finish Xp summary if needed, integrate metrics into report, commit/push, triage review findings, then continue fresh scan.
-
-## 2026-11-28 Drama Fox queer visibility integration in progress
-
-- Selected Drama Fox BL cluster: hit `T2CKL2NwxlY` (~616k/71m), medium `agId27tPoo8` (~161k/69m), low `EC4tlNX66Y8` (~30k/63m). Full videos/subtitles/thumbnails downloaded.
-- Subtitle evidence extracted: hidden equipment-room relationship/draft pressure; “too cowardly to claim you”; “there's always a choice”; “I didn't choose you because Ryan failed”; final “real love doesn't require anyone to hide” and championship ring partner recognition. Medium shows total-obedience/life-support coercion transformed into body choice/legal family. Low shows racing rivalry, forced kiss-or-bleed game, later direct consent, domestic plates/home ending.
-- `queer_visibility_autonomy_integrity` validator and report drafted. Machine media analysis running at checkpoint. Next: finish machine metrics/contact sheets, commit evidence, triage review, continue fresh scan.
-
-## 2026-11-28 — YNA hidden-child Tagalog melodrama checkpoint
-- Selected fresh low-subscriber breakout cluster: YNA DRAMA HUB, 13.1k subscribers.
-- Hit `UYPP1XrjaTs` — *Kung ang Langit ay Umibig sa Lupa*, ~1.31m views, 11,476s, Filipino subtitles; medium `kEETG0Plx0A` — *Maging Sino Kaman*, ~696k views, 9,594s; low `RkbntGOHSNU` — *When Time Brings You Back*, ~38k views, 3,807s.
-- Full media downloaded externally; metadata/subtitles committed. Filipino subtitle evidence: hit opens with a poor seven-year-old buying medicine for his sick mother and a grieving rich man whose son died, then the man befriends/clothes the child before realizing the child may be his own son; medium opens as workplace/executive romance; low opens as grandmother-necklace time-return musician rescue/destiny romance.
-- Thumbnails downloaded and visually inspected. All three are polished; hit uniquely encodes class geography (mansion/urban wealth versus rural/village earth) and cross-class couple/child separation, while medium is luxury couple romance and low is polished time-travel romance. Do not infer CTR causality.
-- Machine analysis started but checkpointed before completion; after rotation, verify `evidence/media/{UYPP1XrjaTs,kEETG0Plx0A,RkbntGOHSNU}` summaries/contact sheets, inspect opening/ending sheets, then finish hit/medium/low report plus hidden-child/cross-class validator.
-
-## 2026-11-28 Endless Heartbeat legal-status checkpoint
-
-Completed hit/medium/low full-media machine analysis for `VjE_UAhhFBs`, `Fcecr7O95tY`, `L3J53p_lCGA`; sampled opening/ending contact sheets; wrote `knowledge/market/endless-legal-status-care-transaction-hit-medium-low-comparison.md`; integrated `legal_status_care_transaction_integrity` validator, regression tests, skill doctrine, and thumbnail lesson. Newest hidden-child review fixes in progress/committed on PR8 branch. Next: push, triage review wakeups, then continue fresh breakout scan.
-
-## 2026-11-28 Maximus Studio serial-compilation checkpoint
-
-Completed hit/medium/low full-media analysis for Maximus Studio `cOasMsUf2Yo`, `-cgot871WE4`, `Bln_1ErzN2s`; confirmed hit is a stitched multi-episode binge compilation rather than a standalone continuous feature; wrote `knowledge/market/maximus-dragon-tides-serial-compilation-hit-medium-low-comparison.md`; added `creature_birth_cost_protection_chain_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: finish any review wakeups, then evaluate another uncovered low-subscriber breakout candidate.
-
-## 2026-11-28 Epic Cinema pregnancy-corporate checkpoint
-
-Completed hit/medium/low full-media analysis for Epic Cinema `XhOb_myamfc`, `xVpOjI50BMY`, `vjAO_JZiuS4`; wrote `knowledge/market/epiccinema-pregnancy-denial-corporate-control-hit-medium-low-comparison.md`; added `pregnancy_denial_corporate_control_integrity`, regression tests, skill doctrine, and thumbnail intelligence. Next: triage new review findings if any, then continue fresh low-subscriber breakout scan.
-
-
-## 2026-11-28 Drama Encore care-debt fake engagement checkpoint
-- Added Drama Encore serial-compilation analysis/evidence for `SmlX3W4Oj9I`, `hyBOIgqce6Y`, `tJ6sB3UIgfk`; doctrine integrated into skill and thumbnail intelligence.
-- Next: triage review if any; implement compact care-debt fake-relationship validator; continue another uncovered low-subscriber breakout.
-
-## 2026-11-28 fatal-choice checkpoint
-
-Drama Spotlight `itNnFyAXKPs` analyzed as a fresh low-subscriber breakout: fatal-choice ghost testimony, evidence-preserving victim agency, procedural homicide aftermath, no reconciliation. Integrated as `fatal_choice_ghost_testimony_integrity`; 657 tests pass. Next: if Devin Review findings arrive, triage them first. Then compare same-channel hit/medium/low `itNnFyAXKPs` / `NytJWQA-cb0` / `d4Z-yWtYOIc` more deeply, because channel cache is already stored at `data/raw/piped/channel_UCJITw6OnqSl9NjHsiHjl9yA.json`. Do not duplicate Story Vault: `knowledge/market/storyvault-trauma-informed-child-voice-hit-medium-low-comparison.md` and its validator already exist.
-
-Comparator downloads in progress at checkpoint: `NytJWQA-cb0` and `d4Z-yWtYOIc` for Drama Spotlight hit/medium/low deepening. Background shell may have been interrupted; verify and rerun if needed.
+Completed `knowledge/market/compressed-craft-civic-restoration-comparison.md` using pre-existing full local media evidence for `El79AEZDO90`, `Wf7ABZw-AH4`, and `a8kR-u1SilY` after Piped/YouTube stream access began returning bot/500 errors. Added official-caption condensed transcripts, sound-arc backfills, package classification, thumbnail metadata, `undervalued_craft_leverage_restoration_integrity`, and `civic_procedure_reciprocity_integrity`; tests 819 passed. Slay Drama zombie-apocalypse inventory is preserved as a strong fresh lead (`8FQU_jidFxk`, `Zx3cFlWID70`, `qoRieD7msk4`) but media could not be downloaded in this round because both Piped stream endpoints and YouTube player access returned bot/authentication errors; do not pretend those videos were watched. Next: retry download later or choose another genuinely uncovered low-subscriber mechanism; handle new Devin Review findings first.

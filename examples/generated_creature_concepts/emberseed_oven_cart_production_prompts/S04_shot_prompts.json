@@ -2,42 +2,38 @@
   {
     "shot_id": "S04_DS001",
     "scene_id": "S04",
-    "timecode": "0.00-23.09",
-    "duration_seconds": 23.09,
+    "timecode": "0.00-18.70",
+    "duration_seconds": 18.7,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the protagonist repairs a small oven fault while guild/customer witnesses watch. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the protagonist repairs a small oven fault while guild/customer witnesses watch. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "practical repair textures and system mechanics carry competence; guild/customer murmur interrupts rhythm",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -51,42 +47,48 @@
   {
     "shot_id": "S04_DS002",
     "scene_id": "S04",
-    "timecode": "23.09-36.94",
-    "duration_seconds": 13.85,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from confidence toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
+    "timecode": "18.70-27.11",
+    "duration_seconds": 8.41,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the protagonist repairs a small oven fault while guild/customer witnesses watch; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "settle",
+    "camera_intent": "insert drift",
     "dialogue": "",
-    "audio_direction": "breath/room tone",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -100,42 +102,38 @@
   {
     "shot_id": "S04_DS003",
     "scene_id": "S04",
-    "timecode": "36.94-50.80",
-    "duration_seconds": 13.85,
+    "timecode": "27.11-38.33",
+    "duration_seconds": 11.22,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from confidence toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -149,42 +147,43 @@
   {
     "shot_id": "S04_DS004",
     "scene_id": "S04",
-    "timecode": "50.80-69.08",
-    "duration_seconds": 18.28,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; competence deepens while antagonist reaches for irreversible control. Emotional action must remain readable before spectacle.",
+    "timecode": "38.33-49.55",
+    "duration_seconds": 11.22,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "lateral track",
+    "camera_intent": "settle",
     "dialogue": "",
-    "audio_direction": "environmental action foley",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
+    "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -198,42 +197,33 @@
   {
     "shot_id": "S04_DS005",
     "scene_id": "S04",
-    "timecode": "69.08-90.63",
-    "duration_seconds": 21.55,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; competence is reframed as illegality. Emotional action must remain readable before spectacle.",
+    "timecode": "49.55-64.35",
+    "duration_seconds": 14.8,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; competence deepens while antagonist reaches for irreversible control. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow tightening",
-    "dialogue": "No guild mark, no hand on that oven.",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: competence is dangerous to the authority because it exposes whom the system actually depends on",
+    "camera_intent": "lateral track",
+    "dialogue": "",
+    "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
-      },
-      {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -247,42 +237,58 @@
   {
     "shot_id": "S04_DS006",
     "scene_id": "S04",
-    "timecode": "90.63-112.18",
-    "duration_seconds": 21.55,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle.",
+    "timecode": "64.35-71.83",
+    "duration_seconds": 7.48,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow tightening",
+    "camera_intent": "reaction insert",
     "dialogue": "",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
+    "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -296,42 +302,63 @@
   {
     "shot_id": "S04_DS007",
     "scene_id": "S04",
-    "timecode": "112.18-124.11",
-    "duration_seconds": 11.93,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "timecode": "71.83-89.28",
+    "duration_seconds": 17.45,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; competence is reframed as illegality. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "macro",
-    "dialogue": "",
-    "audio_direction": "object/room texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
+    "camera_intent": "slow tightening",
+    "dialogue": "No guild mark, no hand on that oven.",
+    "audio_direction": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: competence is dangerous to the authority because it exposes whom the system actually depends on",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -345,42 +372,58 @@
   {
     "shot_id": "S04_DS008",
     "scene_id": "S04",
-    "timecode": "124.11-139.12",
-    "duration_seconds": 15.01,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
+    "timecode": "89.28-106.73",
+    "duration_seconds": 17.45,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "high or low angle",
+    "camera_intent": "slow tightening",
     "dialogue": "",
-    "audio_direction": "negative space",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
+    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -394,42 +437,48 @@
   {
     "shot_id": "S04_DS009",
     "scene_id": "S04",
-    "timecode": "139.12-154.13",
-    "duration_seconds": 15.01,
+    "timecode": "106.73-116.39",
+    "duration_seconds": 9.66,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "high or low angle",
+    "camera_intent": "macro",
     "dialogue": "",
-    "audio_direction": "negative space",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
+    "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -443,42 +492,38 @@
   {
     "shot_id": "S04_DS010",
     "scene_id": "S04",
-    "timecode": "154.13-174.33",
-    "duration_seconds": 20.2,
-    "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; one practical witness breaks the crowd's certainty. Emotional action must remain readable before spectacle.",
+    "timecode": "116.39-128.54",
+    "duration_seconds": 12.15,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow lateral drift",
-    "dialogue": "Lio's patch held through the morning rush. I watched it.",
-    "audio_direction": "use sound interruptions to show the antagonist converting competence into threat",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the witness is not defending the protagonist emotionally; they are defending results they personally verified",
+    "camera_intent": "high or low angle",
+    "dialogue": "",
+    "audio_direction": "negative space",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-      },
-      {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -492,42 +537,63 @@
   {
     "shot_id": "S04_DS011",
     "scene_id": "S04",
-    "timecode": "174.33-194.54",
-    "duration_seconds": 20.2,
+    "timecode": "128.54-144.90",
+    "duration_seconds": 16.36,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Competence threatens people whose power depends on others remaining illegible.. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; one practical witness breaks the crowd's certainty. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
-    "dialogue": "",
-    "audio_direction": "use sound interruptions to show the antagonist converting competence into threat",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
+    "dialogue": "Lio's patch held through the morning rush. I watched it.",
+    "audio_direction": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the witness is not defending the protagonist emotionally; they are defending results they personally verified",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -541,42 +607,43 @@
   {
     "shot_id": "S04_DS012",
     "scene_id": "S04",
-    "timecode": "194.54-210.31",
-    "duration_seconds": 15.78,
+    "timecode": "144.90-161.26",
+    "duration_seconds": 16.36,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Lio keeps working instead of pleading. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Competence threatens people whose power depends on others remaining illegible.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "static intimate",
-    "dialogue": "Test the work before you invent a thief.",
-    "audio_direction": "music drops before decision",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist asks for evidence to be tested rather than asking to be believed",
+    "camera_intent": "slow lateral drift",
+    "dialogue": "",
+    "audio_direction": "use sound interruptions to show the antagonist converting competence into threat",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -590,42 +657,53 @@
   {
     "shot_id": "S04_DS013",
     "scene_id": "S04",
-    "timecode": "210.31-236.10",
-    "duration_seconds": 25.78,
-    "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle.",
+    "timecode": "161.26-170.30",
+    "duration_seconds": 9.04,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "reframe",
+    "camera_intent": "insert or handheld detail",
     "dialogue": "",
-    "audio_direction": "sound motif shifts",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -639,42 +717,63 @@
   {
     "shot_id": "S04_DS014",
     "scene_id": "S04",
-    "timecode": "236.10-261.88",
-    "duration_seconds": 25.78,
-    "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "timecode": "170.30-183.07",
+    "duration_seconds": 12.78,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Lio keeps working instead of pleading. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "reframe",
-    "dialogue": "",
-    "audio_direction": "sound motif shifts",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
+    "camera_intent": "static intimate",
+    "dialogue": "Test the work before you invent a thief.",
+    "audio_direction": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist asks for evidence to be tested rather than asking to be believed",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -688,42 +787,58 @@
   {
     "shot_id": "S04_DS015",
     "scene_id": "S04",
-    "timecode": "261.88-279.59",
-    "duration_seconds": 17.7,
+    "timecode": "183.07-191.49",
+    "duration_seconds": 8.41,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the creature's consent even when selling it would solve the economic wound. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the creature's consent even when selling it would solve the economic wound. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "backward track",
+    "camera_intent": "macro",
     "dialogue": "",
-    "audio_direction": "consequence foley",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -737,42 +852,58 @@
   {
     "shot_id": "S04_DS016",
     "scene_id": "S04",
-    "timecode": "279.59-290.75",
-    "duration_seconds": 11.16,
+    "timecode": "191.49-199.90",
+    "duration_seconds": 8.41,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the creature's consent even when selling it would solve the economic wound; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "insert or detail",
+    "camera_intent": "macro",
     "dialogue": "",
-    "audio_direction": "object/motif texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -786,42 +917,53 @@
   {
     "shot_id": "S04_DS017",
     "scene_id": "S04",
-    "timecode": "290.75-301.91",
-    "duration_seconds": 11.16,
-    "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "timecode": "199.90-220.78",
+    "duration_seconds": 20.88,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "insert or detail",
+    "camera_intent": "reframe",
     "dialogue": "",
-    "audio_direction": "object/motif texture",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       }
     ],
     "qa_checks": [
@@ -835,42 +977,518 @@
   {
     "shot_id": "S04_DS018",
     "scene_id": "S04",
-    "timecode": "301.91-330.00",
-    "duration_seconds": 28.09,
-    "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale. Emotional action must remain readable before spectacle.",
+    "timecode": "220.78-229.82",
+    "duration_seconds": 9.04,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-    "camera_intent": "slow pull-back",
-    "dialogue": "This seam is still hot. Your ledger says the oven was closed.",
-    "audio_direction": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance unresolved",
-    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the infrastructure itself becomes a witness that contradicts institutional authorship",
+    "camera_intent": "witness/relationship reaction",
+    "dialogue": "",
+    "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
-      "protagonist_face_costume",
-      "location_geography",
-      "relationship_continuity",
-      "meaning_carrier_continuity",
-      "sound_motif_continuity"
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
-        "dependency": "protagonist_face_costume",
-        "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
       },
       {
-        "dependency": "location_geography",
-        "asset_prompt": "continuity reference asset for location_geography"
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
       },
       {
-        "dependency": "relationship_continuity",
-        "asset_prompt": "continuity reference asset for relationship_continuity"
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
       },
       {
-        "dependency": "meaning_carrier_continuity",
-        "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
-        "dependency": "sound_motif_continuity",
-        "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS019",
+    "scene_id": "S04",
+    "timecode": "229.82-244.15",
+    "duration_seconds": 14.33,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the creature's consent even when selling it would solve the economic wound. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "backward track",
+    "dialogue": "",
+    "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS020",
+    "scene_id": "S04",
+    "timecode": "244.15-258.48",
+    "duration_seconds": 14.33,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the creature's consent even when selling it would solve the economic wound; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "backward track",
+    "dialogue": "",
+    "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS021",
+    "scene_id": "S04",
+    "timecode": "258.48-267.05",
+    "duration_seconds": 8.57,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect the creature's consent even when selling it would solve the economic wound; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro insert",
+    "dialogue": "",
+    "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "body_cost_damage_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "body_cost_damage_continuity",
+        "asset_prompt": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS022",
+    "scene_id": "S04",
+    "timecode": "267.05-276.09",
+    "duration_seconds": 9.04,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "macro evidence detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS023",
+    "scene_id": "S04",
+    "timecode": "276.09-285.13",
+    "duration_seconds": 9.04,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS024",
+    "scene_id": "S04",
+    "timecode": "285.13-294.16",
+    "duration_seconds": 9.04,
+    "generation_lane": "draft",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "insert or detail",
+    "dialogue": "",
+    "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS025",
+    "scene_id": "S04",
+    "timecode": "294.16-307.25",
+    "duration_seconds": 13.09,
+    "generation_lane": "mid",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Competence threatens people whose power depends on others remaining illegible.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow push",
+    "dialogue": "",
+    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
+      }
+    ],
+    "qa_checks": [
+      "character/creature faces match approved reference sheets",
+      "story geography matches prior and following shots",
+      "emotion and power shift remain readable at full-screen playback",
+      "no text, watermark, logo, or subtitle artifact",
+      "dialogue lip/performance timing reviewed before upscale or final render"
+    ]
+  },
+  {
+    "shot_id": "S04_DS026",
+    "scene_id": "S04",
+    "timecode": "307.25-330.00",
+    "duration_seconds": 22.75,
+    "generation_lane": "hero",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she pockets a marked ledger fragment and carries the emberseed bird child away from the offer of sale. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
+    "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+    "camera_intent": "slow pull-back",
+    "dialogue": "This seam is still hot. Your ledger says the oven was closed.",
+    "audio_direction": "object resonance, creature response, and negative space carry the reversal; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
+    "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the infrastructure itself becomes a witness that contradicts institutional authorship",
+    "continuity_dependencies": [
+      "protagonist_identity_costume_body_state",
+      "location_geography_power_map",
+      "relationship_distance_and_eyeline_continuity",
+      "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
+    ],
+    "required_reference_assets": [
+      {
+        "dependency": "protagonist_identity_costume_body_state",
+        "asset_prompt": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range"
+      },
+      {
+        "dependency": "location_geography_power_map",
+        "asset_prompt": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states"
+      },
+      {
+        "dependency": "relationship_distance_and_eyeline_continuity",
+        "asset_prompt": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat"
+      },
+      {
+        "dependency": "face_microexpression_performance_continuity",
+        "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
+        "dependency": "lighting_color_arc_continuity",
+        "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [

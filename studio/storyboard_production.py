@@ -49,10 +49,31 @@ def load_storyboard_files(storyboards_dir: Path) -> list[dict[str, Any]]:
     return boards
 
 
+def asset_prompt_for(dep: str) -> str:
+    if dep in ASSET_PROMPTS:
+        return ASSET_PROMPTS[dep]
+    if dep.startswith("meaning_carrier:"):
+        obj = dep.split(":", 1)[1]
+        return f"{obj} continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+    mapping = {
+        "protagonist_identity_costume_body_state": "protagonist continuity sheet: face structure, hair, costume layers, body posture, fatigue/injury progression, front/side/three-quarter views and expression range",
+        "location_geography_power_map": "environment geography plate: entrances, exits, vertical levels, audience/threshold/power positions, camera-facing spatial map and reusable background states",
+        "relationship_distance_and_eyeline_continuity": "relationship blocking chart: character distances, eyelines, who turns toward/away, consent space, and power-position changes for each dialogue beat",
+        "face_microexpression_performance_continuity": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn",
+        "proof_object_surface_state_continuity": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling",
+        "body_cost_damage_continuity": "body-cost continuity sheet: wounds, fatigue, tremor, dirt, burns, bandages, posture degradation/recovery ordered by scene",
+        "vulnerable_anchor_identity_behavior_continuity": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range",
+        "sound_motif_and_room_tone_continuity": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene",
+        "lighting_color_arc_continuity": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene",
+        "spatial_status_power_position_continuity": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes",
+    }
+    return mapping.get(dep, f"continuity reference asset for {dep}")
+
+
 def infer_assets(dependencies: list[str]) -> list[dict[str, str]]:
     assets = []
     for dep in dependencies:
-        assets.append({"dependency": dep, "asset_prompt": ASSET_PROMPTS.get(dep, f"continuity reference asset for {dep}")})
+        assets.append({"dependency": dep, "asset_prompt": asset_prompt_for(dep)})
     return assets
 
 
@@ -62,7 +83,10 @@ def shot_prompt(shot: dict[str, Any], scene_id: str) -> dict[str, Any]:
     size = shot.get("shot_size", "")
     lane = shot.get("generation_lane", "mid")
     dependencies = list(shot.get("continuity_dependencies", []))
+    lighting = str(shot.get("lighting_color_direction") or "")
     visual_prompt = f"{STYLE_ANCHOR}. {size}; {camera}; {visual}. Emotional action must remain readable before spectacle."
+    if lighting:
+        visual_prompt += " Lighting/color direction: " + lighting + "."
     return {
         "shot_id": shot.get("shot_id"),
         "scene_id": scene_id,
@@ -74,6 +98,7 @@ def shot_prompt(shot: dict[str, Any], scene_id: str) -> dict[str, Any]:
         "camera_intent": camera,
         "dialogue": shot.get("dialogue", ""),
         "audio_direction": shot.get("sound_design", ""),
+        "lighting_color_direction": shot.get("lighting_color_direction", ""),
         "director_note": shot.get("director_note", ""),
         "continuity_dependencies": dependencies,
         "required_reference_assets": infer_assets(dependencies),

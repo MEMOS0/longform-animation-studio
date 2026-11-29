@@ -8,10 +8,29 @@
   "turn": "the moonfin child crosses the public boundary to protect the humiliated protagonist rather than waiting for permission",
   "protagonist_decision": "hide the creature's value or protect it before knowing whether anyone will help",
   "subtext": "Care is meaningful only when it crosses a social boundary at cost.",
+  "meaning_carrier": {
+    "object_or_space": "blue glass salt vial",
+    "opening_meaning": "the vial is the last measured gift of clean rainwater left by Nura's mother",
+    "closing_reversal": "the same vial proves the land trust has been secretly diverting the town aquifer",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal or work ritual in the dry pump yard transformed into a shared garden where water and food are shared by choice"
+  },
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
-    "first_image": "the crowd watches the protagonist being barred from the public pump as the moonfin child crosses toward her",
-    "face_reaction": "the protagonist's expression shifts from shame toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "first_image": "the crowd watches the protagonist being barred from the public oven as the moonfin child crosses toward her",
+    "face_reaction": "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
+    "vertical_composition": "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
+    "lighting_color_design": {
+      "key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable",
+      "color_temperature": "cold/neutral public light with one small warm or saturated object glint",
+      "contrast": "hard vertical contrast",
+      "visibility_motivation": "status spectacle and exposure",
+      "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"
+    },
     "final_image": "the protagonist kneels, hides the moonfin child, and closes a protective hand around the blue glass salt vial"
   },
   "dialogue_design": {
@@ -21,13 +40,13 @@
     "key_lines": [
       "Back off. The moonfin child came to me bleeding, not asking for permission.",
       "I hide her first. Questions after she's safe.",
-      "The water moved when she cried; the pump saw her."
+      "The fire moved when she cried; the oven saw her."
     ],
     "opposition_beats": [
       {
         "beat": "external_pressure",
-        "voice": "land trust",
-        "dramatic_job": "the crowd or land trust demands that the humiliated protagonist abandon the exposed child",
+        "voice": "coal guild",
+        "dramatic_job": "the crowd or coal guild demands that the humiliated protagonist abandon the exposed child",
         "writing_note": "pressure should arrive as a demand, payment, threat, or institutional move"
       },
       {
@@ -45,24 +64,24 @@
       {
         "beat": "evidence_or_cost",
         "voice": "blue glass salt vial",
-        "dramatic_job": "the water response marks the moonfin child as a witness rather than a commodity",
+        "dramatic_job": "the fire response marks the moonfin child as a witness rather than a commodity",
         "writing_note": "end the scene with visible proof implication or irreversible cost"
       }
     ],
     "spoken_exchange": [
       {
         "beat": "external_pressure",
-        "speaker": "land trust",
-        "line": "Pump's for paying households, Nura. Back of the line.",
+        "speaker": "coal guild",
+        "line": "Oven ration's for guild households, Nura. Back of the line.",
         "action": "the crowd blocks the public resource threshold",
         "subtext": "need is being framed as illegality so control of the resource stays unquestioned",
         "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
         "withheld_need": "preserve control over the resource and prevent the protagonist's competence from exposing dependence on her",
-        "power_move": "coercive exclusion or institutional demand",
-        "listening_response": "answers the immediate resource/status threat before anyone can explain the larger conflict",
-        "delivery": "clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
-        "status_shift": "authority controls the threshold, crowd, or paperwork",
-        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body"
+        "power_move": "ration exclusion at the resource threshold; coercive exclusion or institutional demand",
+        "listening_response": "the room hears ration legality before creature distress; answers the immediate resource/status threat before anyone can explain the larger conflict",
+        "delivery": "clipped ration enforcement; clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
+        "status_shift": "authority owns the threshold; authority controls the threshold, crowd, or paperwork",
+        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; oven queue clatter and crowd breath"
       },
       {
         "beat": "witness_objection",
@@ -72,42 +91,42 @@
         "subtext": "intervention can become exposure if panic drives the creature into the crowd",
         "voice_signature": "practical sensory risk: hands, timing, food, shelter, fear, bodily consequence; help sounds concrete rather than inspirational",
         "withheld_need": "protect the vulnerable without letting charity or shelter become ownership/control",
-        "power_move": "reasonable protective objection that makes the safe betrayal legible",
-        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
-        "delivery": "low, urgent, close-mic; advice sounds practical rather than thematic",
-        "status_shift": "fear moves from public punishment into relational and bodily cost",
-        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty"
+        "power_move": "sensory warning against sudden rescue; reasonable protective objection that makes the safe betrayal legible",
+        "listening_response": "the objection answers the creature's panic rather than the crowd's rule; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low sensory alarm; low, urgent, close-mic; advice sounds practical rather than thematic",
+        "status_shift": "bodily fear reframes rescue as risk; fear moves from public punishment into relational and bodily cost",
+        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; oven queue clatter and crowd breath"
       },
       {
         "beat": "protagonist_decision",
         "speaker": "Nura",
-        "line": "Easy. Under my shawl—no one sees fins.",
+        "line": "Easy. Under my flour cloth—no one sees feathers.",
         "action": "Nura kneels and covers the creature",
         "subtext": "safety outranks being understood or socially approved",
         "voice_signature": "short embodied refusal or acceptance of cost: what she will do with her hands now, not abstract courage",
         "withheld_need": "survive without becoming complicit in the ownership system that victimized her",
-        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
-        "listening_response": "answers the objection by changing behavior, not by winning the argument",
-        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
-        "status_shift": "the protagonist accepts cost and takes moral initiative",
-        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice"
+        "power_move": "hide before explanation; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers panic through covering/contact rather than debate; answers the objection by changing behavior, not by winning the argument",
+        "delivery": "quiet protective action; quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she gains protective initiative at social cost; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; oven queue clatter and crowd breath"
       },
       {
         "beat": "evidence_or_cost",
         "speaker": "her grandmother",
-        "line": "Salt's rising. Look—she's crying, not performing.",
-        "action": "the water response becomes visible to the nearest witness",
+        "line": "Coals are bending. Look—she's crying, not performing.",
+        "action": "the fire response becomes visible to the nearest witness",
         "subtext": "the creature's response makes personhood materially visible before anyone can explain it",
         "voice_signature": "practical sensory risk: hands, timing, food, shelter, fear, bodily consequence; help sounds concrete rather than inspirational",
         "withheld_need": "protect the vulnerable without letting charity or shelter become ownership/control",
-        "power_move": "material proof or irreversible cost escapes verbal control",
-        "listening_response": "the final speaker reacts to what the room/object/creature has made undeniable",
-        "delivery": "observational and restrained; do not explain the meaning after the image proves it",
-        "status_shift": "truth, personhood, or proof becomes publicly harder to erase",
-        "room_sound": "object resonance, creature response, and negative space carry the reversal"
+        "power_move": "creature response becomes public evidence; material proof or irreversible cost escapes verbal control",
+        "listening_response": "the witness reacts to what the fire/creature has made visible; the final speaker reacts to what the room/object/creature has made undeniable",
+        "delivery": "observational first recognition; observational and restrained; do not explain the meaning after the image proves it",
+        "status_shift": "personhood becomes harder to erase; truth, personhood, or proof becomes publicly harder to erase",
+        "room_sound": "object resonance, creature response, and negative space carry the reversal; oven queue clatter and crowd breath"
       }
     ],
-    "scene_rhythm": "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation",
+    "scene_rhythm": "enter inside the status/threat procedure before exposition and let protection become spatial; threshold pressure first; hide/protect before explanation; end with creature response turning private care into public evidence",
     "rewrite_directives": [
       "keep every turn short enough to be interrupted by movement, crowd noise, or creature reaction",
       "make each answer respond to the previous speaker's concrete pressure rather than restating theme",
@@ -116,14 +135,15 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "mixed",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
     "music_function": "no heroic score yet; let the protection choice register as close breath and contact before music enters",
     "silence_or_negative_space": "public clatter and accusation thin until creature breath, infant-like movement, and the first object touch remain audible",
-    "motif": "blue glass vial taps, salt grains, water droplets, fin movement, and pump-stone resonance"
+    "motif": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the moonfin child creates the first bond through need and trust rather than status",
-    "exit_hook": "why does a valuable creature trust the person the land trust calls worthless?"
+    "entry_hook": "enter inside Nura is forced to kneel beside the dry public pump outside the gated garden while trust customers drink inside; establish blue glass salt vial, power geography, and the cost of attention before explanation",
+    "exit_hook": "why does a valuable creature trust the person the coal guild calls worthless?"
   },
   "failure_checks": [
     "Does the scene change power, trust, evidence, capability, or relational obligation?",

@@ -8,10 +8,29 @@
   "turn": "the protagonist chooses change through training, craft, speech, movement, certification, or authorship rather than instant cosmetic reward",
   "protagonist_decision": "continue the costly transformation practice after failure because it serves self-authorship",
   "subtext": "Transformation is self-authorship only when behavior, practice, and consent carry it.",
+  "meaning_carrier": {
+    "object_or_space": "scratched rescue whistle",
+    "opening_meaning": "the whistle belonged to Noa's mother and is treated as a superstitious piece of pool equipment",
+    "closing_reversal": "the same whistle coordinates the final rescue drill and proves Noa's competence without erasing the scar",
+    "final_sequence_use": "the object is used openly in the final authorship/rescue ritual inside the tiled pool gallery where students once replayed the humiliating clip and later watch the final drill"
+  },
+  "character_psychology": {
+    "mask_pressure": "composure is tested by renewed extraction",
+    "misbelief_test": "control feels safer than trust",
+    "defensive_behavior": "controls proof, creature, or access instead of asking for help",
+    "change_seed": "chooses protection even when control becomes costly"
+  },
   "visual_action": {
     "first_image": "the protagonist runs speech/movement drills until she drops to the floor beside the key or whistle",
-    "face_reaction": "the protagonist's expression shifts from shame toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders",
+    "vertical_composition": "institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen",
+    "lighting_color_design": {
+      "key_light": "institutional, mechanical, or territorial light cuts across the previous warmth",
+      "color_temperature": "cool institutional or hostile tones interrupted by the object's/material's identifying color",
+      "contrast": "broken contrast and interrupted sightlines",
+      "visibility_motivation": "control systems trying to make competence illegible",
+      "final_light_change": "the identifying mark or material trace becomes readable through a narrow beam"
+    },
     "final_image": "she lifts the object, opens the practice-room door, and enters again after failure"
   },
   "dialogue_design": {
@@ -49,7 +68,7 @@
       }
     ],
     "spoken_exchange": [],
-    "scene_rhythm": "visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
+    "scene_rhythm": "let retaliation interrupt the bond rhythm and force proof/object rules into action; visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
     "rewrite_directives": [
       "write the scene so the gaze geometry is understandable with sound off",
       "make the protagonist answer image pressure through behavior, boundaries, work, or movement rather than speeches about confidence",
@@ -59,13 +78,14 @@
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "breath, repetitive training rhythm, room tone, and sparse encouragement replace montage gloss",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "mixed",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "practice rhythm may form through failure and repetition, but never as glossy transformation montage",
+    "silence_or_negative_space": "use failed practice breath and room tone rather than continuous inspirational scoring",
+    "motif": "practice-room impact, repeated breath, object contact, and door reopening"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the family/care network supports autonomy rather than controlling appearance",
+    "entry_hook": "enter on the visible consequence of the prior turn — kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged — while the unanswered question remains: can transformation begin as permission rather than self-hatred?",
     "exit_hook": "will the new self survive re-entry into the same public space?"
   },
   "failure_checks": [

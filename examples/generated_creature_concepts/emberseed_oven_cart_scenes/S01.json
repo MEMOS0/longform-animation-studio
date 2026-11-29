@@ -8,10 +8,29 @@
   "turn": "the emberseed bird child crosses the public boundary to protect the humiliated protagonist rather than waiting for permission",
   "protagonist_decision": "hide the creature's value or protect it before knowing whether anyone will help",
   "subtext": "Care is meaningful only when it crosses a social boundary at cost.",
+  "meaning_carrier": {
+    "object_or_space": "blackened brass oven key",
+    "opening_meaning": "the key is dismissed as scrap because the guild removed her mother's maker mark",
+    "closing_reversal": "the key opens the sealed oven ledger wall and proves the license was stolen",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal or work ritual in the ash floor converted into a communal dawn bakery where guild and non-guild families eat together"
+  },
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
     "first_image": "the crowd watches the protagonist being barred from the public oven as the emberseed bird child crosses toward her",
-    "face_reaction": "the protagonist's expression shifts from shame toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
+    "vertical_composition": "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
+    "lighting_color_design": {
+      "key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable",
+      "color_temperature": "cold/neutral public light with one small warm or saturated object glint",
+      "contrast": "hard vertical contrast",
+      "visibility_motivation": "status spectacle and exposure",
+      "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"
+    },
     "final_image": "the protagonist kneels, hides the emberseed bird child, and closes a protective hand around the blackened brass oven key"
   },
   "dialogue_design": {
@@ -58,11 +77,11 @@
         "subtext": "need is being framed as illegality so control of the resource stays unquestioned",
         "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
         "withheld_need": "preserve control over the resource and prevent the protagonist's competence from exposing dependence on her",
-        "power_move": "coercive exclusion or institutional demand",
-        "listening_response": "answers the immediate resource/status threat before anyone can explain the larger conflict",
-        "delivery": "clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
-        "status_shift": "authority controls the threshold, crowd, or paperwork",
-        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body"
+        "power_move": "ration exclusion at the resource threshold; coercive exclusion or institutional demand",
+        "listening_response": "the room hears ration legality before creature distress; answers the immediate resource/status threat before anyone can explain the larger conflict",
+        "delivery": "clipped ration enforcement; clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
+        "status_shift": "authority owns the threshold; authority controls the threshold, crowd, or paperwork",
+        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; oven queue clatter and crowd breath"
       },
       {
         "beat": "witness_objection",
@@ -72,11 +91,11 @@
         "subtext": "intervention can become exposure if panic drives the creature into the crowd",
         "voice_signature": "practical sensory risk: hands, timing, food, shelter, fear, bodily consequence; help sounds concrete rather than inspirational",
         "withheld_need": "protect the vulnerable without letting charity or shelter become ownership/control",
-        "power_move": "reasonable protective objection that makes the safe betrayal legible",
-        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
-        "delivery": "low, urgent, close-mic; advice sounds practical rather than thematic",
-        "status_shift": "fear moves from public punishment into relational and bodily cost",
-        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty"
+        "power_move": "sensory warning against sudden rescue; reasonable protective objection that makes the safe betrayal legible",
+        "listening_response": "the objection answers the creature's panic rather than the crowd's rule; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low sensory alarm; low, urgent, close-mic; advice sounds practical rather than thematic",
+        "status_shift": "bodily fear reframes rescue as risk; fear moves from public punishment into relational and bodily cost",
+        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; oven queue clatter and crowd breath"
       },
       {
         "beat": "protagonist_decision",
@@ -86,11 +105,11 @@
         "subtext": "safety outranks being understood or socially approved",
         "voice_signature": "short embodied refusal or acceptance of cost: what she will do with her hands now, not abstract courage",
         "withheld_need": "survive without becoming complicit in the ownership system that victimized her",
-        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
-        "listening_response": "answers the objection by changing behavior, not by winning the argument",
-        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
-        "status_shift": "the protagonist accepts cost and takes moral initiative",
-        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice"
+        "power_move": "hide before explanation; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers panic through covering/contact rather than debate; answers the objection by changing behavior, not by winning the argument",
+        "delivery": "quiet protective action; quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she gains protective initiative at social cost; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; oven queue clatter and crowd breath"
       },
       {
         "beat": "evidence_or_cost",
@@ -100,14 +119,14 @@
         "subtext": "the creature's response makes personhood materially visible before anyone can explain it",
         "voice_signature": "practical sensory risk: hands, timing, food, shelter, fear, bodily consequence; help sounds concrete rather than inspirational",
         "withheld_need": "protect the vulnerable without letting charity or shelter become ownership/control",
-        "power_move": "material proof or irreversible cost escapes verbal control",
-        "listening_response": "the final speaker reacts to what the room/object/creature has made undeniable",
-        "delivery": "observational and restrained; do not explain the meaning after the image proves it",
-        "status_shift": "truth, personhood, or proof becomes publicly harder to erase",
-        "room_sound": "object resonance, creature response, and negative space carry the reversal"
+        "power_move": "creature response becomes public evidence; material proof or irreversible cost escapes verbal control",
+        "listening_response": "the witness reacts to what the fire/creature has made visible; the final speaker reacts to what the room/object/creature has made undeniable",
+        "delivery": "observational first recognition; observational and restrained; do not explain the meaning after the image proves it",
+        "status_shift": "personhood becomes harder to erase; truth, personhood, or proof becomes publicly harder to erase",
+        "room_sound": "object resonance, creature response, and negative space carry the reversal; oven queue clatter and crowd breath"
       }
     ],
-    "scene_rhythm": "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation",
+    "scene_rhythm": "enter inside the status/threat procedure before exposition and let protection become spatial; threshold pressure first; hide/protect before explanation; end with creature response turning private care into public evidence",
     "rewrite_directives": [
       "keep every turn short enough to be interrupted by movement, crowd noise, or creature reaction",
       "make each answer respond to the previous speaker's concrete pressure rather than restating theme",
@@ -116,13 +135,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "mixed",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
     "music_function": "no heroic score yet; let the protection choice register as close breath and contact before music enters",
     "silence_or_negative_space": "public clatter and accusation thin until creature breath, infant-like movement, and the first object touch remain audible",
     "motif": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the emberseed bird child creates the first bond through need and trust rather than status",
+    "entry_hook": "enter inside Lio is made to bake on the ash floor outside the licensed oven hall while guild families eat inside; establish blackened brass oven key, power geography, and the cost of attention before explanation",
     "exit_hook": "why does a valuable creature trust the person the coal guild calls worthless?"
   },
   "failure_checks": [

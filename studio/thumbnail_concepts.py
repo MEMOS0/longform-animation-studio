@@ -93,6 +93,7 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
     protector = premise.get("protector") or _compact_actor_label(relational.get("safety_or_kindness_before_power"), "")
     wound = premise.get("wound") or _compact_stakes(engine.get("wound"), "visible injustice")
     promise = premise.get("emotional_promise") or premise.get("audience_promise") or "reversal and belonging"
+    logline = premise.get("logline") or ""
 
     concepts: list[dict[str, Any]] = []
     if creature or any(k in genre for k in ("fantasy", "dragon", "wolf", "mermaid")):
@@ -129,6 +130,39 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "palette": "warm intimate skin tones against cooler social environment; luxury can frame status conflict",
             "text_direction": "title-thumbnail division of labor: title carries plot twist, thumbnail carries emotion/relationship",
             "mobile_test": "viewer can identify who is hurt, who has power, and what relationship tension matters",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
+        concepts.append({
+            "concept_id": "decisive_object_departure",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "the protagonist performs one irreversible object ritual while the person who lost access reacts too late",
+            "composition": "protagonist faces forward/outward and controls a story-specific object such as a ring, bracelet, key, letter, uniform item, document, or professional tool; the late regretting partner remains physically behind or reaching across a boundary",
+            "emotion": "calm self-possession and forward life rather than reactive victimhood",
+            "palette": "clean warm/cool separation with the decisive object lit as the focal accent; avoid generic luxury clutter",
+            "text_direction": "short agency-first phrase such as a boundary statement; title carries the betrayal context",
+            "mobile_test": "at feed size, viewer can identify the protagonist's controlled object action and who is too late without reading small text",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
+        concepts.append({
+            "concept_id": "care_contract_family_unit",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "a dangerous or powerful adult, caregiver, and child form one protective family unit before romance is read as couple glamour",
+            "composition": "child or dependent is visibly central rather than decorative; caregiver's body or arms create the protective axis; powerful partner stands behind/beside as restrained support; contract, medical object, school object, or home object can appear as one readable story cue",
+            "emotion": "maternal/paternal resolve, fragile trust, and restrained protection rather than sexual possession",
+            "palette": "warm domestic skin tones and one luxury/status accent separated from darker threat space; avoid reducing the child to a small unreadable accessory",
+            "text_direction": "short protection or chosen-family promise; title carries the bargain/mafia/contract context",
+            "mobile_test": "at feed size, viewer can identify caregiver, child, powerful protector, and protection direction without reading the tagline",
+            "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
+        })
+        concepts.append({
+            "concept_id": "guardian_swarm_kinship_unit",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "one previously unprotected heroine becomes the visual center of a differentiated protective kinship swarm",
+            "composition": "heroine centered with three to five guardians oriented inward; give each guardian one distinct visual function or temperament through wardrobe/object/eyeline; include one portable identity-proof or supernatural cue such as heirloom, moon, crest, photograph, or bloodline mark",
+            "emotion": "relief, disbelief, protective devotion, and chosen belonging rather than generic harem desire",
+            "palette": "bright restorative colors around the heroine with one supernatural/status accent; keep guardians coordinated but not visually identical",
+            "text_direction": "short forgotten-princess/guardian-family promise; use guardian/family wording if the men are kin rather than lovers",
+            "mobile_test": "at feed size, viewer can identify one central heroine, multiple inward-facing protectors, and the supernatural or identity-proof cue",
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })
     contract = (premise.get("channel_contract") or "").lower()
@@ -238,6 +272,35 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "text_direction": "no more than one short curiosity phrase",
             "mobile_test": "face expression and object meaning survive shrinkage",
             "reference_categories_to_study": ["general_emotional_drama"],
+        })
+    if any(k in (promise + " " + title.lower() + " " + genre + " " + wound.lower()) for k in ("househusband", "farmer", "servant", "cook", "cleaner", "hidden power", "useless husband", "immortal")):
+        concepts.append({
+            "concept_id": "humble_labor_power_reveal",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "one underestimated service worker visibly contains mythic or martial power while remaining anchored to ordinary care labor",
+            "composition": "center one protagonist in labor clothing with one concrete tool or domestic object; let controlled energy, battlefield memory, or impossible action emerge from the body/object; place home, dependent, partner, or animal small but legible in the background; avoid crowd collage",
+            "emotion": "dignified restraint, quiet competence, and protective resolve rather than humiliation or empty power fantasy",
+            "palette": "earthly workaday base colors split against one supernatural or lightning accent; keep the protagonist silhouette clean",
+            "text_direction": "short useless-to-invincible or walked-away promise; avoid large multi-line typography that hides the central contrast",
+            "mobile_test": "at feed size, viewer can identify ordinary labor object, one central worker, and one impossible power cue without reading the title",
+            "reference_categories_to_study": ["romantic_family_betrayal", "general_emotional_drama"],
+        })
+    bargain_text = " ".join(str(value or "") for value in (promise, title, genre, wound, logline)).lower()
+    explicit_soul_bargain = bool(re.search(
+        r"(?:(?:sold|sells|traded|trades)\s+(?:his|her|their)\s+soul\b|soul[-\s](?:debt|bargain|contract|sale)\b|demon\s+deal\b|demonic\s+(?:bargain|pact|contract)\b|cursed\s+(?:contract|pact|bargain)\b|deal\s+with\s+(?:a\s+|the\s+)?(?:demon|demons|devil|devils)\b|supernatural\s+(?:bargain|contract|pact)\b|devil'?s\s+bargain\b|arch-demon\b|exact-letter\s+(?:deal|bargain|contract)\b)",
+        bargain_text,
+    ))
+    if explicit_soul_bargain:
+        concepts.append({
+            "concept_id": "tragic_bargain_memory_object",
+            "category": "dark_fantasy_revenge",
+            "core_mechanic": "revenge power is visually tied to an intimate memory object and an exact supernatural price",
+            "composition": "central hunter/protagonist holds or reaches for one small memory object/weapon while a creditor mark, countdown motif, or exact contract symbol glows on the opposite side; demonic power looms behind but does not erase the domestic wound object",
+            "emotion": "grief, resolve, dread, and tragic inevitability rather than simple power triumph",
+            "palette": "dark desaturated world with one warm domestic memory color and one infernal creditor color in direct opposition",
+            "text_direction": "short sold-soul/revenge promise; avoid explaining the whole bargain in typography",
+            "mobile_test": "at feed size, viewer can identify protagonist, memory object/weapon, and supernatural price cue without reading small text",
+            "reference_categories_to_study": ["dark_creature_threat", "general_emotional_drama"],
         })
     for concept in concepts:
         concept["source_promise"] = promise

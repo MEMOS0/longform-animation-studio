@@ -18,6 +18,20 @@ from .title_intelligence import critique_title, generate_title_candidates
 from .dialogue_craft import evaluate_scenes_dialogue
 from .agency_intelligence import evaluate_agency
 from .sound_design import evaluate_sound_design
+from .sound_envelope_planning import evaluate_sound_envelope_plan
+from .sound_music_arc_integrity import evaluate_sound_music_arc
+from .visual_causality_continuity_integrity import evaluate_visual_causality_continuity
+from .full_runtime_pacing_integrity import evaluate_full_runtime_pacing
+from .lighting_color_arc_integrity import evaluate_lighting_color_arc
+from .edit_hook_causality_integrity import evaluate_edit_hook_causality
+from .storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
+from .board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity, load_prompt_shots
+from .screenplay_prose_integrity import evaluate_screenplay_prose_integrity
+from .visual_sound_export_consistency import evaluate_visual_sound_export_consistency
+from .character_psychology_integrity import evaluate_character_psychology_integrity
+from .emotional_retention_loops_integrity import evaluate_emotional_retention_loops
+from .dialogue_power_turn_integrity import evaluate_dialogue_power_turns
+from .storyboard_pacing import evaluate_storyboard_pacing
 from .meaning_carrier import evaluate_meaning_carrier
 from .relational_contract import evaluate_relational_contract
 from .spatial_status import evaluate_spatial_status
@@ -94,6 +108,9 @@ from .coerced_psychiatric_labeling_integrity import evaluate_coerced_psychiatric
 from .precognitive_child_kinship_integrity import evaluate_precognitive_child_kinship_integrity
 from .elder_remittance_care_integrity import evaluate_elder_remittance_care_integrity
 from .folk_ecological_reciprocity_integrity import evaluate_folk_ecological_reciprocity_integrity
+from .magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity
+from .humble_labor_hidden_power_integrity import evaluate_humble_labor_hidden_power_integrity
+from .soul_debt_revenge_cost_integrity import evaluate_soul_debt_revenge_cost_integrity
 from .education_theft_false_poverty_integrity import evaluate_education_theft_false_poverty_integrity
 from .funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity
 from .supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity
@@ -103,9 +120,47 @@ from .queer_visibility_autonomy_integrity import evaluate_queer_visibility_auton
 from .hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity
 from .legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity
 from .creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity
+from .creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
+from .material_proof_chain_integrity import evaluate_material_proof_chain_integrity
+from .time_jump_reorientation_integrity import evaluate_time_jump_reorientation
+from .shot_semantic_coverage_integrity import evaluate_shot_semantic_coverage
+from .production_lane_allocation_integrity import evaluate_production_lane_allocation
 from .pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity
 from .care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity
 from .fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity
+from .coercive_sacrifice_exit_autonomy_integrity import evaluate_coercive_sacrifice_exit_autonomy_integrity
+from .networked_apocalypse_child_interface_integrity import evaluate_networked_apocalypse_child_interface_integrity
+from .microenterprise_incognito_romance_integrity import evaluate_microenterprise_incognito_romance_integrity
+from .relic_expedition_guardian_integrity import evaluate_relic_expedition_guardian_integrity
+from .ranked_conditional_kinship_rejection_integrity import evaluate_ranked_conditional_kinship_rejection_integrity
+from .scripted_fate_villain_alliance_integrity import evaluate_scripted_fate_villain_alliance_integrity
+from .service_dignity_institutional_repair_integrity import evaluate_service_dignity_institutional_repair_integrity
+from .anonymous_care_economic_dignity_integrity import evaluate_anonymous_care_economic_dignity_integrity
+from .cross_world_object_exchange_integrity import evaluate_cross_world_object_exchange_integrity
+from .vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity
+from .hidden_company_institutional_reversal_integrity import evaluate_hidden_company_institutional_reversal_integrity
+from .incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity
+from .vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity
+from .systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity
+from .artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity
+from .deep_time_guardian_reciprocity_integrity import evaluate_deep_time_guardian_reciprocity_integrity
+from .criminal_institution_care_legitimacy_integrity import evaluate_criminal_institution_care_legitimacy_integrity
+from .alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
+from .consensual_family_romance_integrity import evaluate_consensual_family_romance_integrity
+from .creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity
+from .mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity
+from .wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility
+from .sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity
+from .surveillance_epistemology_care_protection_integrity import evaluate_surveillance_epistemology_care_protection_integrity
+from .disguised_family_selection_labor_competence_integrity import evaluate_disguised_family_selection_labor_competence_integrity
+from .care_archive_institutional_stewardship_integrity import evaluate_care_archive_institutional_stewardship_integrity
+from .music_mediated_testimony_care_integrity import evaluate_music_mediated_testimony_care_integrity
+from .handwriting_forensics_service_autonomy_integrity import evaluate_handwriting_forensics_service_autonomy_integrity
+from .undervalued_craft_leverage_restoration_integrity import evaluate_undervalued_craft_leverage_restoration_integrity
+from .civic_procedure_reciprocity_integrity import evaluate_civic_procedure_reciprocity_integrity
+from .validator_result_triage import triage_validator_results
+from .mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity
+from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
 from .hidden_identity_integrity import evaluate_hidden_identity_integrity
 from .scale_community_integrity import evaluate_scale_community_integrity
@@ -350,11 +405,16 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         storyboards_path = candidate_board_dir if candidate_board_dir.exists() else None
     boards = load_storyboards(storyboards_path)
     board_report = storyboard_coverage(scenes, boards)
+    prompt_dir = None
+    if scenes_path is not None and scenes_path.is_dir():
+        candidate_prompt_dir = scenes_path.parent / f"{premise.get('premise_id')}_production_prompts"
+        prompt_dir = candidate_prompt_dir if candidate_prompt_dir.exists() else None
+    prompt_shots = load_prompt_shots(prompt_dir)
     shot_pipeline = build_shot_plan(scenes, premise.get("target_minutes")) if scenes else {"shot_count": 0, "warnings": ["no scenes supplied"]}
     if board_report["complete_exact_coverage"]:
         shot_pipeline["warnings"] = ["exact continuous storyboards cover the scaffold; validate generated frames, continuity assets, and edit timing before paid production"]
         shot_pipeline["coverage_scope"] = "exact_storyboard_coverage_validated_over_scaffold"
-    return {
+    result = {
         "premise_id": premise.get("premise_id"),
         "schema_errors": schema_errors,
         "failure_intelligence": failure,
@@ -368,9 +428,25 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "production_economics": estimate_video_budget(premise.get("target_minutes")),
         "shot_pipeline": shot_pipeline,
         "storyboard_coverage": board_report,
+        "storyboard_pacing": evaluate_storyboard_pacing(scenes, boards),
+        "shot_semantic_coverage": evaluate_shot_semantic_coverage(scenes, boards),
+        "production_lane_allocation": evaluate_production_lane_allocation(boards, prompt_shots),
+        "storyboard_continuity_dependencies": evaluate_storyboard_continuity_dependencies(boards),
+        "board_prompt_dependency_integrity": evaluate_board_prompt_dependency_integrity(boards, prompt_shots),
+        "visual_sound_export_consistency": evaluate_visual_sound_export_consistency(scenes, boards, prompt_shots),
         "dialogue_craft": evaluate_scenes_dialogue(scenes),
         "agency_intelligence": evaluate_agency(premise, scenes),
         "sound_design_quality": evaluate_sound_design(scenes),
+        "sound_envelope_planning": evaluate_sound_envelope_plan(premise, architecture, scenes),
+        "sound_music_arc": evaluate_sound_music_arc(premise, scenes),
+        "visual_causality_continuity": evaluate_visual_causality_continuity(scenes),
+        "full_runtime_pacing": evaluate_full_runtime_pacing(premise, scenes),
+        "lighting_color_arc": evaluate_lighting_color_arc(scenes),
+        "edit_hook_causality": evaluate_edit_hook_causality(scenes),
+        "character_psychology_integrity": evaluate_character_psychology_integrity(premise, architecture, scenes),
+        "emotional_retention_loops": evaluate_emotional_retention_loops(premise, architecture, scenes),
+        "dialogue_power_turns": evaluate_dialogue_power_turns(scenes, premise),
+        "screenplay_prose_integrity": evaluate_screenplay_prose_integrity(premise, scenes),
         "meaning_carrier_intelligence": evaluate_meaning_carrier(premise, architecture),
         "relational_contract_intelligence": evaluate_relational_contract(premise),
         "spatial_status_intelligence": evaluate_spatial_status(premise, architecture, scenes),
@@ -450,6 +526,9 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "precognitive_child_kinship_integrity": evaluate_precognitive_child_kinship_integrity(premise, architecture, scenes),
     "elder_remittance_care_integrity": evaluate_elder_remittance_care_integrity(premise, architecture, scenes),
     "folk_ecological_reciprocity_integrity": evaluate_folk_ecological_reciprocity_integrity(premise, architecture, scenes),
+    "magical_child_communal_restoration_integrity": evaluate_magical_child_communal_restoration_integrity(premise, architecture, scenes),
+    "humble_labor_hidden_power_integrity": evaluate_humble_labor_hidden_power_integrity(premise, architecture, scenes),
+    "soul_debt_revenge_cost_integrity": evaluate_soul_debt_revenge_cost_integrity(premise, architecture, scenes),
     "education_theft_false_poverty_integrity": evaluate_education_theft_false_poverty_integrity(premise, architecture, scenes),
     "funeral_fake_death_reversal_integrity": evaluate_funeral_fake_death_reversal_integrity(premise, architecture, scenes),
     "supernatural_consent_rules_integrity": evaluate_supernatural_consent_rules_integrity(premise, architecture, scenes),
@@ -459,9 +538,46 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "hidden_child_cross_class_integrity": evaluate_hidden_child_cross_class_integrity(premise, architecture, scenes),
     "legal_status_care_transaction_integrity": evaluate_legal_status_care_transaction_integrity(premise, architecture, scenes),
     "creature_birth_cost_protection_chain_integrity": evaluate_creature_birth_cost_protection_chain_integrity(premise, architecture, scenes),
+    "creature_civic_reciprocity_integrity": evaluate_creature_civic_reciprocity_integrity(premise, architecture, scenes),
+    "material_proof_chain_integrity": evaluate_material_proof_chain_integrity(premise, architecture, scenes),
+    "time_jump_reorientation": evaluate_time_jump_reorientation(premise, architecture, scenes),
     "pregnancy_denial_corporate_control_integrity": evaluate_pregnancy_denial_corporate_control_integrity(premise, architecture, scenes),
     "care_debt_fake_relationship_integrity": evaluate_care_debt_fake_relationship_integrity(premise, architecture, scenes),
         "fatal_choice_ghost_testimony_integrity": evaluate_fatal_choice_ghost_testimony_integrity(premise, architecture, scenes),
+        "coercive_sacrifice_exit_autonomy_integrity": evaluate_coercive_sacrifice_exit_autonomy_integrity(premise, architecture, scenes),
+        "networked_apocalypse_child_interface_integrity": evaluate_networked_apocalypse_child_interface_integrity(premise, architecture, scenes),
+        "microenterprise_incognito_romance_integrity": evaluate_microenterprise_incognito_romance_integrity(premise, architecture, scenes),
+        "relic_expedition_guardian_integrity": evaluate_relic_expedition_guardian_integrity(premise, architecture, scenes),
+        "ranked_conditional_kinship_rejection_integrity": evaluate_ranked_conditional_kinship_rejection_integrity(premise, architecture, scenes),
+        "scripted_fate_villain_alliance_integrity": evaluate_scripted_fate_villain_alliance_integrity(premise, architecture, scenes),
+        "service_dignity_institutional_repair_integrity": evaluate_service_dignity_institutional_repair_integrity(premise, architecture, scenes),
+        "anonymous_care_economic_dignity_integrity": evaluate_anonymous_care_economic_dignity_integrity(premise, architecture, scenes),
+        "cross_world_object_exchange_integrity": evaluate_cross_world_object_exchange_integrity(premise, architecture, scenes),
+        "vampire_visibility_oath_coexistence_integrity": evaluate_vampire_visibility_oath_coexistence_integrity(premise, architecture, scenes),
+        "hidden_company_institutional_reversal_integrity": evaluate_hidden_company_institutional_reversal_integrity(premise, architecture, scenes),
+        "incapacitated_awareness_intimacy_integrity": evaluate_incapacitated_awareness_intimacy_integrity(premise, architecture, scenes),
+        "vehicle_coevolution_survival_integrity": evaluate_vehicle_coevolution_survival_integrity(premise, architecture, scenes),
+        "systemic_venture_progression_integrity": evaluate_systemic_venture_progression_integrity(premise, architecture, scenes),
+        "artifact_resource_ecology_integrity": evaluate_artifact_resource_ecology_integrity(premise, architecture, scenes),
+        "deep_time_guardian_reciprocity_integrity": evaluate_deep_time_guardian_reciprocity_integrity(premise, architecture, scenes),
+        "criminal_institution_care_legitimacy_integrity": evaluate_criminal_institution_care_legitimacy_integrity(premise, architecture, scenes),
+        "alien_gift_ecology_integrity": evaluate_alien_gift_ecology_integrity(premise, architecture, scenes),
+        "consensual_family_romance_integrity": evaluate_consensual_family_romance_integrity(premise, architecture, scenes),
+        "creature_heir_consent_guardianship_integrity": evaluate_creature_heir_consent_guardianship_integrity(premise, architecture, scenes),
+        "mpreg_reproductive_autonomy_integrity": evaluate_mpreg_reproductive_autonomy_integrity(premise, architecture, scenes),
+        "wordless_creature_survival_legibility": evaluate_wordless_creature_survival_legibility(premise, architecture, scenes),
+        "sea_sacrifice_ecological_reciprocity_integrity": evaluate_sea_sacrifice_ecological_reciprocity_integrity(premise, architecture, scenes),
+        "surveillance_epistemology_care_protection_integrity": evaluate_surveillance_epistemology_care_protection_integrity(premise, architecture, scenes),
+        "disguised_family_selection_labor_competence_integrity": evaluate_disguised_family_selection_labor_competence_integrity(premise, architecture, scenes),
+        "care_archive_institutional_stewardship_integrity": evaluate_care_archive_institutional_stewardship_integrity(premise, architecture, scenes),
+        "music_mediated_testimony_care_integrity": evaluate_music_mediated_testimony_care_integrity(premise, architecture, scenes),
+        "handwriting_forensics_service_autonomy_integrity": evaluate_handwriting_forensics_service_autonomy_integrity(premise, architecture, scenes),
+        "undervalued_craft_leverage_restoration_integrity": evaluate_undervalued_craft_leverage_restoration_integrity(premise, architecture, scenes),
+        "civic_procedure_reciprocity_integrity": evaluate_civic_procedure_reciprocity_integrity(premise, architecture, scenes),
+        "mutual_protection_hidden_kin_integrity": evaluate_mutual_protection_hidden_kin_integrity(premise, architecture, scenes),
+        "public_humiliation_repair_autonomy_integrity": evaluate_public_humiliation_repair_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }
+    result["validator_triage"] = triage_validator_results(result)
+    return result

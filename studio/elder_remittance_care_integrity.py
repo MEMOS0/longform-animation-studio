@@ -23,6 +23,15 @@ def evaluate_elder_remittance_care_integrity(premise: dict[str, Any], architectu
     if not (elder and delegated and exploitation):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
+    opening_parts: list[str] = []
+    if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+        count = max(1, (len(architecture["sequences"]) + 2) // 3)
+        opening_parts.extend(_text(item).lower() for item in architecture["sequences"][:count])
+    if scenes:
+        count = max(1, (len(scenes) + 2) // 3)
+        opening_parts.extend(_text(item).lower() for item in scenes[:count])
+    opening = "\n".join(opening_parts) or _text(premise).lower() or full[:max(1, len(full) // 3)]
+
     ending_parts: list[str] = []
     if isinstance(architecture, dict):
         for key, value in architecture.items():
@@ -35,7 +44,7 @@ def evaluate_elder_remittance_care_integrity(premise: dict[str, Any], architectu
     end = "\n".join(ending_parts + ([_text(scenes[-1]).lower()] if scenes else [])) or (architecture_text[-max(1, len(architecture_text) // 3):] if architecture_text else "")
 
     checks = {
-        "opening_juxtaposes_apparent_support_with_material_neglect": bool(re.search(r"send\w*[^.\n]{0,50}(?:money|\$|dollars?|month)|three thousand|remittance", full)) and bool(re.search(r"begging|credit|rice|hungry|fever|no food|empty pantry|padlock|debt", full)),
+        "opening_juxtaposes_apparent_support_with_material_neglect": bool(re.search(r"send\w*[^.\n]{0,50}(?:money|\$|dollars?|month)|three thousand|remittance", opening)) and bool(re.search(r"begging|credit|rice|hungry|fever|no food|empty pantry|padlock|debt", opening)),
         "elder_has_dignified_competence_work_history_and_selfhood": bool(re.search(r"sew\w*|machine|order slips|work|nurse|trade|business|learned my letters|recalled|recited|competent|put me through school", full)),
         "proxy_control_is_material_not_only_mean": bool(re.search(r"padlock|key|blocked?|forwarded|account administrator|power of attorney|health care proxy|guardian|medicine|lorazepam|control", full)),
         "sender_initially_mistakes_money_transfer_for_care": bool(re.search(r"i send|sent money|money doesn't sit|should have come home|why didn't anybody call|i stopped asking|made her the administrator", full)),

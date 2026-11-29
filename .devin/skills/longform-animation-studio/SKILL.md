@@ -822,3 +822,392 @@ For pregnancy/public-denial melodrama, stage the denial inside an opening instit
 
 ### Care-debt fake-relationship serial doctrine
 Validate visible prior competence, concrete dependent-care debt, institutional relationship pressure, explicit rules, public shame reinterpreting care as purchase, procedural evidence reversal, and transformed rule objects. Treat stitched complete-series uploads as binge compilations, not standalone films. See `knowledge/market/drama-encore-care-debt-fake-engagement-serial-compilation.md`.
+
+## Coercive-sacrifice exit-autonomy doctrine
+
+Drama Spotlight comparison (`knowledge/market/drama-spotlight-hit-medium-low-comparison.md`) separates ordinary betrayal/regret from scalable exit-autonomy drama. When family, bloodline, title, alliance, dying wish, or protection rhetoric demands the protagonist's body, career, status, or future, the story should make the betrayal materially visible before the exit: pregnancy report, transferred title, intercepted gifts, signed papers, witnesses. The protagonist should exit early into concrete independent infrastructure (medical research, lab, school, business, legal or craft institution), not merely disappear or fall into another man's protection.
+
+The betrayer must first misread the boundary as a tantrum, ploy, or performance. When apology arrives, cross-examine the entire relational pattern rather than letting one hidden sacrifice, injury, or rescue purchase forgiveness. The rival is not the whole problem; the chooser's entitlement and values are. New romance, if present, is a nonpossessive contrast rather than the reward. End with a concrete closure object or ritual — letter, grave flower, wedding invitation, ring, badge — that makes the boundary irreversible.
+
+Use `coercive_sacrifice_exit_autonomy_integrity` for this spectrum. For lethal irreversible versions, combine it with `fatal_choice_ghost_testimony_integrity`: victim competence is weaponized, rescue constraints are procedural, the victim preserves evidence or agency while dying, legal and moral guilt remain distinct, and the ending refuses reconciliation. These are warnings, not performance predictors.
+
+## Sensory-network apocalypse child-interface doctrine
+
+Meem AI comparison (`knowledge/market/meem-ai-networked-survival-hit-medium-low-comparison.md`) shows why polished creature spectacle alone is insufficient. For infection/network/apocalypse stories, establish a behavioral sensory rule (sound, silence, frequency, signal, visibility), then make characters change how they speak, move, hide, and rescue because of it. Give the protagonist causal competence or guilt in the system's creation; do not make them a random survivor. Vulnerable companions must be subjects: pet/child/dependent care routines before danger make later cost legible.
+
+The strongest child-interface pattern is vulnerability plus capability: the child is endangered because they can perceive or mediate the system differently, not because they are generically weak. Progression should be procedural — recordings, credentials, stations, research facilities, emergency signals — rather than repeated run/go commands. The antagonist should instrumentalize the child/network, and the climax should transform control into communication/liberation rather than merely killing the monster. End with rebuilding plus uncertainty, preserving visible bodily or relational cost. Use `networked_apocalypse_child_interface_integrity` as a creative warning system.
+
+## Microenterprise incognito-romance doctrine
+
+SPF Drama deep dive (`knowledge/market/spf-microenterprise-incognito-romance-deep-dive.md`) adds a sharper alternative to generic hidden-billionaire romance: joint microenterprise as epistemic proof. Open with material service labor and family/class exclusion tied to economic rescue or marriage-market pressure. Use public blame inversion to show whose testimony the family believes. The hidden-power ally should pay a cost before reward, then build value with the protagonist through constrained capital, concrete competence, customer hesitation, sampling, iteration, and counted revenue. Romance should grow through joint labor and mutual incompetence rather than luxury dates.
+
+Wealth concealment must be an epistemic wound — the powerful person cannot know whether love is for self or money — and the reveal must create an informed-consent conflict. Use luxury/status arenas to expose hypocritical sorting, let the protagonist reject family love that appears only after status becomes visible, and preserve the enterprise/competence inside the ending instead of replacing it with a ring. Use `microenterprise_incognito_romance_integrity` as a creative warning system.
+
+## Relic-expedition guardian doctrine
+
+KJ Nova Frame comparison (`knowledge/market/kj-nova-scifi-western-expedition-hit-medium-low-comparison.md`) isolates a short-form adventure mechanism distinct from generic giant-monster fantasy: working-class adventurers inside a job, weird hybrid material culture, procedural relic logic, dual-use ancient infrastructure, logistical community protection, and an ending that converts survival craft into guardianship. Do not reduce the pattern to “giant creature wakes up.” The low comparator proves polished epic fantasy and coherent defensive ethics can still underperform a more distinctive working-adventurer serial grammar; treat this as a differentiation hypothesis, not CTR truth.
+
+For original production, open inside the expedition with signal/tracks/smoke/route pressure. Reveal ancient systems through keys, seals, glyphs, coordinates, calibration, access protocols, mines, skiffs, saloons, bounty contracts, and warning devices. Let antagonists try to weaponize or control infrastructure that could otherwise protect communities. The climax should favor sequence, listening, grounding, calibration, or refusal of forced control over conquest. Preserve the crew's vocation in the aftermath and leave a horizon/new-page continuation that does not erase closure. Use `relic_expedition_guardian_integrity` as a creative warning system.
+
+## Ranked-power kinship/class reversal doctrine
+
+Sudo Film Drama comparison (`knowledge/market/sudo-film-ranked-power-hit-early-second-comparison.md`) separates two mechanisms that share ranked-power packaging but must not be collapsed. In conditional-kinship reversal, a parent values measurable power rather than the child; caregiver sacrifice is material, abandonment has irreversible cost, tests/records expose false claims, late kinship is instrumental access-seeking, and the ending restores the sacrificed caregiver's lineage while refusing retroactive love. Run `ranked_conditional_kinship_rejection_integrity` for that spectrum.
+
+In class-sacrifice craft reversal, a loving working-class caregiver finances entry into elite ranked institutions; humiliation targets labor/class, and craft evidence (forge marks, tools, armor behavior, test anomalies) must procedurally defeat fraud and hierarchy. Family recognition is not a betrayal-repair problem. The second Sudo upload was hours old when measured, so it is an early comparator, not failure evidence. Ranked progression is packaging; the relational structure underneath it is the actual mechanism.
+
+## Scripted-fate villain-alliance doctrine
+
+For meta-story revenge romances, dramatize the original tragic endpoint before the rewrite; limit script knowledge to concrete canon landmarks; make betrayal reputational/material; counterperform through medical reports, press procedure, records, DNA, bidding rules, lawyers, and institutional consequences; begin villain alliance as distrustful transaction; preserve independent villain vendetta/vulnerability and heroine non-romantic competence; let canon fate resist after deviation; and only then permit freely chosen romance. Do not reward the betrayer's late regression as if remorse restores the dead prior self. See `knowledge/market/throneflix-scripted-fate-villain-alliance-hit-medium-low-comparison.md` and `studio/scripted_fate_villain_alliance_integrity.py`.
+
+## Service-dignity institutional-repair doctrine
+
+For worker/payment-humiliation dramas, center a concrete payment object (card, bill, rice credit, paycheck, tips, pawn ticket); make kindness costly before reward; give the worker procedural competence; name the exploitation mechanism; require the powerful person to labor/pay cost before trust; contest covert testing as a consent violation; expose through records/procedure; restore wages/jobs/craft/family presence independently of romance; preserve the worker's public name and voice; replay the original object with reversed agency; and permit romance only as freely chosen continuation. See `knowledge/market/nightfall-service-dignity-hit-medium-low-comparison.md` and `studio/service_dignity_institutional_repair_integrity.py`.
+
+## Compression-without-flattening doctrine
+
+When compressing a 45–120 minute dignity/romance mechanism into 15–30 minutes, preserve the causal object chain before preserving subplot width. Keep the cost of kindness concrete early, keep covert testing ethically contested, require labor/cost before intimacy, retain worker-generated evidence, compress institutional scale rather than moral causality, repeat the original object under changed house rules, and preserve independent economic agency. Compression does not require faster dialogue/cutting; it usually requires fewer parallel plots. See `knowledge/market/beyond-black-gold-compressed-service-dignity-hit-low-comparison.md`.
+
+## Reversible domestic labor under consent
+
+A domestic act exploitative under coercion can become proof of healing when repeated under explicit choice. Restore professional identity before romantic reward, frame ex regression as extraction of unpaid cook/nurse/nanny labor, make caregiving vulnerability mutual, and climax with public self-naming rather than wealth display. See `knowledge/market/hushfall-longform-caregiving-autonomy-hit-low-comparison.md`.
+
+## Embodied sensory-competence action doctrine
+For action/adventure animation, prefer a protagonist whose memorable competence has a visible sensory procedure and cost (hearing breath/heartbeat, reading vibration, wind, timing, footwork) over interchangeable artifact or status power. Align title/thumbnail/opening/training/climax on that same competence object chain, and connect violence to protection or liberation. Do not imitate repackaged live-action fragment truncation; this doctrine is packaging/mechanism evidence, not a closure exemption. See `knowledge/market/kingly-kungfu-sensory-competence-action-hit-medium-low-comparison.md`.
+
+### Cross-world reciprocal object-exchange doctrine
+Use when a portal/two-world fantasy connects an ordinary modern livelihood to a premodern or alternate community. Establish material pressure in both worlds immediately; begin with small concrete care (food, water, medicine) before power; make exchange bidirectional and economically consequential; reveal portal rules through repeated object experiments; make false divine/special identity create institutional cost and have the protagonist correct it; reverse the fish-out-of-water crossing in act three; constrain imported power ethically; refuse worship/ownership/permanent utility as intimacy; end with mutual agency and boundary-preserving crossing rules. Evidence: `knowledge/market/velvet-cross-world-object-exchange-hit-medium-low-comparison.md`; validator: `cross_world_object_exchange_integrity`. Do not copy the literal war-god/supermarket/cart package.
+
+### Public-humiliation repair autonomy doctrine
+Use for school/public-shame romance where humiliation circulates through video, letters, performance, or institutional records. Stage the shame through a concrete public mechanism; fuse it with material stakes such as illness, tuition, records, or family care; make repair evidentiary and institutionally verified rather than savior violence; keep disclosure/privacy under the victim's control; refuse forgiveness-as-payment; give the feared protector independent trauma, accountability, and help-seeking; distribute dependency across a support network; preserve education/craft ambition; replay the original stage with reversed agency; end intimacy as explicit revocable choice rather than ownership. Evidence: `knowledge/market/fated-queen-public-humiliation-repair-hit-medium-low-comparison.md`; validator: `public_humiliation_repair_autonomy_integrity`. Do not copy the literal school bad-boy/homecoming package.
+
+
+### Life-reclamation after marital erasure doctrine
+
+Use Bellavere comparison (`knowledge/market/bellavere-life-reclamation-hit-medium-low-comparison.md`) for divorce/exit stories where a spouse is treated as a substitute, hidden wife, unpaid domestic manager, or disposable support system. Anchor the exit in acute irreversible cost or a repeated-choice ledger, not a single misunderstanding. Medical/maternal/career/ceremonial costs make delayed apology insufficient. Professional selfhood must be object-specific: law-license reinstatement, flight-control training, crosswind data, camp access, appointment letters, governance records, restaurant operations, or another story-specific competence chain. Do not use generic hidden wealth as the whole reversal.
+
+The rival is not the whole problem; the chooser's repeated entitlement is. Convert memory into evidence when possible: dated legal memoranda, documents, recordings, child testimony, operational failures, or public procedure. Replacement romance must not become rescue-by-substitution: let the protagonist say not ready, control pacing, and preserve career/life trajectory. If a new partner remains, they should join rather than capture that trajectory. Child responsibility can remain without restoring the betrayer's job, custody, or romantic access. Use `deprioritized_spouse_power_reversal_integrity`; its acute-cost and deferred-new-romance checks were derived partly from this comparison.
+
+Thumbnail implication: foreground the protagonist's decisive object ritual and forward life — ring removal, bracelet disposal, flight helmet, legal memorandum, appointment letter, aircraft window — rather than centering the begging husband's physical access. The low Bellavere comparator is a strong-autonomy anti-overfit case: polished procedural craft can still underperform in discovery. Do not strip autonomy or institutional procedure merely to imitate hit packaging.
+
+
+### Behavioral-mentorship competence cascade doctrine
+
+When a romance begins through paid behavioral repair, the transaction must not be ownership. Make the care pressure concrete, clarify that the protagonist is accepting a bounded job rather than selling herself, tie her authority to her own survival/education, correct specific behaviors through memorable object/action rituals, then let adult competence unfold as procedural scene work across domains. Close the original dependent-care wound rather than ending only in status victory. Evidence: `knowledge/market/ai-drama-tales-mentorship-intimacy-contract-hit-low-comparison.md`.
+
+For intimacy-recovery contracts, verbal no-sex clauses are necessary but insufficient. Do not reduce the heroine to the man's sexual or emotional treatment object. Give her independent craft, child/community consequences, refusal power, and an ending that transforms more than the contract ownership term. Preserve the AI Drama Tales low performer as an anti-overfit counterexample: explicit consent boundaries can coexist with dependency-saturated high concept.
+
+
+### Bounded care-contract chosen-kinship doctrine
+
+For contract marriages driven by dependent care, define the transaction as labor/care rather than sexual or romantic access. Put the boundary in the opening: fixed term, material duty, no-sex or no-romantic-access clause, and exit logic. Make the dependent-care emergency concrete and time-bound; document the betrayal or economic coercion procedurally. Children/dependents must remain agents: they can owe apologies, choose names, reject or accept adults, evaluate behavior, and affect the ending. Convert contract into kinship only after the money/leverage question is explicitly asked and the answer is freely chosen. If the powerful partner is dangerous, his arc is restraint training: cameras, police, evidence, courts, listening, and asking rather than commandeering. End by removing contract/salary/expiration framing and showing ordinary chosen-family continuity. Evidence: `knowledge/market/herdrama-care-contract-family-rewrite-hit-medium-low-comparison.md`.
+
+Preserve HerDrama Era's low performer as an anti-overfit counterexample: sophisticated meta-fiction family repair can be well written and still have low discovery. Compress subplot width and meta-exposition carefully, but do not conclude that complex child-restoration stories are inherently weak.
+
+
+## Guardian-swarm kinship restoration doctrine
+
+Use for lost/undervalued heroines restored to powerful family/protective kin networks. Open with kin absence as a material wound plus portable identity proof and an embodied deadline. Differentiate guardian functions rather than stacking interchangeable attractive protectors. Let the protected person set revenge/mercy boundaries, show overprotection costs, and end with repeated ordinary spoiling/care rituals rather than coronation alone. If one guardian is romantic, visually and verbally separate that line from sibling kinship. Preserve Peachmora `sR8vV6xjkVo` as an anti-overfit counterexample: a low-discovery film can still have a strong high-concept opening, dense dialogue, and inventive structure.
+
+
+## Magical-child communal restoration doctrine
+
+For a vulnerable magical child entering a powerful family/organization, introduce personhood and jeopardy before utility. Make visible difference socially costly, use selective nonhuman communication, and direct magic toward concrete infrastructure such as food, water, ports, forests, illness, housing, or family business continuity. Preserve safety protocol/costs, let extraction villains target the magic source, and end with ecological-family continuity. Never reduce the child to pet, mascot, weapon, or owned asset. Preserve Lovelle `SIQAfUtHHB8` as an anti-overfit counterexample: low discovery can coexist with strong consent architecture and polished audiovisual craft.
+
+
+## Humble-labor hidden-power doctrine
+
+When a low-status worker, husband, cleaner, farmer, servant, or caregiver secretly holds mastery or power, dramatize concrete labor before revelation. The labor must feed, repair, protect, or sustain someone; other characters misread it as uselessness or low status. Reveal power through protection/moral boundary, constrain it by vow/cost/rule, convert exposure into concrete accountability, and end in chosen ordinary home or dignified autonomy rather than automatic coronation. Preserve HiddenCrown `Gbrxi3uM05U` as an anti-overfit counterexample: low discovery can coexist with polished, fast, dialogue-dense procedural craft.
+
+
+## Soul-debt revenge cost doctrine
+
+For supernatural revenge bargains, anchor the wound before the transaction in a concrete person/home, preserve a pre-power survival ritual or object, and state exact bargain terms: price, collection trigger, loophole, and creditor. Give the protagonist a prior moral warning and a living relational tether. Let power erode memory/body/choice before collection, make the creditor exact-letter clever, and end with reckoning rather than consequence-free revenge. Valid endings include tragedy, memory echo, relational grief, partial redemption, or a broken cycle. Preserve Veylora `b90gB-DdNjM` as anti-overfit evidence: compressed strong craft and strong packaging can still have low discovery.
+
+
+## Serialized compilation packaging integrity
+
+For long uploads labeled full drama/all episodes/season, separate container runtime from narrative runtime before drawing conclusions. Detect and exclude terminal static subscribe/end-card padding from story-length and ending analysis; Bill's Films repeatedly uses a 225-second terminal static card. Treat vertical low-resolution microdrama compilations as binge objects with serialized turns, not standalone continuous features. Evaluate relational continuity, escalation density, finite contract rules, and ordinary-life endings within that format. Strong low performers such as Bill's Films `QvWbWBous34` must remain anti-overfit evidence: explicit moral-code openings, layered revenge evidence, institutional reversal, action escalation, and ordinary-life restoration can coexist with low discovery.
+
+
+## Kinship-recognition packaging doctrine
+
+When a story is fundamentally about hidden kinship, package the recognition decision rather than the comic supernatural trait. Odin Drama provides a rare natural experiment: `-CmUqMydh5E` and `I0_5F2mvMXs` are visually and narratively near-identical copies of the same 108-minute dragon-daughter film, but the better-performing repackage foregrounds a child revealing tiny dragon horns to a surprised father at a doorway with the text “Dad, I'm Your Dragon Daughter!”, while the earlier low-discovery upload foregrounds a cute baby dragon at an empty food bowl with “She Ate All the Dragons' Food.” This is strong packaging evidence, not proof of CTR causality.
+
+For original production, open with a material flaw that pressures a community (hunger, scarcity, debt, displacement), make the vulnerable character earn care through competence before lineage proof, and build recognition through progressive evidence: resemblance, portable objects, memory fragments, false claimants, public procedure, and morally necessary power exposure. Force supernatural revelation through care or protection rather than decorative spectacle. Close the communal deprivation system — food, family fragmentation, public belonging, and institutional trust — not only the biological identity question. Evidence: `knowledge/market/odindrama-dragon-daughter-packaging-natural-experiment.md`.
+
+
+## Serial continuation versus fragment packaging doctrine
+
+Before interpreting channel-internal performance, classify whether a short upload is an original continuation, repackaged scene module, compilation, or duplicate. NEXORA's older `XJcsQxFtAQs` is visually polished but largely reuses the underground-sanctuary module from the already successful 112-minute Mechanic feature; its lower discovery is not weak-writing evidence. The newer Mechanic 2 episodes perform better because they advance unresolved serial questions while preserving the chosen-family unit.
+
+For original constructive sci-fi serials, continue through a procedural mystery that uses established competencies. Move the chosen community forward together rather than discarding it for scale. Make advanced civilization desirable through housing, medicine, research, food, education, and navigational infrastructure. If utopian relocation begins through nonconsensual displacement, characters must explicitly litigate consent, family notification, property rights, reversibility, and the right to leave; post-hoc choice is not automatic absolution. End scale expansion in relational capacity — shared food, learning, and reduced loneliness — rather than visual scale alone. Evidence: `knowledge/market/nexora-mechanic2-serial-consent-utopia-comparison.md`.
+
+
+## Packaging-integrity versus packaging-attractiveness doctrine
+
+Do not treat a high-view reupload as independent validation of story or packaging quality. Fingerprint shared-source uploads through exact opening/closing lines, distinctive dialogue, runtime structure, and visual evidence before comparing performance. Inspect the final 5–10 minutes visually before accepting “full movie/complete series” claims.
+
+The Mermaid's Tear cross-channel pair shows why: Bill's lower-subscriber upload preserves the emotional ending before a separate static subscribe card, while Danush's higher-total upload uses aggressive “full series/1–87” packaging but truncates the final question mid-line and fills the remaining runtime with unrelated gameplay. Persistent rotated-video wrappers, ornamental frames, and subscribe overlays further degrade the object. Bill's end-card padding and Danush's gameplay pollution are both runtime distortions, but they are not equivalent: one follows closure, the other interrupts it. Evidence: `knowledge/market/mermaids-tear-cross-channel-packaging-integrity.md`.
+
+
+## Witness-chain institutional corruption doctrine
+
+For authoritarian-order or institutional fantasy, do not expose corruption through a single villain speech. Build a witness chain: official record, accused but genuinely implicated person, victim, observers, cover-up labor, falsified record, and beneficiaries. Force adversaries to cooperate under a concrete threat before testimony persuades them. Preserve residual moral cost on both sides. A short can resolve the epistemic question even if the larger political conflict continues; a feature can expand one falsified record into an entire corrupted archive/order. Evidence: `knowledge/market/lennard-institutional-truth-proof-of-concept-comparison.md`.
+
+
+## Procedural-evidence romance doctrine
+
+In professional workplace romance, romantic credibility should be earned through evidence-handling rather than wealth, rescue, or status. Put the heroine inside a real operational system with inspectable artifacts — receipts, access logs, maintenance records, photographs, model numbers, gate entries, personnel files — and let her competence create career risk before reward. The powerful man becomes desirable only by submitting to evidence, admitting fault, paying repair costs, and accepting independent review. Separate institutional repair from romantic repair: records, wages, resident safety, and public accountability must be fixed even if romance remains conditional. Convert a technical object into the emotional motif, but do not reduce it to decoration. Evidence: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`.
+
+
+## Epistemic sound-envelope doctrine
+
+In procedural or evidence-driven drama, align sound with the cost of new information. Public confrontation/review scenes can use sharper attack density and higher energy as receipts, records, and testimony land. Confession, consent, and relational repair often work better quieter, slower, and less percussive when the words carry the turn. Treat machine loudness/onset observations as evidence to inspect, not causal retention proof. SeoulFate evidence: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`.
+
+
+## Cinematic fantasy sound-mode doctrine
+
+Separate procedural/moral testimony, forced-cooperation action, and reconsolidation as distinct sonic modes. Action can be loud and onset-dense with sparse functional dialogue; testimony should be controlled and dialogue-forward with pauses; aftermath must make room for meaning integration. A proof-of-concept may sustain climax energy into the ending, but a complete film generally needs reconsolidation so impact becomes consequence. Treat machine loudness/onset data as craft evidence, not retention causality. Evidence: `knowledge/market/lennard-institutional-truth-proof-of-concept-comparison.md`.
+
+
+## Sound-arc evidence use
+
+Use `studio/sound_arc.py` output as descriptive inspection evidence, not audience-response proof. Compare windows within the same video first: action/event-dense, dialogue-forward, sparse-reconsolidation, and mixed are relative craft categories. Always pair onset/loudness peaks with subtitle and contact-sheet evidence; treat terminal music, gameplay, ads, and subscribe cards as packaging rather than narrative sound. Methodology: `knowledge/craft/sound-arc-methodology.md`.
+
+
+## Serial sound-envelope evolution doctrine
+
+A franchise continuation may shift from action/event-dense survival sound toward dialogue-forward mystery, consent, migration, or integration sound when the central dramatic question changes. Preserve high-energy peaks for genuine anomaly/action events, but let resolution chapters leave sonic room for domestic and social consequences. Suppress dialogue-dependent sound modes when transcript/dialogue evidence is missing rather than inventing a profile. Evidence: `knowledge/market/nexora-mechanic2-serial-consent-utopia-comparison.md`.
+
+
+## Contemporary caregiving melodrama sound doctrine
+
+For contemporary contract/caregiving melodrama, sound intensity should track social exposure and relational consequence rather than physical action. Public humiliation, family revelation, contract inspection, child attachment, and status confrontation may become onset-dense while remaining dialogue-forward. Keep consent, recognition, and care-knowledge scenes quieter and information-dense so the words carry the turn. Do not treat sonic austerity as failure: a chamber drama can be more dialogue-forward than a hit and still fail in discovery for packaging or distribution reasons. Evidence: `knowledge/market/hushfall-longform-caregiving-autonomy-hit-low-comparison.md`.
+
+
+## Guardian-bond sound alternation doctrine
+
+For creature/guardian fantasy, alternate loud rescue/threat spectacle with quiet motive, consent, home-stakes, and kinship scenes. Loudness can sell scale, but quiet dialogue must supply why the creature matters. If action/event density consumes every scene, protection becomes spectacle without stakes; if every scene stays quiet, the creature/world promise disappears. Evaluate machine sound arcs only after accounting for missing or machine-generated dialogue evidence. Evidence: `knowledge/market/artilleon-guardian-bond-consent-rules-hit-low-comparison.md`.
+
+
+## Cross-format sound-envelope planning doctrine
+
+Choose a sound envelope from the story's evidence system, not from a generic genre label. Contemporary caregiving/class melodrama can sustain very high dialogue-forward runtime because social revelation and consent are the action. Folk ecological hits may be mostly mixed/dialogue-forward even when mythic imagery is present. Guardian fantasy can support substantial action/event density, but oath, restraint, sacrifice, and aftermath must remain legible as quieter dialogue islands. Constructive sci-fi sequels may deliberately shift from survival/action density toward procedural mystery and social integration. These envelopes are descriptive reference patterns, not retention targets. Evidence: `knowledge/craft/sound-mode-format-archetypes.md`.
+
+
+## Soul-debt sound-cost doctrine
+
+For supernatural revenge bargains, align sonic intensity with irreversible cost rather than generic danger. Combat and creditor spectacle can be loud, but exact bargain terms, moral warnings, voice mimicry, memory echoes, and identity recognition should remain intelligible — often quieter than the action around them. Preserve a quiet sonic pocket for the moment the protagonist understands what the bargain has made him. Evidence: `knowledge/market/veylora-soul-debt-revenge-hit-medium-low-comparison.md`.
+
+
+## Near-wordless creature sound doctrine
+
+Do not force dialogue analysis onto near-wordless creature cinema. Machine transcription can hallucinate short exclamation loops over wind, music, creature vocals, and combat noise. Use a transcript-quality gate; if rejected, analyze care/growth/quiet texture, threat/percussive escalation, and return-to-relational-quiet through visual/contact-sheet and acoustic evidence instead. Absence of dialogue-forward sound modes can be correct for the form. Evidence: `knowledge/market/zephyr-dragonveil-fresh-fantasy-breakout-comparison.md` and `knowledge/craft/sound-arc-methodology.md`.
+
+
+## Cozy disaster sound-care doctrine
+
+For cozy disaster survival, use loud/onset-dense sound for weather, structural pressure, and urgent collective labor, but preserve quiet practical speech for inventory, preparation, food, child/animal reassurance, repair, and transmitted competence. The emotional center is not silence alone; it is audible care procedure. Do not treat event-forward sound or low discovery as weak-writing proof. Evidence: `knowledge/market/ghibli-cozy-disaster-shelter-hit-low-comparison.md`.
+
+
+## Anonymous-care economic-dignity doctrine
+
+Care melodrama becomes durable when anonymous kindness protects receivers from performative debt while plot pressure exposes exploitation, misattribution, or underpricing. Prefer dignity-preserving rescue — customers at fair price, salaried care infrastructure, restored work, ownership retention — over miracle charity. Objects should carry labor and memory. Romantic repair must happen only after truth/evidence repair. Evidence: `knowledge/market/prime-movie-anonymous-care-economic-dignity-comparison.md`.
+
+
+## Vampire visibility-oath coexistence doctrine
+
+For long-form vampire fantasy, do not open with encyclopedic clan lore. Open through a perception anomaly, institutional erasure, or impossible witness problem, then let blood/oath/conversion rules acquire material cost. Care should be procedural and bounded — shelter, clothes, food, transport, restraint — while protection is interrogated as possible bodily control or consent violation. If the antagonist has a valid institutional grievance, separate understanding from absolution: harm to innocents still creates accountable repair. Public exposure should become civic evidence conflict — leak, registry, panic, witness testimony, audit, coexistence law — and the ending should convert romance into public/domestic integration plus reparative infrastructure. Evidence: `knowledge/market/bibi-vampire-format-hit-serial-low-comparison.md`; validator: `vampire_visibility_oath_coexistence_integrity`.
+
+
+## Anthology-packaging fingerprint doctrine
+
+Before interpreting channel-internal performance, verify whether a long upload is a continuous film or an anthology compilation. Use exact repeated opening lines, abrupt cast/premise shifts, shared modules at different timestamps, compressed reuse, description/title mismatches, and frame fingerprints. Hellish Marriage shows that a hit and same-title compilation can share the first 18 minutes exactly and then diverge into unrelated modules; low comparators can also contain strong writing inside repackaged anthologies. Never treat shared-module uploads as independent validation, and never attribute the whole package's performance to the title module without module-level evidence. Evidence: `knowledge/market/hellish-marriage-hidden-company-anthology-comparison.md`.
+
+## Hidden-Company Institutional Inversion Doctrine
+
+Hidden owner/CEO/chairman/founder workplace reversals are strongest as institutional integrity stories, not wealth-reveal fantasies. Prove competence or principle before status; give at least one status-independent process defender; make the central abuse procedural (vendor fraud, duplicate invoices, conflict of interest, blacklisting, retaliation); do not let the reveal erase misconduct; use independent audit/evidence systems for consequences; repair deception or transactional leverage before romance/trust; and end by converting power into employee dignity, transparent process, appeal/protection, and procedural fairness. Use `hidden_company_institutional_reversal_integrity` as a warning surface; it is not a performance predictor.
+
+## Dialogue Power-Turn and Sparse-Dialogue Rule
+
+Treat dialogue as action under pressure, not adjacent speeches. A strong exchange moves through external coercion, reasonable witness objection with concrete cost, behavioral protagonist decision, and proof/cost escaping verbal control. Track voice signature, withheld need, listening response, delivery, status shift, and room sound for each turn. Do not force visual-first scenes into four spoken beats: compressed survival and transformation may use sparse or no dialogue when terrain, objects, creature behavior, phones, thresholds, and blocking carry the same structure. Any spoken line in a sparse scene must be short, practical, non-expository, and subordinate to visual action.
+
+## Emotional Polarity and Retention-Loop Rule
+
+Design sequence architecture as a changing pressure system, not constant jeopardy. Every sequence needs a legible emotional endpoint and a turn that changes power, information, or relationship. Hooks should be concrete and varied across proof, relationship, dramatic irony, moral cost, status/economics, and threat—not generic cliffhangers. Track whether hooks are later developed or answered. The midpoint must create public or irreversible pressure; the ending must answer the central dramatic question and repay the opening wound/material stakes. Use `emotional_retention_loops` as a warning system, not a predictor.
+
+## Character-Psychology Behavior Rule
+
+Never treat character psychology as a bio sheet. For every major protagonist define public mask, private wound, misbelief, defensive strategy, contradiction, moral line, constrained agency, attachment pattern, and behavioral change proof. Antagonists need control strategy, fear, self-justification, and contradiction; children/creatures need fear response, trust signal, autonomy boundary, and change proof. Scene psychology fields are behavioral direction, not exposition to insert into dialogue. The ending must enact the change through visible behavior—opening, sharing, accepting, returning, telling truth, or letting someone choose—not just status victory.
+
+## Director-Seed Pacing Rule
+
+Do not treat storyboard shot count as a cosmetic scaffold. Use `sound_design.mode_intent` to pace coverage: action/event-dense scenes cut faster, mixed scenes balance wides with inserts/reactions, dialogue-forward scenes protect exact power turns, and sparse reconsolidation may hold longer only when emotional information changes visibly. The seed grammar must include environment detail, witness reaction, objection detail, decision gesture, turn reaction, cost detail, proof insert, sensory bridge, and evidence reaction. `studio/storyboard_pacing.py` warnings mean the board is becoming static theatre or uncontrolled montage; revise before production.
+
+## Sound-Envelope Planning Rule
+
+Before directing a scene plan, choose the sonic contract explicitly: testimony/dialogue, care labor, creature action, ecological procedure, procedural investigation, or serial migration. `studio/sound_envelope_planning.py` now validates whether loud scenes are justified, quiet scenes protect consent/recognition/proof/aftermath, action is followed by reconsolidation, and the ending leaves sonic room for consequence. These are descriptive reference envelopes, never retention targets. For creature-economic scaffolds, preserve explicit `sound_design.mode_intent`; do not infer sonic design only from dialogue count.
+
+## Cross-Scene Anti-Template Dialogue Rule
+
+Do not accept generated dialogue scaffolds that reuse the same scene rhythm, parenthetical delivery, or acoustic description across an entire film. `dialogue_craft.py` now emits project-level warnings for this. A repeated motif is acceptable only when intentionally varied; exact reuse means the machine is filling slots rather than directing scenes. Creature-economic scenes should move through distinct rhythms: threshold protection, shelter/labor negotiation, bodily bargain, procedural competence test, public shame/proof escape, proof-custody relay, restitution-before-absolution, and communal aftermath.
+
+## Validator navigation
+
+Before writing or evaluating a premise, use `python tools/search_knowledge.py "mechanism or craft question" --limit 8` to locate line-cited doctrine, then consult `knowledge/craft/production-validator-index.md` and `data/processed/validator_index.json`. Choose the one or few mechanism-specific validators that actually apply; these are creative warning systems, not performance predictors. Do not stack every gate onto every story. After `evaluate-project`, read `validator_triage` first: applicable warnings are the revision queue, non-applicable validators are context noise, and passing validators are not audience-response predictions. After research adds a doctrine, wire the validator into `studio/production.py`, regenerate the index with `python tools/build_validator_index.py`, and keep the evidence report linked in the skill.
+
+## Incapacitated-Awareness and Inner-Audition Intimacy Doctrine
+
+Comatose/paralyzed/unconscious romantic or care partners must remain persons, not bodies or status resources. Care can precede capacity only when framed as hygiene, medical recovery, stimulation, protection, and dignity. Sexual or reproductive use of someone who cannot answer must be marked as a consent violation/moral problem, not romanticized. Child/intimacy/future decisions wait for recovery, capacity, and mutual choice. Inner-thought hearing should produce privacy cost, misjudgment, and moral reversal rather than voyeuristic impunity. Secret consciousness needs a protective/investigative rationale and creates a truth-disclosure debt. Use `incapacitated_awareness_intimacy_integrity` as a warning surface.
+
+Vertical mini-drama binge objects are not standalone horizontal films merely because runtime is long. QueenDrama-us uploads are portrait, caption-dense, short/mini-drama-tagged binge packages. Compare closure, pacing, and open loops within that format before transferring rules to standalone long-form animation.
+
+## Package-format classification before comparison
+
+Run `python tools/classify_package_format.py --ids=ID1,ID2 --output data/processed/package_format.json` after media analysis. The tool combines orientation, runtime, explicit season/episode/part language, compilation claims, subtitle repetition, and terminal-static packaging. Treat `vertical_microdrama_binge_object`, `serialized_installment`, and `claimed_compilation_or_binge_object` as distinct comparison classes. Never use the output as performance proof; use it to prevent category errors in pacing, closure, and hit/low interpretation.
+
+## Vehicle Co-Evolution Survival Doctrine
+
+For road/apocalypse/system stories where a vehicle or mobile base evolves, bind the cheat to a visible object that is simultaneously disadvantage, home, weapon, inventory, identity, and progression tree. Vehicle/human growth should be co-embodied and costly: materials, fuel, condition, mental power, maintenance, or mutually exclusive modules. Show synthesis as buildcraft and make domestic progression—water, shower, cooking, sleeping, climate control, storage—create care obligations, envy, trade, raids, and social reversal. Route ecology (sandstorm, service areas, safe zones, fuel, monsters, arenas) must force decisions. Team members need complementary competencies. Do not copy coercive gender framing or “woman as reward” dynamics; if present, they must be villainized and answered with consequences. A serial origin can remain open if it closes the current route/team/upgrade loop before opening a concrete next machine. Use `vehicle_coevolution_survival_integrity` alongside the broader progression-system validator.
+
+## Systemic Venture Progression Doctrine
+
+For system/wealth/startup/reboot stories, make the first reward a concrete visible object or capability that answers social exclusion and can be publicly tested. The system needs constrained rules, missions, costs, or consequences; progression should move from consumption into ownership, hiring, negotiation, training, institutional power, or professional competence. Competence and care must complement power. If affection or women are tied to spending/reward multipliers, the story must explicitly separate genuine consent/personhood from transactional system incentives. End through self-worth, family repair, employee responsibility, mutual affection, refusal, system dormancy, or a saved meaningful choice—not indefinite wealth escalation. Use `systemic_venture_progression_integrity`; vertical microdrama evidence informs mechanism grammar, not horizontal runtime/retention templates.
+
+## Artifact-Resource Ecology Doctrine
+
+For cultivation/artifact progression stories, treat the cheat as a resource ecology rather than free power. Define copying limits, transform raw abundance into labor/craft/knowledge/security problems, preserve failure and time costs, give markets concrete prices and danger, let factions compete over distribution, invert dependency between strong and weak characters, and never allow payment to purchase loyalty or intimacy. Sexual coercion and voyeurism must be morally consequential violations, not decorative reward. Evidence: `knowledge/market/grand-drama-hub-artifact-resource-hit-medium-low-comparison.md`; validator: `studio/artifact_resource_ecology_integrity.py`.
+
+## Deep-Time Guardian Reciprocity Doctrine
+
+For dormant ancient guardians or last-of-kind protectors, dormancy must have rules and agency; the guardian must retain memory, grief, and personhood rather than function as a weapon. Time displacement should create irreversible generational loss, but the moral turn should protect a living future. Cross-species or descendant reciprocity should be explicit; coercive control should use material infrastructure (collar, lock, formation, boundary) and liberation should be procedural. Scale must alter siege, transport, habitat, and tactical decisions. Evidence: `knowledge/market/dark-age-datacore-deep-time-guardian-hit-target-low-comparison.md`; validator: `studio/deep_time_guardian_reciprocity_integrity.py`.
+
+## Criminal-institution care legitimacy doctrine
+
+When a magical or unusually perceptive vulnerable child enters a mafia/underworld/crime-family institution, do not treat the premise as merely power fantasy or lucky-charm adoption. Adoption should first answer concrete hunger, cold, safety, and shelter needs. Healing/animal communication should solve tactile logistical problems while preserving material scarcity. Criminal power must be institutionally concrete — auctions, supply chains, customs, ports, police, businesses, territory, municipal politics — and morally costly rather than glamorized brutality. The child should be shielded from normalized violence, expose hidden material fraud, contribute legitimate creative or business competence, and the ending should convert coercive power toward legal protection, restitution, public responsibility, and specific recovered childhood experiences. Evidence: `knowledge/market/drama-darling-criminal-care-legitimacy-hit-target-low-comparison.md`; validator: `studio/criminal_institution_care_legitimacy_integrity.py`.
+
+## Mutual-protection hidden-kin doctrine
+
+When a secretly lethal or institutionally powerful protagonist returns to a chosen family/sibling network, avoid making the family a decorative harem or praise chorus. Establish extraordinary competence before humiliation, threaten an ordinary home/care object, build kinship through shared childhood and material care, differentiate each family member's professional competence, make protection reciprocal, let the protagonist accept rest/dependence/help, reveal identity through proof objects/testimony/reputation, give violence institutional cost, keep non-blood sibling bonds from becoming sexual rewards, close each concrete kin threat arc, and only then open a revenge/sequel hook tied to the original injustice. Evidence: `knowledge/market/emotional-story-theater-mutual-protection-hidden-kin-hit-target-low-comparison.md`; validator: `studio/mutual_protection_hidden_kin_integrity.py`.
+
+
+## Alien gift/ecology reciprocity
+
+Use when alien contact, living planets, planetary colonization, miraculous off-world gifts, symbiosis, ecological immune systems, or cultural extraction drive the story. Do not treat aliens as only monsters or spectacle. Build reciprocal contact history; give gifts/rules/carriers/costs; let allocation create political economy, inequality, and gatekeeping; make extraction target songs/voices/memory/ecology rather than only minerals; infer intelligence from repeated observed behavior; reframe violence as misclassification or immune response; resolve through redistribution/restitution/reclassification while preserving local agency and future diplomatic risk. Evidence: `knowledge/market/stellar-cinema-alien-gift-ecology-hit-target-low-comparison.md`; validator: `studio/alien_gift_ecology_integrity.py`. Do not copy Kepler, lanterns, reefs, guardian commands, or exact dialogue; transpose the mechanism.
+
+## Duration/package ladder and fragment discipline
+
+Do not compare a 5-20 minute compressed speculative film, a 45-120 minute continuous multi-arc container, and a to-be-continued fragment as if they were the same product. A compressed film can be complete and high quality; a long hit can chain several crisis loops without exact reused modules; a fragment ending on unresolved dialogue or a visual “TO BE CONTINUED” card must be classified as fragmentary evidence before interpreting performance. `full movie` alone is not compilation proof. Evidence: `knowledge/market/tru-ai-cinema-duration-package-ladder-comparison.md`; tooling: `tools/classify_package_format.py` and `tools/fingerprint_anthology_modules.py`.
+
+## Consensual family-centered ordinary romance
+
+Realistic emotional romances need consent architecture, not just chemistry. Ordinary work/family routines should precede desire; attraction should accumulate through repeated low-stakes encounters; outings should be transparent and revocable; grief care must not become romantic repayment; family-arrangement pressure should be explicitly refused; proposals and marriage require processual mutual consent; coercion/abduction/threats cannot be redeemed by later care alone; endings should restore family blessing and ordinary shared life. Use `knowledge/market/asal-zindagi-consensual-family-romance-hit-low-comparison.md` and `studio/consensual_family_romance_integrity.py`.
+
+## Ordinary romance dialogue and consent craft
+
+Use `knowledge/craft/ordinary-romance-dialogue-consent-craft.md` when writing realistic emotional romance. Chemistry must preserve refusals, exits, family transparency, non-transactional care, direct rejection of arranged-pressure plots, audible mutual consent, and post-commitment ordinary intimacy. Coercion is a violation requiring release/accountability/free choice, never a foundation redeemed merely by later gentleness.
+
+## Creature-heir consent guardianship
+
+Use `knowledge/market/myztra-creature-heir-consent-hit-low-comparison.md` and `studio/creature_heir_consent_guardianship_integrity.py` for dragon/creature heir fantasy. Bond before lore; heir as feeling child not power object; caretaker protects without owning destiny; consent/free choice replaces child sacrifice; darkness is personalized; light/shadow integrate; ending gives community peace and heir self-authored future.
+
+## Mpreg reproductive-autonomy fantasy doctrine
+
+Use `knowledge/market/pisces-love-mpreg-reproductive-autonomy-hit-low-comparison.md`, `knowledge/market/pisces-love-thumbnail-hit-low-analysis.md`, and `studio/mpreg_reproductive_autonomy_integrity.py` for male-pregnancy, egg, brood-pouch, cross-species pregnancy, or omegaverse reproductive fantasy. Establish the pregnant person as a worker/person before reproduction; do not launder drugged, heat-driven, enslaved, amnesiac, or power-imbalanced conception into romance without violation naming, accountability, and renewed consent. Pregnancy needs bodily logistics — nutrition, pain, medical care, fatigue, stigma, labor risk, and recovery — and reproductive choice must remain explicit and continuing. The partner must love the person beyond womb/egg/heir/bloodline, caste stigma must be challenged through action, and the ending should grant equality, selfhood, family, or political agency beyond producing an heir. Packaging can use a visible impossible-body anomaly plus threat/shelter contrast, but never use a protective image to conceal coercive story ethics.
+
+## Wordless compressed creature-survival doctrine
+
+Use `knowledge/market/zulthra-compressed-creature-cinema-hit-comparison.md` and `knowledge/market/zulthra-thumbnail-hit-comparison.md` before planning compressed creature films. Zulthra separates two viable contracts: near-wordless object-driven survival procedure (`Gps1UhcIblY`) and dialogue/song kinship melodrama (`oCbqHWl1iVo`). Do not overgeneralize either contract: choose deliberately. For visual-survival mode, objects, spatial tasks, creature reactions, recurring material tokens, institutional procedure, environmental tactics, sound/action punctuation, and care labor must carry orientation without relying on exposition; resolve the protection arc before any franchise hook. The machine gate is `wordless_creature_survival_legibility`.
+
+
+## Sea-sacrifice ecological reciprocity doctrine
+
+Derived from `knowledge/market/nov-drama-sea-mermaid-hit-target-low-comparison.md` and `knowledge/market/nov-drama-sea-mermaid-thumbnail-hit-target-low-comparison.md`. In sea/ocean sacrifice fantasy, do not reduce the victim to a bride prize. Make the sacrifice materially motivated, keep involuntariness morally visible, let the sea power distrust/test human motives, build intimacy through risky care, expose human propaganda, make ecological crisis perceptible, give nonhuman allies independent interests, win through coalition or reciprocal trust, and end with the victim choosing realm/vocation/community beyond queenhood. Use `sea_sacrifice_ecological_reciprocity_integrity` as a warning gate. Do not launder sexual coercion or unilateral child removal through later protection/gifts; require violation naming, accountability, and renewed consent. Thumbnail concepts should encode boundary-choice, evidence, diplomacy, or black-water ecology rather than only polished romantic beauty.
+
+### Surveillance epistemology and care-protection doctrine
+For camera/nanny/care false-accusation stories, do not treat surveillance as automatic truth. Build a partial first reading, then reverse it through independent systems: exact repeated times, backup cameras, logs, witnesses, and material objects such as thread, uniforms, notebooks, rings, or vases. The accused protector must perform concrete costly care; authority must need admissible proof, not just certainty. Strategic concealment by a benevolent watcher has moral cost, and romance or intimacy waits for truth plus embodied accountability. Resolution should repair wages, schooling, professional status, or community care and convert remote watching into shared presence. Use `studio/surveillance_epistemology_care_protection_integrity.py` and the Story Secrets hit/medium/low reports as evidence. Separately, treat title/thumbnail/content mismatch as a packaging-integrity variable: low discovery cannot be interpreted as weak writing when the packaging promises a different movie.
+
+### Disguised family-selection labor-competence doctrine
+When a hidden billionaire or parent uses poverty disguise to select a sincere stepmother/partner, do not make the disguise a harmless trick. It must create child-welfare and epistemic-consent costs. A child's emotional choice is not safeguarding authority; adults must still evaluate abuse risk, custody, consent, and stability. The strongest inversion is a working-class love interest who already has income and domain competence. Small objects (shoes, Band-Aids, food, bracelets, bills of lading) should carry care and proof. Family-of-origin extraction should be quantified and escaped, the identity reveal should produce anger before repair, and the final institutional threat should be solved through the worker's professional knowledge rather than wealth alone. End with public protective claim plus ordinary chosen-family routines and preserved work identity. Use `studio/disguised_family_selection_labor_competence_integrity.py` and the Nana Drama hit/medium/low report.
+
+### Care archives, handwriting forensics, and music-mediated testimony
+For institutional care/foster/foundation fraud, do not treat records as dry exposition. Build a care archive with names, sizes, needs, dates, and lived history; let fraud exploit or copy that archive; answer it through physical sites, ledgers, exact times, witnesses, and embodied community testimony. Undercover investigation must create consent debt and end in front-door/direct-asking rules. Restoration should become recurring stewardship practice, not romance alone. Use `care_archive_institutional_stewardship_integrity` and the Ember Rising report.
+
+For artisan handwriting/wedding fraud, use microfeature evidence (memorial initials, habitual letterforms, copied source objects) plus notary journals, thumbprints, public records, witnesses, and police procedure. The victim should lead exposure; powerful family repair requires accountability and fairly paid craft, not rescue. Use `handwriting_forensics_service_autonomy_integrity`.
+
+For post-stroke/nonverbal music-care stories, music is testimony infrastructure rather than decoration. Listening precedes fixing; alternative communication is behaviorally and professionally validated; patient preference drives care; nonverbal testimony requires corroborating letters, logs, exact times, witnesses, and objects. Purchased care/marriage must be named as coercion and reset through explicit consent. Use `music_mediated_testimony_care_integrity`.
+
+### Compressed craft/civic restoration doctrine
+For compressed horizontal revenge/restoration stories, do not confuse compression with shallow plotting. Every scene should add a rule, object, proof surface, or power condition. Craft must precede leverage: the artisan already possesses visible labor competence before hidden authorship, title, license, deed, or patent leverage appears. Proof should survive obvious copying/interpretation objections through microfeatures, contracts, recordings, timestamps, invoices, witnesses, or institutional records. Reversal is strongest when it becomes governance — no staff entrance, no layoffs, board conditions, employee ownership, or removal of shame systems — rather than only humiliating the villain. Use `undervalued_craft_leverage_restoration_integrity` for craft/inheritance/authorship leverage and `civic_procedure_reciprocity_integrity` for HOA/municipal/procedural revenge. Evidence: `knowledge/market/compressed-craft-civic-restoration-comparison.md`.
+
+## Sound/Music Arc Rule
+
+Use `sound_music_arc` before production prompting. Do not let music-function, silence, or motif text repeat as slots across scenes. Shape the whole film: explicit modes, evolving music, scene-specific negative space, dialogue intelligibility, decisive action silence, post-peak reconsolidation, and an ending motif transformed into relational/material resolution. Treat warnings as direction problems, never audience-response predictions.
+
+## Visual Causality and Continuity Rule
+
+Use `visual_causality_continuity` before storyboard/prompt export. Do not accept repeated vertical compositions, generic face reactions, or final images that merely say the object is visible after a power shift. Carry object/space/body/proof consequences across scene boundaries and make the ending visibly transform the opening world.
+
+## Full-Runtime Pacing Rule
+
+Use `full_runtime_pacing` before production planning. Do not treat dialogue, action, or silence density as fixed percentage targets. Check continuous minute coverage, varied scene durations, midpoint inversion, post-pressure reconsolidation, no late unbroken action wall, and consequence-led endings.
+
+## Lighting/Color Arc Rule
+
+Use `lighting_color_arc` before visual production. Never accept lighting that is merely dark, moody, cinematic, or repeatedly decorative. Tie key light, palette, contrast, and visibility to labor, threat, proof, exposure, consent, and the transformation of the opening power world.
+
+## Edit-Hook Causality Rule
+
+Use `edit_hook_causality` before locking scene order. Do not accept generic "what happens next" exits or entries that restart cleanly. Each boundary should reorient the audience through visible prior consequence plus a specific unresolved trust/proof/power/public question, with eventual development or repayment and closure rather than sequel bait.
+
+## Storyboard Dependency Rule
+
+Use `storyboard_continuity_dependencies` before prompt export. Reject generic dependency lists pasted across shots. Object/proof inserts need material continuity, closeups need face/performance continuity, wides need geography/power maps, and dialogue needs eyeline/relationship-distance continuity.
+
+## Board-to-Prompt Dependency Rule
+
+Use `board_prompt_dependency_integrity` before any paid generation planning. Prompt dependency lists must match storyboard shots exactly, orphan/missing prompts are failures, and every continuity dependency needs a usable reference-sheet brief. Generic “continuity reference asset for X” placeholders are not production-ready.
+
+## Screenplay Prose Rule
+
+Use `screenplay_prose_integrity` before treating a generated screenplay as a working draft. Reject repeated action prose, repeated acoustic lines, identical scene rhythm, template parentheticals, or metadata-only pages. Sparse visual-first scenes may stay sparse, but every designed spoken turn must render as readable action/speaker/line prose.
+
+## Visual/Sound Export Consistency Rule
+
+Use `visual_sound_export_consistency` before prompt export. Lighting/color direction must survive scene→storyboard→prompt, dialogue shots need scene-specific room acoustics, and prompt audio must match the board exactly. Dropped lighting or generic dialogue sound is a production failure.
+
+## End-to-End Handoff Rule
+
+Use `python -m studio.cli audit-handoff --package-root <dir> --premise-id <id>` before handing any generated concept to another agent. Do not treat premise/scene files alone as production-ready. The package must align scenes, screenplays, storyboards, prompts, reference assets, evaluations, and no-paid-generation warnings.
+
+### Creature-civic reciprocity
+
+When a creature fantasy affects civic order (kingdom, village, prisoners, rebellion, forced labor, public ritual), evaluate whether the creature is a wronged subject with care history, consent, grievance, and limits — not a pet, weapon, or power-up. Strong compressed versions open inside exploitation/capture pressure, transfer vulnerable inheritance through material rescue, build trust through ordinary care before spectacle, widen stakes into material civic harm, organize collective action, mirror the captivity wound in the climax, and end with creature agency plus civic restoration. Use `creature_civic_reciprocity_integrity` as a warning layer; do not use it as a performance predictor.
+
+### Time-jump reorientation
+
+After any explicit time jump, require place/time/age/light anchoring, visible prior consequence, and a live unresolved question in the entry image/hook. Use `time_jump_reorientation` as a creative warning layer, not a performance predictor.
+
+### Semantic shot coverage
+
+Check shot function, not only shot length: dialogue requires reaction/listening coverage, decisions require face/behavior proof, meaning-carriers require material insert/proof shots, and verbal walls must be broken by visual causality. Use `shot_semantic_coverage` as advisory craft validation.
+
+### Production lane allocation
+
+Use cost lanes deliberately: draft/mid for blocking and ordinary dialogue/reaction coverage, hero only for spectacle, proof-critical inserts, payoff images, complex motion, or continuity-critical transformation. Validate both shot count and planned seconds before any generation: a few long hero shots can consume more budget than many short ones. This is planning intelligence, never permission to spend.
+
+### BingeClip child-truth melodrama evidence
+
+Use `knowledge/market/bingeclip-hit-medium-low-child-truth-melodrama.md` before generating hidden-child billionaire/family melodrama. Build one legible vulnerable claimant, a mission/evidence object chain, procedural verification, alternating care and status pressure, and complete public correction. Do not treat fragmented serial endings as feature-ending models.
+
+### Material proof-chain validation
+
+Use `material_proof_chain_integrity` whenever accusation, hidden identity, inheritance, theft, custody, fraud, or mystery depends on proof. Require a specific truth question, concrete emotionally meaningful carriers, multiple independent evidence legs, procedure/independent verification, antagonist attacks on proof, and material public correction. Do not let a late stranger/document solve the climax unless it was seeded earlier.
+
+### Fatebound compressed creature-care evidence
+
+Use `knowledge/market/fatebound-dragon-care-hit-hit-low-comparison.md` before planning dragon/creature-civic fantasy. Fatebound confirms that care precedes power: vulnerable rescue, feeding, hiding, carrying, warmth, and ordinary trust purchase the right to later spectacle. The mega hit ends through loving release rather than possession; the breakout hit makes spectacle legible by centering a chained mother/family rescue; the low comparator is polished and morally mature, so low discovery must not be treated as weak-writing evidence. Apply this through `creature_civic_reciprocity_integrity` and `creature_birth_cost_protection_chain_integrity` rather than creating a stack of dragon-specific validators.
+
+### When Crowns Bleed serialized assassin evidence
+
+Use `knowledge/market/when-crowns-bleed-assassin-serial-hit-breakout-counterexample.md` before planning serialized assassin/underworld action. The strongest mechanism is not sword spectacle alone: quantified institutional escalation (bounty/book/list/house/rite terms) attacks attachment anchors such as daughter, home, friend, horse, dog, sanctuary, and owed care. Even inside serialization, close a concrete unit before the hook; IV closes daughter rescue, duel, debts, and home return before its non-narrative meta-outro. Treat the lower-discovery prequel as a polished counterexample, not weak-writing evidence. Apply through `serial_relational_anchor_integrity`, `compressed_mythic_quest_integrity`, and packaging-aware terminal analysis rather than stacking a new assassin validator.

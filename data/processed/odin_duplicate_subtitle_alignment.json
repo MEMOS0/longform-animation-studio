@@ -1,0 +1,17 @@
+{
+  "videos": [
+    "-CmUqMydh5E",
+    "I0_5F2mvMXs"
+  ],
+  "cue_counts": [
+    2488,
+    2484
+  ],
+  "normalized_sequence_similarity": 0.9972,
+  "same_position_exact_text_ratio": 0.0189,
+  "median_absolute_start_time_delta_seconds": 4.300000000000182,
+  "max_first_200_start_delta_seconds": 18.960999999999984,
+  "opening_text": "Good morning, Fiona. Don't tell Elder Rose I'm here.",
+  "closing_text": ">> That's right our precious daughter.",
+  "interpretation": "near-identical subtitle stream; segmentation differences dominate. This supports same-underlying-film packaging experiment, not two different scripts."
+}

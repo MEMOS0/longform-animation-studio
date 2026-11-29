@@ -296,3 +296,70 @@ The hit thumbnail physically dramatizes education theft: a parent tugs textbooks
 ### Puffy crossdress lesson
 
 `Two Besties Disguised as Boys` shows high mechanism legibility through paired disguised protagonists, academy uniforms, fake moustache, romantic dormmates, neon school iconography. The low male-Cinderella comparator is also visually singular, proving again that thumbnail readability does not guarantee discovery. See `data/processed/puffy_crossdress_thumbnail_reference_index.json`.
+
+### Bibi vampire visibility/oath packaging
+
+`oXECw-SVPF0` uses singular creature-legibility packaging: extreme close-up pale male face, bright red vampire eyes, cool negative space, and gold `BLOOD OATH` typography. The Ep 2 continuation preserves face/type continuity but weakens first-contact supernatural legibility; `Crimson Edict` sells near-kiss intimacy more than the school/corruption mythology; fresh `Kiss the Rival` returns to the clean creature-portrait formula. Reuse rule: for vampire coexistence/oath stories, make one supernatural signifier and one bond/law phrase readable at mobile scale, while connecting the portrait emotionally to the visibility or oath mechanism. Do not infer CTR causality. Evidence: `data/processed/bibi_vampire_thumbnail_reference_index.json` and `knowledge/market/bibi-vampire-format-hit-serial-low-comparison.md`.
+
+### Hellish Marriage institutional-artifact packaging
+
+The hidden-owner interview hit uses office humiliation plus the visible `Harrison Group` institutional logo, making the reversal mechanism legible. The fresh same-title compilation uses similar office mockery without the institutional artifact; it is too fresh and structurally different for CTR comparison. The low doorman thumbnail is highly legible — OWNER arrow, racialized service confrontation, juice assault, VIP reservation book, witnesses — so low discovery cannot be reduced to unreadability. Reuse: hidden-company inversion thumbnails should show the institution or evidence artifact being reversed, not only wealth/humiliation. Evidence: `data/processed/hellish_hidden_company_thumbnail_reference_index.json` and `knowledge/market/hellish-marriage-hidden-company-anthology-comparison.md`.
+
+
+## QueenDrama-us vertical microdrama packaging
+
+- Hit `buWgk4uZvvs`: central heroine touching the comatose alpha's face, wolf/moon/castle/family hierarchy behind them. The image compresses care + incapacity + supernatural romance in one readable triangle; title and content align.
+- Fresh high-velocity `VNM1hFkfCgg`: calm central woman in a gold chair surrounded by reacting elites, documents, flowers, clock/chart/city cues. The image sells future-knowledge entrepreneurial rise through social pressure and institutional props.
+- Low `rAOQMLIZqeA`: bright pink/gold fox/crown/palace image with many competing faces/tails/ornaments. More importantly, the public “Cold King / shy maid / take his throne / Insane!” packaging mismatches the actual fox-widow revenge, water-infrastructure, civic repair story. Treat this as a packaging-trust hypothesis, not CTR proof.
+
+
+## Star Anime vehicle co-evolution packaging
+
+- Hit `_K4ULtrzNus`: warm wasteland duo + massive armored RV + holographic vehicle-material upgrade panel + character-stat/inventory panel + metallic “Mobile Fortress” title. The thumbnail exactly compresses human bond, object co-evolution, buildcraft, and scale.
+- Season 2 `PurOUAP0EXo`: near-identical composition with “Season 2” inserted. Treat as continuity branding rather than independent evidence for the same thumbnail concept.
+- Low `_A5R61n3R-I`: cold blue cyber-city solo woman, survival-item grid, monster codex, truck, “Stage Game Descends.” Professional and readable, but it sells solo game UI/monster spectacle rather than a mobile-home/team co-evolution object. Do not infer CTR causality; use as format/mechanism contrast only.
+
+## Legendary Story House systemic-venture packaging
+
+Hit `Fu-5XeIlHyM` uses a bright campus exterior, foreground blue Bugatti, key held at center, young status rival pair, supportive woman, racing inset, and “Campus King: Billionaire Unlocked.” It compresses youth, campus reversal, vehicle spectacle, and system wealth into one mobile-readable promise. Medium `ZQW8y-m81uA` uses luxury bags/cash, four women around the central man, and an explicit phone panel (“Dream Girl System,” affection +35%, ×10 multiplier, cashback +$1,450,000); it is legible but ethically transactional. Low `uNHfmpFmEd4` is a polished blue-gold before/after mirror composite with system checklist, gold/helicopter/chess/wealth imagery, and “Reborn at 18,” but its promise is broader and less singular. Treat these as packaging observations, not CTR proof: the low film is narratively strong and visually sophisticated.
+
+## Grand Drama Hub cultivation packaging observations
+
+- Hit `5ZXVo_BsGVM`: authority elder pointing at a small poor sweeping boy before rows of disciples and golden temple architecture. It sells judgment/status reversal through a mobile-readable social triangle rather than literal artifact exposition.
+- Medium `lz_nDtdM1-I`: powerful golden sun-god figure plus leaderboard and crowd. Immediate power/status is clear, but underdog vulnerability is weaker.
+- Low `yiCvMRbvwco`: female master applying golden power to a bound/hanging male trainee is striking but relationally ambiguous and can read as eroticized discipline rather than a clear transformation contract.
+
+Observations only; no CTR or causal claim. Archived under `data/raw/thumbnails/grand_drama_hub/grand_drama_hub/`.
+
+## Dark Age Datacore deep-time fantasy packaging observations
+
+- Target `YtY8xJvu3-k`: winged beasts carry a chained ornate coffin over a storm citadel with a tiny ritual figure beneath. Object mystery + convergent scale + apocalyptic title hierarchy; notably it does not need the protagonist's face.
+- Hit `SXzu-VMzSIc`: woman/baby-dragon/adult-dragon triangle in a snowy kingdom clearly encodes relational protection and vulnerable scale.
+- Low `DJTCxmEPxzs`: huge fire-breathing dragon and armies communicate generic destruction/lineage but no specific vulnerable relationship or moral problem.
+
+Observations only; no CTR or causal claim. Archived under `data/raw/thumbnails/dark_age_datacore/dark_age_datacore/`.
+
+## Drama Darling criminal-care packaging observations
+
+Evidence only, not CTR claims. Target `PNhEiu1CtQM` uses a warm luxury family tableau — child drawing on carpet, white tiger beside her, family watching, balloons/carousel/music box — encoding care, animal bond, and luxury rather than overt mafia violence. Hit `HpbAlTCYp7w` foregrounds object-personification clarity: megaphone girl, billionaire family, smiling shoes/vase/diamond, and the explicit impossible hook. Low `VAeFSCzvA2o` is visually rich but uses a dense multi-panel sea-god romance collage with small text. Reusable original criminal-care concept: one mobile-readable child/care/animal tableau with criminal power reduced to background contrast and a visible transformation object; do not copy reference composition.
+
+## Emotional Story Theater hidden-kin packaging observations
+
+Evidence only, not CTR claims. Target `pGDIoxXE9EM` compresses hidden power into one protective physical gesture: Ethan holds back demolition machinery threatening a children's home while the seven-sister ensemble reacts. Hit `MqW7_BOUahk` uses comic inversion clarity: school-uniformed mafia heiress, bubblegum, pink hammer, flying bullies, kneeling mafia men. Low `L7GW5P2heVw` is visually polished but dense epic fantasy collage: hammer, lightning, princess, armies, chained bodies, castles, and multiple insets compete. Reusable hidden-kin concept: one impossible protective gesture against a concrete domestic/care threat, with differentiated family witnesses; do not copy the excavator composition.
+
+
+## Compressed craft/civic object-reversal packaging observations
+
+Evidence only, not CTR claims. `El79AEZDO90` centers racialized bridal-shop gatekeeping through a handmade gown being physically pulled by an older wealthy woman while the groom freezes; the image is legible but sells injury more than authorship/proof. `Wf7ABZw-AH4` uses a working-class inheritor clutching a rusty toolbox against laughing polished relatives, preserving the false-bottom mystery while making class contempt immediate. `a8kR-u1SilY` uses absurd debris scale inside an idyllic neighborhood, with clipboard authority opposed to the delivery driver; the procedural violation is readable at mobile scale. Reusable original rule: compressed craft/civic revenge packaging should put the undervalued object or proof surface — seam, toolbox, labeled bags, ordinance clipboard — at the center and let social reactions encode power opposition. Do not copy reference compositions. Evidence: `data/processed/storyvault_thumbnail_reference_index.json`, `data/processed/nightfall_thumbnail_reference_index.json`, and `knowledge/market/compressed-craft-civic-restoration-comparison.md`.
+
+## Creature-care/civic-misjudgment thumbnail addendum (2026-11-29)
+
+Evidence source: `knowledge/market/fatebound-thumbnail-hit-hit-low-analysis.md` and `data/processed/fatebound_thumbnail_reference_index.json`.
+
+Fatebound separates creature packaging into three legibility families: vulnerable creature + caregiver + accusatory crowd, chained creature-family rescue, and destructive monster-scale spectacle. The polished low counterexample shows why spectacle alone is not enough: if the film's actual engine is wrongful protection/procedural reconciliation, a thumbnail dominated by generic destruction can hide the distinctive emotional contract. Original creature-civic concepts should compress one vulnerable/wronged creature subject, one human relational anchor, one concrete accusation/captivity object, one directional touch/gaze relation, and one moral question. Do not copy reference compositions; use the compression logic and validate with watch-time-aware thumbnail tests where available.
+
+## Serialized assassin hunt/duel thumbnail addendum (2026-11-29)
+
+Evidence source: `knowledge/market/whencrowns-thumbnail-hit-breakout-counterexample-analysis.md` and `data/processed/whencrowns_thumbnail_reference_index.json`.
+
+When Crowns Bleed separates three packaging families: quantified hunt compression (one wounded protagonist, surrounding blades/agents, visible bounty), formal duel compression (protagonist plus specific masked opponent plus survival/ritual question), and polished ensemble franchise scale. The lower-discovery prequel uses the third pattern even though the film itself is coherent; its scale poster hides the horse/dog attachment wound and price logic. Original action-serial thumbnails should compress one protagonist, one concrete threat mechanism, one visible price/ritual/relational stake, and one survival or moral question. Do not copy compositions; use the compression logic.

@@ -8,10 +8,29 @@
   "turn": "captives are freed, an ancient leatherback turtle carrying moss and shell scars receives contact or freedom rather than ownership, and the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home; the turtle returns to open water with the seabird chick safe on its mossy shell",
   "protagonist_decision": "accept help, apology, and shared survival without turning the creature ally into a possession",
   "subtext": "Survival becomes belonging only when recognition and reciprocal rescue land.",
+  "meaning_carrier": {
+    "object_or_space": "bent brass foghorn valve key",
+    "opening_meaning": "the key is a maintenance tool Noor uses as routine maintenance before the wreck",
+    "closing_reversal": "the same key opens the foghorn line that drives the crab into the tide gate and frees trapped passengers",
+    "final_sequence_use": "the object operates the final light/sound/trap mechanism before the rescued group reaches the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home"
+  },
+  "character_psychology": {
+    "mask_pressure": "the old mask is no longer needed",
+    "misbelief_test": "safety no longer requires possession",
+    "defensive_behavior": "the final temptation is control, revenge, or ownership",
+    "change_seed": "opens/shares the space and lets belonging remain chosen"
+  },
   "visual_action": {
     "first_image": "freed survivors emerge through the opened threshold into environmental air",
-    "face_reaction": "the protagonist's expression shifts from survival relief toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her face unguards into tired recognition as bodies, work, or movement become chosen rather than forced",
+    "vertical_composition": "vertical hierarchy resolves into shared ground, open thresholds, free movement, or communal work rather than triumphant elevation",
+    "lighting_color_design": {
+      "key_light": "the opening hostile public light returns but is reorganized by shared action and open access",
+      "color_temperature": "the original cold/public palette transformed by warm communal, free, or environmental light",
+      "contrast": "horizontal shared contrast replaces vertical spectacle",
+      "visibility_motivation": "restoration, return, consent, or communal consequence",
+      "final_light_change": "the opening shadow/glare becomes shared visibility rather than erasing the cost"
+    },
     "final_image": "an ancient leatherback turtle carrying moss and shell scars leaves or chooses contact freely while bent brass foghorn valve key remains visible in the transformed rescue shelter"
   },
   "dialogue_design": {
@@ -55,11 +74,13 @@
         "line": "I was wrong about them.",
         "action": "the survivor looks from the rescued animal to the freed creature ally",
         "subtext": "the apology admits misreading vulnerable life",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "fractured survivor orientation: pain, confusion, apology, or concrete observation spoken in short breath units",
+        "withheld_need": "understand what happened and survive without becoming a burden or repeating a misjudgment",
+        "power_move": "publicly reverses a prior misreading of vulnerable life",
+        "listening_response": "the survivor answers the creature's proven rescue behavior rather than preserving pride",
         "delivery": "quiet, ashamed",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
-        "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
+        "status_shift": "witness testimony converts creature difference from threat into evidence",
+        "room_sound": "falling machine noise, open environmental air, creature contact, freed movement, and communal breath resolve the sparse exchange"
       },
       {
         "beat": "protagonist_decision",
@@ -67,14 +88,16 @@
         "line": "They saved us. We take everyone home.",
         "action": "Noor opens the final path instead of claiming the creature ally",
         "subtext": "recognition becomes shared rescue rather than possession",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "terse occupational protection: position, path, light, line, mechanism, and who must move now; no speeches about bravery",
+        "withheld_need": "repair the guilt of escape by protecting others without turning control into ownership",
+        "power_move": "opens the final path and refuses possession after reciprocal rescue",
+        "listening_response": "answers the apology by turning recognition into shared homecoming rather than self-congratulation",
         "delivery": "steady, warm",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
-        "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
+        "status_shift": "the protagonist becomes a non-possessive protector inside a chosen survival community",
+        "room_sound": "falling machine noise, open environmental air, creature contact, freed movement, and communal breath resolve the sparse exchange"
       }
     ],
-    "scene_rhythm": "visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
+    "scene_rhythm": "return to the opening arena with transformed spacing, communal consequence, and no sequel-bait tail; visual objective first; sparse dialogue only validates choices after action, creature behavior, or mechanical proof has already made them legible",
     "rewrite_directives": [
       "write objectives that remain understandable with sound off",
       "use creature behavior, terrain, tools, animal reaction, and occupational action instead of exposition",
@@ -83,13 +106,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "sparse_reconsolidation",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "machine noise falls away into breath, environmental air, creature contact, freed movement, and sparse validation dialogue",
     "silence_or_negative_space": "the ending resolves because contact and return are visible, not because score declares triumph",
     "motif": "bent brass foghorn valve key clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: survivors repair their earlier dismissal of the animal or creature through behavior before dialogue",
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist lures a barnacle-armored giant crab that hunts through tidal channels into the stranded ferry hull and the lighthouse foghorn/lens mechanism or its mechanism and pays a bodily cost to keep the plan aligned — while the unanswered question remains: will the mechanism save the captives or trap the protagonist with the predator?",
     "exit_hook": "the ending answers the opening guilt through rescue, recognition, and free return rather than sequel spectacle"
   },
   "failure_checks": [

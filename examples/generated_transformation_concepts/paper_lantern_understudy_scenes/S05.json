@@ -8,10 +8,29 @@
   "turn": "a student film adaptation of a masked heroine story that forces Mina to perform visibility rather than merely receive admiration",
   "protagonist_decision": "enter an arena where she must perform visibility rather than merely receive admiration",
   "subtext": "A second arena converts image into competence.",
+  "meaning_carrier": {
+    "object_or_space": "cracked brass backstage key",
+    "opening_meaning": "the key opens the lighting booth where Mina secretly writes and where her mother once hid during harassment",
+    "closing_reversal": "the same key opens the booth publicly so Mina can claim authorship and choose visibility on her own terms",
+    "final_sequence_use": "the object is used openly in the final authorship/rescue ritual inside the station-hall staircase where students gather, film, whisper, and later applaud"
+  },
+  "character_psychology": {
+    "mask_pressure": "public mask collapses under accusation",
+    "misbelief_test": "silence feels safer than exposing the vulnerable anchor",
+    "defensive_behavior": "tries to absorb punishment alone",
+    "change_seed": "protects truth without surrendering the vulnerable anchor"
+  },
   "visual_action": {
     "first_image": "a camera or rescue clock starts while the rival blocks the lane or stage entrance",
-    "face_reaction": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect",
+    "vertical_composition": "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level",
+    "lighting_color_design": {
+      "key_light": "harsh public/exposure light flattens the accused or protective body",
+      "color_temperature": "overbright public color against shadowed witness or vulnerable anchor",
+      "contrast": "maximum public contrast",
+      "visibility_motivation": "humiliation, attack, accusation, or exposure",
+      "final_light_change": "the decisive proof/object/vulnerable body stays visible at low or marginalized level"
+    },
     "final_image": "the protagonist enters the performance/training space and begins the work under witnesses"
   },
   "dialogue_design": {
@@ -49,7 +68,7 @@
       }
     ],
     "spoken_exchange": [],
-    "scene_rhythm": "visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
+    "scene_rhythm": "slow the public rupture enough for shame/exposure to become bodily, then cut on protective choice; visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
     "rewrite_directives": [
       "write the scene so the gaze geometry is understandable with sound off",
       "make the protagonist answer image pressure through behavior, boundaries, work, or movement rather than speeches about confidence",
@@ -59,13 +78,14 @@
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "institutional instructions, camera/pool/stage machinery, countdowns, and withheld music",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "action_or_event_dense",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "performance machinery/clock energy can rise, then narrow to controlled breath at the work decision",
+    "silence_or_negative_space": "pause machinery for the exact instant the protagonist chooses work over performance",
+    "motif": "camera/stage/pool machinery, clock ticks, lane/stage impact, and narrow breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the love interest becomes a working partner rather than a rescuer",
+    "entry_hook": "enter on the visible consequence of the prior turn — the same crowd now admires the protagonist without recognizing the person it previously humiliated — while the unanswered question remains: if they knew who she was before, would they still look at her this way?",
     "exit_hook": "can she perform being seen without losing control of herself?"
   },
   "failure_checks": [

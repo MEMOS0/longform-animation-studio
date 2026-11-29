@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:00.000" end="00:00:05.520" style="s2">Town road, I&#39;m going to take my horse to</p>
+<p begin="00:00:03.200" end="00:00:09.280" style="s2">the old town road.</p>
+<p begin="00:00:05.520" end="00:00:09.280" style="s2">Old town road.</p>
+<p begin="00:00:11.135" end="00:00:13.155" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:00:22.160" end="00:00:25.040" style="s2">&gt;&gt; Not bad. Still got it.</p>
+<p begin="00:00:23.880" end="00:00:26.720" style="s2">&gt;&gt; Ethan?</p>
+<p begin="00:00:25.040" end="00:00:29.680" style="s2">&gt;&gt; Please tell me she didn&#39;t see that.</p>
+<p begin="00:00:26.720" end="00:00:32.000" style="s2">&gt;&gt; You&#39;ve been at it all day. Take a break.</p>
+<p begin="00:00:29.680" end="00:00:34.439" style="s2">&gt;&gt; Just a bit more. Earn us some extra for</p>
+<p begin="00:00:32.000" end="00:00:34.439" style="s2">dinner.</p>
+<p begin="00:00:57.320" end="00:01:00.040" style="s2">What happened? Why is the cows napping</p>
+<p begin="00:00:58.840" end="00:01:04.680" style="s2">here?</p>
+<p begin="00:01:00.040" end="00:01:04.680" style="s2">&gt;&gt; Oh, lazy cow, I guess. Just leave it.</p>
+<p begin="00:01:10.640" end="00:01:13.415" style="s2">&gt;&gt; The perfectors. [laughter]</p>
+<p begin="00:01:14.320" end="00:01:18.400" style="s2">&gt;&gt; Woah, you said I got to fight today. But</p>
+<p begin="00:01:16.360" end="00:01:20.360" style="s2">in this dump? It stinks.</p>
+<p begin="00:01:18.400" end="00:01:23.240" style="s2">&gt;&gt; That doesn&#39;t matter.</p>
+<p begin="00:01:20.360" end="00:01:24.880" style="s2">We just want to find someone.</p>
+<p begin="00:01:23.240" end="00:01:26.920" style="s2">Someone</p>
+<p begin="00:01:24.880" end="00:01:30.240" style="s2">interesting.</p>
+<p begin="00:01:26.920" end="00:01:30.240" style="s2">&gt;&gt; How did they find us?</p>
+<p begin="00:01:31.680" end="00:01:35.800" style="s2">&gt;&gt; Folks,</p>
+<p begin="00:01:33.440" end="00:01:37.160" style="s2">this is a private farm. We don&#39;t take</p>
+<p begin="00:01:35.800" end="00:01:39.600" style="s2">visitors.</p>
+<p begin="00:01:37.160" end="00:01:41.800" style="s2">I&#39;ll have to ask you to leave.</p>
+<p begin="00:01:39.600" end="00:01:43.800" style="s2">&gt;&gt; Logan,</p>
+<p begin="00:01:41.800" end="00:01:46.600" style="s2">try him.</p>
+<p begin="00:01:43.800" end="00:01:50.960" style="s2">&gt;&gt; Awesome! Finally,</p>
+<p begin="00:01:46.600" end="00:01:50.960" style="s2">someone to play with me.</p>
+<p begin="00:01:54.080" end="00:01:58.360" style="s2">&gt;&gt; The way of win, perhaps style.</p>
+<p begin="00:01:58.840" end="00:02:04.080" style="s2">&gt;&gt; Ethan!</p>
+<p begin="00:02:00.760" end="00:02:06.600" style="s2">&gt;&gt; Mom, he&#39;s too weak. This is no fun.</p>
+<p begin="00:02:04.080" end="00:02:09.520" style="s2">&gt;&gt; If he&#39;s boring, kill him. Then move on</p>
+<p begin="00:02:06.600" end="00:02:09.520" style="s2">to the next one.</p>
+<p begin="00:02:20.680" end="00:02:25.880" style="s2">Ava, a first generation perfector, gene</p>
+<p begin="00:02:23.720" end="00:02:30.400" style="s2">model of the way of water. After hiding</p>
+<p begin="00:02:25.880" end="00:02:32.280" style="s2">for this long, finally show your fangs?</p>
+<p begin="00:02:30.400" end="00:02:33.240" style="s2">&gt;&gt; Fun! You can fight. Let&#39;s do it. Come</p>
+<p begin="00:02:32.280" end="00:02:34.840" style="s2">on.</p>
+<p begin="00:02:33.240" end="00:02:37.200" style="s2">&gt;&gt; Ava, what was that?</p>
+<p begin="00:02:34.840" end="00:02:39.520" style="s2">&gt;&gt; Sorry. I&#39;ll explain after I&#39;m done with</p>
+<p begin="00:02:37.200" end="00:02:39.520" style="s2">this.</p>
+<p begin="00:02:41.440" end="00:02:46.560" style="s2">Dead cane Helena and demon child Logan.</p>
+<p begin="00:02:44.560" end="00:02:48.320" style="s2">So, you&#39;ve come at last.</p>
+<p begin="00:02:46.560" end="00:02:50.760" style="s2">&gt;&gt; Mom, she&#39;s a badass. I&#39;m going to beat</p>
+<p begin="00:02:48.320" end="00:02:53.600" style="s2">her first.</p>
+<p begin="00:02:50.760" end="00:02:57.080" style="s2">&gt;&gt; Then kill the loser.</p>
+<p begin="00:02:53.600" end="00:02:57.080" style="s2">&gt;&gt; Go ahead, my boy.</p>
+<p begin="00:02:58.816" end="00:03:00.836" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:03:37.320" end="00:03:40.239" style="s2">&gt;&gt; Logan, wait.</p>
+<p begin="00:03:40.800" end="00:03:46.000" style="s2">&gt;&gt; Mom, they&#39;re not dead yet. We&#39;re not</p>
+<p begin="00:03:43.560" end="00:03:49.040" style="s2">finished.</p>
+<p begin="00:03:46.000" end="00:03:51.000" style="s2">&gt;&gt; Claire, the way of fire perfector, tiger</p>
+<p begin="00:03:49.040" end="00:03:52.519" style="s2">style.</p>
+<p begin="00:03:51.000" end="00:03:54.560" style="s2">Very well.</p>
+<p begin="00:03:52.519" end="00:03:56.160" style="s2">&gt;&gt; You dare to kill your allies? You&#39;re</p>
+<p begin="00:03:54.560" end="00:03:58.400" style="s2">violating the rule of the Dark Dragon</p>
+<p begin="00:03:56.160" end="00:03:59.480" style="s2">Lord. When he returns, he&#39;ll execute you</p>
+<p begin="00:03:58.400" end="00:04:02.080" style="s2">both.</p>
+<p begin="00:03:59.480" end="00:04:05.360" style="s2">&gt;&gt; The Dark Dragon Lord</p>
+<p begin="00:04:02.080" end="00:04:08.120" style="s2">He&#39;s been gone for too long. Once my son</p>
+<p begin="00:04:05.360" end="00:04:11.120" style="s2">defeats every free perfector</p>
+<p begin="00:04:08.120" end="00:04:12.600" style="s2">and becomes the new lord, he&#39;ll be the</p>
+<p begin="00:04:11.120" end="00:04:17.200" style="s2">rule.</p>
+<p begin="00:04:12.600" end="00:04:17.200" style="s2">&gt;&gt; As if you&#39;re worthy. Ava, with me.</p>
+<p begin="00:04:18.120" end="00:04:22.320" style="s2">&gt;&gt; Two against one, let&#39;s party.</p>
+<p begin="00:04:20.799" end="00:04:25.480" style="s2">&gt;&gt; Leave it, Logan.</p>
+<p begin="00:04:22.320" end="00:04:27.760" style="s2">We still have things to do.</p>
+<p begin="00:04:25.480" end="00:04:30.880" style="s2">We&#39;ll have plenty of time after. None of</p>
+<p begin="00:04:27.760" end="00:04:30.880" style="s2">them are getting away.</p>
+<p begin="00:04:35.758" end="00:04:40.080" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:04:37.480" end="00:04:40.080" style="s2">&gt;&gt; Are you hurt?</p>
+<p begin="00:04:40.320" end="00:04:43.800" style="s2">&gt;&gt; Oh, now you step in? Where were you</p>
+<p begin="00:04:42.520" end="00:04:45.800" style="s2">earlier?</p>
+<p begin="00:04:43.800" end="00:04:48.040" style="s2">Useless coward. Just stood there and</p>
+<p begin="00:04:45.800" end="00:04:50.160" style="s2">watched your wife get bullied.</p>
+<p begin="00:04:48.040" end="00:04:51.520" style="s2">&gt;&gt; Ethan isn&#39;t ordinary. I don&#39;t want to</p>
+<p begin="00:04:50.160" end="00:04:52.960" style="s2">drag him into the perfectors fight. It</p>
+<p begin="00:04:51.520" end="00:04:55.440" style="s2">would only risk his life.</p>
+<p begin="00:04:52.960" end="00:04:57.120" style="s2">&gt;&gt; He&#39;s just a piece of trash.</p>
+<p begin="00:04:55.440" end="00:04:59.200" style="s2">Only you treat him like some kind of</p>
+<p begin="00:04:57.120" end="00:05:00.960" style="s2">treasure.</p>
+<p begin="00:04:59.200" end="00:05:03.040" style="s2">&gt;&gt; Ethan, Lily&#39;s getting out of school</p>
+<p begin="00:05:00.960" end="00:05:04.160" style="s2">soon. Pick her up first. I&#39;ll explain</p>
+<p begin="00:05:03.040" end="00:05:05.320" style="s2">when I&#39;m back.</p>
+<p begin="00:05:04.160" end="00:05:06.840" style="s2">&gt;&gt; Fine.</p>
+<p begin="00:05:05.320" end="00:05:09.640" style="s2">Just</p>
+<p begin="00:05:06.840" end="00:05:09.640" style="s2">please be careful.</p>
+<p begin="00:05:15.360" end="00:05:21.520" style="s2">&gt;&gt; Nick Cross, the butcher. The way of</p>
+<p begin="00:05:18.480" end="00:05:23.160" style="s2">Earth perfector. Awaken talent, ox</p>
+<p begin="00:05:21.520" end="00:05:24.640" style="s2">style.</p>
+<p begin="00:05:23.160" end="00:05:26.320" style="s2">Good.</p>
+<p begin="00:05:24.640" end="00:05:28.600" style="s2">Now I can see for myself.</p>
+<p begin="00:05:26.320" end="00:05:31.520" style="s2">&gt;&gt; Cut the crap.</p>
+<p begin="00:05:28.600" end="00:05:31.520" style="s2">I&#39;ve been waiting.</p>
+<p begin="00:05:38.520" end="00:05:42.760" style="s2">Don&#39;t look, sweetheart. It&#39;s not for</p>
+<p begin="00:05:40.280" end="00:05:42.760" style="s2">kids.</p>
+<p begin="00:05:46.560" end="00:05:50.000" style="s2">&gt;&gt; Logan&#39;s a meathead, but he&#39;s</p>
+<p begin="00:05:48.120" end="00:05:52.200" style="s2">natural-born killer. Among us</p>
+<p begin="00:05:50.000" end="00:05:54.680" style="s2">perfecters, only the dark dragon lord</p>
+<p begin="00:05:52.200" end="00:05:57.960" style="s2">stands a chance to beat him.</p>
+<p begin="00:05:54.680" end="00:05:57.960" style="s2">Nick&#39;s screwed.</p>
+<p begin="00:06:00.280" end="00:06:05.640" style="s2">&gt;&gt; If the lord&#39;s still here,</p>
+<p begin="00:06:02.360" end="00:06:05.640" style="s2">we wouldn&#39;t have to live in fear.</p>
+<p begin="00:06:18.594" end="00:06:20.614" style="s2">&gt;&gt; [clears throat]</p>
+<p begin="00:06:25.799" end="00:06:28.360" style="s2">[screaming]</p>
+<p begin="00:06:26.280" end="00:06:31.600" style="s2">&gt;&gt; Logan&#39;s going to kill Nick. We must save</p>
+<p begin="00:06:28.360" end="00:06:31.600" style="s2">him. Now.</p>
+<p begin="00:06:32.400" end="00:06:37.960" style="s2">&gt;&gt; Sweetheart,</p>
+<p begin="00:06:34.200" end="00:06:37.960" style="s2">can Daddy borrow your mask for a minute?</p>
+<p begin="00:06:40.000" end="00:06:48.520" style="s2">&gt;&gt; See you on the other side, butcher.</p>
+<p begin="00:06:44.000" end="00:06:48.520" style="s2">&gt;&gt; Yay! TIME TO KILL SOME COWS!</p>
+<p begin="00:07:01.160" end="00:07:02.919" style="s2">&gt;&gt; NO, HONEY.</p>
+<p begin="00:07:01.680" end="00:07:05.400" style="s2">&gt;&gt; WHO THE HELL ARE YOU?</p>
+<p begin="00:07:02.919" end="00:07:09.400" style="s2">&gt;&gt; Where he came from,</p>
+<p begin="00:07:05.400" end="00:07:10.960" style="s2">he never knew himself.</p>
+<p begin="00:07:09.400" end="00:07:13.120" style="s2">Born</p>
+<p begin="00:07:10.960" end="00:07:16.720" style="s2">in blood, called him father, but he was</p>
+<p begin="00:07:13.120" end="00:07:16.720" style="s2">bound to someone.</p>
+<p begin="00:07:17.040" end="00:07:21.160" style="s2">No one knew.</p>
+<p begin="00:07:18.840" end="00:07:22.680" style="s2">Called him father.</p>
+<p begin="00:07:21.160" end="00:07:23.720" style="s2">Swore he&#39;d take</p>
+<p begin="00:07:22.680" end="00:07:25.000" style="s2">your all the pain.</p>
+<p begin="00:07:23.720" end="00:07:29.040" style="s2">&gt;&gt; He&#39;s</p>
+<p begin="00:07:25.000" end="00:07:32.680" style="s2">&gt;&gt; He knows lies. Eyes in the eyes of</p>
+<p begin="00:07:29.040" end="00:07:32.680" style="s2">&gt;&gt; The dark dragon lord.</p>
+<p begin="00:07:33.080" end="00:07:36.520" style="s2">The dark dragon lord.</p>
+<p begin="00:07:38.840" end="00:07:43.145" style="s2">He&#39;s He&#39;s back.</p>
+<p begin="00:07:41.125" end="00:07:43.145" style="s2">&gt;&gt; [cough]</p>
+<p begin="00:07:46.520" end="00:07:49.960" style="s2">&gt;&gt; STOP!</p>
+<p begin="00:07:47.680" end="00:07:50.920" style="s2">I&#39;LL [ __ ] KILL YOU! I&#39;LL HAVE MY</p>
+<p begin="00:07:49.960" end="00:07:52.080" style="s2">REVENGE!</p>
+<p begin="00:07:50.920" end="00:07:54.560" style="s2">&gt;&gt; LOGAN!</p>
+<p begin="00:07:52.080" end="00:07:56.720" style="s2">COME BACK!</p>
+<p begin="00:07:54.560" end="00:07:58.720" style="s2">&gt;&gt; If you married him,</p>
+<p begin="00:07:56.720" end="00:08:00.880" style="s2">we never need to hide in a dump like</p>
+<p begin="00:07:58.720" end="00:08:03.160" style="s2">this.</p>
+<p begin="00:08:00.880" end="00:08:05.240" style="s2">Ethan&#39;s my husband.</p>
+<p begin="00:08:03.160" end="00:08:06.800" style="s2">To me, no one compares to him, not even</p>
+<p begin="00:08:05.240" end="00:08:08.760" style="s2">the Dark Dragon Lord.</p>
+<p begin="00:08:06.800" end="00:08:09.320" style="s2">&gt;&gt; I swear that useless trash has you</p>
+<p begin="00:08:08.760" end="00:08:10.320" style="s2">drugged.</p>
+<p begin="00:08:09.320" end="00:08:13.480" style="s2">&gt;&gt; Enough!</p>
+<p begin="00:08:10.320" end="00:08:13.480" style="s2">Let&#39;s go check on the butcher.</p>
+<p begin="00:08:28.360" end="00:08:32.880" style="s2">&gt;&gt; Oh, no! They&#39;re here. We have to go now!</p>
+<p begin="00:08:39.200" end="00:08:43.599" style="s2">&gt;&gt; Please.</p>
+<p begin="00:08:40.680" end="00:08:43.599" style="s2">Let me go.</p>
+<p begin="00:08:47.440" end="00:08:52.400" style="s2">&gt;&gt; Operating first generation Perfecter</p>
+<p begin="00:08:49.360" end="00:08:54.160" style="s2">Registration Act. Target Nick Cross.</p>
+<p begin="00:08:52.400" end="00:08:58.520" style="s2">Capture confirmed.</p>
+<p begin="00:08:54.160" end="00:08:58.520" style="s2">Transport to headquarters for disposal.</p>
+<p begin="00:08:58.600" end="00:09:04.000" style="s2">Agent Tyler, using Helena and Logan&#39;s</p>
+<p begin="00:09:01.120" end="00:09:07.280" style="s2">challenge, we just follow them and track</p>
+<p begin="00:09:04.000" end="00:09:09.720" style="s2">all free Perfecters down. Easy peasy.</p>
+<p begin="00:09:07.280" end="00:09:11.839" style="s2">&gt;&gt; These first generations are flawed. If</p>
+<p begin="00:09:09.720" end="00:09:13.400" style="s2">they refuse to submit to PCA, they must</p>
+<p begin="00:09:11.839" end="00:09:16.800" style="s2">be wiped out.</p>
+<p begin="00:09:13.400" end="00:09:18.760" style="s2">&gt;&gt; This world belongs to us now, the true</p>
+<p begin="00:09:16.800" end="00:09:20.760" style="s2">Perfecters!</p>
+<p begin="00:09:18.760" end="00:09:24.320" style="s2">&gt;&gt; Don&#39;t get ahead of yourself. These first</p>
+<p begin="00:09:20.760" end="00:09:24.320" style="s2">gens are just small fry.</p>
+<p begin="00:09:24.800" end="00:09:27.800" style="s2">The only person we really need to worry</p>
+<p begin="00:09:26.520" end="00:09:31.040" style="s2">about</p>
+<p begin="00:09:27.800" end="00:09:31.040" style="s2">is the one from earlier.</p>
+<p begin="00:09:32.520" end="00:09:36.040" style="s2">The Dark Dragon Lord.</p>
+<p begin="00:09:40.920" end="00:09:44.160" style="s2">&gt;&gt; Annoying rats.</p>
+<p begin="00:09:51.160" end="00:09:58.280" style="s2">[ __ ] HE&#39;S TOO FAST. I&#39;M GOING TO KILL</p>
+<p begin="00:09:54.080" end="00:09:58.280" style="s2">HIM. I&#39;LL GET MY REVENGE.</p>
+<p begin="00:09:58.960" end="00:10:04.480" style="s2">HE got away.</p>
+<p begin="00:10:00.600" end="00:10:04.480" style="s2">So, we&#39;ll get you a new toy.</p>
+<p begin="00:10:06.560" end="00:10:10.680" style="s2">I&#39;ll take you to Ava.</p>
+<p begin="00:10:08.880" end="00:10:11.760" style="s2">You can fight as much as you want.</p>
+<p begin="00:10:10.680" end="00:10:13.960" style="s2">&gt;&gt; No.</p>
+<p begin="00:10:11.760" end="00:10:16.800" style="s2">This time I&#39;m not going to fight her.</p>
+<p begin="00:10:13.960" end="00:10:16.800" style="s2">I&#39;m going to kill her.</p>
+<p begin="00:10:24.640" end="00:10:28.320" style="s2">&gt;&gt; Ava, you are the best of the way of</p>
+<p begin="00:10:26.160" end="00:10:30.160" style="s2">water protectors, and he&#39;s just a piece</p>
+<p begin="00:10:28.320" end="00:10:32.440" style="s2">of trash. He doesn&#39;t deserve to be with</p>
+<p begin="00:10:30.160" end="00:10:34.440" style="s2">you. Take the girl and leave with me.</p>
+<p begin="00:10:32.440" end="00:10:35.640" style="s2">Now. What if Helena and Logan come</p>
+<p begin="00:10:34.440" end="00:10:38.080" style="s2">again?</p>
+<p begin="00:10:35.640" end="00:10:40.640" style="s2">Ethan has no chance to survive. I am not</p>
+<p begin="00:10:38.080" end="00:10:42.240" style="s2">leaving him behind. Even now? You&#39;re</p>
+<p begin="00:10:40.640" end="00:10:44.800" style="s2">still worrying about that pathetic</p>
+<p begin="00:10:42.240" end="00:10:44.800" style="s2">loser?</p>
+<p begin="00:10:47.040" end="00:10:50.960" style="s2">You have nerve SHOWING UP NOW?</p>
+<p begin="00:10:51.080" end="00:10:57.040" style="s2">&gt;&gt; MOMMY, AUNTIE, LOOK. Daddy bought me</p>
+<p begin="00:10:54.520" end="00:10:58.240" style="s2">this mask.</p>
+<p begin="00:10:57.040" end="00:11:01.360" style="s2">&gt;&gt; This</p>
+<p begin="00:10:58.240" end="00:11:01.360" style="s2">this mask?</p>
+<p begin="00:11:03.040" end="00:11:06.160" style="s2">&gt;&gt; The dark dragon lord?</p>
+<p begin="00:11:06.960" end="00:11:11.839" style="s2">&gt;&gt; Ethan&#39;s just a loser. How can he be the</p>
+<p begin="00:11:08.560" end="00:11:11.839" style="s2">dark dragon lord?</p>
+<p begin="00:11:12.692" end="00:11:16.622" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:11:13.480" end="00:11:17.080" style="s2">&gt;&gt; Ava, you are COMING WITH ME. NOW.</p>
+<p begin="00:11:16.622" end="00:11:18.680" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:11:17.080" end="00:11:21.839" style="s2">&gt;&gt; I&#39;M NOT GOING ANYWHERE.</p>
+<p begin="00:11:18.680" end="00:11:23.240" style="s2">I&#39;m staying here with Ethan.</p>
+<p begin="00:11:21.839" end="00:11:24.480" style="s2">&gt;&gt; Claire, please.</p>
+<p begin="00:11:23.240" end="00:11:26.447" style="s2">Trust me.</p>
+<p begin="00:11:24.480" end="00:11:26.880" style="s2">I&#39;ll protect my wife and daughter.</p>
+<p begin="00:11:26.447" end="00:11:30.377" style="s2">&gt;&gt; [laughter and gasps]</p>
+<p begin="00:11:26.880" end="00:11:30.760" style="s2">&gt;&gt; Protect them? With what?</p>
+<p begin="00:11:30.377" end="00:11:32.320" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:11:30.760" end="00:11:34.440" style="s2">&gt;&gt; Ava is the best of the way of water</p>
+<p begin="00:11:32.320" end="00:11:36.927" style="s2">protectors. You&#39;re just an ordinary. How</p>
+<p begin="00:11:34.440" end="00:11:38.947" style="s2">the hell can you protect them?</p>
+<p begin="00:11:36.927" end="00:11:38.947" style="s2">&gt;&gt; [sighs]</p>
+<p begin="00:11:40.000" end="00:11:42.880" style="s2">&gt;&gt; Ava actually is</p>
+<p begin="00:11:48.560" end="00:11:54.720" style="s2">&gt;&gt; It&#39;s Helena and Logan. Ethan, stay here</p>
+<p begin="00:11:51.200" end="00:11:54.720" style="s2">with Lily. Just leave this to me.</p>
+<p begin="00:12:07.520" end="00:12:14.120" style="s2">&gt;&gt; Finally, you&#39;re here. Once you&#39;re dead,</p>
+<p begin="00:12:11.360" end="00:12:16.600" style="s2">there&#39;ll be no free protector left. The</p>
+<p begin="00:12:14.120" end="00:12:17.920" style="s2">dark dragon lord will be forced to show</p>
+<p begin="00:12:16.600" end="00:12:20.360" style="s2">himself.</p>
+<p begin="00:12:17.920" end="00:12:24.640" style="s2">Once Logan breaks him,</p>
+<p begin="00:12:20.360" end="00:12:24.640" style="s2">my son will be the new lord.</p>
+<p begin="00:12:25.280" end="00:12:29.600" style="s2">&gt;&gt; You just saw the lord&#39;s power yourselves</p>
+<p begin="00:12:26.960" end="00:12:32.560" style="s2">and you still dare run your mouth?</p>
+<p begin="00:12:29.600" end="00:12:34.839" style="s2">&gt;&gt; Acting tough until the very end, huh?</p>
+<p begin="00:12:32.560" end="00:12:37.200" style="s2">&gt;&gt; Wish you had Nick&#39;s luck. Perhaps the</p>
+<p begin="00:12:34.839" end="00:12:38.400" style="s2">dark dragon lord will swoop in and save</p>
+<p begin="00:12:37.200" end="00:12:41.960" style="s2">you, too.</p>
+<p begin="00:12:38.400" end="00:12:41.960" style="s2">Logan, kill them.</p>
+<p begin="00:12:56.880" end="00:13:00.760" style="s2">&gt;&gt; Logan is the offspring of two first</p>
+<p begin="00:12:58.680" end="00:13:02.400" style="s2">generation protectors. He&#39;s got</p>
+<p begin="00:13:00.760" end="00:13:05.440" style="s2">high-ranked genes. If there were no</p>
+<p begin="00:13:02.400" end="00:13:09.520" style="s2">second gens or the dark dragon lord, he</p>
+<p begin="00:13:05.440" end="00:13:09.520" style="s2">would be the strongest on Earth.</p>
+<p begin="00:13:25.004" end="00:13:27.024" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:13:33.000" end="00:13:35.480" style="s2">&gt;&gt; Folks,</p>
+<p begin="00:13:34.240" end="00:13:38.120" style="s2">fight all you want, but you got to pay</p>
+<p begin="00:13:35.480" end="00:13:40.480" style="s2">for breaking things.</p>
+<p begin="00:13:38.120" end="00:13:42.200" style="s2">&gt;&gt; Ethan, what the hell are you doing here,</p>
+<p begin="00:13:40.480" end="00:13:43.800" style="s2">you loser?</p>
+<p begin="00:13:42.200" end="00:13:45.000" style="s2">&gt;&gt; Just came to watch. Go on, don&#39;t mind</p>
+<p begin="00:13:43.800" end="00:13:48.840" style="s2">me.</p>
+<p begin="00:13:45.000" end="00:13:51.080" style="s2">&gt;&gt; Is this not messy enough?</p>
+<p begin="00:13:48.840" end="00:13:53.040" style="s2">YOU&#39;RE AN ORDINARY.</p>
+<p begin="00:13:51.080" end="00:13:54.360" style="s2">JUST THE SHOCKWAVE FROM THIS FIGHT WILL</p>
+<p begin="00:13:53.040" end="00:13:57.800" style="s2">KILL YOU.</p>
+<p begin="00:13:54.360" end="00:14:00.680" style="s2">&gt;&gt; DON&#39;T WORRY. They can&#39;t hurt me.</p>
+<p begin="00:13:57.800" end="00:14:03.320" style="s2">&gt;&gt; You worthless trash.</p>
+<p begin="00:14:00.680" end="00:14:06.240" style="s2">How dare YOU LOOK DOWN ON ME? I&#39;LL KILL</p>
+<p begin="00:14:03.320" end="00:14:06.240" style="s2">YOU FIRST.</p>
+<p begin="00:14:06.280" end="00:14:08.944" style="s2">&gt;&gt; ETHAN!</p>
+<p begin="00:14:06.924" end="00:14:08.944" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:14:31.080" end="00:14:36.640" style="s2">&gt;&gt; ETHAN, GO TO CLAIRE. STAY close to her.</p>
+<p begin="00:14:33.560" end="00:14:36.640" style="s2">I won&#39;t let them hurt you.</p>
+<p begin="00:14:40.120" end="00:14:44.200" style="s2">&gt;&gt; Even stuck marrying a loser like you,</p>
+<p begin="00:14:42.160" end="00:14:46.200" style="s2">Ava&#39;s still this powerful.</p>
+<p begin="00:14:44.200" end="00:14:49.000" style="s2">&gt;&gt; Ava is holding back. She&#39;s too</p>
+<p begin="00:14:46.200" end="00:14:50.839" style="s2">distracted trying to protect us.</p>
+<p begin="00:14:49.000" end="00:14:53.120" style="s2">Logan has already found her opening.</p>
+<p begin="00:14:50.839" end="00:14:55.400" style="s2">&gt;&gt; You ordinary? What do you know about</p>
+<p begin="00:14:53.120" end="00:14:58.400" style="s2">combat between Perfectors? ABSOLUTELY</p>
+<p begin="00:14:55.400" end="00:14:58.400" style="s2">NONSENSE.</p>
+<p begin="00:14:59.560" end="00:15:03.920" style="s2">WHAT ARE YOU DOING?</p>
+<p begin="00:15:02.400" end="00:15:06.640" style="s2">&gt;&gt; MY ARM.</p>
+<p begin="00:15:03.920" end="00:15:06.640" style="s2">It&#39;s fixed.</p>
+<p begin="00:15:09.805" end="00:15:11.960" style="s2">&gt;&gt; [groaning]</p>
+<p begin="00:15:10.600" end="00:15:16.680" style="s2">&gt;&gt; AVA!</p>
+<p begin="00:15:11.960" end="00:15:16.680" style="s2">STRIKE THE WEAK POINT! HIS CHEST!</p>
+<p begin="00:15:44.560" end="00:15:48.680" style="s2">&gt;&gt; BLOOD.</p>
+<p begin="00:15:45.920" end="00:15:51.125" style="s2">YOU MADE ME BLEED. I&#39;M RIPPING YOU</p>
+<p begin="00:15:48.680" end="00:15:51.125" style="s2">APART. [screaming]</p>
+<p begin="00:15:53.840" end="00:15:56.680" style="s2">&gt;&gt; GENIUS.</p>
+<p begin="00:15:55.080" end="00:15:58.640" style="s2">HE inherited the way of Earth gene model</p>
+<p begin="00:15:56.680" end="00:16:01.520" style="s2">two.</p>
+<p begin="00:15:58.640" end="00:16:02.560" style="s2">This is his signature. Rat style Earth</p>
+<p begin="00:16:01.520" end="00:16:05.200" style="s2">merging.</p>
+<p begin="00:16:02.560" end="00:16:05.200" style="s2">Interesting.</p>
+<p begin="00:16:34.301" end="00:16:36.321" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:16:37.440" end="00:16:39.880" style="s2">&gt;&gt; Watch out!</p>
+<p begin="00:16:53.920" end="00:16:56.320" style="s2">Ava!</p>
+<p begin="00:17:00.501" end="00:17:04.720" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:17:01.360" end="00:17:08.319" style="s2">&gt;&gt; I won! SHE TOOK THE HIT. SHE&#39;S DEAD</p>
+<p begin="00:17:04.720" end="00:17:10.600" style="s2">MEAT. I&#39;M THE NEW DARK DRAGON LORD!</p>
+<p begin="00:17:08.319" end="00:17:12.400" style="s2">&gt;&gt; LOGAN&#39;S power nearly matches with second</p>
+<p begin="00:17:10.600" end="00:17:13.920" style="s2">gen perfectors.</p>
+<p begin="00:17:12.400" end="00:17:16.880" style="s2">Ava died by that strike. It&#39;s a</p>
+<p begin="00:17:13.920" end="00:17:16.880" style="s2">warrior&#39;s end.</p>
+<p begin="00:17:21.800" end="00:17:25.600" style="s2">&gt;&gt; That&#39;s impossible.</p>
+<p begin="00:17:29.240" end="00:17:32.040" style="s2">LOGAN!</p>
+<p begin="00:17:34.240" end="00:17:38.120" style="s2">GO. NOW.</p>
+<p begin="00:17:36.320" end="00:17:40.360" style="s2">&gt;&gt; Look what he did to you.</p>
+<p begin="00:17:38.120" end="00:17:42.280" style="s2">I won&#39;t leave till he pays for it. Rest</p>
+<p begin="00:17:40.360" end="00:17:45.080" style="s2">now.</p>
+<p begin="00:17:42.280" end="00:17:45.080" style="s2">I&#39;ll take it from here.</p>
+<p begin="00:17:46.600" end="00:17:48.320" style="s2">&gt;&gt; I&#39;LL MAKE SURE YOU DIE</p>
+<p begin="00:17:48.317" end="00:17:50.960" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:17:48.320" end="00:17:50.960" style="s2">&gt;&gt; TODAY.</p>
+<p begin="00:17:51.080" end="00:17:55.522" style="s2">&gt;&gt; YOU DARED HURT MY WIFE?</p>
+<p begin="00:17:53.800" end="00:17:55.640" style="s2">FINE.</p>
+<p begin="00:17:55.522" end="00:17:57.640" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:17:55.640" end="00:17:59.800" style="s2">&gt;&gt; I&#39;ll play with you.</p>
+<p begin="00:17:57.640" end="00:18:02.400" style="s2">But be careful. Try not to die too</p>
+<p begin="00:17:59.800" end="00:18:02.400" style="s2">quickly.</p>
+<p begin="00:18:02.520" end="00:18:06.880" style="s2">&gt;&gt; YOU ASKED FOR IT. I&#39;LL CRUSH YOU SKULL.</p>
+<p begin="00:18:13.862" end="00:18:15.882" style="s2">&gt;&gt; [gasps]</p>
+<p begin="00:18:16.880" end="00:18:20.640" style="s2">&gt;&gt; TIGER.</p>
+<p begin="00:18:19.040" end="00:18:23.000" style="s2">SNAKE.</p>
+<p begin="00:18:20.640" end="00:18:23.000" style="s2">GORILLA.</p>
+<p begin="00:18:24.840" end="00:18:29.680" style="s2">He&#39;s cycling through every style.</p>
+<p begin="00:18:27.560" end="00:18:31.600" style="s2">&gt;&gt; How is this possible? In all our</p>
+<p begin="00:18:29.680" end="00:18:35.640" style="s2">history,</p>
+<p begin="00:18:31.600" end="00:18:35.640" style="s2">only one man has that kind of power.</p>
+<p begin="00:18:38.920" end="00:18:42.440" style="s2">&gt;&gt; The Dark Dragon Lord?</p>
+<p begin="00:18:55.160" end="00:19:01.760" style="s2">&gt;&gt; The legendary Dark Dragon Lord</p>
+<p begin="00:18:58.360" end="00:19:01.760" style="s2">is an ordinary farmer?</p>
+<p begin="00:19:02.480" end="00:19:07.760" style="s2">&gt;&gt; We just hooked</p>
+<p begin="00:19:04.760" end="00:19:07.760" style="s2">the big fish.</p>
+<p begin="00:19:09.920" end="00:19:14.360" style="s2">&gt;&gt; The Dark Dragon Lord, you finally show</p>
+<p begin="00:19:13.560" end="00:19:16.920" style="s2">up.</p>
+<p begin="00:19:14.360" end="00:19:20.600" style="s2">&gt;&gt; It&#39;s you.</p>
+<p begin="00:19:16.920" end="00:19:20.600" style="s2">The witch of the blood harvest.</p>
+<p begin="00:19:24.760" end="00:19:30.600" style="s2">&gt;&gt; You forced me to disable my own POWER</p>
+<p begin="00:19:27.200" end="00:19:30.600" style="s2">AND TOOK MY EYES.</p>
+<p begin="00:19:32.480" end="00:19:39.280" style="s2">YOU REALLY THINK I wouldn&#39;t bounce back?</p>
+<p begin="00:19:35.040" end="00:19:39.280" style="s2">I re-implanted the way of wind model.</p>
+<p begin="00:19:39.360" end="00:19:42.880" style="s2">&gt;&gt; Re-implanted?</p>
+<p begin="00:19:41.633" end="00:19:47.720" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:19:42.880" end="00:19:51.320" style="s2">&gt;&gt; Now, I&#39;m even stronger than before.</p>
+<p begin="00:19:47.720" end="00:19:52.520" style="s2">I don&#39;t need eyes to see. The wind is my</p>
+<p begin="00:19:51.320" end="00:19:55.080" style="s2">sight.</p>
+<p begin="00:19:52.520" end="00:19:57.120" style="s2">Every movement you make, the air carries</p>
+<p begin="00:19:55.080" end="00:20:00.480" style="s2">it all to me.</p>
+<p begin="00:19:57.120" end="00:20:05.880" style="s2">You&#39;re the dark dragon lord, so what?</p>
+<p begin="00:20:00.480" end="00:20:05.880" style="s2">I am no longer the failure you defeated.</p>
+<p begin="00:20:09.143" end="00:20:13.360" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:20:10.560" end="00:20:15.160" style="s2">&gt;&gt; Uses the wind element like that.</p>
+<p begin="00:20:13.360" end="00:20:16.960" style="s2">Her power</p>
+<p begin="00:20:15.160" end="00:20:19.600" style="s2">can reach half of a true second gen</p>
+<p begin="00:20:16.960" end="00:20:19.600" style="s2">reflector.</p>
+<p begin="00:20:36.654" end="00:20:39.329" style="s2">&gt;&gt; [gasps]</p>
+<p begin="00:20:37.309" end="00:20:39.329" style="s2">[snorts]</p>
+<p begin="00:20:44.200" end="00:20:46.920" style="s2">&gt;&gt; Ethan!</p>
+<p begin="00:20:47.789" end="00:20:49.809" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:20:56.760" end="00:21:00.840" style="s2">&gt;&gt; Impressive.</p>
+<p begin="00:20:58.240" end="00:21:03.760" style="s2">You can track my moves.</p>
+<p begin="00:21:00.840" end="00:21:03.760" style="s2">But can you stop me?</p>
+<p begin="00:21:04.164" end="00:21:06.184" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:21:06.784" end="00:21:08.804" style="s2">[gasps]</p>
+<p begin="00:21:13.989" end="00:21:16.009" style="s2">[groaning]</p>
+<p begin="00:21:19.884" end="00:21:21.904" style="s2">[groaning and screaming]</p>
+<p begin="00:21:52.635" end="00:21:55.965" style="s2">[groaning]</p>
+<p begin="00:21:53.945" end="00:21:55.965" style="s2">[panting]</p>
+<p begin="00:22:03.680" end="00:22:08.040" style="s2">&gt;&gt; Your crimes are beyond count.</p>
+<p begin="00:22:05.800" end="00:22:09.400" style="s2">Break your own limbs and I shall spare</p>
+<p begin="00:22:08.040" end="00:22:10.400" style="s2">your lives.</p>
+<p begin="00:22:09.400" end="00:22:11.800" style="s2">&gt;&gt; Fine. [gasps]</p>
+<p begin="00:22:10.400" end="00:22:13.280" style="s2">We lost.</p>
+<p begin="00:22:11.800" end="00:22:15.800" style="s2">But my husband</p>
+<p begin="00:22:13.280" end="00:22:18.600" style="s2">he WON&#39;T LET THIS GO.</p>
+<p begin="00:22:15.800" end="00:22:18.600" style="s2">&gt;&gt; He can try.</p>
+<p begin="00:22:25.440" end="00:22:28.560" style="s2">You two enjoying the show?</p>
+<p begin="00:22:27.320" end="00:22:29.970" style="s2">Get out here.</p>
+<p begin="00:22:28.560" end="00:22:31.990" style="s2">Now.</p>
+<p begin="00:22:29.970" end="00:22:31.990" style="s2">&gt;&gt; [clears throat]</p>
+<p begin="00:22:33.600" end="00:22:38.540" style="s2">&gt;&gt; They They are the PCA.</p>
+<p begin="00:22:36.520" end="00:22:38.540" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:22:43.000" end="00:22:47.600" style="s2">&gt;&gt; LOGAN, RUN!</p>
+<p begin="00:22:45.880" end="00:22:50.520" style="s2">&gt;&gt; RUN?</p>
+<p begin="00:22:47.600" end="00:22:50.520" style="s2">Not happening.</p>
+<p begin="00:22:50.920" end="00:22:58.640" style="s2">&gt;&gt; Logan, THAT&#39;S WHERE PERFECT PCA I WON&#39;T</p>
+<p begin="00:22:54.400" end="00:22:58.640" style="s2">SPARE ANY OF US. FIGHT WITH US.</p>
+<p begin="00:22:58.790" end="00:23:00.810" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:23:05.995" end="00:23:08.015" style="s2">[screaming]</p>
+<p begin="00:23:09.160" end="00:23:15.040" style="s2">&gt;&gt; PCA, YOU DIDN&#39;T just happen to be here,</p>
+<p begin="00:23:11.480" end="00:23:17.280" style="s2">did you? The dark dragon lord, huh?</p>
+<p begin="00:23:15.040" end="00:23:18.920" style="s2">Sharp as they say.</p>
+<p begin="00:23:17.280" end="00:23:20.720" style="s2">Without those two idiots running around,</p>
+<p begin="00:23:18.920" end="00:23:22.880" style="s2">we wouldn&#39;t have pulled in this many.</p>
+<p begin="00:23:20.720" end="00:23:25.360" style="s2">&gt;&gt; You used us.</p>
+<p begin="00:23:22.880" end="00:23:27.120" style="s2">&gt;&gt; Getting used by the PCA?</p>
+<p begin="00:23:25.360" end="00:23:28.560" style="s2">That&#39;s the only value you failures have</p>
+<p begin="00:23:27.120" end="00:23:31.840" style="s2">left.</p>
+<p begin="00:23:28.560" end="00:23:33.440" style="s2">Let me introduce myself. Tyler, PCA</p>
+<p begin="00:23:31.840" end="00:23:34.880" style="s2">agent.</p>
+<p begin="00:23:33.440" end="00:23:37.600" style="s2">Noah.</p>
+<p begin="00:23:34.880" end="00:23:39.000" style="s2">PCA agent. Why is PCA so set on wiping</p>
+<p begin="00:23:37.600" end="00:23:41.280" style="s2">us out?</p>
+<p begin="00:23:39.000" end="00:23:43.560" style="s2">You first gen perfectors, unstable,</p>
+<p begin="00:23:41.280" end="00:23:45.200" style="s2">dangerous.</p>
+<p begin="00:23:43.560" end="00:23:48.480" style="s2">This world</p>
+<p begin="00:23:45.200" end="00:23:52.240" style="s2">belongs to real perfectors.</p>
+<p begin="00:23:48.480" end="00:23:54.240" style="s2">No room for trash like you.</p>
+<p begin="00:23:52.240" end="00:23:57.000" style="s2">Then so be it.</p>
+<p begin="00:23:54.240" end="00:23:57.000" style="s2">We fight.</p>
+<p begin="00:23:58.320" end="00:24:01.280" style="s2">&gt;&gt; Ethan, we&#39;ll hold them off. You can</p>
+<p begin="00:23:59.920" end="00:24:03.040" style="s2">still get out. You&#39;re the last hope of</p>
+<p begin="00:24:01.280" end="00:24:04.291" style="s2">our first gen perfectors. You can&#39;t get</p>
+<p begin="00:24:03.040" end="00:24:04.840" style="s2">caught here.</p>
+<p begin="00:24:04.291" end="00:24:07.040" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:24:04.840" end="00:24:08.120" style="s2">&gt;&gt; Placing your hopes on a flawed reject?</p>
+<p begin="00:24:07.040" end="00:24:10.200" style="s2">That&#39;s pathetic.</p>
+<p begin="00:24:08.120" end="00:24:12.160" style="s2">&gt;&gt; No need.</p>
+<p begin="00:24:10.200" end="00:24:16.600" style="s2">PCA&#39;s not taking anyone today.</p>
+<p begin="00:24:12.160" end="00:24:16.600" style="s2">&gt;&gt; Cocky bastard. YOU ASKED FOR IT.</p>
+<p begin="00:24:29.836" end="00:24:31.856" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:24:40.840" end="00:24:43.520" style="s2">&gt;&gt; You&#39;re dead.</p>
+<p begin="00:24:54.080" end="00:24:57.160" style="s2">&gt;&gt; That&#39;s impossible.</p>
+<p begin="00:25:09.792" end="00:25:11.812" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:25:12.160" end="00:25:16.200" style="s2">&gt;&gt; This</p>
+<p begin="00:25:13.120" end="00:25:17.960" style="s2">This power. I&#39;m fearing PCA.</p>
+<p begin="00:25:16.200" end="00:25:20.280" style="s2">How was a first gen reject stopping A</p>
+<p begin="00:25:17.960" end="00:25:22.600" style="s2">STRIKE WITH ALL MY MIGHT? UNLESS HE&#39;S A</p>
+<p begin="00:25:20.280" end="00:25:24.560" style="s2">SECOND GEN, TOO.</p>
+<p begin="00:25:22.600" end="00:25:26.480" style="s2">NO, IMPOSSIBLE.</p>
+<p begin="00:25:24.560" end="00:25:29.320" style="s2">The records say the dark dragon lord is</p>
+<p begin="00:25:26.480" end="00:25:32.480" style="s2">the very first first gen.</p>
+<p begin="00:25:29.320" end="00:25:35.360" style="s2">I&#39;m sick of duels and killing.</p>
+<p begin="00:25:32.480" end="00:25:37.560" style="s2">I stayed out of this for years.</p>
+<p begin="00:25:35.360" end="00:25:39.120" style="s2">But you kept pushing.</p>
+<p begin="00:25:37.560" end="00:25:42.120" style="s2">So, today</p>
+<p begin="00:25:39.120" end="00:25:42.120" style="s2">let&#39;s end this.</p>
+<p begin="00:25:48.120" end="00:25:50.680" style="s2">Die.</p>
+<p begin="00:26:00.040" end="00:26:04.000" style="s2">He&#39;s</p>
+<p begin="00:26:01.640" end="00:26:06.680" style="s2">He&#39;s a monster.</p>
+<p begin="00:26:04.000" end="00:26:09.520" style="s2">Then, it&#39;s all</p>
+<p begin="00:26:06.680" end="00:26:09.520" style="s2">or nothing.</p>
+<p begin="00:27:16.720" end="00:27:20.440" style="s2">&gt;&gt; You all overestimate yourselves.</p>
+<p begin="00:27:22.103" end="00:27:24.123" style="s2">&gt;&gt; [groaning]</p>
+<p begin="00:27:27.320" end="00:27:31.280" style="s2">&gt;&gt; This [snorts] can&#39;t be. It&#39;s impossible.</p>
+<p begin="00:27:32.584" end="00:27:35.920" style="s2">&gt;&gt; [sighs and gasps]</p>
+<p begin="00:27:33.600" end="00:27:39.040" style="s2">&gt;&gt; I never thought Ethan be this strong. I</p>
+<p begin="00:27:35.920" end="00:27:39.040" style="s2">misjudged him before.</p>
+<p begin="00:27:41.754" end="00:27:43.774" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:27:46.339" end="00:27:52.640" style="s2">[cough]</p>
+<p begin="00:27:47.680" end="00:27:52.640" style="s2">&gt;&gt; Dark Dragon Lord, please spare my life.</p>
+<p begin="00:27:54.199" end="00:27:56.819" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:27:54.520" end="00:27:59.200" style="s2">&gt;&gt; You PCA think you run everything. This</p>
+<p begin="00:27:56.819" end="00:28:02.680" style="s2">[clears throat] is what you get.</p>
+<p begin="00:27:59.200" end="00:28:06.600" style="s2">&gt;&gt; PCA&#39;s been killing perfectors for years.</p>
+<p begin="00:28:02.680" end="00:28:06.600" style="s2">You all deserve TO DIE.</p>
+<p begin="00:28:12.560" end="00:28:16.520" style="s2">&gt;&gt; SPARE MY LIFE AND I&#39;LL TELL YOU</p>
+<p begin="00:28:14.200" end="00:28:17.880" style="s2">SOMETHING VALUABLE.</p>
+<p begin="00:28:16.520" end="00:28:19.480" style="s2">&gt;&gt; TALK.</p>
+<p begin="00:28:17.880" end="00:28:20.680" style="s2">Make it worth your life.</p>
+<p begin="00:28:19.480" end="00:28:22.840" style="s2">&gt;&gt; Next week&#39;s free perfectors union</p>
+<p begin="00:28:20.680" end="00:28:24.040" style="s2">assembly, it&#39;s a trap. We&#39;re wiping</p>
+<p begin="00:28:22.840" end="00:28:26.680" style="s2">everyone out. That includes your</p>
+<p begin="00:28:24.040" end="00:28:28.480" style="s2">father-in-law, Arthur Reed.</p>
+<p begin="00:28:26.680" end="00:28:29.640" style="s2">&gt;&gt; What? What?</p>
+<p begin="00:28:28.480" end="00:28:32.680" style="s2">&gt;&gt; I&#39;m here.</p>
+<p begin="00:28:29.640" end="00:28:32.680" style="s2">Nothing&#39;s happening to him.</p>
+<p begin="00:28:46.840" end="00:28:49.560" style="s2">&gt;&gt; Forget it.</p>
+<p begin="00:28:49.840" end="00:28:52.480" style="s2">&gt;&gt; Didn&#39;t [clears throat] know you were the</p>
+<p begin="00:28:50.320" end="00:28:53.600" style="s2">Black Dragon Lord, that&#39;s on me.</p>
+<p begin="00:28:52.480" end="00:28:56.080" style="s2">I won&#39;t get in the way of you and Ava</p>
+<p begin="00:28:53.600" end="00:28:56.080" style="s2">anymore.</p>
+<p begin="00:28:57.480" end="00:29:01.840" style="s2">&gt;&gt; It&#39;s all right.</p>
+<p begin="00:28:59.240" end="00:29:01.840" style="s2">We&#39;re family.</p>
+<p begin="00:29:12.800" end="00:29:18.080" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:29:13.760" end="00:29:20.120" style="s2">&gt;&gt; 15 years, FINALLY I&#39;M DONE.</p>
+<p begin="00:29:18.080" end="00:29:22.240" style="s2">NOW, tell me</p>
+<p begin="00:29:20.120" end="00:29:25.900" style="s2">who can stop me?</p>
+<p begin="00:29:22.240" end="00:29:27.320" style="s2">This Victor CAIN IS INVINCIBLE.</p>
+<p begin="00:29:25.900" end="00:29:30.600" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:29:27.320" end="00:29:32.600" style="s2">&gt;&gt; MASTER, BAD NEWS. Helena and Logan lost.</p>
+<p begin="00:29:30.600" end="00:29:35.800" style="s2">They were taken by the Dark Dragon Lord.</p>
+<p begin="00:29:32.600" end="00:29:35.800" style="s2">&gt;&gt; What the hell?</p>
+<p begin="00:29:36.480" end="00:29:42.360" style="s2">He [ __ ] dare to touch my wife and</p>
+<p begin="00:29:38.280" end="00:29:42.360" style="s2">son? I&#39;ll kill him.</p>
+<p begin="00:29:44.400" end="00:29:48.320" style="s2">&gt;&gt; Listen up.</p>
+<p begin="00:29:46.000" end="00:29:50.560" style="s2">PCA&#39;s hunting us down. Today we got to</p>
+<p begin="00:29:48.320" end="00:29:53.200" style="s2">pick a leader and fight them to the</p>
+<p begin="00:29:50.560" end="00:29:53.200" style="s2">death.</p>
+<p begin="00:29:53.720" end="00:29:57.200" style="s2">&gt;&gt; PCA&#39;s too strong.</p>
+<p begin="00:29:55.440" end="00:30:00.040" style="s2">How do we fight that?</p>
+<p begin="00:29:57.200" end="00:30:00.760" style="s2">&gt;&gt; Exactly. Second gens crush us. This is</p>
+<p begin="00:30:00.040" end="00:30:03.720" style="s2">suicide.</p>
+<p begin="00:30:00.760" end="00:30:08.000" style="s2">&gt;&gt; Then fight standing. FOR DIGNITY, FOR</p>
+<p begin="00:30:03.720" end="00:30:09.880" style="s2">FREEDOM, WE&#39;LL FIGHT TO THE END.</p>
+<p begin="00:30:08.000" end="00:30:13.680" style="s2">&gt;&gt; A BUNCH OF REJECTS,</p>
+<p begin="00:30:09.880" end="00:30:13.680" style="s2">and you think you can take on PCA?</p>
+<p begin="00:30:15.760" end="00:30:18.600" style="s2">&gt;&gt; Father.</p>
+<p begin="00:30:16.760" end="00:30:20.000" style="s2">&gt;&gt; Good to have you back.</p>
+<p begin="00:30:18.600" end="00:30:21.280" style="s2">&gt;&gt; Father.</p>
+<p begin="00:30:20.000" end="00:30:24.520" style="s2">&gt;&gt; What the hell are you doing here, you</p>
+<p begin="00:30:21.280" end="00:30:26.480" style="s2">useless piece of trash?</p>
+<p begin="00:30:24.520" end="00:30:28.280" style="s2">GET OUT. I DON&#39;T WANT TO SEE YOU.</p>
+<p begin="00:30:26.480" end="00:30:29.760" style="s2">&gt;&gt; FATHER, FATHER, PCA might already be</p>
+<p begin="00:30:28.280" end="00:30:32.360" style="s2">inside. Ethan can help.</p>
+<p begin="00:30:29.760" end="00:30:34.800" style="s2">&gt;&gt; Ridiculous. Since when do we need help</p>
+<p begin="00:30:32.360" end="00:30:37.120" style="s2">from a useless trash?</p>
+<p begin="00:30:34.800" end="00:30:38.160" style="s2">Ava, what can a useless farmer like him</p>
+<p begin="00:30:37.120" end="00:30:40.000" style="s2">do?</p>
+<p begin="00:30:38.160" end="00:30:42.000" style="s2">Get him out of here. He&#39;s such an</p>
+<p begin="00:30:40.000" end="00:30:43.560" style="s2">eyesore.</p>
+<p begin="00:30:42.000" end="00:30:44.880" style="s2">&gt;&gt; Ethan is not useless. He&#39;s</p>
+<p begin="00:30:43.560" end="00:30:49.000" style="s2">&gt;&gt; Enough!</p>
+<p begin="00:30:44.880" end="00:30:49.000" style="s2">He leaves or you shut up.</p>
+<p begin="00:31:10.320" end="00:31:15.120" style="s2">&gt;&gt; You, a bunch of rejects, picking a</p>
+<p begin="00:31:13.600" end="00:31:16.760" style="s2">leader?</p>
+<p begin="00:31:15.120" end="00:31:20.720" style="s2">What a joke.</p>
+<p begin="00:31:16.760" end="00:31:22.600" style="s2">&gt;&gt; VICTOR! YOU SCUMBAG!</p>
+<p begin="00:31:20.720" end="00:31:27.240" style="s2">YOU LET YOUR WIFE and son slaughter the</p>
+<p begin="00:31:22.600" end="00:31:27.240" style="s2">perfectors, AND YOU DARE SHOW UP HERE?</p>
+<p begin="00:31:27.520" end="00:31:30.720" style="s2">&gt;&gt; ALL OF YOU SHUT UP.</p>
+<p begin="00:31:34.000" end="00:31:37.320" style="s2">HOW DARE YOU?</p>
+<p begin="00:31:51.360" end="00:31:54.960" style="s2">&gt;&gt; FATHER! GRANDPA!</p>
+<p begin="00:31:55.120" end="00:31:58.720" style="s2">&gt;&gt; Get off me. YOU WANT TO DIE, TOO? How</p>
+<p begin="00:31:57.320" end="00:32:01.320" style="s2">did you get this strong?</p>
+<p begin="00:31:58.720" end="00:32:03.280" style="s2">&gt;&gt; Where is he? Bring me the Dark Dragon or</p>
+<p begin="00:32:01.320" end="00:32:05.120" style="s2">everyone here dies.</p>
+<p begin="00:32:03.280" end="00:32:06.600" style="s2">&gt;&gt; If he were here,</p>
+<p begin="00:32:05.120" end="00:32:10.920" style="s2">you wouldn&#39;t be standing.</p>
+<p begin="00:32:06.600" end="00:32:10.920" style="s2">&gt;&gt; You want to die? I&#39;ll grant your wish.</p>
+<p begin="00:32:14.600" end="00:32:17.400" style="s2">&gt;&gt; You looking for me?</p>
+<p begin="00:32:27.200" end="00:32:31.640" style="s2">&gt;&gt; Ethan!</p>
+<p begin="00:32:28.560" end="00:32:33.360" style="s2">Don&#39;t make things worse.</p>
+<p begin="00:32:31.640" end="00:32:36.280" style="s2">&gt;&gt; Isn&#39;t that the Reed family&#39;s useless</p>
+<p begin="00:32:33.360" end="00:32:38.080" style="s2">son-in-law? You want a death or what?</p>
+<p begin="00:32:36.280" end="00:32:39.400" style="s2">&gt;&gt; You&#39;re the Dark Dragon Lord.</p>
+<p begin="00:32:38.080" end="00:32:41.680" style="s2">&gt;&gt; Him?</p>
+<p begin="00:32:39.400" end="00:32:43.480" style="s2">He&#39;s just a weak, useless farmer</p>
+<p begin="00:32:41.680" end="00:32:46.400" style="s2">pretending to be the Dark Dragon Lord</p>
+<p begin="00:32:43.480" end="00:32:46.400" style="s2">for attention.</p>
+<p begin="00:32:47.680" end="00:32:53.120" style="s2">&gt;&gt; Exactly. No way the Dark Dragon Lord</p>
+<p begin="00:32:50.120" end="00:32:53.120" style="s2">looks so ordinary.</p>
+<p begin="00:32:53.240" end="00:32:59.720" style="s2">&gt;&gt; Dark Dragon Lord.</p>
+<p begin="00:32:55.720" end="00:33:01.360" style="s2">Took you long enough to show yourself.</p>
+<p begin="00:32:59.720" end="00:33:03.880" style="s2">&gt;&gt; Ethan.</p>
+<p begin="00:33:01.360" end="00:33:05.982" style="s2">YOU DARE MOCK ME?</p>
+<p begin="00:33:03.880" end="00:33:08.002" style="s2">YOU&#39;RE DEAD!</p>
+<p begin="00:33:05.982" end="00:33:08.002" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:33:10.280" end="00:33:13.200" style="s2">&gt;&gt; ETHAN, WATCH OUT!</p>
+<p begin="00:33:11.222" end="00:33:15.920" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:33:13.200" end="00:33:15.920" style="s2">&gt;&gt; ETHAN, WATCH OUT!</p>
+<p begin="00:33:25.800" end="00:33:31.640" style="s2">&gt;&gt; HE&#39;S A PERFECTOR, TOO.</p>
+<p begin="00:33:28.280" end="00:33:31.640" style="s2">THOUGHT HE&#39;S an ordinary man.</p>
+<p begin="00:33:33.960" end="00:33:38.240" style="s2">&gt;&gt; No way.</p>
+<p begin="00:33:35.200" end="00:33:38.240" style="s2">He just got lucky.</p>
+<p begin="00:33:41.360" end="00:33:46.760" style="s2">&gt;&gt; Slippery.</p>
+<p begin="00:33:42.800" end="00:33:46.760" style="s2">Let&#39;s see how long you can keep that up.</p>
+<p begin="00:34:00.400" end="00:34:08.263" style="s2">&gt;&gt; What? Impossible. He defeated Victor.</p>
+<p begin="00:34:05.280" end="00:34:08.263" style="s2">&gt;&gt; Such power. [laughter]</p>
+<p begin="00:34:08.960" end="00:34:12.560" style="s2">&gt;&gt; You&#39;re really the Black Dragon Lord?</p>
+<p begin="00:34:23.200" end="00:34:27.560" style="s2">&gt;&gt; That&#39;s dragon style.</p>
+<p begin="00:34:25.200" end="00:34:29.960" style="s2">There&#39;s only one person who can use it.</p>
+<p begin="00:34:27.560" end="00:34:34.159" style="s2">The Dark Dragon Lord.</p>
+<p begin="00:34:29.960" end="00:34:37.639" style="s2">&gt;&gt; Ethan is really the dark dragon lord?</p>
+<p begin="00:34:34.159" end="00:34:39.440" style="s2">&gt;&gt; Dad, I told you Ethan&#39;s not useless.</p>
+<p begin="00:34:37.639" end="00:34:42.840" style="s2">&gt;&gt; No.</p>
+<p begin="00:34:39.440" end="00:34:45.919" style="s2">That useless farmer, how can he be the</p>
+<p begin="00:34:42.840" end="00:34:45.919" style="s2">dark dragon?</p>
+<p begin="00:34:46.520" end="00:34:53.280" style="s2">Even if you are the dark dragon lord,</p>
+<p begin="00:34:49.679" end="00:34:53.280" style="s2">why you took my wife and son?</p>
+<p begin="00:34:54.840" end="00:34:58.480" style="s2">&gt;&gt; We didn&#39;t take Helena and Logan. The PCA</p>
+<p begin="00:34:57.480" end="00:35:00.480" style="s2">did.</p>
+<p begin="00:34:58.480" end="00:35:03.720" style="s2">&gt;&gt; The PCA?</p>
+<p begin="00:35:00.480" end="00:35:05.400" style="s2">&gt;&gt; It was PCA. If you doubt it,</p>
+<p begin="00:35:03.720" end="00:35:07.840" style="s2">ask them yourself.</p>
+<p begin="00:35:05.400" end="00:35:10.920" style="s2">&gt;&gt; I believe you.</p>
+<p begin="00:35:07.840" end="00:35:13.054" style="s2">The PCA, no one can find them.</p>
+<p begin="00:35:10.920" end="00:35:15.074" style="s2">&gt;&gt; You&#39;re already here. Come out.</p>
+<p begin="00:35:13.054" end="00:35:15.074" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:35:18.949" end="00:35:20.969" style="s2">[laughter]</p>
+<p begin="00:35:21.120" end="00:35:26.240" style="s2">&gt;&gt; Zeke Walker, PCA senior executive. All</p>
+<p begin="00:35:23.880" end="00:35:30.280" style="s2">of you coming with me to PCA for trial.</p>
+<p begin="00:35:26.240" end="00:35:30.280" style="s2">&gt;&gt; YOU&#39;RE THE ONE WHO TOOK MY WIFE AND SON!</p>
+<p begin="00:35:32.000" end="00:35:34.680" style="s2">ALL OF YOU ATTACK!</p>
+<p begin="00:35:33.760" end="00:35:35.680" style="s2">&gt;&gt; STAY BACK.</p>
+<p begin="00:35:34.680" end="00:35:37.120" style="s2">&gt;&gt; YOU CAN&#39;T HANDLE HIM.</p>
+<p begin="00:35:35.680" end="00:35:40.160" style="s2">&gt;&gt; Then why don&#39;t you fight him?</p>
+<p begin="00:35:37.120" end="00:35:41.874" style="s2">&gt;&gt; You useless, pathetic trash. None of you</p>
+<p begin="00:35:40.160" end="00:35:43.894" style="s2">are leaving.</p>
+<p begin="00:35:41.874" end="00:35:43.894" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:35:58.904" end="00:36:02.160" style="s2">[laughter]</p>
+<p begin="00:35:59.960" end="00:36:02.160" style="s2">&gt;&gt; DIE!</p>
+<p begin="00:36:13.200" end="00:36:18.800" style="s2">&gt;&gt; THIS POWER,</p>
+<p begin="00:36:15.400" end="00:36:18.800" style="s2">WE&#39;RE NOT EVEN CLOSE.</p>
+<p begin="00:36:25.440" end="00:36:30.640" style="s2">&gt;&gt; Even if you match a second gen, so what?</p>
+<p begin="00:36:33.880" end="00:36:36.440" style="s2">&gt;&gt; What?</p>
+<p begin="00:36:36.560" end="00:36:40.920" style="s2">What?</p>
+<p begin="00:36:38.360" end="00:36:43.240" style="s2">What did you do?</p>
+<p begin="00:36:40.920" end="00:36:44.360" style="s2">&gt;&gt; This ring blocks all first gen element</p>
+<p begin="00:36:43.240" end="00:36:45.800" style="s2">force.</p>
+<p begin="00:36:44.360" end="00:36:49.400" style="s2">Dragon,</p>
+<p begin="00:36:45.800" end="00:36:52.520" style="s2">today you die.</p>
+<p begin="00:36:49.400" end="00:36:53.880" style="s2">Without element force, you can&#39;t even</p>
+<p begin="00:36:52.520" end="00:36:57.680" style="s2">touch me.</p>
+<p begin="00:36:53.880" end="00:36:59.480" style="s2">&gt;&gt; Spare me, my lord. I&#39;ll serve PCA.</p>
+<p begin="00:36:57.680" end="00:37:01.785" style="s2">&gt;&gt; MARCUS,</p>
+<p begin="00:36:59.480" end="00:37:02.440" style="s2">YOU TRAITOR!</p>
+<p begin="00:37:01.785" end="00:37:06.040" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:37:02.440" end="00:37:06.040" style="s2">&gt;&gt; I DON&#39;T WANT TO DIE.</p>
+<p begin="00:37:06.680" end="00:37:09.000" style="s2">&gt;&gt; SHOOT.</p>
+<p begin="00:37:12.920" end="00:37:17.040" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:37:13.040" end="00:37:17.040" style="s2">&gt;&gt; THE PCA doesn&#39;t keep trash.</p>
+<p begin="00:37:25.760" end="00:37:30.600" style="s2">Dark Dragon Lord, time to die.</p>
+<p begin="00:37:36.040" end="00:37:40.480" style="s2">Who said I need powers to kill you?</p>
+<p begin="00:37:42.396" end="00:37:44.416" style="s2">&gt;&gt; [panting and sighs]</p>
+<p begin="00:37:47.120" end="00:37:49.880" style="s2">&gt;&gt; Where is he?</p>
+<p begin="00:37:56.880" end="00:38:00.440" style="s2">&gt;&gt; First generation perfectors aren&#39;t</p>
+<p begin="00:37:58.480" end="00:38:04.520" style="s2">flawed.</p>
+<p begin="00:38:00.440" end="00:38:04.520" style="s2">I don&#39;t need element force to break you.</p>
+<p begin="00:38:10.561" end="00:38:12.581" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:38:20.480" end="00:38:24.971" style="s2">&gt;&gt; DARK, WHERE ARE [screaming] MY WIFE AND</p>
+<p begin="00:38:22.400" end="00:38:26.991" style="s2">CHILD?</p>
+<p begin="00:38:24.971" end="00:38:26.991" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:38:27.360" end="00:38:34.080" style="s2">&gt;&gt; DON&#39;T BE SMUG. MY BOSS IS COMING FOR ME.</p>
+<p begin="00:38:31.040" end="00:38:36.240" style="s2">SPIT IT OUT. WHERE&#39;S PCA HEADQUARTERS?</p>
+<p begin="00:38:34.080" end="00:38:41.240" style="s2">&gt;&gt; THE WORLD belongs to us now, Dragon</p>
+<p begin="00:38:36.240" end="00:38:41.240" style="s2">Lord. You fall, you&#39;ll be erased.</p>
+<p begin="00:38:50.800" end="00:38:53.191" style="s2">&gt;&gt; Lilly! [screaming]</p>
+<p begin="00:38:54.120" end="00:38:58.240" style="s2">&gt;&gt; You want your daughter back, Dragon</p>
+<p begin="00:38:55.560" end="00:39:01.840" style="s2">Lord? Then come to the PCA.</p>
+<p begin="00:38:58.240" end="00:39:01.840" style="s2">&gt;&gt; LILLY, MY BABY!</p>
+<p begin="00:39:01.920" end="00:39:04.840" style="s2">LILLY!</p>
+<p begin="00:39:02.600" end="00:39:06.080" style="s2">&gt;&gt; ETHAN, WHAT DO WE DO? PLEASE, you have</p>
+<p begin="00:39:04.840" end="00:39:08.680" style="s2">to save her.</p>
+<p begin="00:39:06.080" end="00:39:12.200" style="s2">&gt;&gt; PCA.</p>
+<p begin="00:39:08.680" end="00:39:12.200" style="s2">You are asking for death.</p>
+<p begin="00:39:46.400" end="00:39:50.680" style="s2">&gt;&gt; So, you&#39;re the Dark Dragon Lord&#39;s brat.</p>
+<p begin="00:39:51.480" end="00:39:54.560" style="s2">The spawn of a defect doesn&#39;t deserve to</p>
+<p begin="00:39:53.360" end="00:39:57.480" style="s2">eat here.</p>
+<p begin="00:39:54.560" end="00:39:57.480" style="s2">Get on your knees.</p>
+<p begin="00:39:59.292" end="00:40:01.312" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:40:03.877" end="00:40:06.840" style="s2">[laughter]</p>
+<p begin="00:40:04.960" end="00:40:09.600" style="s2">&gt;&gt; I won&#39;t.</p>
+<p begin="00:40:06.840" end="00:40:11.320" style="s2">You&#39;re all bad people.</p>
+<p begin="00:40:09.600" end="00:40:13.400" style="s2">&gt;&gt; Let&#39;s see how tough you are when we drag</p>
+<p begin="00:40:11.320" end="00:40:15.667" style="s2">your precious Dark Dragon Lord in here</p>
+<p begin="00:40:13.400" end="00:40:17.687" style="s2">in chains.</p>
+<p begin="00:40:15.667" end="00:40:17.687" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:40:21.720" end="00:40:25.400" style="s2">&gt;&gt; Ah! MY HAND!</p>
+<p begin="00:40:25.800" end="00:40:29.520" style="s2">AH! MY HAND!</p>
+<p begin="00:40:35.317" end="00:40:38.720" style="s2">&gt;&gt; [panting]</p>
+<p begin="00:40:36.800" end="00:40:40.160" style="s2">&gt;&gt; Little brat, you still have the nerve to</p>
+<p begin="00:40:38.720" end="00:40:43.040" style="s2">fight back.</p>
+<p begin="00:40:40.160" end="00:40:45.520" style="s2">&gt;&gt; MY DADDY IS COMING TO SAVE ME.</p>
+<p begin="00:40:43.040" end="00:40:50.040" style="s2">&gt;&gt; STILL counting on your Dark Dragon Lord?</p>
+<p begin="00:40:45.520" end="00:40:50.040" style="s2">Pathetic. Take her to the gene lab.</p>
+<p begin="00:40:52.360" end="00:40:58.120" style="s2">&gt;&gt; Dark Dragon Lord, this is it. This is</p>
+<p begin="00:40:54.920" end="00:40:58.120" style="s2">the PCA headquarters.</p>
+<p begin="00:41:01.680" end="00:41:06.040" style="s2">&gt;&gt; So, this is the place.</p>
+<p begin="00:41:03.800" end="00:41:09.280" style="s2">You touched my daughter.</p>
+<p begin="00:41:06.040" end="00:41:09.280" style="s2">Now, you all die.</p>
+<p begin="00:41:15.720" end="00:41:20.000" style="s2">&gt;&gt; Gene scan is finished. Zero</p>
+<p begin="00:41:17.680" end="00:41:21.720" style="s2">compatibility. She&#39;s a dud. Why the hell</p>
+<p begin="00:41:20.000" end="00:41:24.480" style="s2">did you bring this trash to my lab? Get</p>
+<p begin="00:41:21.720" end="00:41:24.480" style="s2">her out of here.</p>
+<p begin="00:41:24.880" end="00:41:31.000" style="s2">&gt;&gt; Mister, can [snorts] I go home now? I</p>
+<p begin="00:41:27.880" end="00:41:31.000" style="s2">want my daddy.</p>
+<p begin="00:41:31.360" end="00:41:35.520" style="s2">&gt;&gt; Dr. Weiss, that&#39;s the Dark Dragon Lord&#39;s</p>
+<p begin="00:41:33.400" end="00:41:36.840" style="s2">daughter. He&#39;s our nightmare. We can&#39;t</p>
+<p begin="00:41:35.520" end="00:41:38.320" style="s2">just let her go. And even if she&#39;s not a</p>
+<p begin="00:41:36.840" end="00:41:41.720" style="s2">match for the serum, your lab still</p>
+<p begin="00:41:38.320" end="00:41:41.720" style="s2">needs new guinea pigs, right?</p>
+<p begin="00:41:42.640" end="00:41:47.640" style="s2">&gt;&gt; You&#39;re right. My friend&#39;s enemy is my</p>
+<p begin="00:41:45.520" end="00:41:49.800" style="s2">enemy. A guinea pig she is.</p>
+<p begin="00:41:47.640" end="00:41:54.440" style="s2">&gt;&gt; No. No guinea pigs.</p>
+<p begin="00:41:49.800" end="00:41:54.440" style="s2">I want to go home. I want my daddy.</p>
+<p begin="00:42:16.440" end="00:42:18.864" style="s2">&gt;&gt; REALLY? [screaming]</p>
+<p begin="00:42:20.800" end="00:42:25.560" style="s2">&gt;&gt; STAY AWAY.</p>
+<p begin="00:42:22.600" end="00:42:25.560" style="s2">Don&#39;t touch me.</p>
+<p begin="00:42:26.014" end="00:42:27.360" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:42:27.324" end="00:42:30.200" style="s2">[snorts]</p>
+<p begin="00:42:27.360" end="00:42:33.720" style="s2">&gt;&gt; That pathetic loser can&#39;t even protect</p>
+<p begin="00:42:30.200" end="00:42:33.720" style="s2">his own brat.</p>
+<p begin="00:42:33.874" end="00:42:35.894" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:42:58.800" end="00:43:03.320" style="s2">&gt;&gt; You are asking</p>
+<p begin="00:43:00.760" end="00:43:03.320" style="s2">for death.</p>
+<p begin="00:43:15.794" end="00:43:18.440" style="s2">&gt;&gt; [panting]</p>
+<p begin="00:43:16.480" end="00:43:21.040" style="s2">&gt;&gt; No, please.</p>
+<p begin="00:43:18.440" end="00:43:21.040" style="s2">Spare me.</p>
+<p begin="00:43:26.275" end="00:43:28.295" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:43:29.400" end="00:43:33.280" style="s2">&gt;&gt; Lily,</p>
+<p begin="00:43:30.480" end="00:43:33.280" style="s2">Daddy is here.</p>
+<p begin="00:43:52.160" end="00:43:57.280" style="s2">Thank god.</p>
+<p begin="00:43:54.320" end="00:43:57.280" style="s2">Let&#39;s see you&#39;re safe.</p>
+<p begin="00:44:00.240" end="00:44:04.200" style="s2">&gt;&gt; Die, Dark Dragon Lord.</p>
+<p begin="00:44:10.760" end="00:44:14.920" style="s2">&gt;&gt; HOLD YOUR FIRE. STAND DOWN.</p>
+<p begin="00:44:27.845" end="00:44:31.640" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:44:29.400" end="00:44:34.840" style="s2">&gt;&gt; DIRECTOR, that&#39;s him.</p>
+<p begin="00:44:31.640" end="00:44:36.880" style="s2">&gt;&gt; THAT&#39;S THE DARK DRAGON LORD. KILL HIM.</p>
+<p begin="00:44:34.840" end="00:44:38.080" style="s2">&gt;&gt; HOW DARE YOU DISRESPECT Dark Dragon</p>
+<p begin="00:44:36.880" end="00:44:40.720" style="s2">Lord?</p>
+<p begin="00:44:38.080" end="00:44:43.480" style="s2">Everyone knows I, Silas, value talent</p>
+<p begin="00:44:40.720" end="00:44:43.480" style="s2">above all.</p>
+<p begin="00:44:52.480" end="00:44:57.160" style="s2">Dark Dragon Lord, my men overstepped.</p>
+<p begin="00:44:55.160" end="00:44:58.720" style="s2">They acted without my orders. They are</p>
+<p begin="00:44:57.160" end="00:45:00.400" style="s2">yours to settle the score. Do what you</p>
+<p begin="00:44:58.720" end="00:45:03.080" style="s2">will.</p>
+<p begin="00:45:00.400" end="00:45:06.520" style="s2">Since you love this machine so much,</p>
+<p begin="00:45:03.080" end="00:45:06.520" style="s2">why don&#39;t you both go in and play?</p>
+<p begin="00:45:07.146" end="00:45:09.166" style="s2">&gt;&gt; [screaming]</p>
+<p begin="00:45:24.720" end="00:45:29.720" style="s2">&gt;&gt; Hold on, Dark Dragon Lord.</p>
+<p begin="00:45:27.920" end="00:45:32.040" style="s2">Join the PCA.</p>
+<p begin="00:45:29.720" end="00:45:34.656" style="s2">I&#39;ll make you my number two.</p>
+<p begin="00:45:32.040" end="00:45:35.600" style="s2">You&#39;ll have everything.</p>
+<p begin="00:45:34.656" end="00:45:38.920" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:45:35.600" end="00:45:38.920" style="s2">&gt;&gt; I don&#39;t roll with trash.</p>
+<p begin="00:45:43.826" end="00:45:45.846" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:46:12.240" end="00:46:17.160" style="s2">&gt;&gt; Daddy, what&#39;s wrong? Daddy.</p>
+<p begin="00:46:18.680" end="00:46:23.720" style="s2">&gt;&gt; Trading a useless pie for the legendary</p>
+<p begin="00:46:20.920" end="00:46:26.600" style="s2">Dark Dragon Lord? Best damn deal I&#39;ve</p>
+<p begin="00:46:23.720" end="00:46:26.600" style="s2">ever made.</p>
+<p begin="00:46:29.022" end="00:46:31.042" style="s2">&gt;&gt; [panting]</p>
+<p begin="00:46:49.327" end="00:46:53.600" style="s2">[laughter]</p>
+<p begin="00:46:50.400" end="00:46:54.840" style="s2">&gt;&gt; Well, look at the invincible Dark Dragon</p>
+<p begin="00:46:53.600" end="00:46:57.120" style="s2">Lord.</p>
+<p begin="00:46:54.840" end="00:46:59.080" style="s2">All that legendary power and you still</p>
+<p begin="00:46:57.120" end="00:47:02.040" style="s2">ended up rotting in the dirt like the</p>
+<p begin="00:46:59.080" end="00:47:02.040" style="s2">rest of us.</p>
+<p begin="00:47:02.920" end="00:47:06.400" style="s2">&gt;&gt; I was counting on you to save them. But</p>
+<p begin="00:47:05.240" end="00:47:08.560" style="s2">now</p>
+<p begin="00:47:06.400" end="00:47:09.760" style="s2">nobody can stop Silas.</p>
+<p begin="00:47:08.560" end="00:47:12.280" style="s2">&gt;&gt; Who are you?</p>
+<p begin="00:47:09.760" end="00:47:14.160" style="s2">&gt;&gt; I used to run the PCA</p>
+<p begin="00:47:12.280" end="00:47:14.872" style="s2">until that animal Silas stabbed me in</p>
+<p begin="00:47:14.160" end="00:47:15.040" style="s2">the back.</p>
+<p begin="00:47:14.872" end="00:47:17.800" style="s2">&gt;&gt; [clears throat]</p>
+<p begin="00:47:15.040" end="00:47:19.840" style="s2">&gt;&gt; His real power is Gene Devour.</p>
+<p begin="00:47:17.800" end="00:47:21.560" style="s2">He brought you here to drain every top</p>
+<p begin="00:47:19.840" end="00:47:25.080" style="s2">perfector dry</p>
+<p begin="00:47:21.560" end="00:47:27.800" style="s2">so he can become a god.</p>
+<p begin="00:47:25.080" end="00:47:29.840" style="s2">His real power is Gene Devour.</p>
+<p begin="00:47:27.800" end="00:47:31.560" style="s2">He brought you here to drain every top</p>
+<p begin="00:47:29.840" end="00:47:33.320" style="s2">perfector dry</p>
+<p begin="00:47:31.560" end="00:47:36.160" style="s2">so he can become a god.</p>
+<p begin="00:47:33.320" end="00:47:37.120" style="s2">&gt;&gt; IT&#39;S OVER. WE&#39;RE DADDY already sucked us</p>
+<p begin="00:47:36.160" end="00:47:39.440" style="s2">dry.</p>
+<p begin="00:47:37.120" end="00:47:40.880" style="s2">&gt;&gt; Once he rips the four elements out of</p>
+<p begin="00:47:39.440" end="00:47:43.160" style="s2">you</p>
+<p begin="00:47:40.880" end="00:47:44.960" style="s2">he&#39;ll be unstoppable.</p>
+<p begin="00:47:43.160" end="00:47:48.040" style="s2">You [ __ ]</p>
+<p begin="00:47:44.960" end="00:47:50.880" style="s2">YOU&#39;RE SUPPOSED TO BE THE DRAGON LORD</p>
+<p begin="00:47:48.040" end="00:47:54.228" style="s2">AND YOU JUST HANDED YOURSELF TO HIM ON A</p>
+<p begin="00:47:50.880" end="00:47:54.228" style="s2">SILVER PLATTER. [screaming]</p>
+<p begin="00:47:56.138" end="00:47:58.158" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:47:59.640" end="00:48:03.560" style="s2">&gt;&gt; WHAT MAKES YOU THINK THIS IS A BAD</p>
+<p begin="00:48:01.160" end="00:48:03.560" style="s2">THING?</p>
+<p begin="00:48:04.653" end="00:48:06.673" style="s2">&gt;&gt; [clears throat]</p>
+<p begin="00:48:32.280" end="00:48:39.320" style="s2">&gt;&gt; The legendary Dark Dragon Lord, what a</p>
+<p begin="00:48:35.840" end="00:48:42.400" style="s2">pathetic joke.</p>
+<p begin="00:48:39.320" end="00:48:45.880" style="s2">&gt;&gt; You really think it&#39;s over?</p>
+<p begin="00:48:42.400" end="00:48:47.920" style="s2">&gt;&gt; Once I swallow your four element genes,</p>
+<p begin="00:48:45.880" end="00:48:53.123" style="s2">I&#39;ll be invincible.</p>
+<p begin="00:48:47.920" end="00:48:55.143" style="s2">THE WHOLE WORLD WILL BE AT MY FEET.</p>
+<p begin="00:48:53.123" end="00:48:55.143" style="s2">&gt;&gt; [groaning]</p>
+<p begin="00:48:57.708" end="00:48:59.728" style="s2">[screaming]</p>
+<p begin="00:49:06.224" end="00:49:10.208" style="s2">[groaning]</p>
+<p begin="00:49:08.188" end="00:49:10.208" style="s2">[laughter]</p>
+<p begin="00:49:24.440" end="00:49:32.800" style="s2">&gt;&gt; YES, THE POWER OF GOD. [screaming]</p>
+<p begin="00:49:27.360" end="00:49:32.800" style="s2">I, SILUS, AM THE GOD OF THE PERFECTORS.</p>
+<p begin="00:49:37.200" end="00:49:45.579" style="s2">You&#39;re useless now. Time to use your own</p>
+<p begin="00:49:40.280" end="00:49:45.579" style="s2">power to SEND YOU TO DIE. [screaming]</p>
+<p begin="00:49:46.179" end="00:49:48.199" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:50:02.920" end="00:50:05.720" style="s2">&gt;&gt; ETHAN!</p>
+<p begin="00:50:05.829" end="00:50:07.849" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:50:07.960" end="00:50:15.200" style="s2">&gt;&gt; LOOK AT these ants.</p>
+<p begin="00:50:10.640" end="00:50:15.200" style="s2">Crawling right into their own graves.</p>
+<p begin="00:50:19.480" end="00:50:24.320" style="s2">&gt;&gt; It&#39;s too much.</p>
+<p begin="00:50:21.040" end="00:50:24.320" style="s2">He&#39;s a god now.</p>
+<p begin="00:50:25.040" end="00:50:31.640" style="s2">&gt;&gt; Now,</p>
+<p begin="00:50:26.560" end="00:50:31.640" style="s2">let&#39;s start the execution with you. Die.</p>
+<p begin="00:50:37.960" end="00:50:40.160" style="s2">&gt;&gt; No!</p>
+<p begin="00:50:46.440" end="00:50:48.460" style="s2">&gt;&gt; [sighs]</p>
+<p begin="00:50:53.240" end="00:50:56.265" style="s2">&gt;&gt; WHAT IS THIS?</p>
+<p begin="00:50:54.680" end="00:50:56.600" style="s2">MY POWER</p>
+<p begin="00:50:56.265" end="00:50:59.760" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:50:56.600" end="00:50:59.760" style="s2">&gt;&gt; I CAN&#39;T CONTROL IT.</p>
+<p begin="00:51:15.600" end="00:51:19.560" style="s2">YOU!</p>
+<p begin="00:51:17.240" end="00:51:22.120" style="s2">WHAT THE HELL DID YOU DO TO ME?</p>
+<p begin="00:51:19.560" end="00:51:24.000" style="s2">&gt;&gt; YOU WANT to know why I went into hiding?</p>
+<p begin="00:51:22.120" end="00:51:27.040" style="s2">My awakening left me with a primal</p>
+<p begin="00:51:24.000" end="00:51:28.680" style="s2">lethal toxin I couldn&#39;t purge.</p>
+<p begin="00:51:27.040" end="00:51:30.560" style="s2">I was just looking for a way to purge</p>
+<p begin="00:51:28.680" end="00:51:32.480" style="s2">it.</p>
+<p begin="00:51:30.560" end="00:51:34.840" style="s2">Then you showed up,</p>
+<p begin="00:51:32.480" end="00:51:36.560" style="s2">the perfect trash can. You practically</p>
+<p begin="00:51:34.840" end="00:51:38.880" style="s2">begged to suck all that poison out of</p>
+<p begin="00:51:36.560" end="00:51:38.880" style="s2">me.</p>
+<p begin="00:51:40.000" end="00:51:43.760" style="s2">&gt;&gt; NO! THIS CAN&#39;T BE HAPPENING. YOU SET ME</p>
+<p begin="00:51:43.120" end="00:51:46.700" style="s2">UP!</p>
+<p begin="00:51:43.760" end="00:51:48.720" style="s2">&gt;&gt; YOU did this to yourself.</p>
+<p begin="00:51:46.700" end="00:51:48.720" style="s2">&gt;&gt; [groaning]</p>
+<p begin="00:51:51.285" end="00:51:53.305" style="s2">[snorts]</p>
+<p begin="00:51:53.905" end="00:51:55.925" style="s2">[screaming]</p>
+<p begin="00:52:22.720" end="00:52:26.711" style="s2">&gt;&gt; Lilly!</p>
+<p begin="00:52:24.691" end="00:52:26.711" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:52:35.800" end="00:52:40.280" style="s2">&gt;&gt; Ronald, the whole place is collapsing.</p>
+<p begin="00:52:45.400" end="00:52:48.120" style="s2">Follow me!</p>
+<p begin="00:53:11.920" end="00:53:17.480" style="s2">&gt;&gt; Dark Dragon Lord,</p>
+<p begin="00:53:13.640" end="00:53:17.480" style="s2">you&#39;re truly worthy of your title.</p>
+<p begin="00:53:26.560" end="00:53:30.480" style="s2">&gt;&gt; Look, Daddy. Look how strong I am.</p>
+<p begin="00:53:30.600" end="00:53:33.440" style="s2">&gt;&gt; You&#39;re the best, baby.</p>
+<p begin="00:53:38.240" end="00:53:44.320" style="s2">&gt;&gt; The famous Dragon Master, choosing farm</p>
+<p begin="00:53:40.560" end="00:53:44.320" style="s2">work over important business again?</p>
+<p begin="00:53:49.360" end="00:53:54.680" style="s2">&gt;&gt; I&#39;m just a simple farmer. And I&#39;m</p>
+<p begin="00:53:51.440" end="00:53:54.680" style="s2">content living like this.</p>
+<p begin="00:53:55.240" end="00:53:59.240" style="s2">Besides,</p>
+<p begin="00:53:57.320" end="00:54:01.080" style="s2">Lily looks a little lonely. I think she</p>
+<p begin="00:53:59.240" end="00:54:04.307" style="s2">needs a little brother.</p>
+<p begin="00:54:01.080" end="00:54:04.307" style="s2">&gt;&gt; Oh, shut up. [laughter]</p>
+</div>
+</body>
+</tt>

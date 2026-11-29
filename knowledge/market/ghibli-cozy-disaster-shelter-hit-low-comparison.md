@@ -102,3 +102,20 @@ A new production gate is warranted: `cozy_disaster_shelter_integrity`. This mech
 - The channel uses rapid release cadence; age-adjusted views/day may reflect topic selection and thumbnail legibility more than long-form retention.
 - No CTR or retention data exists. All causal language above is hypothesis-level.
 - Audio transcription is model-assisted and approximate. It should be rechecked against manual listening or higher-quality ASR before direct quotation in production documentation outside this evidence report.
+
+## Sound-arc evidence after machine-transcript quality gating
+
+Machine sound-arc modes are descriptive within-video categories, not audience-response evidence. Both films lacked exposed captions; local faster-whisper transcripts passed the repository quality gate after low-information interjections were removed, but remain machine-assisted evidence rather than verbatim transcription.
+
+| Video | Mode distribution | Interpretation boundary |
+|---|---|---|
+| Hit `nXgxtduBGUc` | mixed 30.9%, dialogue-forward 30.9%, action/event-dense 21.6%, sparse reconsolidation 16.6% | Balanced cozy-survival envelope: danger is present, but practical/care dialogue retains equal sonic space |
+| Low comparator `NHc0KVHtfQo` | action/event-dense 40.8%, mixed 37.4%, sparse 11.7%, dialogue-forward 10.2% | More immediate-peril/event-forward; still contains strong quiet care/resource dialogue, so low discovery is not weak-writing proof |
+
+In the hit, onset density at **1.2m** lands on preparation rather than spectacle: “Tonight, that boat will have to go into the water.” Loud windows include the emergency broadcast around **6.2m** and late care/comfort around **11.0m**. Quiet dense windows carry the film's core care-competence chain: “Sleep now, little ones. The storm is tired too” and “Fish gather at the southwest culvert” around **11.5–11.8m**, plus patient fishing instruction around **12.7m**. The sonic peaks therefore support preparedness, institutional reality, and transmitted competence.
+
+In the Sahara comparator, onset density is concentrated in urgent movement and collective labor: “Together now, Tafsut, slowly, slowly” around **6.7–7.0m** and renewed storm warning around **14.7m**. Quiet dense windows are still excellent: the lost girl's “There is a well, but no rope” around **3.0m**, “Eat, child. You are safe with us now” around **4.7m**, and “A wind like this took me from my uncle” around **10.3m**. The difference is not that the low film lacks care; it is that the sound envelope begins and remains more event-forward because the film opens inside danger.
+
+### Cozy disaster sound doctrine addition
+
+For cozy disaster survival, loudness should make weather/material pressure physically present, but the emotional center should be quiet practical speech: inventory, preparation, food portions, instructions to children/animals, names, reassurance, and repair. The strongest envelope alternates outside danger with inside care rather than allowing storm noise to occupy every minute. A low-discovery film can still contain excellent quiet care dialogue; sound distribution is a craft diagnostic, not a ranking oracle.

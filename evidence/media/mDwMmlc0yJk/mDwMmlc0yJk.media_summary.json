@@ -1,0 +1,78 @@
+{
+  "video_id": "mDwMmlc0yJk",
+  "probe": {
+    "duration": 1271.571156,
+    "size": 69767868,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\mDwMmlc0yJk\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\mDwMmlc0yJk\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\mDwMmlc0yJk\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\mDwMmlc0yJk\\contact_sheets\\contact_003.jpg"
+  ],
+  "seconds_indexed": 1272,
+  "shot_count": 40,
+  "shot_length_mean_seconds": 31.8,
+  "shot_length_median_seconds": 10.5,
+  "shot_length_p90_seconds": 87.30000000000001,
+  "visual_motion_mean": 0.09244911177922187,
+  "visual_brightness_mean": 0.3492068947913746,
+  "dialogue_cues": 461,
+  "terminal_static_segment": {
+    "start_seconds": 1269,
+    "duration_seconds": 3,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 1272,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.0,
+    "p90_histogram_diff": 0.0,
+    "brightness_range": 0.0,
+    "edge_density_range": 0.0,
+    "colorfulness_range": 0.0,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 1118.903,
+      "text": "I did. The board rejects the accusation"
+    },
+    "first_power_or_identity_language": {
+      "time": 82.1,
+      "text": "taking."
+    },
+    "first_care_or_belonging_language": {
+      "time": 75.9,
+      "text": "Carefully, Imani."
+    },
+    "dialogue_words_per_minute": [
+      85,
+      83,
+      116,
+      99,
+      105,
+      97,
+      90,
+      91,
+      71,
+      99,
+      106,
+      96,
+      117,
+      110,
+      81,
+      111,
+      95,
+      115,
+      136,
+      83,
+      97,
+      13
+    ],
+    "cue_count": 461
+  }
+}

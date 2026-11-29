@@ -8,10 +8,29 @@
   "turn": "the same crowd now admires the protagonist without recognizing the person it previously humiliated",
   "protagonist_decision": "walk through the space upright without forgiving or trusting the crowd's shallow reversal",
   "subtext": "The crowd's reversal is power, not recognition.",
+  "meaning_carrier": {
+    "object_or_space": "cracked brass backstage key",
+    "opening_meaning": "the key opens the lighting booth where Mina secretly writes and where her mother once hid during harassment",
+    "closing_reversal": "the same key opens the booth publicly so Mina can claim authorship and choose visibility on her own terms",
+    "final_sequence_use": "the object is used openly in the final authorship/rescue ritual inside the station-hall staircase where students gather, film, whisper, and later applaud"
+  },
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
   "visual_action": {
     "first_image": "students raise phones as the transformed protagonist crosses the public staircase or pool gallery",
-    "face_reaction": "the protagonist's expression shifts from fear of being seen toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion",
+    "vertical_composition": "doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence",
+    "lighting_color_design": {
+      "key_light": "task lighting follows hands, tools, movement, or creature response rather than heroic faces",
+      "color_temperature": "mixed work colors, neither glamorous nor uniformly dark",
+      "contrast": "competence pools against door/lock/predator/authority shadow",
+      "visibility_motivation": "procedure and risk must be spatially legible",
+      "final_light_change": "a completed action or proof detail remains visible as control interrupts the space"
+    },
     "final_image": "she lowers her phone hand, holds the railing, and walks past without performing for the crowd"
   },
   "dialogue_design": {
@@ -54,11 +73,13 @@
         "line": "Do you know who she is?",
         "action": "phones and bodies turn toward the transformed entrance",
         "subtext": "the crowd's desire is still ignorance",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "social visibility risk in concrete terms: phones, stairs, whispers, names, and who is looking",
+        "withheld_need": "avoid becoming part of the crowd's harm while still responding honestly to what is visible",
+        "power_move": "public desire is revealed as ignorance about identity",
+        "listening_response": "the witness reacts to the transformed surface before knowing the person inside it",
         "delivery": "hushed, excited",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
-        "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
+        "status_shift": "the crowd gains desire without gaining recognition",
+        "room_sound": "phone clicks, staircase/pool-gallery resonance, rail touch, crowd hush, and controlled breath expose shallow attention"
       },
       {
         "beat": "protagonist_decision",
@@ -66,14 +87,16 @@
         "line": "They don't know me. They only know what they want to see.",
         "action": "Mina keeps walking without smiling for the phones",
         "subtext": "visibility does not equal recognition",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "short consent/authorship boundaries: what she will enter, refuse, return, choose, or stop; no confidence speeches",
+        "withheld_need": "be visible without letting visibility repeat erasure or become payment for love",
+        "power_move": "refuses to perform recognition for people who only see the surface",
+        "listening_response": "answers the crowd's reversal with controlled skepticism rather than gratitude",
         "delivery": "controlled, private",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
-        "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
+        "status_shift": "visibility becomes a test of recognition rather than a reward",
+        "room_sound": "phone clicks, staircase/pool-gallery resonance, rail touch, crowd hush, and controlled breath expose shallow attention"
       }
     ],
-    "scene_rhythm": "visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
+    "scene_rhythm": "alternate competence procedure with institutional obstruction so skill becomes dangerous visibly; visual/social pressure first; dialogue names consent, recognition, or authorship only after blocking, objects, phones, thresholds, and protective behavior have made the psychology legible",
     "rewrite_directives": [
       "write the scene so the gaze geometry is understandable with sound off",
       "make the protagonist answer image pressure through behavior, boundaries, work, or movement rather than speeches about confidence",
@@ -83,13 +106,14 @@
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "crowd murmur swells then drops into close footsteps/breath at the decisive threshold",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "mixed",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "crowd hush and phone noise become suspense around whether attention is recognition or consumption",
+    "silence_or_negative_space": "hold the staircase/pool-gallery hush long enough to expose shallow attention",
+    "motif": "phone clicks, staircase/pool-gallery resonance, rail touch, and controlled breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: the love interest reacts differently because he already knows who she was before visibility",
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist chooses change through training, craft, speech, movement, certification, or authorship rather than instant cosmetic reward — while the unanswered question remains: will the new self survive re-entry into the same public space?",
     "exit_hook": "if they knew who she was before, would they still look at her this way?"
   },
   "failure_checks": [

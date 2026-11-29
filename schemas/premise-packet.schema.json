@@ -247,6 +247,9 @@
     "proof_chain": {
       "type": "string",
       "description": "Ordered material/witness proof chain that dialogue and evidence scenes must use."
+    },
+    "character_psychology": {
+      "type": "object"
     }
   }
 }

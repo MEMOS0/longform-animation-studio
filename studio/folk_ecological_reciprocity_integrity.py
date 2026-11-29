@@ -31,10 +31,19 @@ def evaluate_folk_ecological_reciprocity_integrity(premise: dict[str, Any], arch
     if not (folk and ecology and reciprocal and extraction):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
+    opening_parts: list[str] = []
+    if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
+        count = max(1, (len(architecture["sequences"]) + 2) // 3)
+        opening_parts.extend(_text(item).lower() for item in architecture["sequences"][:count])
+    if scenes:
+        count = max(1, (len(scenes) + 2) // 3)
+        opening_parts.extend(_text(item).lower() for item in scenes[:count])
+    opening = "\n".join(opening_parts) or _text(premise).lower() or full[:max(1, len(full) // 3)]
+
     generic_war = bool(re.search(r"army|warrior army|battlefield|siege|conquer|war band", full)) and not bool(re.search(r"water|oak|herb|honey|spring|slope|land|forest|mountain|village", full))
 
     checks = {
-        "opening_grounds_legend_in_ordinary_labor_and_material_culture": bool(re.search(r"charcoal|bread|eggs|honey|rope|harvest|rice|shepherd|farm|weav\w*|fish\w*|market|craft|work|door|hearth", full)),
+        "opening_grounds_legend_in_ordinary_labor_and_material_culture": bool(re.search(r"charcoal|bread|eggs|honey|rope|harvest|rice|shepherd|farm|weav\w*|fish\w*|market|craft|work|door|hearth", opening)),
         "supernatural_entity_is_tied_to_ecological_or_communal_function": bool(re.search(r"stones?|wall|boundary|water|spring|river|mountain|forest|oak|healing|medicine|herb|warm\w*|protect\w*|cure\w*", full)),
         "central_conflict_is_extraction_enclosure_or_broken_reciprocity": extraction,
         "human_mediator_uses_oath_care_or_local_knowledge_not_domination": bool(re.search(r"oath|promise|swear|heal|cure|carry|help|remember|teach|share|protect|keep\w* secret|never tell", full)) and not bool(re.search(r"captur\w*[^.\n]{0,40}(?:creature|serpent|beast|giant)|cage\w*[^.\n]{0,40}(?:creature|serpent|beast|giant)", end)),

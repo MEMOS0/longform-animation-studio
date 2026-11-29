@@ -304,16 +304,56 @@ def creature_economic_premise(v: dict[str, str], target_minutes: float = 42) -> 
     }
 
 
+def attach_character_psychology(premise: dict[str, Any]) -> dict[str, Any]:
+    """Attach behavior-generating psychology fields to generated premise packets."""
+    if premise.get("character_psychology"):
+        return premise
+    protagonist_identity = str((premise.get("protagonist") or {}).get("identity") or "the protagonist")
+    name = protagonist_identity.split(",", 1)[0] or "the protagonist"
+    contract = premise.get("channel_contract") or ""
+    creature_contract = contract == "creature_economic_melodrama"
+    resource_system = "creature ownership and resource licensing" if creature_contract else "craft ownership, status hierarchy, and institutional proof"
+    vulnerable_label = "creature/child anchor" if creature_contract else "child or vulnerable witness"
+    premise["character_psychology"] = {
+        "protagonist": {
+            "public_mask": f"{name} appears self-sufficient, composed, and unwilling to owe anyone, even when exhaustion and precarity are visible",
+            "private_wound": str((premise.get("emotional_engine") or {}).get("wound") or "public shame and scarcity taught her that help can become control"),
+            "misbelief": "accepting help means surrendering control; only total self-reliance can prevent humiliation or exploitation",
+            "defensive_strategy": "overwork, concealment, proof control, preemptive refusal of help, and solving danger alone before anyone can use it against her",
+            "contradiction": "she protects another vulnerable person's freedom while trying to control every proof, choice, and outcome because she fears being powerless",
+            "moral_line": "she will not sell, cage, or use a vulnerable person's pain even when that choice costs home, safety, or public vindication",
+            "agency_mechanism": str((premise.get("protagonist") or {}).get("capability") or "craft, observation, persistence, care under pressure, and ethical refusal"),
+            "attachment_pattern": "she trusts care proven through labor and consistency, but tests helpers by whether they respect her hands, evidence, and right to refuse",
+            "change_proof": "she accepts accountable help without surrendering authorship, opens or shares the resource rather than possessing it, and tells the truth before control is perfect",
+        },
+        "antagonist_shadow": {
+            "control_strategy": f"uses debt, licenses, ledgers, public shame, legal paperwork, and {resource_system} to make extraction appear orderly",
+            "fear": "being exposed as dependent on the labor, resources, or legitimacy of the people being controlled",
+            "self_justification": "claims scarcity, order, safety, or tradition requires centralized control and public obedience",
+            "contradiction": "claims to protect the community while starving, frightening, or humiliating the people who sustain it",
+        },
+        "vulnerable_anchor": {
+            "fear_response": f"the {vulnerable_label} freezes, hides, withdraws, or reacts bodily to sudden hands, chains, raised voices, or ownership language",
+            "trust_signal": "trust appears through voluntary approach, eating, singing, touching, returning, or remaining near help without being forced",
+            "autonomy_boundary": "contact, testimony, rescue, homecoming, or intimacy must remain chosen after coercion is removed",
+            "change_proof": "the vulnerable anchor crosses, speaks, returns, or accepts contact by choice only after safety and non-possession are visible",
+        },
+    }
+    return premise
+
+
 def generate_premises(contract: str = "social_test_melodrama", count: int = 3, target_minutes: float = 42) -> list[dict[str, Any]]:
     if contract == "social_test_melodrama":
-        return [social_craft_premise(v, target_minutes) for v in VARIANTS[:count]]
-    if contract == "creature_economic_melodrama":
-        return [creature_economic_premise(v, target_minutes) for v in CREATURE_ECONOMIC_VARIANTS[:count]]
-    if contract == "compressed_creature_survival":
-        return [compressed_survival_premise(v, target_minutes) for v in COMPRESSED_SURVIVAL_VARIANTS[:count]]
-    if contract == "transformation_romance":
-        return [transformation_romance_premise(v, target_minutes) for v in TRANSFORMATION_ROMANCE_VARIANTS[:count]]
-    raise ValueError("currently implemented contracts: social_test_melodrama, creature_economic_melodrama, compressed_creature_survival")
+        rows = [social_craft_premise(v, target_minutes) for v in VARIANTS[:count]]
+    elif contract == "creature_economic_melodrama":
+        rows = [creature_economic_premise(v, target_minutes) for v in CREATURE_ECONOMIC_VARIANTS[:count]]
+    elif contract == "compressed_creature_survival":
+        rows = [compressed_survival_premise(v, target_minutes) for v in COMPRESSED_SURVIVAL_VARIANTS[:count]]
+    elif contract == "transformation_romance":
+        rows = [transformation_romance_premise(v, target_minutes) for v in TRANSFORMATION_ROMANCE_VARIANTS[:count]]
+    else:
+        raise ValueError("currently implemented contracts: social_test_melodrama, creature_economic_melodrama, compressed_creature_survival")
+    return [attach_character_psychology(row) for row in rows]
 
 
 def evaluate_generated_premise(premise: dict[str, Any], archive_rows: list[dict[str, Any]]) -> dict[str, Any]:
@@ -347,5 +387,19 @@ def generate_and_write(output_dir: Path, count: int, target_minutes: float, arch
             (scenes_dir / f"{scene['scene_id']}.json").write_text(json.dumps(scene, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         screenplay_path = output_dir / f"{premise['premise_id']}_screenplay.md"
         write_screenplay(premise, scenes, screenplay_path)
-        rows.append({"premise_id": premise["premise_id"], "path": str(path), "evaluation_path": str(eval_path), "architecture_path": str(arch_path), "scenes_dir": str(scenes_dir), "screenplay_path": str(screenplay_path), "evaluation": evaluation})
+
+        # Cost-free planning artifacts are part of the handoff package. Generate
+        # exact director-seed boards and prompt manifests immediately, then write
+        # a full project evaluation rather than a premise-only preliminary gate.
+        from .storyboard_seed import write_seed_boards
+        from .storyboard_production import export_manifest
+        from .production import evaluate_project
+
+        storyboards_dir = output_dir / f"{premise['premise_id']}_storyboards"
+        write_seed_boards(scenes_dir, storyboards_dir)
+        prompts_dir = output_dir / f"{premise['premise_id']}_production_prompts"
+        export_manifest(storyboards_dir, prompts_dir, premise["premise_id"])
+        evaluation = evaluate_project(path, arch_path, scenes_dir, archive_rows, storyboards_dir)
+        eval_path.write_text(json.dumps(evaluation, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        rows.append({"premise_id": premise["premise_id"], "path": str(path), "evaluation_path": str(eval_path), "architecture_path": str(arch_path), "scenes_dir": str(scenes_dir), "screenplay_path": str(screenplay_path), "storyboards_dir": str(storyboards_dir), "production_prompts_dir": str(prompts_dir), "evaluation": evaluation})
     return {"count": len(rows), "premises": rows}

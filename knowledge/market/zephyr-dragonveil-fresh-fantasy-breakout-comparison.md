@@ -116,3 +116,16 @@ Thumbnail contrast reinforces this: the hit image is only a scarred woman and dr
 ## Transfer boundary
 
 Do not copy Nina, Arthur, Evergreen Village, the exact six-affinity academy, dragon-egg plot, witness mirrors, or thumbnail compositions. Translate mechanisms into original systems: culinary academies, disaster-response guilds, archival restoration orders, orbital engineering schools, veterinary creature sanctuaries, or investigative apprenticeships. The mechanism is inverse self-estimated competence plus institutional hypocrisy plus care-proportional spectacle.
+
+## Dragonveil machine-transcript quality audit
+
+The Dragonveil videos were machine-transcribed after the original review, but the transcript-quality gate correctly rejects both outputs as dialogue evidence.
+
+- `6JGkPoF7gKE`: 258 raw machine rows, only 124 substantive after pure interjection filtering; low-confidence because repetitive short exclamations dominate. The output is dense with repeated “oh/no/ha”-type vocal noise and duplicated short lines rather than reliable screenplay dialogue.
+- `Fmc1I4MhL5U`: 96 raw rows, 75 substantive after filtering; still low-confidence because repetitive short exclamations dominate.
+
+The transcripts remain archived as inspection artifacts, but they are not merged into dialogue timelines or dialogue-dependent sound modes. This strengthens rather than weakens the original interpretation: these films should be analyzed as near-wordless visual creature-care/war cinema through contact sheets, object systems, action rhythm, and sound-event density. Do not quote the machine transcript as screenplay evidence.
+
+### Creature-myth sound doctrine addition
+
+For near-wordless creature cinema, absence of dialogue-forward sound modes is not a defect. The relevant sound questions are whether care/growth scenes have quieter, slower sonic texture; whether threat/chain/army scenes become denser and more percussive; and whether the ending returns to relational quiet after spectacle. Dialogue percentages inferred from hallucinated machine transcription must not be used.

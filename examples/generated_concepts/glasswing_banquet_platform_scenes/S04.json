@@ -8,30 +8,141 @@
   "turn": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack",
   "protagonist_decision": "tell a partial truth to protect someone weaker even though it increases personal risk",
   "subtext": "Competence threatens people whose power depends on others remaining illegible.",
+  "meaning_carrier": {
+    "object_or_space": "cracked blue measuring cup",
+    "opening_meaning": "the cup is the only surviving tool from her mother's bench and is treated as junk",
+    "closing_reversal": "the same cup measures the alloy that proves whose hands made the stolen wings",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal in the workshop floor mat where the whole guild eventually eats by choice"
+  },
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
   "visual_action": {
     "first_image": "craft demonstration intercut with antagonist moving pieces behind doors",
-    "face_reaction": "the protagonist's expression shifts from confidence toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
-    "final_image": "cracked blue measuring cup visible after the power shift, its meaning altered by: first contradiction in the antagonist's timeline/object story appears"
+    "face_reaction": "her breath shortens when control interrupts the repair, but her fingers finish the exact motion",
+    "vertical_composition": "office doors, locks, and raised authority frames interrupt but cannot fully contain the bench-level repair",
+    "lighting_color_design": {
+      "key_light": "task lighting follows hands, tools, movement, or creature response rather than heroic faces",
+      "color_temperature": "mixed work colors, neither glamorous nor uniformly dark",
+      "contrast": "competence pools against door/lock/predator/authority shadow",
+      "visibility_motivation": "procedure and risk must be spatially legible",
+      "final_light_change": "a completed action or proof detail remains visible as control interrupts the space"
+    },
+    "final_image": "she uses cracked blue measuring cup to complete the repair as institutional witnesses record control instead of competence"
   },
   "dialogue_design": {
     "function": "make choices, objections, and proof implications audible rather than explaining theme",
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "Stop the spectacle before someone else pays for your pride.",
-      "I can prove the flaw if you give me the bench.",
-      "Power built on someone else's hands always leaves a mark."
+      "Her repair held through the morning rush. I watched it.",
+      "Give me one minute before you bury the evidence.",
+      "The wing-fracture signature doesn't match their story."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "antagonist or social crowd",
+        "dramatic_job": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack",
+        "writing_note": "pressure must be specific behavior, not generic cruelty"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "caregiver, worker, or vulnerable witness",
+        "dramatic_job": "a minor worker/witness notices a detail that later becomes evidence",
+        "writing_note": "the objection should make the safe choice reasonable"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "tell a partial truth to protect someone weaker even though it increases personal risk",
+        "writing_note": "the answer is a choice or refusal, not a theme statement"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "object, proof, or consequence",
+        "dramatic_job": "first contradiction in the antagonist's timeline/object story appears",
+        "writing_note": "the scene must leave a visible cost or proof implication"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "guild authority",
+        "line": "We don't have time for experiments. Shut the bench down.",
+        "action": "guild authority displays the accusation before the evidence is examined",
+        "subtext": "the accusation uses surface resemblance to avoid examining causality",
+        "voice_signature": "procedural extraction: rules, licenses, seating, confessions, restoration offers, and controlled permission",
+        "withheld_need": "preserve institutional authorship and prevent worker competence from exposing dependence or theft",
+        "power_move": "shutdown ordered before evidence can be examined; procedural exclusion, coercive offer, accusation, or status demand",
+        "listening_response": "fear of evidence answers repair with shutdown; answers the immediate threat before the room can hear the larger truth",
+        "delivery": "clipped, public, procedural; power sounds impersonal rather than emotionally loud",
+        "status_shift": "institutional speed threatens evidence; authority controls the room, paperwork, or resource threshold",
+        "room_sound": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "practical witness",
+        "line": "Her repair held through the morning rush. I watched it myself.",
+        "action": "practical witness speaks from direct use, not loyalty",
+        "subtext": "a practical witness matters because they verify outcomes rather than emotions",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "verification through outcomes rather than sympathy; reasonable protective objection or testimony that makes the cost legible",
+        "listening_response": "the witness answers accusation with verified outcome; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low, practical, specific; care and evidence sound observed rather than inspirational",
+        "status_shift": "verified work begins to challenge institutional status; fear or truth moves from abstraction into relational and material consequence",
+        "room_sound": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; breath, object contact, work rhythm, and nearby movement replace public certainty"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Sefa",
+        "line": "Give me one minute before you bury the evidence.",
+        "action": "Sefa reaches for the bench/control rather than pleading",
+        "subtext": "the protagonist asks for a finite procedural test instead of demanding trust",
+        "voice_signature": "short embodied boundary: what she will test, carry, refuse, repay, or open with her hands now",
+        "withheld_need": "survive without accepting dignity as a gift controlled by the people who harmed her",
+        "power_move": "asks for a finite procedural test rather than belief; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers shutdown by narrowing the test to time and evidence; answers the objection by changing behavior rather than winning the argument",
+        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she converts accusation into a finite evidence procedure; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "practical witness",
+        "line": "The wing-fracture signature doesn't match the time they wrote down.",
+        "action": "practical witness exposes the first crack in the official sequence",
+        "subtext": "time and material evidence begin contradicting the institution's authored sequence",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "witnessed outcome and timing contradict the institution; material proof, witness choice, or irreversible social cost escapes verbal control",
+        "listening_response": "the witness reacts to outcome/timing rather than status; the final speaker reacts to what the room/object/proof has made undeniable",
+        "delivery": "observational and restrained; do not explain what the image or evidence already proves",
+        "status_shift": "the institution loses control of sequence and causality; truth becomes harder for the institution or crowd to erase",
+        "room_sound": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; object resonance, public silence, or communal movement carries the reversal"
+      }
+    ],
+    "scene_rhythm": "alternate competence procedure with institutional obstruction so skill becomes dangerous visibly; enter inside a procedural status move, let a witness or caregiver make the safe cost reasonable, answer through embodied refusal/work, then end on material proof or changed access",
+    "rewrite_directives": [
+      "keep each line short enough to be interrupted by labor, crowd noise, or object movement",
+      "make every answer respond to the previous speaker's concrete pressure rather than restating theme",
+      "let tools, seating, doors, ledgers, witnesses, and work rhythms carry meaning between lines",
+      "avoid naming feelings that spatial action or evidence has already proven"
     ]
   },
   "sound_design": {
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
+    "mode_intent": "mixed",
+    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "music_function": "a competent work pulse is interrupted by doors, locks, and institutional silence rather than becoming montage wallpaper",
     "silence_or_negative_space": "competence rhythm interrupted by institutional silence and door/lock sounds",
-    "motif": "a restrained tactile sound motif"
+    "motif": "cracked blue measuring cup contact, material resonance, and restrained breath"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: a minor worker/witness notices a detail that later becomes evidence",
+    "entry_hook": "enter on the visible consequence of the prior turn — the antagonist repeats the original spatial punishment and raises the economic/social cost — while the unanswered question remains: what does the object know that powerful people do not?",
     "exit_hook": "will the audience see the trap before the protagonist does?"
   },
   "failure_checks": [

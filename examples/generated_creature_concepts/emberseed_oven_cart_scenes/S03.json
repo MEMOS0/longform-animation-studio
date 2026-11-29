@@ -8,10 +8,29 @@
   "turn": "the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input",
   "protagonist_decision": "continue helping or working openly despite wage loss, ridicule, or exclusion",
   "subtext": "Love and trust are shown through repeated protection, not declared as feelings.",
+  "meaning_carrier": {
+    "object_or_space": "blackened brass oven key",
+    "opening_meaning": "the key is dismissed as scrap because the guild removed her mother's maker mark",
+    "closing_reversal": "the key opens the sealed oven ledger wall and proves the license was stolen",
+    "final_sequence_use": "the object is used openly in the proof/restoration ritual before the final communal meal or work ritual in the ash floor converted into a communal dawn bakery where guild and non-guild families eat together"
+  },
+  "character_psychology": {
+    "mask_pressure": "composure is tested by renewed extraction",
+    "misbelief_test": "control feels safer than trust",
+    "defensive_behavior": "controls proof, creature, or access instead of asking for help",
+    "change_seed": "chooses protection even when control becomes costly"
+  },
   "visual_action": {
     "first_image": "the antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist",
-    "face_reaction": "the protagonist's expression shifts from hope toward controlled attention when the turn lands",
-    "vertical_composition": "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
+    "face_reaction": "her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders",
+    "vertical_composition": "institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen",
+    "lighting_color_design": {
+      "key_light": "institutional, mechanical, or territorial light cuts across the previous warmth",
+      "color_temperature": "cool institutional or hostile tones interrupted by the object's/material's identifying color",
+      "contrast": "broken contrast and interrupted sightlines",
+      "visibility_motivation": "control systems trying to make competence illegible",
+      "final_light_change": "the identifying mark or material trace becomes readable through a narrow beam"
+    },
     "final_image": "the protagonist turns the blackened brass oven key in the oven lock and compares its maker mark with the first heat trace"
   },
   "dialogue_design": {
@@ -58,11 +77,11 @@
         "subtext": "the offer is seductive because one small wound could erase an unbearable debt",
         "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
         "withheld_need": "preserve control over the resource and prevent the protagonist's competence from exposing dependence on her",
-        "power_move": "coercive exclusion or institutional demand",
-        "listening_response": "answers the immediate resource/status threat before anyone can explain the larger conflict",
-        "delivery": "clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
-        "status_shift": "authority controls the threshold, crowd, or paperwork",
-        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body"
+        "power_move": "pain bargained as debt relief; coercive exclusion or institutional demand",
+        "listening_response": "debt urgency makes the wound sound practical; answers the immediate resource/status threat before anyone can explain the larger conflict",
+        "delivery": "soft transactional bargain; clipped, public, procedural; the speaker does not need to sound emotional to exercise power",
+        "status_shift": "debt owns the moral temptation; authority controls the threshold, crowd, or paperwork",
+        "room_sound": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; chain pressure against creature tremor"
       },
       {
         "beat": "witness_objection",
@@ -72,11 +91,11 @@
         "subtext": "the objection names the moral cost before anyone can call the bargain practical",
         "voice_signature": "practical sensory risk: hands, timing, food, shelter, fear, bodily consequence; help sounds concrete rather than inspirational",
         "withheld_need": "protect the vulnerable without letting charity or shelter become ownership/control",
-        "power_move": "reasonable protective objection that makes the safe betrayal legible",
-        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
-        "delivery": "low, urgent, close-mic; advice sounds practical rather than thematic",
-        "status_shift": "fear moves from public punishment into relational and bodily cost",
-        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty"
+        "power_move": "bodily trust cost of extraction; reasonable protective objection that makes the safe betrayal legible",
+        "listening_response": "the objection answers the bargain by naming irreversible trust damage; responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low bodily-risk warning; low, urgent, close-mic; advice sounds practical rather than thematic",
+        "status_shift": "trust damage outranks debt relief; fear moves from public punishment into relational and bodily cost",
+        "room_sound": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; chain pressure against creature tremor"
       },
       {
         "beat": "protagonist_decision",
@@ -86,11 +105,11 @@
         "subtext": "the protagonist refuses in the present tense because the creature's fear matters more than the argument",
         "voice_signature": "short embodied refusal or acceptance of cost: what she will do with her hands now, not abstract courage",
         "withheld_need": "survive without becoming complicit in the ownership system that victimized her",
-        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
-        "listening_response": "answers the objection by changing behavior, not by winning the argument",
-        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
-        "status_shift": "the protagonist accepts cost and takes moral initiative",
-        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice"
+        "power_move": "interpose body before argument; embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "she answers the bargain with immediate bodily refusal; answers the objection by changing behavior, not by winning the argument",
+        "delivery": "barely audible refusal; quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "she accepts immediate cost to stop extraction; the protagonist accepts cost and takes moral initiative",
+        "room_sound": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; chain pressure against creature tremor"
       },
       {
         "beat": "evidence_or_cost",
@@ -100,14 +119,14 @@
         "subtext": "the antagonist tries to make the creature's body testify against its own personhood",
         "voice_signature": "procedural extraction: licenses, ledgers, prices, permissions, deadlines, public order; power sounds impersonal rather than emotional",
         "withheld_need": "preserve control over the resource and prevent the protagonist's competence from exposing dependence on her",
-        "power_move": "coercive bodily escalation or commodification threat",
-        "listening_response": "the authority answers refusal by forcing the creature's body to carry the cost",
-        "delivery": "sharp, transactional, threatening; cruelty is procedural rather than observational",
-        "status_shift": "authority tries to convert fear and bodily harm into control",
-        "room_sound": "chains, coin counts, hostile murmur, and creature distress overpower restraint"
+        "power_move": "commodification makes bodily cost visible; coercive bodily escalation or commodification threat carrying irreversible cost",
+        "listening_response": "the authority reacts to refusal by escalating bodily commodification; the authority answers refusal by forcing the creature's body to carry the cost",
+        "delivery": "sharp commodification escalation; sharp, transactional, threatening; cruelty is procedural rather than observational",
+        "status_shift": "bodily cost becomes publicly visible; authority tries to convert fear and bodily harm into control",
+        "room_sound": "chains, coin counts, hostile murmur, and creature distress overpower restraint; chain pressure against creature tremor"
       }
     ],
-    "scene_rhythm": "enter inside pressure, compress the objection into a concrete unsafe choice, let the protagonist answer through behavior, then end on proof/cost rather than explanation",
+    "scene_rhythm": "let retaliation interrupt the bond rhythm and force proof/object rules into action; bargain pressure tightens around bodily pain; refusal is immediate and embodied; end with commodification cost",
     "rewrite_directives": [
       "keep every turn short enough to be interrupted by movement, crowd noise, or creature reaction",
       "make each answer respond to the previous speaker's concrete pressure rather than restating theme",
@@ -116,13 +135,14 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "mixed",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
     "music_function": "keep the creature's fear acoustically close while power remains reverberant and distant",
     "silence_or_negative_space": "institutional chains, coin counts, ledger paper, and hostile murmur press against small creature fear sounds",
     "motif": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance"
   },
   "edit_hook": {
-    "entry_hook": "enter on the immediate consequence of the previous turn: feeding and protecting the emberseed bird child becomes a repeatable ritual with visible cost",
+    "entry_hook": "enter on the visible consequence of the prior turn — a flour miller and night watchman offers food, shelter, and patient labor before understanding what the creature is worth — while the unanswered question remains: can kindness survive once the creature's fire becomes profitable?",
     "exit_hook": "how much suffering is the system willing to monetize before witnesses understand it?"
   },
   "failure_checks": [

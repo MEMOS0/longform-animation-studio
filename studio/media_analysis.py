@@ -23,6 +23,11 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 try:
+    from .sound_arc import summarize_sound_arc
+except ImportError:  # direct script execution
+    from studio.sound_arc import summarize_sound_arc
+
+try:
     import librosa
 except Exception:  # pragma: no cover - optional at runtime
     librosa = None
@@ -294,6 +299,16 @@ def audio_features(video: Path, output_dir: Path, window: int = 10) -> dict[int,
     return result
 
 
+def dialogue_word_count(text: str) -> int:
+    cleaned = re.sub(r"\[[^\]]*\]", " ", text or "")
+    standalone = cleaned.strip().lower().strip(" .!?:;")
+    if standalone in {"music", "applause", "laughter", "laughing", "cheering", "silence"}:
+        return 0
+    latin_words = re.findall(r"[A-Za-z']+", cleaned)
+    cjk_chars = re.findall(r"[㐀-䶿一-鿿぀-ヿ가-힯]", cleaned)
+    return len(latin_words) + len(cjk_chars)
+
+
 def cue_text_in_window(cues: list[dict[str, Any]], start: float, end: float) -> str:
     texts = [cue["text"] for cue in cues if cue["start"] < end and cue["end"] > start]
     return " ".join(texts)
@@ -342,11 +357,119 @@ def merge_timeline(visual_rows: list[dict[str, Any]], audio: dict[int, dict[str,
                 for key in ("brightness", "saturation", "edge_density", "colorfulness", "motion_mean_abs_diff", "warm_ratio")
             },
             "dialogue_text": cue_text_in_window(cues, start, end),
-            "dialogue_word_count": len(re.findall(r"[A-Za-z']+", cue_text_in_window(cues, start, end))),
+            "dialogue_word_count": dialogue_word_count(cue_text_in_window(cues, start, end)),
         }
         row.update({f"audio_{k}": v for k, v in audio.get(start, {}).items()})
         timeline.append(row)
     return timeline
+
+
+def terminal_static_segment(visual_rows: list[dict[str, Any]], cues: list[dict[str, Any]]) -> dict[str, Any]:
+    empty = {
+        "start_seconds": None,
+        "duration_seconds": 0,
+        "candidate_terminal_static_segment": False,
+        "effective_narrative_end_seconds": 0,
+        "trailing_dialogue_cues": 0,
+        "trailing_dialogue_words": 0,
+        "mean_histogram_diff": None,
+        "p90_histogram_diff": None,
+        "brightness_range": None,
+        "edge_density_range": None,
+        "colorfulness_range": None,
+    }
+    if not visual_rows:
+        return empty
+
+    end_seconds = len(visual_rows)
+    final_shot = visual_rows[-1].get("shot_id")
+    shot_start = 0
+    for row in visual_rows:
+        if row.get("shot_id") == final_shot:
+            shot_start = int(row["t"])
+            break
+
+    positions = {int(row["t"]): index for index, row in enumerate(visual_rows)}
+    hist = np.array([float(row.get("histogram_diff", 0.0)) for row in visual_rows], dtype=float)
+    brightness = np.array([float(row.get("brightness", 0.0)) for row in visual_rows], dtype=float)
+    edge = np.array([float(row.get("edge_density", 0.0)) for row in visual_rows], dtype=float)
+    colorfulness = np.array([float(row.get("colorfulness", 0.0)) for row in visual_rows], dtype=float)
+
+    cleaned_cues = []
+    for cue in cues:
+        text = re.sub(r"\[[^\]]*\]", " ", str(cue.get("text", "")))
+        cleaned_cues.append((float(cue.get("start", 0)), float(cue.get("end", 0)), text, len(re.findall(r"[A-Za-z']+", text))))
+
+    def suffix_metrics(index: int, start: int) -> dict[str, Any]:
+        hist_values = hist[index + 1:]
+        mean_hist = float(np.mean(hist_values)) if len(hist_values) else None
+        p90_hist = float(np.percentile(hist_values, 90)) if len(hist_values) else None
+        brightness_range = float(np.max(brightness[index:]) - np.min(brightness[index:])) if index < len(brightness) else 0.0
+        edge_range = float(np.max(edge[index:]) - np.min(edge[index:])) if index < len(edge) else 0.0
+        colorfulness_range = float(np.max(colorfulness[index:]) - np.min(colorfulness[index:])) if index < len(colorfulness) else 0.0
+        overlapping = [cue for cue in cleaned_cues if cue[0] < end_seconds and cue[1] > start]
+        trailing_cues = [cue for cue in overlapping if re.search(r"[A-Za-z]", cue[2])]
+        trailing_words = sum(cue[3] for cue in overlapping)
+        visually_static = bool(
+            mean_hist is not None
+            and mean_hist <= 0.04
+            and p90_hist is not None
+            and p90_hist <= 0.08
+            and brightness_range <= 0.08
+            and edge_range <= 0.05
+            and colorfulness_range <= 0.05
+        )
+        return {
+            "mean_histogram_diff": mean_hist,
+            "p90_histogram_diff": p90_hist,
+            "brightness_range": brightness_range,
+            "edge_density_range": edge_range,
+            "colorfulness_range": colorfulness_range,
+            "trailing_dialogue_cues": len(trailing_cues),
+            "trailing_dialogue_words": trailing_words,
+            "visually_static": visually_static,
+        }
+
+    minimum_duration = 90
+    best_start = None
+    best_metrics: dict[str, Any] | None = None
+    latest_start = max(shot_start, end_seconds - minimum_duration)
+    for start in range(shot_start, latest_start + 1):
+        index = positions.get(start)
+        if index is None:
+            continue
+        metrics = suffix_metrics(index, start)
+        if cleaned_cues and metrics["visually_static"] and metrics["trailing_dialogue_words"] < 5:
+            best_start = start
+            best_metrics = metrics
+            break
+
+    if best_start is None:
+        start = shot_start
+        index = positions.get(start, 0)
+        metrics = suffix_metrics(index, start)
+        duration = end_seconds - start
+        candidate = False
+    else:
+        start = best_start
+        metrics = best_metrics or {}
+        duration = end_seconds - start
+        candidate = duration >= minimum_duration
+
+    return {
+        "start_seconds": start,
+        "duration_seconds": duration,
+        "candidate_terminal_static_segment": candidate,
+        "effective_narrative_end_seconds": start if candidate else end_seconds,
+        "trailing_dialogue_cues": int(metrics.get("trailing_dialogue_cues", 0)),
+        "trailing_dialogue_words": int(metrics.get("trailing_dialogue_words", 0)),
+        "mean_histogram_diff": metrics.get("mean_histogram_diff"),
+        "p90_histogram_diff": metrics.get("p90_histogram_diff"),
+        "brightness_range": metrics.get("brightness_range"),
+        "edge_density_range": metrics.get("edge_density_range"),
+        "colorfulness_range": metrics.get("colorfulness_range"),
+        "dialogue_evidence_available": bool(cleaned_cues),
+    }
 
 
 def summarize(timeline: list[dict[str, Any]], visual_rows: list[dict[str, Any]], cues: list[dict[str, Any]]) -> dict[str, Any]:
@@ -367,7 +490,9 @@ def summarize(timeline: list[dict[str, Any]], visual_rows: list[dict[str, Any]],
         "visual_motion_mean": float(np.mean([r["motion_mean_abs_diff"] for r in visual_rows])) if visual_rows else None,
         "visual_brightness_mean": float(np.mean([r["brightness"] for r in visual_rows])) if visual_rows else None,
         "dialogue_cues": len(cues),
+        "terminal_static_segment": terminal_static_segment(visual_rows, cues),
         "narrative_markers": narrative_markers(cues),
+        "sound_arc": summarize_sound_arc(timeline, dialogue_evidence_available=any(dialogue_word_count(str(cue.get("text", ""))) > 0 for cue in cues)),
     }
 
 

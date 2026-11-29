@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-11-29",
+  "channel": "36 Dark Fairy Tales",
+  "channel_id": "UCVh2WD1xphZg4ZagXsyxLqQ",
+  "videos": [
+    "XF4kl1Y6l3M",
+    "y3T8CyEWH2s"
+  ],
+  "download_method": "yt-dlp direct YouTube fallback after configured Piped streams endpoint returned HTTP 500 for both ids",
+  "media_location": "C:/Users/Administrator/evidence_tmp/media_queue (full media intentionally outside repo)",
+  "repo_evidence": "derived contact sheets, second-resolution indexes, timelines, media summaries, machine/platform subtitle TTML conversions, thumbnails, channel inventory",
+  "subtitle_provenance": "YouTube machine/platform captions downloaded as VTT by yt-dlp and converted locally to minimal TTML; not independently verified verbatim",
+  "warnings": [
+    "Piped API failure does not invalidate direct public-video evidence, but provenance differs from earlier Piped-archive reports",
+    "contact sheets are sampled full-runtime visual inspection, not continuous frame-by-frame human annotation"
+  ]
+}

@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:00.400" end="00:00:06.500" style="s2">Congratulations, Nora. Grandpa left you</p>
+<p begin="00:00:02.800" end="00:00:09.200" style="s2">trash. Honestly, fitting.</p>
+<p begin="00:00:06.500" end="00:00:13.300" style="s2">&gt;&gt; A rusty toolbox.</p>
+<p begin="00:00:09.200" end="00:00:17.500" style="s2">Now she can fix her own truck. Finally.</p>
+<p begin="00:00:13.300" end="00:00:20.600" style="s2">&gt;&gt; He used this every day for 60 years.</p>
+<p begin="00:00:17.500" end="00:00:24.600" style="s2">&gt;&gt; Amos, you sly old fox.</p>
+<p begin="00:00:20.600" end="00:00:24.600" style="s2">They have no idea what&#39;s under the tray.</p>
+<p begin="00:00:25.000" end="00:00:27.800" style="s2">&gt;&gt; If the laughter is finished, I&#39;ll</p>
+<p begin="00:00:26.400" end="00:00:30.400" style="s2">continue.</p>
+<p begin="00:00:27.800" end="00:00:32.300" style="s2">To my granddaughter Nora, my toolbox and</p>
+<p begin="00:00:30.400" end="00:00:33.600" style="s2">all its contents</p>
+<p begin="00:00:32.300" end="00:00:37.500" style="s2">and my workbench.</p>
+<p begin="00:00:33.600" end="00:00:41.600" style="s2">&gt;&gt; All its contents. Rusty screwdrivers.</p>
+<p begin="00:00:37.500" end="00:00:41.600" style="s2">Try not to blow it on Ron Rust Remover.</p>
+<p begin="00:00:51.000" end="00:00:55.000" style="s2">&gt;&gt; And the shares?</p>
+<p begin="00:00:52.900" end="00:00:57.300" style="s2">The house?</p>
+<p begin="00:00:55.000" end="00:00:59.000" style="s2">&gt;&gt; To Brent and Courtney, my shares in</p>
+<p begin="00:00:57.300" end="00:01:01.600" style="s2">Whitlock Hardware</p>
+<p begin="00:00:59.000" end="00:01:03.600" style="s2">and my house on Elm Street to be divided</p>
+<p begin="00:01:01.600" end="00:01:05.800" style="s2">equally.</p>
+<p begin="00:01:03.600" end="00:01:09.400" style="s2">&gt;&gt; $30 million, Brent.</p>
+<p begin="00:01:05.800" end="00:01:09.400" style="s2">&gt;&gt; And a toolbox for the carpenter.</p>
+<p begin="00:01:09.900" end="00:01:12.900" style="s2">&gt;&gt; I&#39;ll take good care of it.</p>
+<p begin="00:01:21.700" end="00:01:24.800" style="s2">&gt;&gt; Nora,</p>
+<p begin="00:01:23.000" end="00:01:27.600" style="s2">one moment. [music] There&#39;s a letter</p>
+<p begin="00:01:24.800" end="00:01:29.300" style="s2">that goes with the box.</p>
+<p begin="00:01:27.600" end="00:01:31.800" style="s2">Your grandfather asked me to hand it to</p>
+<p begin="00:01:29.300" end="00:01:34.000" style="s2">you personally.</p>
+<p begin="00:01:31.800" end="00:01:36.200" style="s2">&gt;&gt; A letter?</p>
+<p begin="00:01:34.000" end="00:01:37.900" style="s2">&gt;&gt; He said open the box first,</p>
+<p begin="00:01:36.200" end="00:01:40.500" style="s2">then the letter.</p>
+<p begin="00:01:37.900" end="00:01:44.500" style="s2">In that order.</p>
+<p begin="00:01:40.500" end="00:01:44.500" style="s2">&gt;&gt; Instructions for the hammer.</p>
+<p begin="00:01:46.600" end="00:01:49.300" style="s2">How touching.</p>
+<p begin="00:01:57.300" end="00:02:00.392" style="s2">&gt;&gt; Dolores, can we get the share transfer</p>
+<p begin="00:01:59.100" end="00:02:02.192" style="s2">moving</p>
+<p begin="00:02:00.392" end="00:02:04.192" style="s2">We close with Homestead Supply in two</p>
+<p begin="00:02:02.192" end="00:02:05.592" style="s2">weeks.</p>
+<p begin="00:02:04.192" end="00:02:08.492" style="s2">&gt;&gt; Close?</p>
+<p begin="00:02:05.592" end="00:02:11.692" style="s2">You&#39;re selling the stores?</p>
+<p begin="00:02:08.492" end="00:02:12.992" style="s2">&gt;&gt; Homestead&#39;s buying all 12. 30 million.</p>
+<p begin="00:02:11.692" end="00:02:14.792" style="s2">They&#39;ll knock down the flagship and</p>
+<p begin="00:02:12.992" end="00:02:16.492" style="s2">build a super store.</p>
+<p begin="00:02:14.792" end="00:02:18.292" style="s2">It&#39;s called progress.</p>
+<p begin="00:02:16.492" end="00:02:20.792" style="s2">&gt;&gt; Grandpa built the flagship with his own</p>
+<p begin="00:02:18.292" end="00:02:22.692" style="s2">hands in 1961.</p>
+<p begin="00:02:20.792" end="00:02:25.392" style="s2">80 people work there. [music] Buzz has</p>
+<p begin="00:02:22.692" end="00:02:27.792" style="s2">worked that counter for 65 years.</p>
+<p begin="00:02:25.392" end="00:02:29.341" style="s2">&gt;&gt; 65 and a half?</p>
+<p begin="00:02:27.792" end="00:02:31.361" style="s2">Who&#39;s counting?</p>
+<p begin="00:02:29.341" end="00:02:31.361" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:02:31.392" end="00:02:35.392" style="s2">&gt;&gt; Severance is generous.</p>
+<p begin="00:02:33.492" end="00:02:37.392" style="s2">And Buzz should have retired when Reagan</p>
+<p begin="00:02:35.392" end="00:02:39.292" style="s2">did.</p>
+<p begin="00:02:37.392" end="00:02:42.292" style="s2">&gt;&gt; I&#39;ll retire when the nails sell</p>
+<p begin="00:02:39.292" end="00:02:44.492" style="s2">themselves, sweetheart.</p>
+<p begin="00:02:42.292" end="00:02:46.392" style="s2">&gt;&gt; Grandpa never wanted to sell.</p>
+<p begin="00:02:44.492" end="00:02:49.892" style="s2">He told me 100 times,</p>
+<p begin="00:02:46.392" end="00:02:49.892" style="s2">you never sell [music] the foundation.</p>
+<p begin="00:02:51.292" end="00:02:54.692" style="s2">&gt;&gt; Grandpa also told you college was</p>
+<p begin="00:02:53.092" end="00:02:57.692" style="s2">optional.</p>
+<p begin="00:02:54.692" end="00:02:57.692" style="s2">Look how that worked out.</p>
+<p begin="00:03:02.492" end="00:03:06.292" style="s2">&gt;&gt; Nora, you changed his bed pans for two</p>
+<p begin="00:03:04.992" end="00:03:09.792" style="s2">years.</p>
+<p begin="00:03:06.292" end="00:03:12.592" style="s2">We get it. You were sweet.</p>
+<p begin="00:03:09.792" end="00:03:15.892" style="s2">&gt;&gt; I didn&#39;t do it to get anything.</p>
+<p begin="00:03:12.592" end="00:03:17.492" style="s2">I did it because nobody else came.</p>
+<p begin="00:03:15.892" end="00:03:20.492" style="s2">&gt;&gt; We had board meetings.</p>
+<p begin="00:03:17.492" end="00:03:22.292" style="s2">Some of us have real jobs.</p>
+<p begin="00:03:20.492" end="00:03:25.192" style="s2">&gt;&gt; Mr. Whitlock, your grandfather visited</p>
+<p begin="00:03:22.292" end="00:03:27.492" style="s2">this 11 times last year. Nora drove him</p>
+<p begin="00:03:25.192" end="00:03:29.092" style="s2">every time. I never once saw you in my</p>
+<p begin="00:03:27.492" end="00:03:32.592" style="s2">waiting room.</p>
+<p begin="00:03:29.092" end="00:03:34.692" style="s2">&gt;&gt; Joe, process the shares, Dolores.</p>
+<p begin="00:03:32.592" end="00:03:37.892" style="s2">&gt;&gt; Enjoy your toolbox, sweetie.</p>
+<p begin="00:03:34.692" end="00:03:41.192" style="s2">Maybe you can build yourself a career.</p>
+<p begin="00:03:37.892" end="00:03:41.192" style="s2">&gt;&gt; Don&#39;t cut yourself on the rust.</p>
+<p begin="00:03:50.592" end="00:03:54.892" style="s2">&gt;&gt; Nora, honey,</p>
+<p begin="00:03:52.092" end="00:03:56.392" style="s2">need a lift? My truck&#39;s out front.</p>
+<p begin="00:03:54.892" end="00:03:58.892" style="s2">It&#39;s older than both of them put</p>
+<p begin="00:03:56.392" end="00:04:01.792" style="s2">together.</p>
+<p begin="00:03:58.892" end="00:04:04.494" style="s2">&gt;&gt; So is your driving, Buzz.</p>
+<p begin="00:04:01.792" end="00:04:05.794" style="s2">Open that box today.</p>
+<p begin="00:04:04.494" end="00:04:08.594" style="s2">Carefully.</p>
+<p begin="00:04:05.794" end="00:04:11.494" style="s2">All the way to the bottom.</p>
+<p begin="00:04:08.594" end="00:04:14.494" style="s2">&gt;&gt; All the way to the bottom?</p>
+<p begin="00:04:11.494" end="00:04:16.694" style="s2">&gt;&gt; Your grandfather was a carpenter, dear.</p>
+<p begin="00:04:14.494" end="00:04:19.394" style="s2">Carpenters build things with more than</p>
+<p begin="00:04:16.694" end="00:04:19.394" style="s2">one layer.</p>
+<p begin="00:04:38.194" end="00:04:42.594" style="s2">&gt;&gt; To my niece, I leave my workshop and its</p>
+<p begin="00:04:40.594" end="00:04:45.194" style="s2">contents,</p>
+<p begin="00:04:42.594" end="00:04:48.194" style="s2">including the contents of this box.</p>
+<p begin="00:04:45.194" end="00:04:49.894" style="s2">&gt;&gt; It&#39;s heavier than it should be.</p>
+<p begin="00:04:48.194" end="00:04:51.994" style="s2">&gt;&gt; So is your grandpa.</p>
+<p begin="00:04:49.894" end="00:04:52.994" style="s2">Come on.</p>
+<p begin="00:04:51.994" end="00:04:54.894" style="s2">&gt;&gt; Buzz,</p>
+<p begin="00:04:52.994" end="00:04:56.894" style="s2">do you know something?</p>
+<p begin="00:04:54.894" end="00:04:59.338" style="s2">&gt;&gt; Honey, I&#39;m 88.</p>
+<p begin="00:04:56.894" end="00:05:01.358" style="s2">I know everything and remember half.</p>
+<p begin="00:04:59.338" end="00:05:01.358" style="s2">[laughter]</p>
+<p begin="00:05:39.694" end="00:05:43.494" style="s2">Your framing hammer.</p>
+<p begin="00:05:41.494" end="00:05:45.094" style="s2">You let me hold it when I was little and</p>
+<p begin="00:05:43.494" end="00:05:47.894" style="s2">told me it [music] weighed exactly one</p>
+<p begin="00:05:45.094" end="00:05:47.894" style="s2">one whitlock.</p>
+<p begin="00:05:57.394" end="00:06:00.694" style="s2">Measure twice,</p>
+<p begin="00:05:59.194" end="00:06:02.494" style="s2">cut once,</p>
+<p begin="00:06:00.694" end="00:06:05.095" style="s2">and never measure your worth by somebody</p>
+<p begin="00:06:02.494" end="00:06:05.095" style="s2">else&#39;s ruler.</p>
+<p begin="00:06:08.769" end="00:06:10.789" style="s2">[music]</p>
+<p begin="00:06:24.395" end="00:06:28.595" style="s2">You [music] fixed every door in this</p>
+<p begin="00:06:25.695" end="00:06:28.595" style="s2">county with this</p>
+<p begin="00:06:28.895" end="00:06:32.095" style="s2">for free [music]</p>
+<p begin="00:06:29.595" end="00:06:33.895" style="s2">half the time.</p>
+<p begin="00:06:32.095" end="00:06:36.895" style="s2">Okay, Dolores.</p>
+<p begin="00:06:33.895" end="00:06:36.895" style="s2">All the way to the bottom.</p>
+<p begin="00:07:16.195" end="00:07:18.795" style="s2">That&#39;s hollow.</p>
+<p begin="00:07:28.025" end="00:07:33.195" style="s2">[music] 2 in short.</p>
+<p begin="00:07:30.195" end="00:07:33.195" style="s2">There&#39;s 2 in missing.</p>
+<p begin="00:08:02.995" end="00:08:07.695" style="s2">A false bottom.</p>
+<p begin="00:08:04.595" end="00:08:07.695" style="s2">You old fox.</p>
+<p begin="00:08:37.397" end="00:08:44.697" style="s2">United States patent, 1961, grip clamp.</p>
+<p begin="00:08:41.197" end="00:08:46.697" style="s2">Inventor, [music] Amos J. Whitlock.</p>
+<p begin="00:08:44.697" end="00:08:49.197" style="s2">The Whitlock clamp.</p>
+<p begin="00:08:46.697" end="00:08:51.397" style="s2">The one that started everything.</p>
+<p begin="00:08:49.197" end="00:08:52.897" style="s2">The original.</p>
+<p begin="00:08:51.397" end="00:08:57.497" style="s2">Warranty deed.</p>
+<p begin="00:08:52.897" end="00:08:59.097" style="s2">22 acres. Route 9 and Mill Road.</p>
+<p begin="00:08:57.497" end="00:09:01.097" style="s2">That&#39;s the flagship [music] and the</p>
+<p begin="00:08:59.097" end="00:09:04.397" style="s2">warehouse.</p>
+<p begin="00:09:01.097" end="00:09:04.397" style="s2">That&#39;s the land under the store.</p>
+<p begin="00:09:13.897" end="00:09:21.097" style="s2">A lease, 1961. The [music] land leased</p>
+<p begin="00:09:17.097" end="00:09:23.397" style="s2">to Whitlock Hardware for $1 a year.</p>
+<p begin="00:09:21.097" end="00:09:25.797" style="s2">For as long as I live. For as long as I</p>
+<p begin="00:09:23.397" end="00:09:28.997" style="s2">live.</p>
+<p begin="00:09:25.797" end="00:09:28.997" style="s2">He died last Tuesday.</p>
+<p begin="00:09:57.997" end="00:10:01.697" style="s2">Nora.</p>
+<p begin="00:09:59.997" end="00:10:03.197" style="s2">If you&#39;re reading this, you measured</p>
+<p begin="00:10:01.697" end="00:10:04.297" style="s2">twice.</p>
+<p begin="00:10:03.197" end="00:10:05.597" style="s2">Good.</p>
+<p begin="00:10:04.297" end="00:10:07.097" style="s2">Your brother and sister will sell the</p>
+<p begin="00:10:05.597" end="00:10:08.097" style="s2">house.</p>
+<p begin="00:10:07.097" end="00:10:11.298" style="s2">Let them.</p>
+<p begin="00:10:08.097" end="00:10:13.798" style="s2">But you never sell the foundation.</p>
+<p begin="00:10:11.298" end="00:10:15.498" style="s2">The land is [music] yours now.</p>
+<p begin="00:10:13.798" end="00:10:16.798" style="s2">So are the 80 people who stand on it</p>
+<p begin="00:10:15.498" end="00:10:18.498" style="s2">every morning.</p>
+<p begin="00:10:16.798" end="00:10:20.298" style="s2">The silver dollar is the first rent I</p>
+<p begin="00:10:18.498" end="00:10:22.398" style="s2">ever paid myself.</p>
+<p begin="00:10:20.298" end="00:10:24.698" style="s2">Keep it. Love, Grandpa.</p>
+<p begin="00:10:22.398" end="00:10:26.698" style="s2">PS, Buzz [music] knows.</p>
+<p begin="00:10:24.698" end="00:10:28.098" style="s2">&gt;&gt; I brought rhubarb. I figured you&#39;d be at</p>
+<p begin="00:10:26.698" end="00:10:29.498" style="s2">the bottom by now.</p>
+<p begin="00:10:28.098" end="00:10:30.898" style="s2">&gt;&gt; Buzz. [music]</p>
+<p begin="00:10:29.498" end="00:10:32.498" style="s2">PS.</p>
+<p begin="00:10:30.898" end="00:10:34.998" style="s2">Buzz knows.</p>
+<p begin="00:10:32.498" end="00:10:34.998" style="s2">What do you know?</p>
+<p begin="00:10:35.098" end="00:10:40.498" style="s2">&gt;&gt; Everything, honey. I was there when he</p>
+<p begin="00:10:37.098" end="00:10:43.198" style="s2">bought that land, 1959,</p>
+<p begin="00:10:40.498" end="00:10:44.998" style="s2">$400 an acre.</p>
+<p begin="00:10:43.198" end="00:10:48.198" style="s2">&gt;&gt; Then the company doesn&#39;t own the land it</p>
+<p begin="00:10:44.998" end="00:10:48.198" style="s2">stand it&#39;s standing on.</p>
+<p begin="00:11:26.698" end="00:11:31.298" style="s2">You brought the family jewels in a</p>
+<p begin="00:11:28.598" end="00:11:34.598" style="s2">coffee can.</p>
+<p begin="00:11:31.298" end="00:11:37.198" style="s2">Your grandpa would be proud.</p>
+<p begin="00:11:34.598" end="00:11:39.398" style="s2">&gt;&gt; Buzz, tell me the rest. Why did he keep</p>
+<p begin="00:11:37.198" end="00:11:41.598" style="s2">the land separate?</p>
+<p begin="00:11:39.398" end="00:11:43.098" style="s2">&gt;&gt; 1974, [music]</p>
+<p begin="00:11:41.598" end="00:11:44.598" style="s2">bad year,</p>
+<p begin="00:11:43.098" end="00:11:45.998" style="s2">recession.</p>
+<p begin="00:11:44.598" end="00:11:47.898" style="s2">The bank [music] tried to call the</p>
+<p begin="00:11:45.998" end="00:11:49.898" style="s2">store&#39;s loans.</p>
+<p begin="00:11:47.898" end="00:11:51.898" style="s2">We nearly went under.</p>
+<p begin="00:11:49.898" end="00:11:53.798" style="s2">Your grandpa said, Buzz,</p>
+<p begin="00:11:51.898" end="00:11:55.298" style="s2">a business can go under,</p>
+<p begin="00:11:53.798" end="00:11:56.898" style="s2">land doesn&#39;t.</p>
+<p begin="00:11:55.298" end="00:11:59.198" style="s2">From then on, he kept the dirt in his</p>
+<p begin="00:11:56.898" end="00:12:01.698" style="s2">own name.</p>
+<p begin="00:11:59.198" end="00:12:02.798" style="s2">&gt;&gt; So if the company ever got sold or went</p>
+<p begin="00:12:01.698" end="00:12:05.698" style="s2">bust,</p>
+<p begin="00:12:02.798" end="00:12:08.098" style="s2">the land would [music] still be his.</p>
+<p begin="00:12:05.698" end="00:12:10.298" style="s2">&gt;&gt; And whoever he left it to,</p>
+<p begin="00:12:08.098" end="00:12:14.299" style="s2">he swore it would go to the one who</p>
+<p begin="00:12:10.298" end="00:12:14.299" style="s2">understood what foundation was.</p>
+<p begin="00:12:19.503" end="00:12:21.523" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:12:23.299" end="00:12:26.199" style="s2">&gt;&gt; He looks like me.</p>
+<p begin="00:12:35.223" end="00:12:38.499" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:12:35.799" end="00:12:40.899" style="s2">&gt;&gt; 80 people. Rosa in paint is putting two</p>
+<p begin="00:12:38.499" end="00:12:43.299" style="s2">grandsons through college.</p>
+<p begin="00:12:40.899" end="00:12:44.799" style="s2">Dwayne and Lumber just bought a house.</p>
+<p begin="00:12:43.299" end="00:12:47.499" style="s2">They don&#39;t know yet.</p>
+<p begin="00:12:44.799" end="00:12:49.499" style="s2">&gt;&gt; They don&#39;t know about the sale?</p>
+<p begin="00:12:47.499" end="00:12:50.799" style="s2">&gt;&gt; Courtney&#39;s announcing it Friday with</p>
+<p begin="00:12:49.499" end="00:12:54.999" style="s2">pizza.</p>
+<p begin="00:12:50.799" end="00:12:58.499" style="s2">Pizza, Nora, for 80 pink slips.</p>
+<p begin="00:12:54.999" end="00:13:01.199" style="s2">&gt;&gt; Homestead will bulldoze this place.</p>
+<p begin="00:12:58.499" end="00:13:03.299" style="s2">&gt;&gt; Not without this land, they won&#39;t.</p>
+<p begin="00:13:01.199" end="00:13:05.399" style="s2">And this land is in a coffee can on my</p>
+<p begin="00:13:03.299" end="00:13:07.499" style="s2">counter.</p>
+<p begin="00:13:05.399" end="00:13:09.284" style="s2">&gt;&gt; Buzz, I&#39;m a carpenter.</p>
+<p begin="00:13:07.499" end="00:13:11.399" style="s2">I build cabinets. I don&#39;t know anything</p>
+<p begin="00:13:09.284" end="00:13:13.799" style="s2">[music] about deeds and $30 million</p>
+<p begin="00:13:11.399" end="00:13:13.799" style="s2">deals.</p>
+<p begin="00:13:13.869" end="00:13:17.299" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:13:13.899" end="00:13:21.899" style="s2">&gt;&gt; Neither did your grandpa in 1959.</p>
+<p begin="00:13:17.299" end="00:13:21.899" style="s2">He had $400 and a clamp.</p>
+<p begin="00:13:22.199" end="00:13:26.369" style="s2">He learned.</p>
+<p begin="00:13:24.349" end="00:13:26.369" style="s2">[bell]</p>
+<p begin="00:13:32.399" end="00:13:36.139" style="s2">First thing.</p>
+<p begin="00:13:33.899" end="00:13:38.899" style="s2">Take those papers to Dolores. She drew</p>
+<p begin="00:13:36.139" end="00:13:40.999" style="s2">[music] up that lease again in in 1987</p>
+<p begin="00:13:38.899" end="00:13:42.034" style="s2">when the old one wore out.</p>
+<p begin="00:13:40.999" end="00:13:42.499" style="s2">She&#39;s got copies.</p>
+<p begin="00:13:42.034" end="00:13:44.699" style="s2">&gt;&gt; [music]</p>
+<p begin="00:13:42.499" end="00:13:46.099" style="s2">&gt;&gt; Dolores knew.</p>
+<p begin="00:13:44.699" end="00:13:48.499" style="s2">She told me to go all the way to the</p>
+<p begin="00:13:46.099" end="00:13:48.499" style="s2">bottom.</p>
+<p begin="00:13:48.899" end="00:13:51.699" style="s2">&gt;&gt; Everybody knew but your brother and</p>
+<p begin="00:13:50.499" end="00:13:53.199" style="s2">sister.</p>
+<p begin="00:13:51.699" end="00:13:54.799" style="s2">They never asked.</p>
+<p begin="00:13:53.199" end="00:13:57.199" style="s2">They never sat at this counter long</p>
+<p begin="00:13:54.799" end="00:13:57.199" style="s2">enough.</p>
+<p begin="00:14:15.599" end="00:14:21.101" style="s2">&gt;&gt; This number.</p>
+<p begin="00:14:17.299" end="00:14:21.101" style="s2">It&#39;s on the certificate in the box.</p>
+<p begin="00:14:23.954" end="00:14:25.974" style="s2">&gt;&gt; [music]</p>
+<p begin="00:14:30.501" end="00:14:33.901" style="s2">&gt;&gt; Here, every Whitlock works a shift at</p>
+<p begin="00:14:32.701" end="00:14:36.601" style="s2">the counter.</p>
+<p begin="00:14:33.901" end="00:14:39.201" style="s2">Rule since 1961.</p>
+<p begin="00:14:36.601" end="00:14:40.901" style="s2">Your brother never did.</p>
+<p begin="00:14:39.201" end="00:14:43.801" style="s2">&gt;&gt; One shift.</p>
+<p begin="00:14:40.901" end="00:14:43.801" style="s2">Then Dolores.</p>
+<p begin="00:14:53.301" end="00:14:58.101" style="s2">&gt;&gt; There he is, Amos.</p>
+<p begin="00:14:55.901" end="00:15:00.601" style="s2">There he is.</p>
+<p begin="00:14:58.101" end="00:15:04.501" style="s2">&gt;&gt; You never sell the foundation.</p>
+<p begin="00:15:00.601" end="00:15:04.501" style="s2">Okay, Grandpa. I hear you.</p>
+<p begin="00:15:21.595" end="00:15:23.615" style="s2">[music and bell]</p>
+<p begin="00:15:33.301" end="00:15:38.101" style="s2">15 million each after taxes.</p>
+<p begin="00:15:36.101" end="00:15:40.801" style="s2">I&#39;m thinking Aspen.</p>
+<p begin="00:15:38.101" end="00:15:42.901" style="s2">Gary wants Naples.</p>
+<p begin="00:15:40.801" end="00:15:46.485" style="s2">&gt;&gt; To Grandpa.</p>
+<p begin="00:15:42.901" end="00:15:47.701" style="s2">Who finally did something useful.</p>
+<p begin="00:15:46.485" end="00:15:50.401" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:15:47.701" end="00:15:52.801" style="s2">&gt;&gt; And to Nora&#39;s toolbox. May it rest in</p>
+<p begin="00:15:50.401" end="00:15:54.801" style="s2">rust.</p>
+<p begin="00:15:52.801" end="00:15:57.701" style="s2">&gt;&gt; A title problem?</p>
+<p begin="00:15:54.801" end="00:16:00.401" style="s2">What kind of title problem?</p>
+<p begin="00:15:57.701" end="00:16:02.201" style="s2">The land isn&#39;t in the company&#39;s name?</p>
+<p begin="00:16:00.401" end="00:16:04.301" style="s2">That&#39;s impossible. We&#39;ve been there 60</p>
+<p begin="00:16:02.201" end="00:16:06.301" style="s2">years.</p>
+<p begin="00:16:04.301" end="00:16:08.001" style="s2">Lease? From who?</p>
+<p begin="00:16:06.301" end="00:16:11.201" style="s2">For a dollar a year?</p>
+<p begin="00:16:08.001" end="00:16:12.501" style="s2">Since 1961?</p>
+<p begin="00:16:11.201" end="00:16:13.701" style="s2">From Grandpa.</p>
+<p begin="00:16:12.501" end="00:16:16.901" style="s2">Personally.</p>
+<p begin="00:16:13.701" end="00:16:19.302" style="s2">And the lease ended when he died.</p>
+<p begin="00:16:16.901" end="00:16:21.302" style="s2">&gt;&gt; Who owns it now?</p>
+<p begin="00:16:19.302" end="00:16:23.802" style="s2">&gt;&gt; The estate.</p>
+<p begin="00:16:21.302" end="00:16:25.402" style="s2">Passing under the will to</p>
+<p begin="00:16:23.802" end="00:16:27.902" style="s2">What?</p>
+<p begin="00:16:25.402" end="00:16:29.602" style="s2">Say that again?</p>
+<p begin="00:16:27.902" end="00:16:31.702" style="s2">&gt;&gt; Where the money goes.</p>
+<p begin="00:16:29.602" end="00:16:34.502" style="s2">To the heir of his toolbox and all its</p>
+<p begin="00:16:31.702" end="00:16:34.502" style="s2">contents.</p>
+<p begin="00:16:39.541" end="00:16:41.561" style="s2">&gt;&gt; [music]</p>
+<p begin="00:16:44.126" end="00:16:47.902" style="s2">[laughter]</p>
+<p begin="00:16:45.302" end="00:16:49.002" style="s2">&gt;&gt; Anita, it&#39;s a paperwork thing.</p>
+<p begin="00:16:47.902" end="00:16:51.902" style="s2">Family.</p>
+<p begin="00:16:49.002" end="00:16:54.602" style="s2">We&#39;ll have it cleaned up before closing.</p>
+<p begin="00:16:51.902" end="00:16:54.602" style="s2">Absolutely.</p>
+<p begin="00:17:03.502" end="00:17:09.102" style="s2">&gt;&gt; The toolbox.</p>
+<p begin="00:17:05.302" end="00:17:11.602" style="s2">The rusty toolbox. He put 22 acres in a</p>
+<p begin="00:17:09.102" end="00:17:13.902" style="s2">toolbox?</p>
+<p begin="00:17:11.602" end="00:17:17.302" style="s2">&gt;&gt; Homestead won&#39;t close without the land.</p>
+<p begin="00:17:13.902" end="00:17:19.902" style="s2">No land, no super store. No super store,</p>
+<p begin="00:17:17.302" end="00:17:22.802" style="s2">no 30 million.</p>
+<p begin="00:17:19.902" end="00:17:25.102" style="s2">&gt;&gt; Does she know? Nora? Does she know what</p>
+<p begin="00:17:22.802" end="00:17:27.202" style="s2">she has?</p>
+<p begin="00:17:25.102" end="00:17:28.502" style="s2">&gt;&gt; She&#39;s a carpenter. She&#39;ll find wrenches</p>
+<p begin="00:17:27.202" end="00:17:30.602" style="s2">and a level</p>
+<p begin="00:17:28.502" end="00:17:32.802" style="s2">and cry over his hammer. She won&#39;t look</p>
+<p begin="00:17:30.602" end="00:17:35.202" style="s2">for a deed.</p>
+<p begin="00:17:32.802" end="00:17:37.702" style="s2">&gt;&gt; Then we buy the toolbox</p>
+<p begin="00:17:35.202" end="00:17:40.002" style="s2">before she looks.</p>
+<p begin="00:17:37.702" end="00:17:41.802" style="s2">&gt;&gt; Sentimental value.</p>
+<p begin="00:17:40.002" end="00:17:44.102" style="s2">I tell her grandpa promised it to me</p>
+<p begin="00:17:41.802" end="00:17:45.902" style="s2">when I was little.</p>
+<p begin="00:17:44.102" end="00:17:47.402" style="s2">&gt;&gt; Offer 5,000.</p>
+<p begin="00:17:45.902" end="00:17:49.002" style="s2">She&#39;s broke.</p>
+<p begin="00:17:47.402" end="00:17:51.202" style="s2">Her truck&#39;s held together with duct</p>
+<p begin="00:17:49.002" end="00:17:55.602" style="s2">tape.</p>
+<p begin="00:17:51.202" end="00:17:57.502" style="s2">&gt;&gt; 5,000 for a rusty toolbox?</p>
+<p begin="00:17:55.602" end="00:18:00.802" style="s2">&gt;&gt; Then cry.</p>
+<p begin="00:17:57.502" end="00:18:02.302" style="s2">You&#39;re good at crying when it &#39;s money.</p>
+<p begin="00:18:00.802" end="00:18:03.302" style="s2">&gt;&gt; We go today.</p>
+<p begin="00:18:02.302" end="00:18:05.902" style="s2">Right now.</p>
+<p begin="00:18:03.302" end="00:18:05.902" style="s2">Both of us.</p>
+<p begin="00:18:07.702" end="00:18:10.502" style="s2">Sad faces.</p>
+<p begin="00:18:11.302" end="00:18:14.102" style="s2">Less sad.</p>
+<p begin="00:18:15.402" end="00:18:21.302" style="s2">You look like you lost a pedicure.</p>
+<p begin="00:18:18.502" end="00:18:21.403" style="s2">&gt;&gt; Just drive, Brent.</p>
+<p begin="00:18:21.302" end="00:18:23.903" style="s2">&gt;&gt; And</p>
+<p begin="00:18:21.403" end="00:18:25.803" style="s2">&gt;&gt; if five doesn&#39;t work?</p>
+<p begin="00:18:23.903" end="00:18:27.803" style="s2">&gt;&gt; Then we contest the will.</p>
+<p begin="00:18:25.803" end="00:18:31.703" style="s2">Grandpa was 94.</p>
+<p begin="00:18:27.803" end="00:18:31.703" style="s2">She was alone with him for two years.</p>
+<p begin="00:18:31.803" end="00:18:35.703" style="s2">&gt;&gt; The confused old man and the greedy</p>
+<p begin="00:18:33.803" end="00:18:38.503" style="s2">caregiver.</p>
+<p begin="00:18:35.703" end="00:18:38.503" style="s2">Juries love it.</p>
+<p begin="00:18:47.903" end="00:18:51.603" style="s2">I already put a deposit on a bigger</p>
+<p begin="00:18:49.503" end="00:18:53.103" style="s2">boat.</p>
+<p begin="00:18:51.603" end="00:18:56.303" style="s2">That is where all the money goes.</p>
+<p begin="00:18:53.103" end="00:18:56.303" style="s2">&gt;&gt; Every single cent.</p>
+<p begin="00:19:15.503" end="00:19:19.103" style="s2">Sweetie,</p>
+<p begin="00:19:17.003" end="00:19:22.103" style="s2">we&#39;ve been awful.</p>
+<p begin="00:19:19.103" end="00:19:25.403" style="s2">Grief does terrible things.</p>
+<p begin="00:19:22.103" end="00:19:27.303" style="s2">&gt;&gt; It&#39;s been two [music] days, Courtney.</p>
+<p begin="00:19:25.403" end="00:19:29.303" style="s2">&gt;&gt; That toolbox.</p>
+<p begin="00:19:27.303" end="00:19:31.103" style="s2">Grandpa promised it to me</p>
+<p begin="00:19:29.303" end="00:19:32.463" style="s2">when I was eight.</p>
+<p begin="00:19:31.103" end="00:19:34.203" style="s2">He said, Brent, this will be yours</p>
+<p begin="00:19:32.463" end="00:19:35.403" style="s2">[music] someday.</p>
+<p begin="00:19:34.203" end="00:19:36.903" style="s2">&gt;&gt; You&#39;ve never touched a tool in your</p>
+<p begin="00:19:35.403" end="00:19:38.103" style="s2">life.</p>
+<p begin="00:19:36.903" end="00:19:40.403" style="s2">You called a plumber to [music] change a</p>
+<p begin="00:19:38.103" end="00:19:42.503" style="s2">light bulb.</p>
+<p begin="00:19:40.403" end="00:19:44.703" style="s2">&gt;&gt; It&#39;s sentimental.</p>
+<p begin="00:19:42.503" end="00:19:47.103" style="s2">I want something [music] of his.</p>
+<p begin="00:19:44.703" end="00:19:48.903" style="s2">Something real.</p>
+<p begin="00:19:47.103" end="00:19:50.903" style="s2">&gt;&gt; $5,000</p>
+<p begin="00:19:48.903" end="00:19:53.803" style="s2">for the box as is.</p>
+<p begin="00:19:50.903" end="00:19:53.803" style="s2">You could fix your truck.</p>
+<p begin="00:20:03.803" end="00:20:09.703" style="s2">$5,000 for a rusty toolbox.</p>
+<p begin="00:20:06.803" end="00:20:11.503" style="s2">Two days ago it was trash.</p>
+<p begin="00:20:09.703" end="00:20:14.003" style="s2">We were upset.</p>
+<p begin="00:20:11.503" end="00:20:17.403" style="s2">We said [music] things.</p>
+<p begin="00:20:14.003" end="00:20:17.403" style="s2">Did Homestead call you this morning?</p>
+<p begin="00:20:18.314" end="00:20:20.334" style="s2">&gt;&gt; [music]</p>
+<p begin="00:20:26.705" end="00:20:30.305" style="s2">&gt;&gt; What?</p>
+<p begin="00:20:28.505" end="00:20:33.505" style="s2">Who?</p>
+<p begin="00:20:30.305" end="00:20:34.905" style="s2">22 [music] acres. Route 9 and Mill Road.</p>
+<p begin="00:20:33.505" end="00:20:38.705" style="s2">Leased to the company for a dollar a</p>
+<p begin="00:20:34.905" end="00:20:38.705" style="s2">year for as long as Grandpa lived.</p>
+<p begin="00:20:38.805" end="00:20:40.905" style="s2">&gt;&gt; You found it.</p>
+<p begin="00:20:40.584" end="00:20:43.505" style="s2">&gt;&gt; [music]</p>
+<p begin="00:20:40.905" end="00:20:46.005" style="s2">&gt;&gt; I measured twice.</p>
+<p begin="00:20:43.505" end="00:20:48.505" style="s2">Fine. No more games.</p>
+<p begin="00:20:46.005" end="00:20:50.505" style="s2">50,000 today</p>
+<p begin="00:20:48.505" end="00:20:52.905" style="s2">for the deed.</p>
+<p begin="00:20:50.505" end="00:20:55.105" style="s2">&gt;&gt; 50,000, Nora.</p>
+<p begin="00:20:52.905" end="00:20:58.105" style="s2">More money than you&#39;ll see in 5 years of</p>
+<p begin="00:20:55.105" end="00:21:00.005" style="s2">building bird houses.</p>
+<p begin="00:20:58.105" end="00:21:02.405" style="s2">&gt;&gt; Grandpa wrote me a letter.</p>
+<p begin="00:21:00.005" end="00:21:05.305" style="s2">You want to know what it says?</p>
+<p begin="00:21:02.405" end="00:21:06.705" style="s2">You never sell [music] the foundation.</p>
+<p begin="00:21:05.305" end="00:21:08.805" style="s2">&gt;&gt; A letter</p>
+<p begin="00:21:06.705" end="00:21:12.305" style="s2">from a 94 year old who forgot my</p>
+<p begin="00:21:08.805" end="00:21:14.005" style="s2">birthday 3 years running.</p>
+<p begin="00:21:12.305" end="00:21:15.605" style="s2">&gt;&gt; He didn&#39;t forget, Brent.</p>
+<p begin="00:21:14.005" end="00:21:17.974" style="s2">You didn&#39;t come.</p>
+<p begin="00:21:15.605" end="00:21:17.974" style="s2">There&#39;s a difference. [music]</p>
+<p begin="00:21:18.005" end="00:21:22.605" style="s2">Then here&#39;s the other option. We can</p>
+<p begin="00:21:20.005" end="00:21:25.105" style="s2">test the will.</p>
+<p begin="00:21:22.605" end="00:21:26.905" style="s2">&gt;&gt; On what grounds?</p>
+<p begin="00:21:25.105" end="00:21:29.905" style="s2">&gt;&gt; He was 94,</p>
+<p begin="00:21:26.905" end="00:21:32.205" style="s2">confused, isolated. You controlled his</p>
+<p begin="00:21:29.905" end="00:21:33.305" style="s2">medication, his visitors, his lawyer</p>
+<p begin="00:21:32.205" end="00:21:34.905" style="s2">appointments, [music]</p>
+<p begin="00:21:33.305" end="00:21:36.805" style="s2">undue influence.</p>
+<p begin="00:21:34.905" end="00:21:38.905" style="s2">&gt;&gt; The confused old man and the broke</p>
+<p begin="00:21:36.805" end="00:21:42.405" style="s2">granddaughter.</p>
+<p begin="00:21:38.905" end="00:21:44.005" style="s2">Every jury in this county will see it.</p>
+<p begin="00:21:42.405" end="00:21:45.305" style="s2">&gt;&gt; I bathed [music] him.</p>
+<p begin="00:21:44.005" end="00:21:46.605" style="s2">I fed him.</p>
+<p begin="00:21:45.305" end="00:21:48.305" style="s2">I read him the sports page every</p>
+<p begin="00:21:46.605" end="00:21:49.305" style="s2">morning.</p>
+<p begin="00:21:48.305" end="00:21:50.905" style="s2">You sent a fruit [music] basket at</p>
+<p begin="00:21:49.305" end="00:21:53.290" style="s2">Christmas.</p>
+<p begin="00:21:50.905" end="00:21:57.005" style="s2">Exactly. You were the only one there.</p>
+<p begin="00:21:53.290" end="00:21:57.005" style="s2">[music] That looks terrible in court.</p>
+<p begin="00:22:00.495" end="00:22:02.515" style="s2">[sighs]</p>
+<p begin="00:22:06.405" end="00:22:10.605" style="s2">Grandpa gave Dolores his letter and his</p>
+<p begin="00:22:08.405" end="00:22:13.705" style="s2">will at the same time.</p>
+<p begin="00:22:10.605" end="00:22:15.805" style="s2">Ask her how confused he was.</p>
+<p begin="00:22:13.705" end="00:22:18.805" style="s2">&gt;&gt; Dolores is 90.</p>
+<p begin="00:22:15.805" end="00:22:21.105" style="s2">She&#39;ll be a terrible witness.</p>
+<p begin="00:22:18.805" end="00:22:23.905" style="s2">&gt;&gt; She&#39;s 72</p>
+<p begin="00:22:21.105" end="00:22:26.306" style="s2">and she&#39;ll eat you alive.</p>
+<p begin="00:22:23.905" end="00:22:28.806" style="s2">2 weeks, Nora. Sign the deed over by the</p>
+<p begin="00:22:26.306" end="00:22:31.906" style="s2">closing or we bury you in lawyers until</p>
+<p begin="00:22:28.806" end="00:22:33.706" style="s2">you lose the land and the barn. [music]</p>
+<p begin="00:22:31.906" end="00:22:35.865" style="s2">You can see yourselves out.</p>
+<p begin="00:22:33.706" end="00:22:38.506" style="s2">Mind the sawdust. It sticks to designer</p>
+<p begin="00:22:35.865" end="00:22:38.506" style="s2">[music] shoes.</p>
+<p begin="00:22:48.106" end="00:22:51.506" style="s2">You were always the family</p>
+<p begin="00:22:49.406" end="00:22:54.506" style="s2">disappointment, Nora.</p>
+<p begin="00:22:51.506" end="00:22:54.506" style="s2">Don&#39;t make it permanent.</p>
+<p begin="00:22:57.480" end="00:22:59.500" style="s2">&gt;&gt; [music]</p>
+<p begin="00:23:08.506" end="00:23:14.706" style="s2">&gt;&gt; Book 412</p>
+<p begin="00:23:10.506" end="00:23:17.306" style="s2">page 80 recorded March 1959. [music]</p>
+<p begin="00:23:14.706" end="00:23:17.306" style="s2">There it is.</p>
+<p begin="00:23:26.906" end="00:23:30.706" style="s2">Recorded, never transferred</p>
+<p begin="00:23:29.206" end="00:23:32.606" style="s2">never mortgaged.</p>
+<p begin="00:23:30.706" end="00:23:34.406" style="s2">Your grandfather didn&#39;t trust banks or</p>
+<p begin="00:23:32.606" end="00:23:36.126" style="s2">his grandchildren.</p>
+<p begin="00:23:34.406" end="00:23:38.146" style="s2">One of those was wise.</p>
+<p begin="00:23:36.126" end="00:23:38.146" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:23:38.206" end="00:23:42.106" style="s2">&gt;&gt; They&#39;re contesting the will, Delores.</p>
+<p begin="00:23:40.406" end="00:23:45.406" style="s2">Undue [music] influence. They say he was</p>
+<p begin="00:23:42.106" end="00:23:47.406" style="s2">confused and I controlled him.</p>
+<p begin="00:23:45.406" end="00:23:49.506" style="s2">&gt;&gt; Your grandfather insisted I record the</p>
+<p begin="00:23:47.406" end="00:23:53.206" style="s2">will signing. He said Delores too will</p>
+<p begin="00:23:49.506" end="00:23:55.406" style="s2">cry confusion before I&#39;m cold.</p>
+<p begin="00:23:53.206" end="00:23:57.306" style="s2">He named the president, the date, the</p>
+<p begin="00:23:55.406" end="00:23:59.306" style="s2">price of lumber, and the score of the</p>
+<p begin="00:23:57.306" end="00:24:02.306" style="s2">twins game.</p>
+<p begin="00:23:59.306" end="00:24:04.291" style="s2">Then he told me a joke about a plumber.</p>
+<p begin="00:24:02.306" end="00:24:06.256" style="s2">&gt;&gt; The plumber joke. He told that joke</p>
+<p begin="00:24:04.291" end="00:24:06.906" style="s2">[music] to every nurse.</p>
+<p begin="00:24:06.256" end="00:24:08.906" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:24:06.906" end="00:24:10.206" style="s2">&gt;&gt; Two doctors signed capacity letters the</p>
+<p begin="00:24:08.906" end="00:24:12.606" style="s2">same week.</p>
+<p begin="00:24:10.206" end="00:24:14.826" style="s2">Their contest is a paper boat in a</p>
+<p begin="00:24:12.606" end="00:24:14.826" style="s2">bathtub. [music]</p>
+<p begin="00:24:14.906" end="00:24:20.006" style="s2">&gt;&gt; Then what happens at the closing?</p>
+<p begin="00:24:18.306" end="00:24:21.206" style="s2">&gt;&gt; Homestead&#39;s lawyers already flagged the</p>
+<p begin="00:24:20.006" end="00:24:22.706" style="s2">title.</p>
+<p begin="00:24:21.206" end="00:24:25.006" style="s2">Your brother told them it&#39;s a family</p>
+<p begin="00:24:22.706" end="00:24:27.106" style="s2">paperwork matter. [music] He&#39;s promised</p>
+<p begin="00:24:25.006" end="00:24:29.807" style="s2">them the land by closing day.</p>
+<p begin="00:24:27.106" end="00:24:32.607" style="s2">&gt;&gt; He promised them my</p>
+<p begin="00:24:29.807" end="00:24:33.707" style="s2">&gt;&gt; Without telling them it&#39;s yours.</p>
+<p begin="00:24:32.607" end="00:24:35.607" style="s2">That&#39;s called a material [music]</p>
+<p begin="00:24:33.707" end="00:24:38.408" style="s2">misrepresentation.</p>
+<p begin="00:24:35.607" end="00:24:41.408" style="s2">Buyers hate those.</p>
+<p begin="00:24:38.408" end="00:24:44.007" style="s2">&gt;&gt; Who&#39;s running the deal for Homestead?</p>
+<p begin="00:24:41.408" end="00:24:46.908" style="s2">&gt;&gt; Anita Rao, president. I sat across from</p>
+<p begin="00:24:44.007" end="00:24:49.107" style="s2">her on a merger in 2011. Sharpest woman</p>
+<p begin="00:24:46.908" end="00:24:50.307" style="s2">I ever lost a coin [music] toss to. She</p>
+<p begin="00:24:49.107" end="00:24:53.007" style="s2">hates surprises.</p>
+<p begin="00:24:50.307" end="00:24:54.908" style="s2">&gt;&gt; Then let&#39;s give her one.</p>
+<p begin="00:24:53.007" end="00:24:58.507" style="s2">&gt;&gt; You want to walk into a $30 million</p>
+<p begin="00:24:54.908" end="00:24:58.507" style="s2">closing with a coffee can?</p>
+<p begin="00:24:59.408" end="00:25:03.007" style="s2">&gt;&gt; And a toolbox. [music]</p>
+<p begin="00:25:01.107" end="00:25:06.507" style="s2">Grandpa&#39;s toolbox.</p>
+<p begin="00:25:03.007" end="00:25:06.507" style="s2">Right on their nice white table.</p>
+<p begin="00:25:07.908" end="00:25:12.007" style="s2">&gt;&gt; Your grandfather would have sold tickets</p>
+<p begin="00:25:10.107" end="00:25:13.807" style="s2">to that.</p>
+<p begin="00:25:12.007" end="00:25:15.507" style="s2">&gt;&gt; Dolores, I don&#39;t want to sell [music]</p>
+<p begin="00:25:13.807" end="00:25:17.408" style="s2">the land.</p>
+<p begin="00:25:15.507" end="00:25:18.707" style="s2">Not for a dollar or a million.</p>
+<p begin="00:25:17.408" end="00:25:19.807" style="s2">But I don&#39;t want to destroy the company</p>
+<p begin="00:25:18.707" end="00:25:21.007" style="s2">either.</p>
+<p begin="00:25:19.807" end="00:25:24.007" style="s2">80 people.</p>
+<p begin="00:25:21.007" end="00:25:24.007" style="s2">&gt;&gt; Then what do you want?</p>
+<p begin="00:25:33.307" end="00:25:36.908" style="s2">&gt;&gt; A new lease. $1 a year. [music] Same as</p>
+<p begin="00:25:35.807" end="00:25:38.507" style="s2">grandpa.</p>
+<p begin="00:25:36.908" end="00:25:41.007" style="s2">But with conditions.</p>
+<p begin="00:25:38.507" end="00:25:42.107" style="s2">No sale, no layoffs, and a seat at the</p>
+<p begin="00:25:41.007" end="00:25:44.607" style="s2">table.</p>
+<p begin="00:25:42.107" end="00:25:48.007" style="s2">&gt;&gt; The landlord with a conscience.</p>
+<p begin="00:25:44.607" end="00:25:50.107" style="s2">Oh, they&#39;ll hate that even more.</p>
+<p begin="00:25:48.007" end="00:25:52.607" style="s2">I&#39;ll draft [music] it this afternoon.</p>
+<p begin="00:25:50.107" end="00:25:54.408" style="s2">You bring the box.</p>
+<p begin="00:25:52.607" end="00:25:57.908" style="s2">&gt;&gt; $1.</p>
+<p begin="00:25:54.408" end="00:25:59.607" style="s2">The first rent he ever paid himself.</p>
+<p begin="00:25:57.908" end="00:26:01.107" style="s2">&gt;&gt; Your brother may try something before</p>
+<p begin="00:25:59.607" end="00:26:03.207" style="s2">the closing.</p>
+<p begin="00:26:01.107" end="00:26:05.507" style="s2">Keep those originals in my safe, not in</p>
+<p begin="00:26:03.207" end="00:26:07.607" style="s2">that barn.</p>
+<p begin="00:26:05.507" end="00:26:11.107" style="s2">&gt;&gt; They&#39;re already in your safe.</p>
+<p begin="00:26:07.607" end="00:26:13.007" style="s2">I left the toolbox at the barn, empty.</p>
+<p begin="00:26:11.107" end="00:26:13.983" style="s2">With Buzz.</p>
+<p begin="00:26:13.007" end="00:26:15.307" style="s2">&gt;&gt; Buzz.</p>
+<p begin="00:26:13.983" end="00:26:17.908" style="s2">[laughter]</p>
+<p begin="00:26:15.307" end="00:26:21.188" style="s2">The best security system in the county.</p>
+<p begin="00:26:17.908" end="00:26:22.507" style="s2">He sleeps through everything but a sale.</p>
+<p begin="00:26:21.188" end="00:26:23.808" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:26:22.507" end="00:26:26.207" style="s2">&gt;&gt; He&#39;s been sleeping on my shop cot</p>
+<p begin="00:26:23.808" end="00:26:29.408" style="s2">[music] since the funeral.</p>
+<p begin="00:26:26.207" end="00:26:29.408" style="s2">Says the barn is lonely.</p>
+<p begin="00:26:44.768" end="00:26:46.788" style="s2">&gt;&gt; [music]</p>
+<p begin="00:27:04.418" end="00:27:06.438" style="s2">[music]</p>
+<p begin="00:27:18.173" end="00:27:20.193" style="s2">[snorts]</p>
+<p begin="00:27:27.998" end="00:27:30.018" style="s2">[snorts]</p>
+<p begin="00:27:47.709" end="00:27:51.609" style="s2">&gt;&gt; Empty. Of course it&#39;s empty.</p>
+<p begin="00:28:00.309" end="00:28:06.209" style="s2">65 years at a hardware counter. I can</p>
+<p begin="00:28:03.309" end="00:28:09.109" style="s2">hear a man steal a screw from 40 feet,</p>
+<p begin="00:28:06.209" end="00:28:10.709" style="s2">even with [music] these.</p>
+<p begin="00:28:09.109" end="00:28:12.809" style="s2">&gt;&gt; Buzz.</p>
+<p begin="00:28:10.709" end="00:28:15.509" style="s2">I came to get a [music] keepsake.</p>
+<p begin="00:28:12.809" end="00:28:17.209" style="s2">Grandpa&#39;s hammer.</p>
+<p begin="00:28:15.509" end="00:28:19.809" style="s2">&gt;&gt; Hammer&#39;s right there. You walked past</p>
+<p begin="00:28:17.209" end="00:28:22.509" style="s2">it. Went straight for the false bottom.</p>
+<p begin="00:28:19.809" end="00:28:22.509" style="s2">Funny that.</p>
+<p begin="00:28:31.909" end="00:28:36.174" style="s2">&gt;&gt; Buzz, please</p>
+<p begin="00:28:33.810" end="00:28:36.174" style="s2">delete that. [music]</p>
+<p begin="00:28:36.510" end="00:28:39.910" style="s2">Nope.</p>
+<p begin="00:28:38.510" end="00:28:43.710" style="s2">I&#39;m 88.</p>
+<p begin="00:28:39.910" end="00:28:43.710" style="s2">Everything I own is evidence.</p>
+<p begin="00:28:53.710" end="00:28:57.310" style="s2">&gt;&gt; Brent.</p>
+<p begin="00:28:56.110" end="00:28:58.710" style="s2">&gt;&gt; Fine.</p>
+<p begin="00:28:57.310" end="00:29:00.910" style="s2">Yes.</p>
+<p begin="00:28:58.710" end="00:29:03.010" style="s2">I came for the deed.</p>
+<p begin="00:29:00.910" end="00:29:04.310" style="s2">Happy?</p>
+<p begin="00:29:03.010" end="00:29:06.210" style="s2">&gt;&gt; Why?</p>
+<p begin="00:29:04.310" end="00:29:07.610" style="s2">You&#39;ve got a house on [music] the lake</p>
+<p begin="00:29:06.210" end="00:29:09.710" style="s2">and a salary bigger than this whole</p>
+<p begin="00:29:07.610" end="00:29:11.110" style="s2">barn.</p>
+<p begin="00:29:09.710" end="00:29:12.310" style="s2">&gt;&gt; I&#39;ve got a house on the lake with three</p>
+<p begin="00:29:11.110" end="00:29:14.510" style="s2">mortgages,</p>
+<p begin="00:29:12.310" end="00:29:16.310" style="s2">a boat I can&#39;t afford,</p>
+<p begin="00:29:14.510" end="00:29:18.010" style="s2">and 2 million in loans against my share</p>
+<p begin="00:29:16.310" end="00:29:19.510" style="s2">of the sale.</p>
+<p begin="00:29:18.010" end="00:29:21.710" style="s2">&gt;&gt; You borrowed against money you don&#39;t</p>
+<p begin="00:29:19.510" end="00:29:25.210" style="s2">have yet.</p>
+<p begin="00:29:21.710" end="00:29:26.810" style="s2">&gt;&gt; If the sale dies, I&#39;m finished.</p>
+<p begin="00:29:25.210" end="00:29:29.610" style="s2">Courtney too.</p>
+<p begin="00:29:26.810" end="00:29:31.795" style="s2">Her husband&#39;s [music] worse than me.</p>
+<p begin="00:29:29.610" end="00:29:34.710" style="s2">&gt;&gt; Your grandpa paid cash for a used truck</p>
+<p begin="00:29:31.795" end="00:29:38.210" style="s2">[music] in 1961</p>
+<p begin="00:29:34.710" end="00:29:40.410" style="s2">and drove it till 1990.</p>
+<p begin="00:29:38.210" end="00:29:42.110" style="s2">Nora, I know I&#39;ve been a jerk</p>
+<p begin="00:29:40.410" end="00:29:43.010" style="s2">for years,</p>
+<p begin="00:29:42.110" end="00:29:47.210" style="s2">but please, [music]</p>
+<p begin="00:29:43.010" end="00:29:47.210" style="s2">I&#39;m begging you, sign the land over.</p>
+<p begin="00:29:56.610" end="00:30:01.310" style="s2">&gt;&gt; Brent,</p>
+<p begin="00:29:57.610" end="00:30:05.410" style="s2">when grandpa was dying, he asked for you</p>
+<p begin="00:30:01.310" end="00:30:08.010" style="s2">every day. I called you nine times.</p>
+<p begin="00:30:05.410" end="00:30:08.010" style="s2">&gt;&gt; I was busy.</p>
+<p begin="00:30:17.310" end="00:30:20.810" style="s2">&gt;&gt; I&#39;m not going to ruin you,</p>
+<p begin="00:30:19.510" end="00:30:22.110" style="s2">but I&#39;m not selling the foundation</p>
+<p begin="00:30:20.810" end="00:30:23.610" style="s2">either.</p>
+<p begin="00:30:22.110" end="00:30:25.510" style="s2">Come to the closing, listen to what I</p>
+<p begin="00:30:23.610" end="00:30:27.510" style="s2">offer.</p>
+<p begin="00:30:25.510" end="00:30:29.710" style="s2">&gt;&gt; Courtney will never agree to anything</p>
+<p begin="00:30:27.510" end="00:30:32.510" style="s2">you offer.</p>
+<p begin="00:30:29.710" end="00:30:34.910" style="s2">&gt;&gt; Courtney doesn&#39;t own the dirt.</p>
+<p begin="00:30:32.510" end="00:30:36.112" style="s2">&gt;&gt; Wake me for the closing. I want a front</p>
+<p begin="00:30:34.910" end="00:30:38.912" style="s2">row seat</p>
+<p begin="00:30:36.112" end="00:30:38.912" style="s2">and a sandwich.</p>
+<p begin="00:30:53.671" end="00:30:55.691" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:30:58.412" end="00:31:03.212" style="s2">&gt;&gt; Everybody, grab a slice. Big news.</p>
+<p begin="00:31:01.712" end="00:31:06.712" style="s2">Whitlock Hardware is joining the</p>
+<p begin="00:31:03.212" end="00:31:08.612" style="s2">Homestead Supply Family.</p>
+<p begin="00:31:06.712" end="00:31:11.012" style="s2">After closing, this location will be</p>
+<p begin="00:31:08.612" end="00:31:12.112" style="s2">redeveloped. Severance packages will be</p>
+<p begin="00:31:11.012" end="00:31:15.212" style="s2">offered.</p>
+<p begin="00:31:12.112" end="00:31:16.712" style="s2">Two weeks per year of service.</p>
+<p begin="00:31:15.212" end="00:31:19.112" style="s2">Homestead may offer some of you</p>
+<p begin="00:31:16.712" end="00:31:20.112" style="s2">positions at the new super store.</p>
+<p begin="00:31:19.112" end="00:31:21.912" style="s2">Some.</p>
+<p begin="00:31:20.112" end="00:31:23.412" style="s2">Entry level.</p>
+<p begin="00:31:21.912" end="00:31:27.312" style="s2">&gt;&gt; Entry level?</p>
+<p begin="00:31:23.412" end="00:31:28.812" style="s2">Courtney, Rosa in paint has been here 31</p>
+<p begin="00:31:27.312" end="00:31:32.012" style="s2">years.</p>
+<p begin="00:31:28.812" end="00:31:33.012" style="s2">She mixes colors better than the Lord.</p>
+<p begin="00:31:32.012" end="00:31:36.312" style="s2">&gt;&gt; Buzz,</p>
+<p begin="00:31:33.012" end="00:31:36.312" style="s2">you&#39;ll get a lovely plaque.</p>
+<p begin="00:31:42.141" end="00:31:44.161" style="s2">[music]</p>
+<p begin="00:31:45.712" end="00:31:50.912" style="s2">Nora,</p>
+<p begin="00:31:47.512" end="00:31:53.612" style="s2">this is a staff meeting.</p>
+<p begin="00:31:50.912" end="00:31:55.112" style="s2">I know. Grandpa&#39;s rule.</p>
+<p begin="00:31:53.612" end="00:31:56.712" style="s2">Every Whitlock [music] works a shift at</p>
+<p begin="00:31:55.112" end="00:31:59.312" style="s2">the counter.</p>
+<p begin="00:31:56.712" end="00:31:59.312" style="s2">Today&#39;s mine.</p>
+<p begin="00:31:59.827" end="00:32:01.847" style="s2">[bell]</p>
+<p begin="00:32:08.997" end="00:32:11.017" style="s2">[bell]</p>
+<p begin="00:32:17.712" end="00:32:23.212" style="s2">Don&#39;t you dare embarrass this family.</p>
+<p begin="00:32:21.312" end="00:32:25.212" style="s2">Everybody,</p>
+<p begin="00:32:23.212" end="00:32:27.112" style="s2">don&#39;t sign anything.</p>
+<p begin="00:32:25.212" end="00:32:29.302" style="s2">Don&#39;t take the severance.</p>
+<p begin="00:32:27.112" end="00:32:30.012" style="s2">Not yet. [music]</p>
+<p begin="00:32:29.302" end="00:32:31.712" style="s2">[laughter]</p>
+<p begin="00:32:30.012" end="00:32:35.197" style="s2">She&#39;s a carpenter, people. She builds</p>
+<p begin="00:32:31.712" end="00:32:36.112" style="s2">birdhouses. She has no authority here.</p>
+<p begin="00:32:35.197" end="00:32:38.312" style="s2">[bell]</p>
+<p begin="00:32:36.112" end="00:32:40.913" style="s2">I don&#39;t have authority over the company.</p>
+<p begin="00:32:38.312" end="00:32:44.013" style="s2">I own land it stands on.</p>
+<p begin="00:32:40.913" end="00:32:44.013" style="s2">All 22 acres.</p>
+<p begin="00:32:44.367" end="00:32:46.387" style="s2">[bell]</p>
+<p begin="00:32:52.227" end="00:32:55.557" style="s2">[music]</p>
+<p begin="00:32:53.537" end="00:32:55.557" style="s2">[bell]</p>
+<p begin="00:33:01.013" end="00:33:05.813" style="s2">That&#39;s under legal dispute.</p>
+<p begin="00:33:03.113" end="00:33:08.613" style="s2">We&#39;re contesting the will.</p>
+<p begin="00:33:05.813" end="00:33:11.313" style="s2">This is a family matter.</p>
+<p begin="00:33:08.613" end="00:33:13.913" style="s2">80 families work here, Courtney.</p>
+<p begin="00:33:11.313" end="00:33:16.113" style="s2">It&#39;s their matter, [music] too.</p>
+<p begin="00:33:13.913" end="00:33:17.613" style="s2">&gt;&gt; You heard her. Put down the pizza and</p>
+<p begin="00:33:16.113" end="00:33:20.213" style="s2">pick up your brooms. We&#39;ve got</p>
+<p begin="00:33:17.613" end="00:33:22.213" style="s2">customers.</p>
+<p begin="00:33:20.213" end="00:33:24.013" style="s2">&gt;&gt; You&#39;ll lose. We have the best lawyers in</p>
+<p begin="00:33:22.213" end="00:33:26.213" style="s2">the state. You have Delores and a</p>
+<p begin="00:33:24.013" end="00:33:28.908" style="s2">toolbox.</p>
+<p begin="00:33:26.213" end="00:33:30.713" style="s2">Grandpa started this store with $400</p>
+<p begin="00:33:28.908" end="00:33:33.113" style="s2">[music] and a clamp.</p>
+<p begin="00:33:30.713" end="00:33:35.513" style="s2">I like my odds.</p>
+<p begin="00:33:33.113" end="00:33:38.013" style="s2">Closing is Monday at noon.</p>
+<p begin="00:33:35.513" end="00:33:41.413" style="s2">Homestead&#39;s Tower. Be there, sign the</p>
+<p begin="00:33:38.013" end="00:33:43.913" style="s2">land over, or be served.</p>
+<p begin="00:33:41.413" end="00:33:43.913" style="s2">I&#39;ll be there.</p>
+<p begin="00:33:51.833" end="00:33:55.113" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:33:53.013" end="00:33:59.313" style="s2">&gt;&gt; You forgot your pizza.</p>
+<p begin="00:33:55.113" end="00:33:59.313" style="s2">We&#39;ll eat it. Thank Thank you.</p>
+<p begin="00:33:59.713" end="00:34:04.313" style="s2">&gt;&gt; I don&#39;t know exactly how this ends,</p>
+<p begin="00:34:02.513" end="00:34:06.213" style="s2">but I promise you,</p>
+<p begin="00:34:04.313" end="00:34:08.613" style="s2">nobody&#39;s bulldozing anything while I own</p>
+<p begin="00:34:06.213" end="00:34:08.613" style="s2">the dirt.</p>
+<p begin="00:34:12.138" end="00:34:14.158" style="s2">&gt;&gt; [music and applause]</p>
+<p begin="00:34:28.613" end="00:34:34.213" style="s2">&gt;&gt; Your grandpa&#39;s here.</p>
+<p begin="00:34:30.513" end="00:34:34.213" style="s2">I can smell the sawdust.</p>
+<p begin="00:34:34.408" end="00:34:38.993" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:34:35.113" end="00:34:41.013" style="s2">&gt;&gt; That&#39;s me, Buzz. I haven&#39;t showered.</p>
+<p begin="00:34:38.993" end="00:34:41.013" style="s2">&gt;&gt; [gasps]</p>
+<p begin="00:34:49.714" end="00:34:54.059" style="s2">&gt;&gt; That&#39;s $3.10.</p>
+<p begin="00:34:52.014" end="00:34:56.079" style="s2">Welcome to Whitlocks.</p>
+<p begin="00:34:54.059" end="00:34:56.079" style="s2">[music]</p>
+<p begin="00:35:05.194" end="00:35:07.214" style="s2">[bell]</p>
+<p begin="00:35:07.814" end="00:35:09.834" style="s2">[music]</p>
+<p begin="00:35:23.514" end="00:35:28.214" style="s2">Before anyone signs anything, page 40.</p>
+<p begin="00:35:26.814" end="00:35:30.214" style="s2">The land under the flagship and the</p>
+<p begin="00:35:28.214" end="00:35:32.014" style="s2">warehouse, our title company says the</p>
+<p begin="00:35:30.214" end="00:35:34.214" style="s2">company doesn&#39;t own it.</p>
+<p begin="00:35:32.014" end="00:35:36.614" style="s2">A technicality, Anita.</p>
+<p begin="00:35:34.214" end="00:35:38.614" style="s2">Our grandfather&#39;s estate.</p>
+<p begin="00:35:36.614" end="00:35:39.714" style="s2">Our sister is signing a quitclaim this</p>
+<p begin="00:35:38.614" end="00:35:42.414" style="s2">morning.</p>
+<p begin="00:35:39.714" end="00:35:45.014" style="s2">It&#39;s handled. Handled.</p>
+<p begin="00:35:42.414" end="00:35:47.614" style="s2">You said that two weeks ago.</p>
+<p begin="00:35:45.014" end="00:35:50.014" style="s2">Is your sister here?</p>
+<p begin="00:35:47.614" end="00:35:50.014" style="s2">&gt;&gt; She&#39;s</p>
+<p begin="00:35:50.314" end="00:35:54.914" style="s2">She&#39;s on her way.</p>
+<p begin="00:35:52.614" end="00:35:58.314" style="s2">&gt;&gt; Mr. Whitlock, my board approved 30 for a</p>
+<p begin="00:35:54.914" end="00:36:00.214" style="s2">business and the land it sits on.</p>
+<p begin="00:35:58.314" end="00:36:02.414" style="s2">She&#39;s not a stranger.</p>
+<p begin="00:36:00.214" end="00:36:04.514" style="s2">She&#39;s family. She&#39;ll do what&#39;s best for</p>
+<p begin="00:36:02.414" end="00:36:07.314" style="s2">the family.</p>
+<p begin="00:36:04.514" end="00:36:07.314" style="s2">It&#39;s noon.</p>
+<p begin="00:36:16.589" end="00:36:19.514" style="s2">[music] Nora.</p>
+<p begin="00:36:18.114" end="00:36:21.114" style="s2">Finally.</p>
+<p begin="00:36:19.514" end="00:36:24.714" style="s2">Sit.</p>
+<p begin="00:36:21.114" end="00:36:24.714" style="s2">The quit claim&#39;s tabbed in yellow.</p>
+<p begin="00:36:33.914" end="00:36:37.814" style="s2">And this is</p>
+<p begin="00:36:36.214" end="00:36:39.214" style="s2">Nora Whitlock.</p>
+<p begin="00:36:37.814" end="00:36:42.214" style="s2">Carpenter.</p>
+<p begin="00:36:39.214" end="00:36:44.416" style="s2">And your landlord, Ms. Rao?</p>
+<p begin="00:36:42.214" end="00:36:46.716" style="s2">Maybe.</p>
+<p begin="00:36:44.416" end="00:36:48.516" style="s2">My landlord.</p>
+<p begin="00:36:46.716" end="00:36:49.716" style="s2">&gt;&gt; Buzz Kowalczyk,</p>
+<p begin="00:36:48.516" end="00:36:51.216" style="s2">witness.</p>
+<p begin="00:36:49.716" end="00:36:53.916" style="s2">Also hungry.</p>
+<p begin="00:36:51.216" end="00:36:55.516" style="s2">Is there a sandwich tray?</p>
+<p begin="00:36:53.916" end="00:36:58.510" style="s2">&gt;&gt; 2011,</p>
+<p begin="00:36:55.516" end="00:36:59.416" style="s2">you won the coin toss.</p>
+<p begin="00:36:58.510" end="00:37:01.616" style="s2">[laughter]</p>
+<p begin="00:36:59.416" end="00:37:03.216" style="s2">Dolores Finch.</p>
+<p begin="00:37:01.616" end="00:37:05.816" style="s2">I should have known this deal was too</p>
+<p begin="00:37:03.216" end="00:37:05.816" style="s2">quiet.</p>
+<p begin="00:37:15.216" end="00:37:19.216" style="s2">&gt;&gt; My grandfather left me this toolbox and</p>
+<p begin="00:37:17.316" end="00:37:21.016" style="s2">all its contents.</p>
+<p begin="00:37:19.216" end="00:37:24.016" style="s2">My brother and sister laughed. It was</p>
+<p begin="00:37:21.016" end="00:37:24.016" style="s2">trash, they said.</p>
+<p begin="00:37:34.016" end="00:37:39.216" style="s2">&gt;&gt; Warranty deed recorded held personally.</p>
+<p begin="00:37:36.916" end="00:37:42.916" style="s2">A lease to the company for $1 a year</p>
+<p begin="00:37:39.216" end="00:37:42.916" style="s2">ending at his death last Tuesday.</p>
+<p begin="00:37:52.116" end="00:37:56.816" style="s2">&gt;&gt; You told my teen this was a family</p>
+<p begin="00:37:53.916" end="00:37:56.816" style="s2">paperwork matter.</p>
+<p begin="00:38:06.316" end="00:38:10.516" style="s2">&gt;&gt; It is. We&#39;re contesting the will.</p>
+<p begin="00:38:08.596" end="00:38:12.716" style="s2">[music] Grandpa was confused. She</p>
+<p begin="00:38:10.516" end="00:38:15.016" style="s2">manipulated him. The land will come back</p>
+<p begin="00:38:12.716" end="00:38:17.116" style="s2">to the family.</p>
+<p begin="00:38:15.016" end="00:38:19.076" style="s2">&gt;&gt; The will signing recorded.</p>
+<p begin="00:38:17.116" end="00:38:20.716" style="s2">Two capacity letters from his doctors.</p>
+<p begin="00:38:19.076" end="00:38:22.816" style="s2">[music] And as of 9:00 this morning,</p>
+<p begin="00:38:20.716" end="00:38:25.616" style="s2">your lawyer withdrew the contest. He</p>
+<p begin="00:38:22.816" end="00:38:25.616" style="s2">watched the video.</p>
+<p begin="00:38:33.316" end="00:38:36.316" style="s2">&gt;&gt; Miss Whitlock,</p>
+<p begin="00:38:34.816" end="00:38:39.116" style="s2">what did your siblings do when they</p>
+<p begin="00:38:36.316" end="00:38:41.916" style="s2">learned you owned the land?</p>
+<p begin="00:38:39.116" end="00:38:43.716" style="s2">&gt;&gt; They offered me $5,000 for the toolbox.</p>
+<p begin="00:38:41.916" end="00:38:45.816" style="s2">Said it was sentimental.</p>
+<p begin="00:38:43.716" end="00:38:47.017" style="s2">Then 50,000 for the deed.</p>
+<p begin="00:38:45.816" end="00:38:48.217" style="s2">Then they threatened to bury me and</p>
+<p begin="00:38:47.017" end="00:38:49.917" style="s2">lawyers.</p>
+<p begin="00:38:48.217" end="00:38:51.317" style="s2">&gt;&gt; And then he tried to steal it out of her</p>
+<p begin="00:38:49.917" end="00:38:53.217" style="s2">barn.</p>
+<p begin="00:38:51.317" end="00:38:55.756" style="s2">I&#39;ve got video.</p>
+<p begin="00:38:53.217" end="00:38:57.776" style="s2">He tiptoes like a moose.</p>
+<p begin="00:38:55.756" end="00:38:57.776" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:38:59.686" end="00:39:01.706" style="s2">[music]</p>
+<p begin="00:39:06.817" end="00:39:10.917" style="s2">&gt;&gt; So you tried to buy the land out from</p>
+<p begin="00:39:08.317" end="00:39:13.817" style="s2">under your own sister through a toolbox</p>
+<p begin="00:39:10.917" end="00:39:13.817" style="s2">without telling us.</p>
+<p begin="00:39:14.317" end="00:39:18.717" style="s2">I I</p>
+<p begin="00:39:15.317" end="00:39:20.817" style="s2">Anita, it&#39;s not like that.</p>
+<p begin="00:39:18.717" end="00:39:22.617" style="s2">&gt;&gt; It&#39;s exactly like that.</p>
+<p begin="00:39:20.817" end="00:39:25.017" style="s2">My legal team will call it a material</p>
+<p begin="00:39:22.617" end="00:39:27.817" style="s2">misrepresentation. I call it a family I</p>
+<p begin="00:39:25.017" end="00:39:31.017" style="s2">don&#39;t want to do business with.</p>
+<p begin="00:39:27.817" end="00:39:32.817" style="s2">But you, Ms. Whitlock, you I might.</p>
+<p begin="00:39:31.017" end="00:39:35.317" style="s2">Homestead will buy the 22 acres</p>
+<p begin="00:39:32.817" end="00:39:37.717" style="s2">directly, $8 million</p>
+<p begin="00:39:35.317" end="00:39:37.717" style="s2">today.</p>
+<p begin="00:39:45.917" end="00:39:49.217" style="s2">$8 million.</p>
+<p begin="00:39:47.617" end="00:39:51.317" style="s2">Take it.</p>
+<p begin="00:39:49.217" end="00:39:54.217" style="s2">Then the deal goes through.</p>
+<p begin="00:39:51.317" end="00:39:54.217" style="s2">We all get paid.</p>
+<p begin="00:40:13.517" end="00:40:17.817" style="s2">$8 million.</p>
+<p begin="00:40:15.917" end="00:40:20.217" style="s2">And then you build a super store and 80</p>
+<p begin="00:40:17.817" end="00:40:22.217" style="s2">people lose their jobs</p>
+<p begin="00:40:20.217" end="00:40:25.117" style="s2">and Buzz gets a plaque.</p>
+<p begin="00:40:22.217" end="00:40:27.317" style="s2">&gt;&gt; I hate plaques.</p>
+<p begin="00:40:25.117" end="00:40:28.817" style="s2">&gt;&gt; Some would be rehired.</p>
+<p begin="00:40:27.317" end="00:40:31.317" style="s2">Most wouldn&#39;t.</p>
+<p begin="00:40:28.817" end="00:40:34.063" style="s2">I won&#39;t lie to you.</p>
+<p begin="00:40:31.317" end="00:40:34.063" style="s2">&gt;&gt; Thank you for not lying. [music]</p>
+<p begin="00:40:34.117" end="00:40:37.717" style="s2">You&#39;re the first person at this table</p>
+<p begin="00:40:35.617" end="00:40:40.317" style="s2">who hasn&#39;t.</p>
+<p begin="00:40:37.717" end="00:40:41.717" style="s2">&gt;&gt; Ms. Rao, my grandfather left me one rule</p>
+<p begin="00:40:40.317" end="00:40:45.117" style="s2">with this box.</p>
+<p begin="00:40:41.717" end="00:40:45.117" style="s2">You never [music] sell the foundation.</p>
+<p begin="00:40:49.073" end="00:40:51.093" style="s2">&gt;&gt; [music]</p>
+<p begin="00:40:54.618" end="00:40:58.618" style="s2">&gt;&gt; Then there&#39;s no deal.</p>
+<p begin="00:40:56.218" end="00:41:01.618" style="s2">Homestead walks.</p>
+<p begin="00:40:58.618" end="00:41:03.818" style="s2">&gt;&gt; You&#39;ve ruined us. Do you understand?</p>
+<p begin="00:41:01.618" end="00:41:06.218" style="s2">Brent&#39;s leveraged to the eyeballs. Gary</p>
+<p begin="00:41:03.818" end="00:41:08.818" style="s2">will kill me.</p>
+<p begin="00:41:06.218" end="00:41:11.218" style="s2">&gt;&gt; I&#39;m not ruining anyone, Courtney.</p>
+<p begin="00:41:08.818" end="00:41:13.218" style="s2">I came with an offer.</p>
+<p begin="00:41:11.218" end="00:41:14.718" style="s2">Dolores?</p>
+<p begin="00:41:13.218" end="00:41:16.418" style="s2">&gt;&gt; A new lease.</p>
+<p begin="00:41:14.718" end="00:41:17.718" style="s2">The 22 [music] acres to Whitlock</p>
+<p begin="00:41:16.418" end="00:41:22.018" style="s2">Hardware.</p>
+<p begin="00:41:17.718" end="00:41:23.518" style="s2">$1 a year, same as 1961.</p>
+<p begin="00:41:22.018" end="00:41:26.318" style="s2">&gt;&gt; $1?</p>
+<p begin="00:41:23.518" end="00:41:28.818" style="s2">You&#39;d give it back for a dollar?</p>
+<p begin="00:41:26.318" end="00:41:30.718" style="s2">&gt;&gt; With conditions. No sale of the company</p>
+<p begin="00:41:28.818" end="00:41:32.218" style="s2">while the lease stands.</p>
+<p begin="00:41:30.718" end="00:41:34.018" style="s2">No layoffs.</p>
+<p begin="00:41:32.218" end="00:41:35.318" style="s2">And the landlord gets a permanent seat</p>
+<p begin="00:41:34.018" end="00:41:37.018" style="s2">on the board.</p>
+<p begin="00:41:35.318" end="00:41:38.418" style="s2">&gt;&gt; And the first Whitlock clamp comes off</p>
+<p begin="00:41:37.018" end="00:41:39.418" style="s2">your office wall where you hang your</p>
+<p begin="00:41:38.418" end="00:41:42.118" style="s2">coat</p>
+<p begin="00:41:39.418" end="00:41:44.918" style="s2">and goes back in the front window.</p>
+<p begin="00:41:42.118" end="00:41:46.618" style="s2">&gt;&gt; And if we refuse?</p>
+<p begin="00:41:44.918" end="00:41:49.518" style="s2">&gt;&gt; Then the company has 30 days to move</p>
+<p begin="00:41:46.618" end="00:41:52.518" style="s2">12,000 tons of inventory off my land.</p>
+<p begin="00:41:49.518" end="00:41:54.118" style="s2">Good luck finding [music] a forklift.</p>
+<p begin="00:41:52.518" end="00:41:57.718" style="s2">&gt;&gt; I&#39;d sign, dear.</p>
+<p begin="00:41:54.118" end="00:41:57.718" style="s2">The dirt doesn&#39;t negotiate.</p>
+<p begin="00:42:07.018" end="00:42:11.118" style="s2">&gt;&gt; I&#39;ll sign.</p>
+<p begin="00:42:09.318" end="00:42:13.318" style="s2">She called me nine times when Grandpa</p>
+<p begin="00:42:11.118" end="00:42:15.818" style="s2">was dying, [music] Courtney.</p>
+<p begin="00:42:13.318" end="00:42:18.318" style="s2">I didn&#39;t pick up once.</p>
+<p begin="00:42:15.818" end="00:42:18.318" style="s2">I &#39;m signing.</p>
+<p begin="00:42:37.518" end="00:42:40.718" style="s2">&gt;&gt; Without that lease, your company is</p>
+<p begin="00:42:39.318" end="00:42:42.218" style="s2">homeless.</p>
+<p begin="00:42:40.718" end="00:42:44.018" style="s2">Without my deal,</p>
+<p begin="00:42:42.218" end="00:42:46.318" style="s2">your shares are worth what the stores</p>
+<p begin="00:42:44.018" end="00:42:46.318" style="s2">earn.</p>
+<p begin="00:42:55.420" end="00:42:58.820" style="s2">&gt;&gt; Fine.</p>
+<p begin="00:42:56.520" end="00:43:00.820" style="s2">$1.</p>
+<p begin="00:42:58.820" end="00:43:02.920" style="s2">First year&#39;s rent</p>
+<p begin="00:43:00.820" end="00:43:05.520" style="s2">paid in full.</p>
+<p begin="00:43:02.920" end="00:43:07.934" style="s2">&gt;&gt; Somebody get me that sandwich.</p>
+<p begin="00:43:05.520" end="00:43:09.820" style="s2">I&#39;m celebrating.</p>
+<p begin="00:43:07.934" end="00:43:12.220" style="s2">[laughter]</p>
+<p begin="00:43:09.820" end="00:43:12.220" style="s2">Uh.</p>
+<p begin="00:43:29.720" end="00:43:35.120" style="s2">&gt;&gt; Miss Whitlock, if you ever want to grow</p>
+<p begin="00:43:31.420" end="00:43:36.320" style="s2">those stores, not sell them, call me.</p>
+<p begin="00:43:35.120" end="00:43:38.720" style="s2">Homestead [music] could use a partner</p>
+<p begin="00:43:36.320" end="00:43:41.220" style="s2">who reads to the bottom.</p>
+<p begin="00:43:38.720" end="00:43:43.720" style="s2">I&#39;ll measure twice.</p>
+<p begin="00:43:41.220" end="00:43:47.420" style="s2">Rematch? Best of three?</p>
+<p begin="00:43:43.720" end="00:43:47.420" style="s2">Not in this lifetime, Dolores.</p>
+<p begin="00:43:55.095" end="00:43:57.115" style="s2">&gt;&gt; [music]</p>
+<p begin="00:44:06.820" end="00:44:10.120" style="s2">&gt;&gt; I&#39;m going to lose the lake house.</p>
+<p begin="00:44:10.920" end="00:44:15.420" style="s2">Probably the boat.</p>
+<p begin="00:44:13.120" end="00:44:16.720" style="s2">&gt;&gt; Probably.</p>
+<p begin="00:44:15.420" end="00:44:18.720" style="s2">&gt;&gt; You&#39;re not even going to pretend to be</p>
+<p begin="00:44:16.720" end="00:44:20.920" style="s2">sorry?</p>
+<p begin="00:44:18.720" end="00:44:23.420" style="s2">&gt;&gt; I&#39;m sorry you&#39;re losing them.</p>
+<p begin="00:44:20.920" end="00:44:25.520" style="s2">I&#39;m not sorry you&#39;re keeping the store.</p>
+<p begin="00:44:23.420" end="00:44:26.920" style="s2">There&#39;s a difference.</p>
+<p begin="00:44:25.520" end="00:44:29.320" style="s2">&gt;&gt; He really left you everything that</p>
+<p begin="00:44:26.920" end="00:44:29.320" style="s2">mattered</p>
+<p begin="00:44:29.620" end="00:44:35.220" style="s2">in a box I called trash.</p>
+<p begin="00:44:33.120" end="00:44:37.420" style="s2">&gt;&gt; He left me a job.</p>
+<p begin="00:44:35.220" end="00:44:41.320" style="s2">That&#39;s different, [music] too.</p>
+<p begin="00:44:37.420" end="00:44:43.120" style="s2">&gt;&gt; Whitlocks, store opens at 7 tomorrow.</p>
+<p begin="00:44:41.320" end="00:44:45.120" style="s2">Counter shift.</p>
+<p begin="00:44:43.120" end="00:44:47.420" style="s2">Both of you.</p>
+<p begin="00:44:45.120" end="00:44:47.420" style="s2">&gt;&gt; Me?</p>
+<p begin="00:45:05.836" end="00:45:07.856" style="s2">&gt;&gt; [applause]</p>
+<p begin="00:45:16.521" end="00:45:19.721" style="s2">&gt;&gt; Let the tool do the work.</p>
+<p begin="00:45:19.921" end="00:45:23.521" style="s2">Long strokes.</p>
+<p begin="00:45:21.721" end="00:45:24.421" style="s2">Measure twice.</p>
+<p begin="00:45:23.521" end="00:45:29.121" style="s2">&gt;&gt; [music]</p>
+<p begin="00:45:24.421" end="00:45:30.521" style="s2">&gt;&gt; Rookie, customer at register two.</p>
+<p begin="00:45:29.121" end="00:45:33.321" style="s2">Coming, Buzz.</p>
+<p begin="00:45:30.521" end="00:45:33.321" style="s2">Where&#39;s register two?</p>
+<p begin="00:45:34.221" end="00:45:37.931" style="s2">There&#39;s only one register, rookie.</p>
+<p begin="00:45:36.521" end="00:45:39.951" style="s2">I&#39;m testing you.</p>
+<p begin="00:45:37.931" end="00:45:39.951" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:45:41.121" end="00:45:47.021" style="s2">&gt;&gt; Three months and I still fall for it.</p>
+<p begin="00:45:45.021" end="00:45:51.221" style="s2">&gt;&gt; That&#39;s 42.50.</p>
+<p begin="00:45:47.021" end="00:45:51.221" style="s2">Rosa mixed it. It&#39;ll match perfectly.</p>
+<p begin="00:45:51.321" end="00:45:54.721" style="s2">&gt;&gt; Not bad.</p>
+<p begin="00:45:52.721" end="00:45:56.521" style="s2">Your grandpa took four months to learn</p>
+<p begin="00:45:54.721" end="00:45:58.236" style="s2">the the register.</p>
+<p begin="00:45:56.521" end="00:45:59.121" style="s2">You took three. [music]</p>
+<p begin="00:45:58.236" end="00:46:01.021" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:45:59.121" end="00:46:02.821" style="s2">&gt;&gt; Really?</p>
+<p begin="00:46:01.021" end="00:46:05.521" style="s2">&gt;&gt; No.</p>
+<p begin="00:46:02.821" end="00:46:08.621" style="s2">[bell] He learned in a day.</p>
+<p begin="00:46:05.521" end="00:46:08.621" style="s2">But you needed a win.</p>
+<p begin="00:46:08.716" end="00:46:10.736" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:46:13.621" end="00:46:19.121" style="s2">&gt;&gt; Board papers, madam landlord.</p>
+<p begin="00:46:16.221" end="00:46:21.621" style="s2">Quarterly numbers.</p>
+<p begin="00:46:19.121" end="00:46:24.621" style="s2">&gt;&gt; Good or bad?</p>
+<p begin="00:46:21.621" end="00:46:28.321" style="s2">&gt;&gt; Up 11%. Turns out people hardware store</p>
+<p begin="00:46:24.621" end="00:46:28.321" style="s2">where somebody knows what a hinge is.</p>
+<p begin="00:46:28.367" end="00:46:30.387" style="s2">[bell and music]</p>
+<p begin="00:46:32.952" end="00:46:34.972" style="s2">[music]</p>
+<p begin="00:46:35.572" end="00:46:37.921" style="s2">[bell]</p>
+<p begin="00:46:36.227" end="00:46:39.621" style="s2">[applause]</p>
+<p begin="00:46:37.921" end="00:46:41.721" style="s2">And Anita Rao called. She wants</p>
+<p begin="00:46:39.621" end="00:46:44.421" style="s2">Homestead to carry the Whitlock clamp</p>
+<p begin="00:46:41.721" end="00:46:44.421" style="s2">nationally.</p>
+<p begin="00:46:44.521" end="00:46:49.521" style="s2">&gt;&gt; Grandpa&#39;s clamp</p>
+<p begin="00:46:46.221" end="00:46:51.421" style="s2">in every store in the country.</p>
+<p begin="00:46:49.521" end="00:46:53.521" style="s2">&gt;&gt; Amos,</p>
+<p begin="00:46:51.421" end="00:46:56.921" style="s2">you hear that? [applause] Your coat</p>
+<p begin="00:46:53.521" end="00:46:56.921" style="s2">hook&#39;s going national.</p>
+<p begin="00:46:57.842" end="00:46:59.862" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:47:06.723" end="00:47:09.023" style="s2">&gt;&gt; Courtney.</p>
+<p begin="00:47:08.322" end="00:47:10.622" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:47:09.023" end="00:47:12.223" style="s2">&gt;&gt; I sold my shares [music] to the employee</p>
+<p begin="00:47:10.622" end="00:47:15.023" style="s2">fund.</p>
+<p begin="00:47:12.223" end="00:47:16.223" style="s2">Gary and I are separating.</p>
+<p begin="00:47:15.023" end="00:47:18.622" style="s2">I&#39;m renting an apartment above the</p>
+<p begin="00:47:16.223" end="00:47:18.622" style="s2">bakery.</p>
+<p begin="00:47:27.323" end="00:47:32.622" style="s2">The apartment has a broken cabinet door.</p>
+<p begin="00:47:30.223" end="00:47:35.823" style="s2">I can&#39;t fix [music] it myself.</p>
+<p begin="00:47:32.622" end="00:47:35.823" style="s2">I didn&#39;t know who else to ask.</p>
+<p begin="00:47:36.487" end="00:47:38.507" style="s2">[bell]</p>
+<p begin="00:47:56.023" end="00:47:58.523" style="s2">Another one?</p>
+<p begin="00:47:59.223" end="00:48:02.622" style="s2">Grandpa had two. This was his spare.</p>
+<p begin="00:48:01.922" end="00:48:05.622" style="s2">Hammer, [music]</p>
+<p begin="00:48:02.622" end="00:48:08.023" style="s2">level, screwdrivers, no false bottom. I</p>
+<p begin="00:48:05.622" end="00:48:08.023" style="s2">checked.</p>
+<p begin="00:48:17.723" end="00:48:20.922" style="s2">&gt;&gt; I called yours trash.</p>
+<p begin="00:48:21.622" end="00:48:24.622" style="s2">&gt;&gt; You did.</p>
+<p begin="00:48:23.023" end="00:48:27.523" style="s2">Now you own one.</p>
+<p begin="00:48:24.622" end="00:48:28.922" style="s2">Every Whitlock should.</p>
+<p begin="00:48:27.523" end="00:48:31.922" style="s2">&gt;&gt; I don&#39;t even know which end of a</p>
+<p begin="00:48:28.922" end="00:48:34.323" style="s2">screwdriver to hold.</p>
+<p begin="00:48:31.922" end="00:48:37.922" style="s2">&gt;&gt; Saturday [music] class, 10:00 front</p>
+<p begin="00:48:34.323" end="00:48:37.922" style="s2">window. Brent&#39;s in it, too.</p>
+<p begin="00:48:38.122" end="00:48:41.988" style="s2">&gt;&gt; I&#39;m terrible.</p>
+<p begin="00:48:39.922" end="00:48:44.008" style="s2">&gt;&gt; You&#39;ll look great next to me.</p>
+<p begin="00:48:41.988" end="00:48:44.008" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:48:47.883" end="00:48:51.213" style="s2">[bell]</p>
+<p begin="00:48:49.193" end="00:48:51.213" style="s2">[music]</p>
+<p begin="00:48:54.023" end="00:48:58.622" style="s2">&gt;&gt; And a counter shift.</p>
+<p begin="00:48:55.922" end="00:49:00.422" style="s2">Rule since 1961.</p>
+<p begin="00:48:58.622" end="00:49:03.424" style="s2">No exceptions.</p>
+<p begin="00:49:00.422" end="00:49:05.724" style="s2">Not even for former CFOs.</p>
+<p begin="00:49:03.424" end="00:49:08.188" style="s2">&gt;&gt; When?</p>
+<p begin="00:49:05.724" end="00:49:10.208" style="s2">&gt;&gt; Right now. Register two.</p>
+<p begin="00:49:08.188" end="00:49:10.208" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:49:12.774" end="00:49:17.824" style="s2">[laughter]</p>
+<p begin="00:49:14.424" end="00:49:17.824" style="s2">&gt;&gt; There&#39;s no register two.</p>
+<p begin="00:49:19.979" end="00:49:21.999" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:49:22.224" end="00:49:25.624" style="s2">&gt;&gt; Your grandfather would bill me for this</p>
+<p begin="00:49:24.124" end="00:49:28.494" style="s2">moment, Nora.</p>
+<p begin="00:49:25.624" end="00:49:30.514" style="s2">It&#39;s priceless.</p>
+<p begin="00:49:28.494" end="00:49:30.514" style="s2">[snorts]</p>
+<p begin="00:49:38.024" end="00:49:41.124" style="s2">You never sell the foundation. You fix</p>
+<p begin="00:49:40.324" end="00:49:43.724" style="s2">it.</p>
+<p begin="00:49:41.124" end="00:49:43.724" style="s2">Right, Grandpa?</p>
+<p begin="00:49:44.214" end="00:49:46.234" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:49:52.074" end="00:49:56.524" style="s2">[music and applause]</p>
+<p begin="00:49:53.224" end="00:49:59.224" style="s2">&gt;&gt; Whitlocks, all three of you.</p>
+<p begin="00:49:56.524" end="00:49:59.224" style="s2">Customers.</p>
+<p begin="00:50:01.244" end="00:50:04.824" style="s2">[laughter]</p>
+<p begin="00:50:02.124" end="00:50:06.484" style="s2">You take hinges.</p>
+<p begin="00:50:04.824" end="00:50:08.504" style="s2">&gt;&gt; What&#39;s a hinge?</p>
+<p begin="00:50:06.484" end="00:50:08.504" style="s2">&gt;&gt; [laughter]</p>
+<p begin="00:50:09.104" end="00:50:11.124" style="s2">[bell]</p>
+<p begin="00:50:13.689" end="00:50:15.709" style="s2">[music]</p>
+<p begin="00:50:18.124" end="00:50:22.324" style="s2">&gt;&gt; All right, everybody. Measure twice, cut</p>
+<p begin="00:50:20.924" end="00:50:23.924" style="s2">once.</p>
+<p begin="00:50:22.324" end="00:50:26.724" style="s2">And never measure [music] your worth by</p>
+<p begin="00:50:23.924" end="00:50:31.124" style="s2">somebody else&#39;s ruler.</p>
+<p begin="00:50:26.724" end="00:50:31.124" style="s2">&gt;&gt; Sawdust gets in everything.</p>
+<p begin="00:50:31.374" end="00:50:33.394" style="s2">&gt;&gt; [bell]</p>
+<p begin="00:50:35.305" end="00:50:37.325" style="s2">[music]</p>
+</div>
+</body>
+</tt>

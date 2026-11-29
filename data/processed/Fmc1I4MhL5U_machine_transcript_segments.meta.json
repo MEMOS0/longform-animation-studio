@@ -1,0 +1,13 @@
+{
+  "video_id": "Fmc1I4MhL5U",
+  "source_media": "C:\\Users\\Administrator\\evidence_tmp\\media_queue\\Fmc1I4MhL5U.mp4",
+  "output": "data\\processed\\Fmc1I4MhL5U_machine_transcript_segments.jsonl",
+  "model": "base.en",
+  "beam_size": 1,
+  "segment_count": 96,
+  "language": "en",
+  "language_probability": 1,
+  "duration_seconds": 1367.3070625,
+  "elapsed_seconds": 234.685,
+  "evidence_warning": "Machine-assisted audio transcription; not independently verified verbatim."
+}

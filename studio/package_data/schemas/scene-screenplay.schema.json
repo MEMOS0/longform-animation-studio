@@ -42,6 +42,9 @@
     "subtext": {
       "type": "string"
     },
+    "meaning_carrier": {
+      "type": "object"
+    },
     "visual_action": {
       "type": "object",
       "required": [
@@ -58,6 +61,9 @@
         },
         "vertical_composition": {
           "type": "string"
+        },
+        "lighting_color_design": {
+          "type": "object"
         },
         "final_image": {
           "type": "string"
@@ -186,6 +192,9 @@
       "items": {
         "type": "string"
       }
+    },
+    "character_psychology": {
+      "type": "object"
     }
   }
 }

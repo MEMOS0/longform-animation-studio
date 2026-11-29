@@ -1,0 +1,51 @@
+{
+  "video_id": "hePvxjegpL0",
+  "probe": {
+    "duration": 652.202086,
+    "size": 46043268,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\hePvxjegpL0\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\hePvxjegpL0\\contact_sheets\\contact_001.jpg"
+  ],
+  "seconds_indexed": 652,
+  "shot_count": 21,
+  "shot_length_mean_seconds": 31.047619047619047,
+  "shot_length_median_seconds": 18.0,
+  "shot_length_p90_seconds": 88.0,
+  "visual_motion_mean": 0.1324808791056961,
+  "visual_brightness_mean": 0.23522957376107298,
+  "dialogue_cues": 197,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 55.96,
+      "text": "40,000 Imperial soldiers are marching"
+    },
+    "first_power_or_identity_language": {
+      "time": 2.84,
+      "text": "kingdom stood on the edge of"
+    },
+    "first_care_or_belonging_language": {
+      "time": 8.64,
+      "text": "army could save them. But when hope was"
+    },
+    "dialogue_words_per_minute": [
+      110,
+      90,
+      85,
+      101,
+      96,
+      57,
+      26,
+      74,
+      76,
+      133,
+      111
+    ],
+    "cue_count": 197
+  }
+}

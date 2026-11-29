@@ -16,6 +16,7 @@ from .storyboard_production import export_manifest
 from .premise_generator import generate_and_write
 from .screenplay_renderer import write_screenplay
 from .storyboard_seed import write_seed_boards
+from .handoff_package_integrity import evaluate_handoff_package
 from .youtube_archive import collect
 
 
@@ -91,6 +92,11 @@ def main() -> None:
     seed_p.add_argument("--scenes", required=True)
     seed_p.add_argument("--output-dir", required=True)
 
+    handoff_p = sub.add_parser("audit-handoff")
+    handoff_p.add_argument("--package-root", required=True)
+    handoff_p.add_argument("--premise-id", required=True)
+    handoff_p.add_argument("--output", default="")
+
     post_p = sub.add_parser("release-postmortem")
     post_p.add_argument("--release", required=True, help="release metadata JSON with video_id,title,views,age_days")
     post_p.add_argument("--preproduction", default="")
@@ -141,6 +147,13 @@ def main() -> None:
     elif args.command == "seed-storyboards":
         result = write_seed_boards(Path(args.scenes), Path(args.output_dir))
         print(json.dumps({"output_dir": args.output_dir, "scene_count": result["scene_count"], "shot_count": sum(row["shot_count"] for row in result["boards"])}, indent=2))
+    elif args.command == "audit-handoff":
+        result = evaluate_handoff_package(Path(args.package_root), args.premise_id)
+        if args.output:
+            output = Path(args.output)
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(json.dumps({"score_0_to_1": result["score_0_to_1"], "warnings": result["warnings"]}, indent=2))
     elif args.command == "release-postmortem":
         release = json.loads(Path(args.release).read_text(encoding="utf-8"))
         pre = json.loads(Path(args.preproduction).read_text(encoding="utf-8")) if args.preproduction else None

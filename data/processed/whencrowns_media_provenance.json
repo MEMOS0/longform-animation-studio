@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-11-29T11:38:00Z",
+  "channel": "When Crowns Bleed",
+  "channel_id": "UCtuyCI2Yp0OKjSeVD7qzHCg",
+  "videos": [
+    "7FuiN9rr4qM",
+    "bT61W66PS7c",
+    "hqlQQcv2fVE"
+  ],
+  "access_method": "Public YouTube videos were downloaded locally through yt-dlp using browser-session cookies exported through CDP. No cookie or credential values are committed. Full videos remain outside the repository; committed artifacts are derived evidence only.",
+  "caption_provenance": "7FuiN9rr4qM and bT61W66PS7c use original YouTube VTT caption tracks stored with .en.ttml filenames; the package classifier was patched to parse VTT content in those files. hqlQQcv2fVE exposed no requested subtitle track, so small.en machine transcription was used when available and sampled audio review was used to corroborate key lines.",
+  "evidence_limits": "Contact sheets are sampled full-runtime visual inspection, not continuous frame-by-frame annotation. Machine transcription is not independently verified verbatim. Public views are discovery evidence only, not CTR/retention proof.",
+  "package_note": "The three analyzed videos are compressed serialized cinematic-universe installments/prequels of roughly 37-39 minutes, not standalone 60-120 minute features. Episode position, playlist entry effects, and serial continuity are major discovery confounds."
+}

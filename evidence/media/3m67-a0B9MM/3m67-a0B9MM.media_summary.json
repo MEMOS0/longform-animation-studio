@@ -1,0 +1,50 @@
+{
+  "video_id": "3m67-a0B9MM",
+  "probe": {
+    "duration": 760.035556,
+    "size": 44657487,
+    "width": 480,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\3m67-a0B9MM\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\3m67-a0B9MM\\contact_sheets\\contact_001.jpg"
+  ],
+  "seconds_indexed": 760,
+  "shot_count": 24,
+  "shot_length_mean_seconds": 31.666666666666668,
+  "shot_length_median_seconds": 19.0,
+  "shot_length_p90_seconds": 73.19999999999999,
+  "visual_motion_mean": 0.10467726586288527,
+  "visual_brightness_mean": 0.18805290706401037,
+  "dialogue_cues": 94,
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 252.194,
+      "text": "By the gods."
+    },
+    "first_care_or_belonging_language": {
+      "time": 285.494,
+      "text": "This key, it belonged to my family."
+    },
+    "dialogue_words_per_minute": [
+      28,
+      44,
+      41,
+      33,
+      25,
+      41,
+      25,
+      28,
+      16,
+      19,
+      7,
+      39,
+      20
+    ],
+    "cue_count": 94
+  }
+}

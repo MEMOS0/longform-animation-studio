@@ -1,0 +1,59 @@
+{
+  "video_id": "LERWEsVkh80",
+  "probe": {
+    "duration": 1058.969252,
+    "size": 40831495,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\LERWEsVkh80\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\LERWEsVkh80\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\LERWEsVkh80\\contact_sheets\\contact_002.jpg"
+  ],
+  "seconds_indexed": 1059,
+  "shot_count": 33,
+  "shot_length_mean_seconds": 32.09090909090909,
+  "shot_length_median_seconds": 21.0,
+  "shot_length_p90_seconds": 92.6,
+  "visual_motion_mean": 0.09944878169929044,
+  "visual_brightness_mean": 0.34352267647339724,
+  "dialogue_cues": 352,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 256.594,
+      "text": "to wiping old ladies."
+    },
+    "first_power_or_identity_language": {
+      "time": 124.292,
+      "text": "I'm asking for another reason."
+    },
+    "first_care_or_belonging_language": {
+      "time": 43.0,
+      "text": "but I'll care for this family."
+    },
+    "dialogue_words_per_minute": [
+      86,
+      90,
+      97,
+      93,
+      89,
+      91,
+      79,
+      91,
+      100,
+      64,
+      80,
+      95,
+      97,
+      102,
+      95,
+      74,
+      106,
+      46
+    ],
+    "cue_count": 352
+  }
+}

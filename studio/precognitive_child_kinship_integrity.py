@@ -12,9 +12,19 @@ def _text(v:Any)->str:
 def evaluate_precognitive_child_kinship_integrity(premise:dict[str,Any],architecture:dict[str,Any],scenes:list[dict[str,Any]])->dict[str,Any]:
     full='\n'.join([_text(premise),_text(architecture),_text(scenes)]).lower()
     child=bool(re.search(r'\b(?:child|daughter|girl|six-year-old|6-year-old|kid)\b',full))
-    precog=bool(re.search(r'death countdown|countdown|predict\w*[^.\n]{0,50}death|saw it|vision|flash of it|about to die|get hurt',full))
+    precog=bool(re.search(r'death countdown|countdown|predict\w*[^.\n]{0,50}death|saw it|\bvisions?\b|flash of it|about to die|get hurt',full))
     kinship=bool(re.search(r'real dad|father|paternity|dna|kinship|parent|family',full))
     if not(child and precog and kinship):return {'applies':False,'score_0_to_1':1.0,'warnings':[],'checks':{}}
+    opening_parts=[]
+    if isinstance(premise,dict):
+        opening_parts.extend(_text(premise.get(key)).lower() for key in ('opening_event','opening','hook','inciting_incident','first_minute','first_60_seconds') if premise.get(key) is not None)
+    if isinstance(architecture,dict) and isinstance(architecture.get('sequences'),list) and architecture['sequences']:
+        count=max(1,(len(architecture['sequences'])+2)//3)
+        opening_parts.extend(_text(x).lower() for x in architecture['sequences'][:count])
+    if scenes:
+        count=max(1,(len(scenes)+2)//3)
+        opening_parts.extend(_text(x).lower() for x in scenes[:count])
+    opening='\n'.join(opening_parts) or _text(premise).lower() or full[:max(1,len(full)//3)]
     ending_parts=[]
     if isinstance(architecture,dict):
         for k,v in architecture.items():
@@ -23,7 +33,7 @@ def evaluate_precognitive_child_kinship_integrity(premise:dict[str,Any],architec
         if isinstance(seq,list) and seq:ending_parts.append(_text(seq[-1]).lower())
     arch=_text(architecture).lower();end='\n'.join(ending_parts+([_text(scenes[-1]).lower()] if scenes else [])) or (arch[-max(1,len(arch)//3):] if arch else '')
     checks={
-      'precognition_opens_with_concrete_countdown_and_preventable_harm':bool(re.search(r'three,? two,? one|countdown|only have .*minute|about to die|going to die|explosion|shot',full)),
+      'precognition_opens_with_concrete_countdown_and_preventable_harm':bool(re.search(r'three,? two,? one|countdown|only have .*minute|about to die|going to die|explosion|shot',opening)),
       'child_has_independent_quest_and_social_vulnerability':bool(re.search(r'find my dad|looking for (?:my )?(?:dad|father)|foster home|ran away|orphan|no family|stray',full)),
       'power_has_cost_instability_or_uncertainty':bool(re.search(r'unstable|temporary rebound|can.?t test|don.?t know|no more using|gone|normal now|risk yourself|dizzy',full)),
       'kinship_is_contested_through_tamperable_procedure_notinstant_acceptance':bool(re.search(r'dna|paternity|lab|report|tamper|0%|valid blood evidence|test will be redone',full)),
