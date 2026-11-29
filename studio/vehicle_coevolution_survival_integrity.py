@@ -26,13 +26,15 @@ def evaluate_vehicle_coevolution_survival_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     vehicle = bool(re.search(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full))
     strong_progression = bool(re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|mobile fortress|vehicle symbiosis", full))
-    vehicle_terms = r"(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle)"
+    vehicle_terms = r"(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)"
     vehicle_leveling = False
+    direct_level_patterns = [
+        rf"\b{vehicle_terms}\s+(?:slowly|quickly|eventually)?\s*levels?\s+up\b",
+        rf"\b{vehicle_terms}\s+(?:is|was|reaches?|hits?|gains?|unlocks?|upgrades?|evolves?)\s+(?:at\s+|to\s+|another\s+|a\s+)?levels?\b",
+        rf"\blevels?\s+\d+\s+{vehicle_terms}\b",
+    ]
     for sentence in re.split(r"(?<=[.!?])\s+|\n+", full):
-        if re.search(
-            rf"\b{vehicle_terms}\b[^.!?]{{0,40}}\b(?:is|was|reaches?|hits?|gains?|unlocks?|upgrades?|evolves?)\b[^.!?]{{0,30}}\blevels?\b|\blevels?\s+\d+\s+{vehicle_terms}\b|\b{vehicle_terms}\s+levels?\s+up\b",
-            sentence,
-        ):
+        if any(re.search(pattern, sentence) for pattern in direct_level_patterns):
             vehicle_leveling = True
             break
     progression = strong_progression or vehicle_leveling

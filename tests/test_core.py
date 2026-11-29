@@ -8431,3 +8431,29 @@ def test_mutual_protection_hidden_kin_integrity():
     assert out['applies'] is True
     assert out['score_0_to_1'] < 0.65
     assert ev({'logline':'A baker returns to his village.'},{},[])['applies'] is False
+
+
+def test_review_round_structural_vehicle_consent_and_hidden_kin_regressions():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as vehicle
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as incapacity
+    from studio.mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity as kin
+    water={'logline':'A family uses a van during flood survival.','middle':'The van is packed while the water level reaches level 2.','ending':'They survive.'}
+    assert vehicle(water,{},[])['applies'] is False
+    hover={'logline':'A survival hoverboard becomes the crew mobile shelter.','middle':'The hoverboard levels up as they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(hover,{},[])['applies'] is True
+    slow={'logline':'A survival van becomes the crew mobile shelter.','middle':'The van slowly levels up as they cross the wasteland.','ending':'They survive.'}
+    assert vehicle(slow,{},[])['applies'] is True
+    base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30)
+    prohibition=base+'She uses his body to breed an heir. Never without consent. They wait.'
+    out=incapacity({'logline':prohibition,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+    unrelated=base+'She uses his body to breed an heir. The nurse says stealing medicine is a violation. They move on.'
+    out=incapacity({'logline':unrelated,'ending':'They move.'},{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is False
+    storm={'logline':'Mira secretly protects a creature and returns to a hostile kingdom.','middle':'She saves it.','ending':'She returns home.'}
+    assert kin(storm,{},[])['applies'] is False
+    harem={'logline':'A secretly deadly man comes home to seven non-blood sisters in a chosen family orphanage.','middle':'He protected them once. They become his harem.','ending':'The family harem praises him as he leaves for revenge.'}
+    out=kin(harem,{},[])
+    assert out['applies'] is True
+    assert out['checks']['sibling_or_nonblood_tease_does_not_become_harem_reward'] is False
+    assert out['checks']['protection_is_reciprocal_not_one_way_rescue'] is False

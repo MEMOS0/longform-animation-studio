@@ -25,7 +25,7 @@ def evaluate_mutual_protection_hidden_kin_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
 
     hidden_power = bool(re.search(r"hidden identity|secretly|true head|deadliest|warden|assassin|mafia|ghost|killer|war god|bodyguard|undercover|no one knows", full))
-    chosen_kin = bool(re.search(r"chosen family|not related by blood|non-blood|orphanage|children's home|sisters?|brothers?|siblings?|found family|family", full))
+    chosen_kin = bool(re.search(r"chosen family|not related by blood|non-blood|orphanage|children's home|found family|seven sisters|sibling network|non-blood sisters?|non-blood brothers?", full))
     mutual_protection = bool(re.search(r"protect|protecting|care|take care|defend|save|home|shelter|guard", full))
     return_home = bool(re.search(r"return|comes? home|came home|home at last|back home|reunited|missing .*years?|vanished .*years?", full))
     if not (hidden_power and chosen_kin and mutual_protection and return_home):
@@ -45,11 +45,17 @@ def evaluate_mutual_protection_hidden_kin_integrity(
         "ordinary_home_or_care_object_makes_protection_material": bool(re.search(r"orphanage|children's home|family home|land|demolish|excavator|hospital|school|workplace|home|shelter", full)),
         "kinship_is_built_from_shared_childhood_or_material_care_not_blood alone": bool(re.search(r"not related by blood|non-blood|grew up|childhood|carried me|took care|children's home|orphanage|real sisters|family", full)),
         "kinship_network_has_differentiated_competencies": bool(re.search(r"ceo|doctor|hospital|streamer|concert|assassin|bodyguard|soldier|engineer|hacker|lawyer|chef|sisters? .*(?:each|seven)|roles?", full)),
-        "protection_is_reciprocal_not_one_way_rescue": bool(re.search(r"they protected him|he protected them|our turn to take care|i protect|protecting you|protect scarlett|protect ethan|mutual|we're a family", full)),
+        "protection_is_reciprocal_not_one_way_rescue": bool(
+            re.search(r"mutual|our turn to take care|protecting you is never an act", full)
+            or (
+                re.search(r"(?:sisters?|brothers?|family|they)[^.!?]{0,40}(?:protect|care|take care|defend)[^.!?]{0,25}(?:him|her|ethan|protagonist)", full)
+                and re.search(r"(?:he|she|protagonist|ethan)[^.!?]{0,40}(?:protect|care|take care|defend)[^.!?]{0,25}(?:them|sisters?|brothers?|family)", full)
+            )
+        ),
         "protagonist_accepts_care_or_dependence": bool(re.search(r"take care of me|our turn to take care|rest|hospital|care for a few days|not allowed to move|let them help|depend", full)),
         "identity_is_revealed_through_objects_testimony_or_reputation_not_exposition alone": bool(re.search(r"birthmark|black card|vip card|warden|ghost|reputation|orders|payment records|footage|evidence|recognized|secret", full)),
         "violence_has_institutional_cost_rules_or_retaliation": bool(re.search(r"assassin organization|bloodwolf|ghost|mafia|syndicate|contract|rules|client|retaliation|consequence|payment records|federal|police", full)),
-        "sibling_or_nonblood_tease_does_not_become_harem_reward": not bool(re.search(r"marry all (?:seven|of) (?:the )?sisters|harem|wives? .*sisters|sexual reward|breed .*sisters", full)) or bool(re.search(r"like my real sisters|never thought .*that way|family|not romantic|reject|refuse", full)),
+        "sibling_or_nonblood_tease_does_not_become_harem_reward": not bool(re.search(r"marry all (?:seven|of) (?:the )?sisters|harem|wives? .*sisters|sexual reward|breed .*sisters", full)) or bool(re.search(r"like my real sisters|never thought .*that way|not romantic|reject|refuse", full)),
         "each_kin_arc_solves_a_concrete threat rather than decorative devotion": bool(re.search(r"contract|smear|scandal|hospital|company crisis|assassin|bloodwolf|orphanage|demolition|blackmail|frame", full)),
         "immediate_family_arc_closes_before_revenge_or_sequel_hook": bool(re.search(r"free|safe|home|never leaving again|in the past|protected|eliminated|ordinary life|together", ending)),
         "revenge_hook_is_tied_to_original_injustice_not_random_escalation": bool(re.search(r"parents .*murdered|family .*murdered|original|15 years ago|truth|paid .*kill|revenge|justice", ending)),
