@@ -9382,3 +9382,24 @@ def test_time_jump_reorientation_accepts_consequence_question_anchor():
     scenes=[{"scene_id":"S01","summary":"start"},{"scene_id":"S02","summary":"Years later in the same village.","edit_hook":{"entry_hook":"after the ruined harvest, the same village well is still empty; what proof will force the council to act before winter?"},"visual_action":{"first_image":"winter light on the damaged well and her older scarred hands"}}]
     r=evaluate_time_jump_reorientation({}, {}, scenes)
     assert r["applies"] is True and r["score_0_to_1"] == 1.0 and not r["warnings"]
+
+
+def test_shot_semantic_coverage_generated_seed_passes():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.storyboard_seed import build_seed_board
+    from studio.shot_semantic_coverage_integrity import evaluate_shot_semantic_coverage
+    premise=generate_premises('creature_economic_melodrama',count=1)[0]
+    scenes=generate_scenes(premise,generate_architecture(premise))
+    boards={s['scene_id']:{'data':build_seed_board(s)} for s in scenes}
+    r=evaluate_shot_semantic_coverage(scenes,boards)
+    assert r['applies'] is True and r['score_0_to_1']>=.8
+
+
+def test_shot_semantic_coverage_flags_dialogue_wall():
+    from studio.shot_semantic_coverage_integrity import evaluate_shot_semantic_coverage
+    scene={'scene_id':'S01','meaning_carrier':{'object_or_space':'blue cup'}}
+    shots=[{'shot_id':str(i),'shot_size':'medium','camera_intent':'static','visual_action':'two people talk','dialogue':'line','director_note':'dialogue'} for i in range(5)]
+    r=evaluate_shot_semantic_coverage([scene],{'S01':{'data':{'shots':shots}}})
+    assert r['score_0_to_1']<.7 and r['warnings']

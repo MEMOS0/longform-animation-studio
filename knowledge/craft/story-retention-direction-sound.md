@@ -261,3 +261,7 @@ Use `creature_civic_reciprocity_integrity` as a transparent warning layer when a
 ### Time-jump audience reorientation
 
 When chronology compresses (`years later`, `next morning`, epilogue, flash-forward), reorient through three simultaneous anchors: concrete place/time/age/light evidence, visible consequence of the prior turn, and a live unresolved dramatic question. Do not treat a caption or exposition line as sufficient orientation. Machine warning layer: `time_jump_reorientation` / `studio/time_jump_reorientation_integrity.py`.
+
+### Semantic shot coverage
+
+Director-seed coverage is not merely a pacing ratio. Dialogue scenes need visible listening/reaction alternatives; decisions need face/behavior proof; meaning-carrier objects need material insert/proof coverage; action/process shots must carry spatial causality; and dialogue must not form an unbroken verbal wall. Machine warning layer: `shot_semantic_coverage` / `studio/shot_semantic_coverage_integrity.py`.

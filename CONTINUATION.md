@@ -1,5 +1,11 @@
 # Continuation checkpoint — current
 
+Latest pushed target after commit: `shot semantic coverage` work; tests `860 passed`. Added `studio/shot_semantic_coverage_integrity.py`, wired into production evaluation, indexed validator, documented skill/craft rule. Next: retry/redirect fresh breakout media access (BingeClip still blocked; do not fake analysis) or deepen production-cost/lane allocation intelligence. Repair branch refs after rotation using latest full SHA.
+
+---
+
+# Continuation checkpoint — current
+
 Latest pushed: `e86329c` — `Add time jump reorientation intelligence`; tests `858 passed`. Completed since BingeClip access block: new `time_jump_reorientation` validator wired/indexed/documented. Next: either find a working video-access path for BingeClip/Fatebound/NENASTUDIO or implement shot-level reaction/insert/proof semantic coverage. Branch refs corrupt after rotation; repair with latest full SHA as before.
 
 ---

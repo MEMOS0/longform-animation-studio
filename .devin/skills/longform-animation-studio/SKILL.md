@@ -1187,3 +1187,7 @@ When a creature fantasy affects civic order (kingdom, village, prisoners, rebell
 ### Time-jump reorientation
 
 After any explicit time jump, require place/time/age/light anchoring, visible prior consequence, and a live unresolved question in the entry image/hook. Use `time_jump_reorientation` as a creative warning layer, not a performance predictor.
+
+### Semantic shot coverage
+
+Check shot function, not only shot length: dialogue requires reaction/listening coverage, decisions require face/behavior proof, meaning-carriers require material insert/proof shots, and verbal walls must be broken by visual causality. Use `shot_semantic_coverage` as advisory craft validation.

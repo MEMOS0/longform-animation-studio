@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 146,
+  "validator_count": 147,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -953,6 +953,14 @@
       "domain": "institution/procedure/economy",
       "docstring": "Shared-resource exploitation integrity checks.",
       "craft_rule": "Shared-resource exploitation works when a concrete home/card/elevator/food system is repeatedly extracted without reciprocity, the protagonist materially controls access or exits, truth is established through records and procedure, consequences carry legal or material weight, and the ending restores secure autonomy or reciprocal use rather than relying on punishment alone."
+    },
+    {
+      "key": "shot_semantic_coverage",
+      "function": "evaluate_shot_semantic_coverage",
+      "module": "studio/shot_semantic_coverage_integrity.py",
+      "domain": "general",
+      "docstring": "Semantic shot-coverage warnings for director-seed storyboards.",
+      "craft_rule": "Coverage is semantic, not just fast: dialogue needs listening/reaction alternatives, decisions need face/behavior proof, objects need material insert coverage, and dialogue must not become an unbroken verbal wall."
     },
     {
       "key": "soul_debt_revenge_cost_integrity",
