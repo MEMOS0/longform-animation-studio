@@ -85,12 +85,12 @@ def classify_video(video_id: str) -> dict[str, Any]:
     if orientation == "portrait" and (terms["microdrama_terms"] or duration >= 45 * 60):
         package_type = "vertical_microdrama_binge_object"
         reasons.append("portrait frame plus explicit short/mini-drama packaging" if terms["microdrama_terms"] else "portrait frame plus long binge-scale runtime")
-    elif terms["season_or_part"]:
-        package_type = "serialized_installment"
-        reasons.append("explicit season/part/episode marker")
     elif terms["compilation_claim"] and duration >= 45 * 60:
         package_type = "claimed_compilation_or_binge_object"
         reasons.append("compilation/full-series language plus long container runtime")
+    elif terms["season_or_part"]:
+        package_type = "serialized_installment"
+        reasons.append("explicit season/part/episode marker")
     elif cues["opening_recap_like"] and duration >= 45 * 60:
         package_type = "probable_serialized_or_compilation_object"
         reasons.append("dense repeated/recap-like opening lines")

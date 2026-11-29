@@ -8135,3 +8135,13 @@ def test_package_format_classifier_unicode_separator_season():
     import tools.classify_package_format as clf
     terms=clf.text_terms('【DUB】Season 2丨Road survival: my broken van evolves')
     assert terms['season_or_part'] is True
+
+
+def test_package_format_classifier_compilation_precedes_episode_chapters(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'Falling for My Boss complete series','description':'Complete series. Episode 1 00:00 Episode 2 10:00','duration':5400}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='claimed_compilation_or_binge_object'
