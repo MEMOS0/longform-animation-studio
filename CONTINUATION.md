@@ -1,5 +1,10 @@
 
 
+## 2026-11-29 review-round sound/cache checkpoint
+
+PR #10 pushed head `af834b0`; tests `886/886`. Latest fixes: strict ranged-chunk cache cleanup, object/scene-specific sonic direction, no post-drop boilerplate when no dynamic transition, relational-drop validation scoped to mixed/action pressure, and removal of plot-contaminating `mission/system status` boilerplate. Continue with fresh breakout evidence or craft deepening; handle any new PR #10 review findings first.
+
+
 ## 2026-11-29 sonic-subject validator checkpoint
 
 PR #10 current pushed head `04548f1`; tests `884/884` passed before commit. The Epicverse qualitative sound evidence is now integrated into production scaffolding: generated scenes carry `sonic_subject`, `vulnerable_audibility`, and `post_dynamic_drop_reframe`; `sound_music_arc` warns when sonic perspective, vulnerable sound, or relational reframing is absent. Review hardening is also in place for Piped fallback: bounded media hosts, error-metadata fallback, stream-specific chunks, stale chunk cleanup, and exception-safe metadata preservation.
