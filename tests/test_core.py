@@ -8520,3 +8520,30 @@ def test_review_round_adjacent_consent_and_vehicle_kin_directionality_regression
     assert vehicle(numbered, {}, [])['applies'] is True
     aligned = {'logline': 'A survival hoverboard is only transport.', 'middle': 'The hoverboard is level with the truck bed while they cross the wasteland.', 'ending': 'They survive.'}
     assert vehicle(aligned, {}, [])['applies'] is False
+
+
+def test_package_format_classifier_full_movie_alone_is_not_compilation(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'An original sci-fi full movie','duration':2900}),encoding='utf8')
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':2900,'width':640,'height':360}}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='standalone_longform_candidate'
+
+
+def test_package_format_classifier_terminal_hook_short_is_fragment(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'They Thought They Were Alone','duration':343}),encoding='utf8')
+    (root/'data/raw/piped/VID.en.ttml').write_text('<tt><body><div><p begin="00:05:20.000" end="00:05:22.000">What\'s inside?</p></div></body></tt>',encoding='utf8')
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':343,'width':640,'height':360}}),encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='serialized_fragment_or_hook'
+    assert out['subtitle_repetition']['terminal_hook_like'] is True

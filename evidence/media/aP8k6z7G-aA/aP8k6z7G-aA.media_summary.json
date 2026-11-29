@@ -1,0 +1,278 @@
+{
+  "video_id": "aP8k6z7G-aA",
+  "probe": {
+    "duration": 342.93551,
+    "size": 28927531,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\aP8k6z7G-aA\\contact_sheets\\contact_000.jpg"
+  ],
+  "seconds_indexed": 343,
+  "shot_count": 12,
+  "shot_length_mean_seconds": 28.583333333333332,
+  "shot_length_median_seconds": 5.0,
+  "shot_length_p90_seconds": 67.40000000000002,
+  "visual_motion_mean": 0.18497226405196096,
+  "visual_brightness_mean": 0.3403862114919692,
+  "dialogue_cues": 69,
+  "terminal_static_segment": {
+    "start_seconds": 340,
+    "duration_seconds": 3,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 343,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.03804633920140459,
+    "p90_histogram_diff": 0.06848341056252827,
+    "brightness_range": 0.04939052276313305,
+    "edge_density_range": 0.011306501924991608,
+    "colorfulness_range": 0.07863355427980423,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 263.12,
+      "text": "Oh my god."
+    },
+    "first_care_or_belonging_language": null,
+    "dialogue_words_per_minute": [
+      44,
+      80,
+      39,
+      34,
+      30,
+      30
+    ],
+    "cue_count": 69
+  },
+  "sound_arc": {
+    "available": true,
+    "dialogue_evidence_available": true,
+    "window_count": 35,
+    "mode_seconds": {
+      "mixed": 100,
+      "dialogue_forward": 130,
+      "action_or_event_dense": 83,
+      "sparse_reconsolidation": 30
+    },
+    "segments": [
+      {
+        "start": 40,
+        "end": 70,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 10.667,
+        "mean_rms": 0.05979,
+        "mean_onsets_per_second": 3.0,
+        "mean_silence_ratio": 0.1747
+      },
+      {
+        "start": 80,
+        "end": 130,
+        "duration_seconds": 50,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 17.8,
+        "mean_rms": 0.04116,
+        "mean_onsets_per_second": 4.68,
+        "mean_silence_ratio": 0.3681
+      },
+      {
+        "start": 140,
+        "end": 160,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 19.0,
+        "mean_rms": 0.05756,
+        "mean_onsets_per_second": 3.55,
+        "mean_silence_ratio": 0.3227
+      },
+      {
+        "start": 170,
+        "end": 190,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.05126,
+        "mean_onsets_per_second": 4.4,
+        "mean_silence_ratio": 0.3898
+      },
+      {
+        "start": 200,
+        "end": 220,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 3.0,
+        "mean_rms": 0.11694,
+        "mean_onsets_per_second": 4.35,
+        "mean_silence_ratio": 0.0128
+      },
+      {
+        "start": 220,
+        "end": 250,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 10.667,
+        "mean_rms": 0.13279,
+        "mean_onsets_per_second": 5.267,
+        "mean_silence_ratio": 0.0138
+      },
+      {
+        "start": 250,
+        "end": 270,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 1.5,
+        "mean_rms": 0.14867,
+        "mean_onsets_per_second": 4.5,
+        "mean_silence_ratio": 0.024
+      }
+    ],
+    "onset_peaks": [
+      {
+        "start": 280,
+        "end": 290,
+        "rms_mean": 0.06263,
+        "onsets_per_second": 7.6,
+        "silence_ratio": 0.2843,
+        "dialogue_word_count": 6,
+        "dialogue_excerpt": "Keep moving. It's gaining on us."
+      },
+      {
+        "start": 300,
+        "end": 310,
+        "rms_mean": 0.06197,
+        "onsets_per_second": 7.5,
+        "silence_ratio": 0.3994,
+        "dialogue_word_count": 15,
+        "dialogue_excerpt": "We have to get to the other side of the island. Stay close to me."
+      },
+      {
+        "start": 340,
+        "end": 343,
+        "rms_mean": 0.10763,
+        "onsets_per_second": 6.813,
+        "silence_ratio": 0.0978,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": "[music]"
+      },
+      {
+        "start": 220,
+        "end": 230,
+        "rms_mean": 0.10904,
+        "onsets_per_second": 6.2,
+        "silence_ratio": 0.0224,
+        "dialogue_word_count": 8,
+        "dialogue_excerpt": "Got you. Ah, watch out. This means war."
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "rms_mean": 0.03777,
+        "onsets_per_second": 5.8,
+        "silence_ratio": 0.2492,
+        "dialogue_word_count": 13,
+        "dialogue_excerpt": "Yeah. Let's make a fire before sunset. You caught some. Enough for dinner."
+      }
+    ],
+    "loudness_peaks": [
+      {
+        "start": 20,
+        "end": 30,
+        "rms_mean": 0.17828,
+        "onsets_per_second": 2.6,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 8,
+        "dialogue_excerpt": "Did you feel that? Yeah, what was that?"
+      },
+      {
+        "start": 250,
+        "end": 260,
+        "rms_mean": 0.16928,
+        "onsets_per_second": 4.8,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 240,
+        "end": 250,
+        "rms_mean": 0.16694,
+        "onsets_per_second": 4.4,
+        "silence_ratio": 0.016,
+        "dialogue_word_count": 15,
+        "dialogue_excerpt": "What in the world was that? It came from right over there. Are you okay?"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "rms_mean": 0.16554,
+        "onsets_per_second": 2.6,
+        "silence_ratio": 0.0415,
+        "dialogue_word_count": 3,
+        "dialogue_excerpt": "[music] Are you okay?"
+      },
+      {
+        "start": 200,
+        "end": 210,
+        "rms_mean": 0.14905,
+        "onsets_per_second": 3.5,
+        "silence_ratio": 0.0064,
+        "dialogue_word_count": 3,
+        "dialogue_excerpt": "[laughter] Let's go swim."
+      }
+    ],
+    "quiet_dense_dialogue": [
+      {
+        "start": 120,
+        "end": 130,
+        "rms_mean": 0.0341,
+        "onsets_per_second": 3.8,
+        "silence_ratio": 0.5559,
+        "dialogue_word_count": 12,
+        "dialogue_excerpt": "I'm so tired. Get some sleep. I'll stay awake for a while."
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "rms_mean": 0.03777,
+        "onsets_per_second": 5.8,
+        "silence_ratio": 0.2492,
+        "dialogue_word_count": 13,
+        "dialogue_excerpt": "Yeah. Let's make a fire before sunset. You caught some. Enough for dinner."
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "rms_mean": 0.0403,
+        "onsets_per_second": 3.2,
+        "silence_ratio": 0.3227,
+        "dialogue_word_count": 15,
+        "dialogue_excerpt": "[music] We're completely alone out here. Someone has to find us. We're completely alone out here."
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "rms_mean": 0.04467,
+        "onsets_per_second": 4.9,
+        "silence_ratio": 0.3994,
+        "dialogue_word_count": 21,
+        "dialogue_excerpt": "We can use this. And we need to find shelter. And we need to find shelter. [music] We're completely alone out here."
+      },
+      {
+        "start": 140,
+        "end": 150,
+        "rms_mean": 0.0482,
+        "onsets_per_second": 3.5,
+        "silence_ratio": 0.3866,
+        "dialogue_word_count": 15,
+        "dialogue_excerpt": "Did you see that? Did you hear something last night? Yeah, I heard something moving."
+      }
+    ],
+    "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  }
+}

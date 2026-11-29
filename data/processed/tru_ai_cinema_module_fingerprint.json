@@ -1,0 +1,47 @@
+{
+  "evidence_tier": 2,
+  "evidence_warning": "Subtitle-derived exact-text packaging evidence; inspect media before treating a package/module split as confirmed.",
+  "videos": [
+    {
+      "video_id": "ekKTO7hIDzU",
+      "cue_count": 423
+    },
+    {
+      "video_id": "sp7Yc_1rOq0",
+      "cue_count": 177
+    },
+    {
+      "video_id": "aP8k6z7G-aA",
+      "cue_count": 24
+    }
+  ],
+  "pairs": [
+    {
+      "a": "ekKTO7hIDzU",
+      "b": "sp7Yc_1rOq0",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "ekKTO7hIDzU",
+      "b": "aP8k6z7G-aA",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    },
+    {
+      "a": "sp7Yc_1rOq0",
+      "b": "aP8k6z7G-aA",
+      "shared_long_line_instances": 0,
+      "distinct_shared_long_lines": 0,
+      "largest_exact_cue_blocks": [],
+      "opening_module_shared": false,
+      "packaging_hypothesis": "no strong exact module overlap"
+    }
+  ]
+}

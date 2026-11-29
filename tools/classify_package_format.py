@@ -8,6 +8,7 @@ vertical binge objects, sequels, compilations, or fragments as standalone films.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -25,7 +26,8 @@ def text_terms(text: str) -> dict[str, bool]:
     low = text.lower()
     return {
         "season_or_part": bool(re.search(r"(?<![A-Za-z0-9_])season\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])part\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])episode\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])ep\.?\s*\d+(?![A-Za-z0-9_])", low)),
-        "compilation_claim": bool(re.search(r"full movie|complete series|all episodes?|collection|compilation|marathon|binge|merged|combined", low)),
+        "compilation_claim": bool(re.search(r"complete series|all episodes?|collection|compilation|marathon|binge|merged|combined", low)),
+        "full_movie_claim": bool(re.search(r"full movie", low)),
         "microdrama_terms": bool(re.search(r"short drama|mini drama|micro drama|short series|vertical drama", low)),
         "anime_terms": bool(re.search(r"#anime\b|\banime\b|\bdub\b", low)),
     }
@@ -43,7 +45,7 @@ def cue_stats(ttml_path: Path) -> dict[str, Any]:
             start = int(h) * 3600 + int(m) * 60 + float(rest.replace(",", "."))
         except Exception:
             start = 0.0
-        clean = re.sub(r"<[^>]+>", " ", body)
+        clean = html.unescape(re.sub(r"<[^>]+>", " ", body))
         clean = re.sub(r"[^a-z0-9 ]+", " ", clean.lower()).strip()
         if clean:
             lines.append((start, clean))
@@ -55,11 +57,22 @@ def cue_stats(ttml_path: Path) -> dict[str, Any]:
     opening = [line for start, line in lines if start < 180]
     opening_recap_like = len(opening) > 12 and sum(1 for line in opening if re.search(r"previously|last time|recap|as you know", line)) >= 2
     total = len(lines)
+    terminal_text = " ".join(line for _, line in lines[-4:])
+    terminal_hook_like = bool(
+        terminal_text
+        and re.search(
+            r"to be continued|continued in part|next episode|next part|what s inside|what is inside|what was that|who are you|did you see that",
+            terminal_text,
+        )
+        and not re.search(r"(?:safe|saved|free|home|future|ends?|over|resolved|together)", terminal_text)
+    )
     return {
         "cue_count": total,
         "repeated_long_line_count": repeated,
         "repetition_ratio": round(repeated / total, 4) if total else 0.0,
         "opening_recap_like": opening_recap_like,
+        "terminal_hook_like": terminal_hook_like,
+        "terminal_lines": terminal_text[-500:],
     }
 
 
@@ -94,6 +107,9 @@ def classify_video(video_id: str) -> dict[str, Any]:
     elif cues["opening_recap_like"] and duration >= 45 * 60:
         package_type = "probable_serialized_or_compilation_object"
         reasons.append("dense repeated/recap-like opening lines")
+    elif duration and duration < 15 * 60 and cues.get("terminal_hook_like"):
+        package_type = "serialized_fragment_or_hook"
+        reasons.append("short runtime plus terminal unresolved/continuation-like dialogue")
     elif duration and duration < 35 * 60:
         package_type = "compressed_standalone_or_special"
         reasons.append("short runtime relative to 60-120 minute features")

@@ -1,0 +1,477 @@
+{
+  "video_id": "sp7Yc_1rOq0",
+  "probe": {
+    "duration": 1001.662404,
+    "size": 75763231,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\sp7Yc_1rOq0\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\sp7Yc_1rOq0\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\sp7Yc_1rOq0\\contact_sheets\\contact_002.jpg"
+  ],
+  "seconds_indexed": 1002,
+  "shot_count": 32,
+  "shot_length_mean_seconds": 31.3125,
+  "shot_length_median_seconds": 17.0,
+  "shot_length_p90_seconds": 99.90000000000009,
+  "visual_motion_mean": 0.1332900504025811,
+  "visual_brightness_mean": 0.21007973237437963,
+  "dialogue_cues": 301,
+  "terminal_static_segment": {
+    "start_seconds": 985,
+    "duration_seconds": 17,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 1002,
+    "trailing_dialogue_cues": 7,
+    "trailing_dialogue_words": 36,
+    "mean_histogram_diff": 0.1958782005674773,
+    "p90_histogram_diff": 0.5008504613804402,
+    "brightness_range": 0.2303382270038128,
+    "edge_density_range": 0.09077628329396248,
+    "colorfulness_range": 0.3001503571867943,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 683.498,
+      "text": "Deploy the elite soldiers."
+    },
+    "first_power_or_identity_language": {
+      "time": 493.097,
+      "text": "powering the city. It's protecting"
+    },
+    "first_care_or_belonging_language": {
+      "time": 162.392,
+      "text": "You may go home."
+    },
+    "dialogue_words_per_minute": [
+      15,
+      28,
+      75,
+      36,
+      92,
+      98,
+      111,
+      103,
+      42,
+      32,
+      78,
+      56,
+      114,
+      46,
+      137,
+      132,
+      76
+    ],
+    "cue_count": 301
+  },
+  "sound_arc": {
+    "available": true,
+    "dialogue_evidence_available": true,
+    "window_count": 101,
+    "mode_seconds": {
+      "sparse_reconsolidation": 122,
+      "action_or_event_dense": 140,
+      "mixed": 370,
+      "dialogue_forward": 370
+    },
+    "segments": [
+      {
+        "start": 10,
+        "end": 40,
+        "duration_seconds": 30,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.12779,
+        "mean_onsets_per_second": 6.333,
+        "mean_silence_ratio": 0.2822
+      },
+      {
+        "start": 40,
+        "end": 60,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 6.0,
+        "mean_rms": 0.11212,
+        "mean_onsets_per_second": 6.6,
+        "mean_silence_ratio": 0.0144
+      },
+      {
+        "start": 70,
+        "end": 100,
+        "duration_seconds": 30,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.13461,
+        "mean_onsets_per_second": 7.7,
+        "mean_silence_ratio": 0.0149
+      },
+      {
+        "start": 100,
+        "end": 120,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 4.0,
+        "mean_rms": 0.13127,
+        "mean_onsets_per_second": 6.3,
+        "mean_silence_ratio": 0.0032
+      },
+      {
+        "start": 120,
+        "end": 150,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 16.333,
+        "mean_rms": 0.13823,
+        "mean_onsets_per_second": 7.633,
+        "mean_silence_ratio": 0.0266
+      },
+      {
+        "start": 150,
+        "end": 170,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 8.5,
+        "mean_rms": 0.15356,
+        "mean_onsets_per_second": 8.1,
+        "mean_silence_ratio": 0.0032
+      },
+      {
+        "start": 210,
+        "end": 230,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 5.0,
+        "mean_rms": 0.10332,
+        "mean_onsets_per_second": 5.25,
+        "mean_silence_ratio": 0.4601
+      },
+      {
+        "start": 230,
+        "end": 370,
+        "duration_seconds": 140,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 20.5,
+        "mean_rms": 0.0784,
+        "mean_onsets_per_second": 7.407,
+        "mean_silence_ratio": 0.6728
+      },
+      {
+        "start": 380,
+        "end": 410,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 28.667,
+        "mean_rms": 0.11853,
+        "mean_onsets_per_second": 7.633,
+        "mean_silence_ratio": 0.1438
+      },
+      {
+        "start": 410,
+        "end": 450,
+        "duration_seconds": 40,
+        "mode": "mixed",
+        "mean_dialogue_words": 19.0,
+        "mean_rms": 0.18538,
+        "mean_onsets_per_second": 6.25,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 460,
+        "end": 480,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 21.0,
+        "mean_rms": 0.19311,
+        "mean_onsets_per_second": 9.7,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 520,
+        "end": 540,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.15745,
+        "mean_onsets_per_second": 7.45,
+        "mean_silence_ratio": 0.0671
+      },
+      {
+        "start": 540,
+        "end": 590,
+        "duration_seconds": 50,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 4.0,
+        "mean_rms": 0.09889,
+        "mean_onsets_per_second": 4.32,
+        "mean_silence_ratio": 0.577
+      },
+      {
+        "start": 590,
+        "end": 610,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 23.0,
+        "mean_rms": 0.08987,
+        "mean_onsets_per_second": 6.1,
+        "mean_silence_ratio": 0.4665
+      },
+      {
+        "start": 610,
+        "end": 630,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 8.5,
+        "mean_rms": 0.11714,
+        "mean_onsets_per_second": 7.0,
+        "mean_silence_ratio": 0.2141
+      },
+      {
+        "start": 630,
+        "end": 650,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 20.0,
+        "mean_rms": 0.12705,
+        "mean_onsets_per_second": 5.45,
+        "mean_silence_ratio": 0.139
+      },
+      {
+        "start": 650,
+        "end": 670,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 3.0,
+        "mean_rms": 0.21396,
+        "mean_onsets_per_second": 5.9,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 670,
+        "end": 700,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 9.333,
+        "mean_rms": 0.17974,
+        "mean_onsets_per_second": 6.8,
+        "mean_silence_ratio": 0.0011
+      },
+      {
+        "start": 710,
+        "end": 730,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 24.5,
+        "mean_rms": 0.17522,
+        "mean_onsets_per_second": 6.55,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 740,
+        "end": 760,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 12.5,
+        "mean_rms": 0.18771,
+        "mean_onsets_per_second": 5.6,
+        "mean_silence_ratio": 0.1214
+      },
+      {
+        "start": 760,
+        "end": 780,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 32.0,
+        "mean_rms": 0.12048,
+        "mean_onsets_per_second": 8.35,
+        "mean_silence_ratio": 0.1629
+      },
+      {
+        "start": 800,
+        "end": 820,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 8.0,
+        "mean_rms": 0.14725,
+        "mean_onsets_per_second": 8.1,
+        "mean_silence_ratio": 0.0064
+      },
+      {
+        "start": 830,
+        "end": 860,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 21.667,
+        "mean_rms": 0.17342,
+        "mean_onsets_per_second": 7.9,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 860,
+        "end": 910,
+        "duration_seconds": 50,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 32.2,
+        "mean_rms": 0.11679,
+        "mean_onsets_per_second": 8.04,
+        "mean_silence_ratio": 0.1617
+      },
+      {
+        "start": 910,
+        "end": 1000,
+        "duration_seconds": 90,
+        "mode": "mixed",
+        "mean_dialogue_words": 25.667,
+        "mean_rms": 0.18333,
+        "mean_onsets_per_second": 8.7,
+        "mean_silence_ratio": 0.0376
+      }
+    ],
+    "onset_peaks": [
+      {
+        "start": 290,
+        "end": 300,
+        "rms_mean": 0.07849,
+        "onsets_per_second": 10.4,
+        "silence_ratio": 0.7188,
+        "dialogue_word_count": 16,
+        "dialogue_excerpt": "Something has changed. The surface entrance has been opened. [music] Ready. It's stable. Incredible. We did it."
+      },
+      {
+        "start": 460,
+        "end": 470,
+        "rms_mean": 0.2003,
+        "onsets_per_second": 10.4,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 19,
+        "dialogue_excerpt": "[music] Victor, the prisoners have escaped. Emily and Alex helped them. Find them. I want all six brought back alive."
+      },
+      {
+        "start": 930,
+        "end": 940,
+        "rms_mean": 0.16333,
+        "onsets_per_second": 10.3,
+        "silence_ratio": 0.0128,
+        "dialogue_word_count": 25,
+        "dialogue_excerpt": "right for me. The final control isn't responding. It's coming. Hold the line. Keep it stable. It's vibrating too much. It's coming for the console."
+      },
+      {
+        "start": 950,
+        "end": 960,
+        "rms_mean": 0.22872,
+        "onsets_per_second": 10.1,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 25,
+        "dialogue_excerpt": "The final control is activated. [music] It's working. The sealing mechanism is starting. [music] Don't let go. Keep the controls active. Almost there. The seal "
+      },
+      {
+        "start": 890,
+        "end": 900,
+        "rms_mean": 0.10604,
+        "onsets_per_second": 10.0,
+        "silence_ratio": 0.0383,
+        "dialogue_word_count": 35,
+        "dialogue_excerpt": "This is it, the ancient sealing system. We need to activate all three control points. Where do we start? The final control must be activated from [music] inside"
+      }
+    ],
+    "loudness_peaks": [
+      {
+        "start": 700,
+        "end": 710,
+        "rms_mean": 0.27363,
+        "onsets_per_second": 4.5,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": "[music] [music]"
+      },
+      {
+        "start": 950,
+        "end": 960,
+        "rms_mean": 0.22872,
+        "onsets_per_second": 10.1,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 25,
+        "dialogue_excerpt": "The final control is activated. [music] It's working. The sealing mechanism is starting. [music] Don't let go. Keep the controls active. Almost there. The seal "
+      },
+      {
+        "start": 440,
+        "end": 450,
+        "rms_mean": 0.22653,
+        "onsets_per_second": 5.7,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 12,
+        "dialogue_excerpt": "Over there. We can use that transport. [music] They're right behind us. Move."
+      },
+      {
+        "start": 430,
+        "end": 440,
+        "rms_mean": 0.22147,
+        "onsets_per_second": 5.7,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 26,
+        "dialogue_excerpt": "We don't have much time. The guards will be back. Come on. Let's move. Security breach. [music] Prison escape detected. They know we're here. This way. Hurry."
+      },
+      {
+        "start": 740,
+        "end": 750,
+        "rms_mean": 0.22137,
+        "onsets_per_second": 4.2,
+        "silence_ratio": 0.0256,
+        "dialogue_word_count": 14,
+        "dialogue_excerpt": "It's dangerous, Daniel. I'm not leaving my friends behind. [music] Activating the device. It's working."
+      }
+    ],
+    "quiet_dense_dialogue": [
+      {
+        "start": 340,
+        "end": 350,
+        "rms_mean": 0.05744,
+        "onsets_per_second": 4.0,
+        "silence_ratio": 0.77,
+        "dialogue_word_count": 24,
+        "dialogue_excerpt": "Project Genesis is failing and the surface is in danger. If Genesis fails, everything we have built for a thousand years will be lost."
+      },
+      {
+        "start": 270,
+        "end": 280,
+        "rms_mean": 0.05745,
+        "onsets_per_second": 8.2,
+        "silence_ratio": 0.754,
+        "dialogue_word_count": 20,
+        "dialogue_excerpt": "We haven't done anything wrong. You can't keep us here. Those are Victor's orders. Nobody leaves without his permission for"
+      },
+      {
+        "start": 250,
+        "end": 260,
+        "rms_mean": 0.05926,
+        "onsets_per_second": 8.5,
+        "silence_ratio": 0.8754,
+        "dialogue_word_count": 14,
+        "dialogue_excerpt": "We'll escort you to the council chamber. Thank you. I hope this ends peacefully."
+      },
+      {
+        "start": 260,
+        "end": 270,
+        "rms_mean": 0.06573,
+        "onsets_per_second": 6.9,
+        "silence_ratio": 0.7093,
+        "dialogue_word_count": 14,
+        "dialogue_excerpt": "You will explain yourselves now. You will explain yourselves now or face the consequences. [snorts]"
+      },
+      {
+        "start": 310,
+        "end": 320,
+        "rms_mean": 0.06812,
+        "onsets_per_second": 8.5,
+        "silence_ratio": 0.7668,
+        "dialogue_word_count": 41,
+        "dialogue_excerpt": "from everyone. This experiment could destroy the entire city. We can't keep the reactor [music] stable much longer. Crystal core is destabilizing. I know, Alex,"
+      }
+    ],
+    "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  }
+}
