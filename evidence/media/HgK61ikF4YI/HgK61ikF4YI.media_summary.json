@@ -1,0 +1,69 @@
+{
+  "video_id": "HgK61ikF4YI",
+  "probe": {
+    "duration": 1017.010794,
+    "size": 77677265,
+    "width": 630,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\HgK61ikF4YI\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\HgK61ikF4YI\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\HgK61ikF4YI\\contact_sheets\\contact_002.jpg"
+  ],
+  "seconds_indexed": 1017,
+  "shot_count": 32,
+  "shot_length_mean_seconds": 31.78125,
+  "shot_length_median_seconds": 19.0,
+  "shot_length_p90_seconds": 83.90000000000002,
+  "visual_motion_mean": 0.12684185171042886,
+  "visual_brightness_mean": 0.23160659874606954,
+  "dialogue_cues": 222,
+  "terminal_static_segment": {
+    "start_seconds": 1006,
+    "duration_seconds": 11,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 1017,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.05732748638835165,
+    "p90_histogram_diff": 0.15054136451450545,
+    "brightness_range": 0.10639596730470657,
+    "edge_density_range": 0.030405506491661072,
+    "colorfulness_range": 0.17751988768577576,
+    "dialogue_evidence_available": true
+  },
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": {
+      "time": 209.792,
+      "text": "You know, Ryn, I've been thinking about"
+    },
+    "first_care_or_belonging_language": {
+      "time": 614.598,
+      "text": "That would be lovely."
+    },
+    "dialogue_words_per_minute": [
+      30,
+      63,
+      3,
+      73,
+      123,
+      43,
+      36,
+      16,
+      63,
+      84,
+      57,
+      69,
+      81,
+      18,
+      41,
+      67,
+      61
+    ],
+    "cue_count": 222
+  }
+}

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:27.800" end="00:00:35.300" style="s2">Mom, look at all those stars.</p>
+<p begin="00:00:32.099" end="00:00:35.300" style="s2">&gt;&gt; Beautiful, isn&#39;t it?</p>
+<p begin="00:00:36.800" end="00:00:39.000" style="s2">Air.</p>
+<p begin="00:00:41.900" end="00:00:46.100" style="s2">Route confirmed.</p>
+<p begin="00:00:44.200" end="00:00:47.200" style="s2">All systems [music] normal.</p>
+<p begin="00:00:46.100" end="00:00:50.100" style="s2">&gt;&gt; Good.</p>
+<p begin="00:00:47.200" end="00:00:50.100" style="s2">Maintain course.</p>
+<p begin="00:00:51.700" end="00:00:56.000" style="s2">&gt;&gt; Captain,</p>
+<p begin="00:00:52.800" end="00:00:58.300" style="s2">we&#39;re drifting off our plotted course.</p>
+<p begin="00:00:56.000" end="00:01:00.400" style="s2">&gt;&gt; By how much?</p>
+<p begin="00:00:58.300" end="00:01:03.100" style="s2">&gt;&gt; 0.17 degrees</p>
+<p begin="00:01:00.400" end="00:01:03.100" style="s2">and increasing.</p>
+<p begin="00:01:03.500" end="00:01:05.800" style="s2">Thrust.</p>
+<p begin="00:01:07.000" end="00:01:11.200" style="s2">Secondary navigation confirms the</p>
+<p begin="00:01:08.600" end="00:01:11.200" style="s2">deviation.</p>
+<p begin="00:01:11.600" end="00:01:14.400" style="s2">&gt;&gt; Reduce thrust. Prepare a course</p>
+<p begin="00:01:13.400" end="00:01:17.200" style="s2">correction.</p>
+<p begin="00:01:14.400" end="00:01:17.200" style="s2">&gt;&gt; Reducing thrust.</p>
+<p begin="00:01:22.500" end="00:01:25.600" style="s2">Captain,</p>
+<p begin="00:01:24.400" end="00:01:27.300" style="s2">are you seeing this?</p>
+<p begin="00:01:25.600" end="00:01:29.900" style="s2">&gt;&gt; I see it.</p>
+<p begin="00:01:27.300" end="00:01:29.900" style="s2">Keep us clear.</p>
+<p begin="00:01:36.100" end="00:01:39.100" style="s2">&gt;&gt; Traffic control, this is passenger</p>
+<p begin="00:01:37.500" end="00:01:41.500" style="s2">vessel Orion. We have a navigation</p>
+<p begin="00:01:39.100" end="00:01:42.700" style="s2">emergency. Do you copy?</p>
+<p begin="00:01:41.500" end="00:01:43.700" style="s2">Captain, we&#39;ve lost external</p>
+<p begin="00:01:42.700" end="00:01:45.456" style="s2">communications.</p>
+<p begin="00:01:43.700" end="00:01:47.200" style="s2">&gt;&gt; Keep trying.</p>
+<p begin="00:01:45.456" end="00:01:50.000" style="s2">&gt;&gt; [music]</p>
+<p begin="00:01:47.200" end="00:01:51.351" style="s2">&gt;&gt; Mom, what&#39;s happening?</p>
+<p begin="00:01:50.000" end="00:01:53.371" style="s2">&gt;&gt; I don&#39;t know, sweetheart.</p>
+<p begin="00:01:51.351" end="00:01:53.371" style="s2">&gt;&gt; [music]</p>
+<p begin="00:01:57.246" end="00:01:59.266" style="s2">[music]</p>
+<p begin="00:02:05.106" end="00:02:07.126" style="s2">[music]</p>
+<p begin="00:02:09.691" end="00:02:11.711" style="s2">[music]</p>
+<p begin="00:02:22.791" end="00:02:24.811" style="s2">[music]</p>
+<p begin="00:03:17.812" end="00:03:19.832" style="s2">[snorts]</p>
+<p begin="00:03:25.292" end="00:03:29.692" style="s2">&gt;&gt; So Kyra,</p>
+<p begin="00:03:26.992" end="00:03:29.692" style="s2">what are your plans?</p>
+<p begin="00:03:29.792" end="00:03:34.892" style="s2">&gt;&gt; You know, Ryn, I&#39;ve been thinking about</p>
+<p begin="00:03:31.192" end="00:03:34.892" style="s2">that for a long time.</p>
+<p begin="00:03:35.592" end="00:03:40.392" style="s2">I think it&#39;s time we changed a few</p>
+<p begin="00:03:37.292" end="00:03:40.392" style="s2">things in our lives.</p>
+<p begin="00:03:42.292" end="00:03:45.292" style="s2">&gt;&gt; What did you have in mind?</p>
+<p begin="00:03:46.492" end="00:03:50.292" style="s2">&gt;&gt; Remember Malika?</p>
+<p begin="00:03:48.192" end="00:03:51.592" style="s2">The girl I met at the spaceport?</p>
+<p begin="00:03:50.292" end="00:03:53.292" style="s2">&gt;&gt; Of course.</p>
+<p begin="00:03:51.592" end="00:03:54.492" style="s2">She offered you a job on another planet.</p>
+<p begin="00:03:53.292" end="00:03:56.392" style="s2">You turned it down.</p>
+<p begin="00:03:54.492" end="00:03:58.492" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:03:56.392" end="00:04:01.092" style="s2">But I never told you why.</p>
+<p begin="00:03:58.492" end="00:04:03.662" style="s2">I couldn&#39;t just leave you behind.</p>
+<p begin="00:04:01.092" end="00:04:04.394" style="s2">You, little, everything I had.</p>
+<p begin="00:04:03.662" end="00:04:05.694" style="s2">&gt;&gt; [snorts]</p>
+<p begin="00:04:04.394" end="00:04:07.694" style="s2">&gt;&gt; Kyra, you didn&#39;t have to give up your</p>
+<p begin="00:04:05.694" end="00:04:10.094" style="s2">future for us.</p>
+<p begin="00:04:07.694" end="00:04:10.094" style="s2">&gt;&gt; I know.</p>
+<p begin="00:04:10.294" end="00:04:16.194" style="s2">But I didn&#39;t want a future without you.</p>
+<p begin="00:04:13.094" end="00:04:16.194" style="s2">But now we can go together.</p>
+<p begin="00:04:16.894" end="00:04:22.494" style="s2">&gt;&gt; So you&#39;re thinking about Malika&#39;s offer?</p>
+<p begin="00:04:19.094" end="00:04:23.994" style="s2">&gt;&gt; Yes. I still have her contact details.</p>
+<p begin="00:04:22.494" end="00:04:26.294" style="s2">I want to see if the offer is still</p>
+<p begin="00:04:23.994" end="00:04:26.294" style="s2">open.</p>
+<p begin="00:04:34.094" end="00:04:39.994" style="s2">&gt;&gt; Kyra, well, that&#39;s a surprise. Hi,</p>
+<p begin="00:04:37.094" end="00:04:41.794" style="s2">Malika. It&#39;s good to see you again. So</p>
+<p begin="00:04:39.994" end="00:04:44.894" style="s2">you finally decided?</p>
+<p begin="00:04:41.794" end="00:04:46.394" style="s2">&gt;&gt; Looks like I did. I think so.</p>
+<p begin="00:04:44.894" end="00:04:48.394" style="s2">But I&#39;ll need to check if there are any</p>
+<p begin="00:04:46.394" end="00:04:51.794" style="s2">openings.</p>
+<p begin="00:04:48.394" end="00:04:51.794" style="s2">When are you planning to arrive?</p>
+<p begin="00:04:54.194" end="00:04:57.694" style="s2">&gt;&gt; We&#39;re already on our way. We should be</p>
+<p begin="00:04:56.094" end="00:04:58.994" style="s2">there soon.</p>
+<p begin="00:04:57.694" end="00:05:01.394" style="s2">&gt;&gt; We?</p>
+<p begin="00:04:58.994" end="00:05:03.094" style="s2">You&#39;re not traveling alone?</p>
+<p begin="00:05:01.394" end="00:05:05.794" style="s2">&gt;&gt; No.</p>
+<p begin="00:05:03.094" end="00:05:06.894" style="s2">I&#39;ve got a whole crew with me.</p>
+<p begin="00:05:05.794" end="00:05:09.694" style="s2">&gt;&gt; All right.</p>
+<p begin="00:05:06.894" end="00:05:10.994" style="s2">Contact me when you arrive.</p>
+<p begin="00:05:09.694" end="00:05:12.294" style="s2">&gt;&gt; We&#39;ll do.</p>
+<p begin="00:05:10.994" end="00:05:14.894" style="s2">Thanks, Malika.</p>
+<p begin="00:05:12.294" end="00:05:14.894" style="s2">&gt;&gt; See you, Kyra.</p>
+<p begin="00:05:53.994" end="00:05:57.794" style="s2">&gt;&gt; That&#39;s quite a sight.</p>
+<p begin="00:05:56.594" end="00:06:00.494" style="s2">&gt;&gt; Looks like we&#39;re going to have a lot to</p>
+<p begin="00:05:57.794" end="00:06:00.494" style="s2">get used to.</p>
+<p begin="00:06:04.194" end="00:06:09.095" style="s2">Earth fleet EF 01</p>
+<p begin="00:06:06.295" end="00:06:09.095" style="s2">arrival control.</p>
+<p begin="00:06:09.495" end="00:06:12.695" style="s2">Confirm your destination.</p>
+<p begin="00:06:14.295" end="00:06:19.495" style="s2">&gt;&gt; Arrival control, EF01, requesting</p>
+<p begin="00:06:17.595" end="00:06:22.395" style="s2">descent to base A7.</p>
+<p begin="00:06:19.495" end="00:06:26.295" style="s2">&gt;&gt; EF01, descent approved. Proceed to</p>
+<p begin="00:06:22.395" end="00:06:26.295" style="s2">planetary approach corridor 6.</p>
+<p begin="00:07:40.195" end="00:07:43.095" style="s2">&gt;&gt; Well, here we are.</p>
+<p begin="00:07:56.795" end="00:08:01.695" style="s2">Hi, Malika. We&#39;ve arrived.</p>
+<p begin="00:07:59.195" end="00:08:02.795" style="s2">&gt;&gt; Oh, good. Are you at the main terminal?</p>
+<p begin="00:08:01.695" end="00:08:05.095" style="s2">&gt;&gt; Yes, we are.</p>
+<p begin="00:08:02.795" end="00:08:08.397" style="s2">&gt;&gt; All right. I&#39;ll come down and meet you.</p>
+<p begin="00:08:05.095" end="00:08:08.397" style="s2">&gt;&gt; Great. See you soon.</p>
+<p begin="00:08:23.397" end="00:08:27.597" style="s2">Kyra.</p>
+<p begin="00:08:25.697" end="00:08:29.197" style="s2">There you are.</p>
+<p begin="00:08:27.597" end="00:08:31.197" style="s2">Malika.</p>
+<p begin="00:08:29.197" end="00:08:32.897" style="s2">Hi.</p>
+<p begin="00:08:31.197" end="00:08:35.297" style="s2">It&#39;s good to see you again.</p>
+<p begin="00:08:32.897" end="00:08:35.297" style="s2">You too.</p>
+<p begin="00:08:38.597" end="00:08:43.197" style="s2">Malika, this is Rain.</p>
+<p begin="00:08:41.397" end="00:08:46.297" style="s2">&gt;&gt; Nice to meet you.</p>
+<p begin="00:08:43.197" end="00:08:46.297" style="s2">&gt;&gt; Nice to meet you too, Rain.</p>
+<p begin="00:08:50.197" end="00:08:52.997" style="s2">And this is Little.</p>
+<p begin="00:08:56.397" end="00:08:59.797" style="s2">Well, hello there, Little.</p>
+<p begin="00:09:03.997" end="00:09:06.797" style="s2">And that&#39;s Ultra.</p>
+<p begin="00:09:08.397" end="00:09:13.481" style="s2">&gt;&gt; Pleasure to meet you, Malika.</p>
+<p begin="00:09:10.897" end="00:09:14.497" style="s2">&gt;&gt; Well, you really did bring a whole team.</p>
+<p begin="00:09:13.481" end="00:09:17.097" style="s2">[laughter]</p>
+<p begin="00:09:14.497" end="00:09:19.297" style="s2">So, how was the trip?</p>
+<p begin="00:09:17.097" end="00:09:21.097" style="s2">Pretty good, actually. Our ship handled</p>
+<p begin="00:09:19.297" end="00:09:23.097" style="s2">it well.</p>
+<p begin="00:09:21.097" end="00:09:24.197" style="s2">Wait, you have your own ship?</p>
+<p begin="00:09:23.097" end="00:09:27.097" style="s2">Yeah.</p>
+<p begin="00:09:24.197" end="00:09:27.097" style="s2">It&#39;s a long story.</p>
+<p begin="00:09:27.297" end="00:09:31.897" style="s2">Come on. I&#39;ll show you around. Sounds</p>
+<p begin="00:09:29.697" end="00:09:31.897" style="s2">good.</p>
+<p begin="00:09:41.997" end="00:09:46.297" style="s2">Ultra, will you look after the ship?</p>
+<p begin="00:09:44.697" end="00:09:49.697" style="s2">&gt;&gt; Of course, Kyra.</p>
+<p begin="00:09:46.297" end="00:09:49.697" style="s2">&gt;&gt; Thanks. See you later.</p>
+<p begin="00:09:51.997" end="00:09:55.297" style="s2">This is the central district.</p>
+<p begin="00:09:53.897" end="00:09:56.797" style="s2">Most people pass through here at least</p>
+<p begin="00:09:55.297" end="00:09:58.897" style="s2">once a day.</p>
+<p begin="00:09:56.797" end="00:10:01.497" style="s2">It&#39;s practically a city.</p>
+<p begin="00:09:58.897" end="00:10:01.497" style="s2">Pretty much.</p>
+<p begin="00:10:05.897" end="00:10:09.597" style="s2">Do you have any plans for tonight?</p>
+<p begin="00:10:08.397" end="00:10:11.798" style="s2">Not really.</p>
+<p begin="00:10:09.597" end="00:10:14.598" style="s2">We hasn&#39;t even settled in yet.</p>
+<p begin="00:10:11.798" end="00:10:17.498" style="s2">&gt;&gt; Then why don&#39;t you come over for dinner?</p>
+<p begin="00:10:14.598" end="00:10:17.498" style="s2">&gt;&gt; That would be lovely.</p>
+<p begin="00:10:32.598" end="00:10:36.298" style="s2">&gt;&gt; Come in. Make yourselves at home.</p>
+<p begin="00:10:40.898" end="00:10:46.098" style="s2">&gt;&gt; Wow, Malika. This place is beautiful.</p>
+<p begin="00:10:47.198" end="00:10:54.098" style="s2">Looks like you&#39;ve got another assistant.</p>
+<p begin="00:10:50.698" end="00:10:54.098" style="s2">All right, you can carry these.</p>
+<p begin="00:11:00.698" end="00:11:07.198" style="s2">&gt;&gt; So Malika, how long have you lived here?</p>
+<p begin="00:11:04.098" end="00:11:07.198" style="s2">&gt;&gt; Almost four years now.</p>
+<p begin="00:11:10.898" end="00:11:13.498" style="s2">Four years.</p>
+<p begin="00:11:13.798" end="00:11:18.298" style="s2">Do you ever miss home?</p>
+<p begin="00:11:16.298" end="00:11:21.698" style="s2">Sometimes.</p>
+<p begin="00:11:18.298" end="00:11:21.698" style="s2">There&#39;s not much left for me there.</p>
+<p begin="00:11:32.898" end="00:11:40.298" style="s2">&gt;&gt; Little, what are you doing?</p>
+<p begin="00:11:34.998" end="00:11:42.398" style="s2">&gt;&gt; So Malika, what exactly do you do here?</p>
+<p begin="00:11:40.298" end="00:11:44.998" style="s2">I work with interstellar navigation</p>
+<p begin="00:11:42.398" end="00:11:44.998" style="s2">systems.</p>
+<p begin="00:11:48.598" end="00:11:52.098" style="s2">We monitor navigation routes between</p>
+<p begin="00:11:50.398" end="00:11:53.898" style="s2">star systems.</p>
+<p begin="00:11:52.098" end="00:11:56.398" style="s2">Most of the time, everything runs</p>
+<p begin="00:11:53.898" end="00:11:56.398" style="s2">smoothly.</p>
+<p begin="00:11:56.598" end="00:12:00.898" style="s2">Most of the time?</p>
+<p begin="00:11:58.598" end="00:12:02.498" style="s2">Lately, we&#39;ve had a problem.</p>
+<p begin="00:12:00.898" end="00:12:03.898" style="s2">Several ships have disappeared along</p>
+<p begin="00:12:02.498" end="00:12:05.498" style="s2">their routes.</p>
+<p begin="00:12:03.898" end="00:12:06.998" style="s2">Disappeared?</p>
+<p begin="00:12:05.498" end="00:12:10.398" style="s2">Without a trace?</p>
+<p begin="00:12:06.998" end="00:12:10.398" style="s2">That&#39;s what we&#39;re trying to understand.</p>
+<p begin="00:12:14.498" end="00:12:17.499" style="s2">&gt;&gt; Any idea what happened to them?</p>
+<p begin="00:12:16.299" end="00:12:19.599" style="s2">&gt;&gt; Not yet.</p>
+<p begin="00:12:17.499" end="00:12:20.999" style="s2">The latest was a passenger liner,</p>
+<p begin="00:12:19.599" end="00:12:24.099" style="s2">Orion.</p>
+<p begin="00:12:20.999" end="00:12:24.099" style="s2">Hundreds of people aboard.</p>
+<p begin="00:12:24.599" end="00:12:28.099" style="s2">That sounds terrible.</p>
+<p begin="00:12:29.399" end="00:12:34.899" style="s2">Why don&#39;t you come by tomorrow?</p>
+<p begin="00:12:31.699" end="00:12:34.899" style="s2">I can show you where we work.</p>
+<p begin="00:12:35.199" end="00:12:38.699" style="s2">&gt;&gt; Would that be all right?</p>
+<p begin="00:12:37.099" end="00:12:40.299" style="s2">&gt;&gt; Of course.</p>
+<p begin="00:12:38.699" end="00:12:42.899" style="s2">Bring everyone.</p>
+<p begin="00:12:40.299" end="00:12:42.899" style="s2">We&#39;d love to.</p>
+<p begin="00:12:43.083" end="00:12:45.103" style="s2">&gt;&gt; [gasps and snorts]</p>
+<p begin="00:12:51.299" end="00:12:53.599" style="s2">&gt;&gt; Ready?</p>
+<p begin="00:12:53.799" end="00:12:57.548" style="s2">&gt;&gt; Yeah.</p>
+<p begin="00:12:55.199" end="00:12:57.548" style="s2">Let&#39;s go. [music]</p>
+<p begin="00:13:05.599" end="00:13:10.299" style="s2">Good morning, Altra. [music]</p>
+<p begin="00:13:07.399" end="00:13:10.299" style="s2">&gt;&gt; Good morning, Kyra.</p>
+<p begin="00:13:19.109" end="00:13:21.129" style="s2">&gt;&gt; [music]</p>
+<p begin="00:13:27.624" end="00:13:29.644" style="s2">[music]</p>
+<p begin="00:13:54.599" end="00:13:59.299" style="s2">&gt;&gt; So this is where she works.</p>
+<p begin="00:13:56.699" end="00:13:59.299" style="s2">&gt;&gt; Looks like it.</p>
+<p begin="00:14:01.499" end="00:14:03.899" style="s2">You made it.</p>
+<p begin="00:14:04.099" end="00:14:07.099" style="s2">We did.</p>
+<p begin="00:14:05.899" end="00:14:09.799" style="s2">Come on.</p>
+<p begin="00:14:07.099" end="00:14:09.799" style="s2">I&#39;ll show you around.</p>
+<p begin="00:14:24.101" end="00:14:27.301" style="s2">&gt;&gt; These are the routes we&#39;re</p>
+<p begin="00:14:24.801" end="00:14:28.901" style="s2">investigating.</p>
+<p begin="00:14:27.301" end="00:14:31.201" style="s2">And Orion disappeared somewhere along</p>
+<p begin="00:14:28.901" end="00:14:31.201" style="s2">here.</p>
+<p begin="00:14:35.901" end="00:14:39.501" style="s2">&gt;&gt; Have the rescue ships found anything?</p>
+<p begin="00:14:38.501" end="00:14:43.801" style="s2">&gt;&gt; Nothing.</p>
+<p begin="00:14:39.501" end="00:14:43.801" style="s2">No wreckage, no emergency beacon.</p>
+<p begin="00:14:50.101" end="00:14:53.901" style="s2">Wait, I&#39;ve got a possible match.</p>
+<p begin="00:15:00.601" end="00:15:04.801" style="s2">The signal carries Orion&#39;s</p>
+<p begin="00:15:01.801" end="00:15:04.801" style="s2">identification code.</p>
+<p begin="00:15:06.101" end="00:15:11.801" style="s2">&gt;&gt; Is the source confirmed?</p>
+<p begin="00:15:08.201" end="00:15:11.801" style="s2">&gt;&gt; Not yet. We&#39;re checking the location.</p>
+<p begin="00:15:13.801" end="00:15:19.401" style="s2">&gt;&gt; What&#39;s happening?</p>
+<p begin="00:15:15.601" end="00:15:19.401" style="s2">&gt;&gt; I&#39;m not sure. Something&#39;s come in.</p>
+<p begin="00:15:28.501" end="00:15:32.601" style="s2">The signal isn&#39;t coming from the search</p>
+<p begin="00:15:30.401" end="00:15:35.701" style="s2">area.</p>
+<p begin="00:15:32.601" end="00:15:35.701" style="s2">Then where is it coming from?</p>
+<p begin="00:15:43.101" end="00:15:46.901" style="s2">&gt;&gt; I&#39;ve seen something like this before.</p>
+<p begin="00:15:47.701" end="00:15:52.001" style="s2">&gt;&gt; What do you mean?</p>
+<p begin="00:15:49.201" end="00:15:54.901" style="s2">&gt;&gt; Similar systems.</p>
+<p begin="00:15:52.001" end="00:15:56.801" style="s2">A long time ago.</p>
+<p begin="00:15:54.901" end="00:15:59.101" style="s2">I encountered it in several other star</p>
+<p begin="00:15:56.801" end="00:16:02.901" style="s2">systems.</p>
+<p begin="00:15:59.101" end="00:16:04.701" style="s2">&gt;&gt; You&#39;ve actually seen this phenomenon?</p>
+<p begin="00:16:02.901" end="00:16:07.101" style="s2">&gt;&gt; Yes.</p>
+<p begin="00:16:04.701" end="00:16:09.301" style="s2">More than once.</p>
+<p begin="00:16:07.101" end="00:16:11.901" style="s2">I&#39;ve watched ships disappear into that</p>
+<p begin="00:16:09.301" end="00:16:11.901" style="s2">darkness.</p>
+<p begin="00:16:12.201" end="00:16:15.101" style="s2">&gt;&gt; What happened to them?</p>
+<p begin="00:16:18.401" end="00:16:25.502" style="s2">&gt;&gt; None of them ever returned.</p>
+<p begin="00:16:21.602" end="00:16:25.502" style="s2">&gt;&gt; One of our fleet&#39;s ships entered it too.</p>
+<p begin="00:16:26.702" end="00:16:30.002" style="s2">&gt;&gt; Did you ever find it?</p>
+<p begin="00:16:28.902" end="00:16:31.402" style="s2">&gt;&gt; No.</p>
+<p begin="00:16:30.002" end="00:16:34.202" style="s2">We searched</p>
+<p begin="00:16:31.402" end="00:16:34.202" style="s2">but found nothing.</p>
+<p begin="00:16:34.902" end="00:16:37.902" style="s2">&gt;&gt; You need to tell our research team about</p>
+<p begin="00:16:36.502" end="00:16:41.802" style="s2">this.</p>
+<p begin="00:16:37.902" end="00:16:41.802" style="s2">&gt;&gt; I can tell them everything I observed.</p>
+</div>
+</body>
+</tt>
