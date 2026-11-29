@@ -311,3 +311,10 @@ The hidden-owner interview hit uses office humiliation plus the visible `Harriso
 - Hit `buWgk4uZvvs`: central heroine touching the comatose alpha's face, wolf/moon/castle/family hierarchy behind them. The image compresses care + incapacity + supernatural romance in one readable triangle; title and content align.
 - Fresh high-velocity `VNM1hFkfCgg`: calm central woman in a gold chair surrounded by reacting elites, documents, flowers, clock/chart/city cues. The image sells future-knowledge entrepreneurial rise through social pressure and institutional props.
 - Low `rAOQMLIZqeA`: bright pink/gold fox/crown/palace image with many competing faces/tails/ornaments. More importantly, the public “Cold King / shy maid / take his throne / Insane!” packaging mismatches the actual fox-widow revenge, water-infrastructure, civic repair story. Treat this as a packaging-trust hypothesis, not CTR proof.
+
+
+## Star Anime vehicle co-evolution packaging
+
+- Hit `_K4ULtrzNus`: warm wasteland duo + massive armored RV + holographic vehicle-material upgrade panel + character-stat/inventory panel + metallic “Mobile Fortress” title. The thumbnail exactly compresses human bond, object co-evolution, buildcraft, and scale.
+- Season 2 `PurOUAP0EXo`: near-identical composition with “Season 2” inserted. Treat as continuity branding rather than independent evidence for the same thumbnail concept.
+- Low `_A5R61n3R-I`: cold blue cyber-city solo woman, survival-item grid, monster codex, truck, “Stage Game Descends.” Professional and readable, but it sells solo game UI/monster spectacle rather than a mobile-home/team co-evolution object. Do not infer CTR causality; use as format/mechanism contrast only.

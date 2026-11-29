@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "video_id": "_K4ULtrzNus",
+      "package_type": "standalone_longform_candidate",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 8574.711293,
+      "title": "【DUB】Road survival: my broken van evolves into a mobile fortress via Infinite Evolution. #anime",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": true
+      },
+      "subtitle_repetition": {
+        "cue_count": 3815,
+        "repeated_long_line_count": 20,
+        "repetition_ratio": 0.0052,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "no compilation or serial marker detected"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "PurOUAP0EXo",
+      "package_type": "serialized_installment",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 7190.500136,
+      "title": "【DUB】Season 2丨Road survival: my broken van evolves into a mobile fortress via Infinite Evolution.",
+      "metadata_terms": {
+        "season_or_part": true,
+        "compilation_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": true
+      },
+      "subtitle_repetition": {
+        "cue_count": 2840,
+        "repeated_long_line_count": 7,
+        "repetition_ratio": 0.0025,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "explicit season/part/episode marker"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "_A5R61n3R-I",
+      "package_type": "standalone_longform_candidate",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 7723.467755,
+      "title": "【DUB】Highway survival: start with a bike, use system cheats to sweep every stage. #anime",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": true
+      },
+      "subtitle_repetition": {
+        "cue_count": 3214,
+        "repeated_long_line_count": 11,
+        "repetition_ratio": 0.0034,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "no compilation or serial marker detected"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    }
+  ]
+}

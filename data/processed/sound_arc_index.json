@@ -1,7 +1,7 @@
 {
   "generated_by": "tools/build_sound_arc_index.py",
   "interpretation_warning": "Relative descriptive machine audio evidence only; not retention, emotion, CTR, or audience-response causality.",
-  "video_count": 258,
+  "video_count": 261,
   "videos": {
     "-5YdZLLKMqY": {
       "timeline_path": "evidence/media/-5YdZLLKMqY/-5YdZLLKMqY.timeline.jsonl",
@@ -5667,6 +5667,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "_A5R61n3R-I": {
+      "timeline_path": "evidence/media/_A5R61n3R-I/_A5R61n3R-I.timeline.jsonl",
+      "title": "【DUB】Highway survival: start with a bike, use system cheats to sweep every stage. #anime",
+      "uploader": "Star Anime",
+      "duration_seconds": 7723,
+      "views": 16410,
+      "likes": 278,
+      "upload_date": "2026-11-20T08:00:09-08:00",
+      "category": "Film & Animation",
+      "window_count": 773,
+      "mode_seconds": {
+        "sparse_reconsolidation": 1420,
+        "dialogue_forward": 4030,
+        "mixed": 2100,
+        "action_or_event_dense": 173
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 18.39,
+        "dialogue_forward": 52.18,
+        "mixed": 27.19,
+        "action_or_event_dense": 2.24
+      },
+      "segment_count": 176,
+      "onset_peaks": [
+        {
+          "start": 3580,
+          "end": 3590,
+          "rms_mean": 0.14975,
+          "onsets_per_second": 8.7,
+          "silence_ratio": 0.0958,
+          "dialogue_word_count": 39,
+          "dialogue_excerpt": "you can recall the knives at any time. It's truly hands-free. Meteorite iron is extremely cold, whic"
+        },
+        {
+          "start": 7720,
+          "end": 7723,
+          "rms_mean": 0.08792,
+          "onsets_per_second": 8.363,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 420,
+          "end": 430,
+          "rms_mean": 0.14337,
+          "onsets_per_second": 8.3,
+          "silence_ratio": 0.1022,
+          "dialogue_word_count": 49,
+          "dialogue_excerpt": "shop. It comes with max-level materialization. Would you like to manifest it now? Wait, where does t"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 4570,
+          "end": 4580,
+          "rms_mean": 0.17917,
+          "onsets_per_second": 3.6,
+          "silence_ratio": 0.0543,
+          "dialogue_word_count": 31,
+          "dialogue_excerpt": "11, glass times two, rubber times five, iron blocks times eight, batteries times two. So much cotton"
+        },
+        {
+          "start": 5890,
+          "end": 5900,
+          "rms_mean": 0.17916,
+          "onsets_per_second": 3.7,
+          "silence_ratio": 0.1438,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": "The highway merge is almost here. Stay for dinner. We ate at the milk tea shop all day. We're not hu"
+        },
+        {
+          "start": 3450,
+          "end": 3460,
+          "rms_mean": 0.17192,
+          "onsets_per_second": 3.8,
+          "silence_ratio": 0.0128,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "the feeling of constantly getting stronger. I want to try out my new moves in the combat arena right"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 6310,
+          "end": 6320,
+          "rms_mean": 0.05934,
+          "onsets_per_second": 3.7,
+          "silence_ratio": 0.3674,
+          "dialogue_word_count": 31,
+          "dialogue_excerpt": "trade with another player for one. All right then. Sis Chu, Sis Long, be careful. I found another go"
+        },
+        {
+          "start": 2880,
+          "end": 2890,
+          "rms_mean": 0.06348,
+          "onsets_per_second": 3.8,
+          "silence_ratio": 0.5911,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "Just fill it with water and let it shut down automatically. Do you have any plastic bucket blueprint"
+        },
+        {
+          "start": 3150,
+          "end": 3160,
+          "rms_mean": 0.06874,
+          "onsets_per_second": 3.6,
+          "silence_ratio": 0.5527,
+          "dialogue_word_count": 26,
+          "dialogue_excerpt": "a rampage against society and even do a little good now and then. I'm just amazing. I'm literally th"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "_HLmAkqGbIs": {
       "timeline_path": "evidence/media/_HLmAkqGbIs/_HLmAkqGbIs.timeline.jsonl",
       "title": "ONE SLAP CHANGED EVERYTHING — Now She's Facing the Consequences | Nollywood Movie",
@@ -5775,6 +5887,118 @@
           "silence_ratio": 0.2141,
           "dialogue_word_count": 16,
           "dialogue_excerpt": "want to know why everyone treats her recommendations as if they matter. I will make inquiries."
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "_K4ULtrzNus": {
+      "timeline_path": "evidence/media/_K4ULtrzNus/_K4ULtrzNus.timeline.jsonl",
+      "title": "【DUB】Road survival: my broken van evolves into a mobile fortress via Infinite Evolution. #anime",
+      "uploader": "Star Anime",
+      "duration_seconds": 8575,
+      "views": 211749,
+      "likes": 3538,
+      "upload_date": "2026-11-22T03:00:10-08:00",
+      "category": "Film & Animation",
+      "window_count": 858,
+      "mode_seconds": {
+        "mixed": 3085,
+        "dialogue_forward": 4100,
+        "sparse_reconsolidation": 1300,
+        "action_or_event_dense": 90
+      },
+      "mode_percent": {
+        "mixed": 35.98,
+        "dialogue_forward": 47.81,
+        "sparse_reconsolidation": 15.16,
+        "action_or_event_dense": 1.05
+      },
+      "segment_count": 184,
+      "onset_peaks": [
+        {
+          "start": 3150,
+          "end": 3160,
+          "rms_mean": 0.10143,
+          "onsets_per_second": 9.0,
+          "silence_ratio": 0.0831,
+          "dialogue_word_count": 57,
+          "dialogue_excerpt": "It's not like I was thinking dirty. She's just a woman. So that's the only way I could think of her "
+        },
+        {
+          "start": 2840,
+          "end": 2850,
+          "rms_mean": 0.13806,
+          "onsets_per_second": 8.8,
+          "silence_ratio": 0.0064,
+          "dialogue_word_count": 51,
+          "dialogue_excerpt": "guy was driving a beat-up van. No, brother Zhong. It's an RV covered in alloy armor. There's also a "
+        },
+        {
+          "start": 2910,
+          "end": 2920,
+          "rms_mean": 0.11795,
+          "onsets_per_second": 8.7,
+          "silence_ratio": 0.1406,
+          "dialogue_word_count": 49,
+          "dialogue_excerpt": "Let's make the trade. I'm in a hurry. The trade? What trade? We never planned to trade. We came here"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 2290,
+          "end": 2300,
+          "rms_mean": 0.17636,
+          "onsets_per_second": 7.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "Okay. Here we go again. Missed the dead. Ah Qiang, DID YOU HIT ANYTHING? Brother Mao, this kid's veh"
+        },
+        {
+          "start": 70,
+          "end": 80,
+          "rms_mean": 0.17046,
+          "onsets_per_second": 5.4,
+          "silence_ratio": 0.0288,
+          "dialogue_word_count": 38,
+          "dialogue_excerpt": "cannot always protect you, so protect your vehicle. Four, service areas contain gas stations, chargi"
+        },
+        {
+          "start": 2280,
+          "end": 2290,
+          "rms_mean": 0.16944,
+          "onsets_per_second": 6.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 32,
+          "dialogue_excerpt": "The hell with science. You're talking to me about science IN A PLACE LIKE THIS? Keep talking and kee"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 7180,
+          "end": 7190,
+          "rms_mean": 0.03001,
+          "onsets_per_second": 2.7,
+          "silence_ratio": 0.5879,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "Fear comes from the unknown. Do we wait here or go out and kill him? Wait for him to come to us. It'"
+        },
+        {
+          "start": 5480,
+          "end": 5490,
+          "rms_mean": 0.03354,
+          "onsets_per_second": 3.8,
+          "silence_ratio": 0.6486,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "wings. It's harmless. No big deal. The important thing is What's the important thing? We can save a "
+        },
+        {
+          "start": 5040,
+          "end": 5050,
+          "rms_mean": 0.03755,
+          "onsets_per_second": 3.9,
+          "silence_ratio": 0.655,
+          "dialogue_word_count": 26,
+          "dialogue_excerpt": "That's insanely lucky. No wonder you don't mind using so much water, captain. Sister Zhou Ning, you "
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -20005,6 +20229,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "PurOUAP0EXo": {
+      "timeline_path": "evidence/media/PurOUAP0EXo/PurOUAP0EXo.timeline.jsonl",
+      "title": "【DUB】Season 2丨Road survival: my broken van evolves into a mobile fortress via Infinite Evolution.",
+      "uploader": "Star Anime",
+      "duration_seconds": 7190,
+      "views": 15542,
+      "likes": 511,
+      "upload_date": "2026-11-28T02:00:09-08:00",
+      "category": "Film & Animation",
+      "window_count": 719,
+      "mode_seconds": {
+        "mixed": 2640,
+        "sparse_reconsolidation": 520,
+        "dialogue_forward": 3980,
+        "action_or_event_dense": 50
+      },
+      "mode_percent": {
+        "mixed": 36.72,
+        "sparse_reconsolidation": 7.23,
+        "dialogue_forward": 55.35,
+        "action_or_event_dense": 0.7
+      },
+      "segment_count": 158,
+      "onset_peaks": [
+        {
+          "start": 3610,
+          "end": 3620,
+          "rms_mean": 0.09984,
+          "onsets_per_second": 10.1,
+          "silence_ratio": 0.0671,
+          "dialogue_word_count": 45,
+          "dialogue_excerpt": "The warlord's territory is crawling with monsters, mostly level one white skeletons with a few at le"
+        },
+        {
+          "start": 4940,
+          "end": 4950,
+          "rms_mean": 0.15532,
+          "onsets_per_second": 9.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 38,
+          "dialogue_excerpt": "leaderboard. Earn a ticket to stage one of the road survival competition. The start time will be ann"
+        },
+        {
+          "start": 3930,
+          "end": 3940,
+          "rms_mean": 0.13012,
+          "onsets_per_second": 9.3,
+          "silence_ratio": 0.0096,
+          "dialogue_word_count": 41,
+          "dialogue_excerpt": "Got it. That's his heavy duty RV. And there's an off-roader, too. And there's King. Oh my god. She's"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 4350,
+          "end": 4360,
+          "rms_mean": 0.16593,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 30,
+          "dialogue_excerpt": "Interior expanded to 50 cubic meters. Pocket dimension living quarters, two bedrooms and a living ro"
+        },
+        {
+          "start": 4760,
+          "end": 4770,
+          "rms_mean": 0.16168,
+          "onsets_per_second": 7.8,
+          "silence_ratio": 0.0767,
+          "dialogue_word_count": 17,
+          "dialogue_excerpt": "road coins in all. Captain Account balance 696,780 + 31,237 = 728, 2017. Supernatural item foresight"
+        },
+        {
+          "start": 3660,
+          "end": 3670,
+          "rms_mean": 0.15982,
+          "onsets_per_second": 6.8,
+          "silence_ratio": 0.0639,
+          "dialogue_word_count": 31,
+          "dialogue_excerpt": "each. Level two kills award 10 points each. Level three kills award 50. Level four kills award 200 p"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1770,
+          "end": 1780,
+          "rms_mean": 0.04017,
+          "onsets_per_second": 4.8,
+          "silence_ratio": 0.5048,
+          "dialogue_word_count": 29,
+          "dialogue_excerpt": "You're a woman, too. Seems fair to me. And Luha isn't a coward. Take these two. Mow down the low-lev"
+        },
+        {
+          "start": 1530,
+          "end": 1540,
+          "rms_mean": 0.04129,
+          "onsets_per_second": 5.2,
+          "silence_ratio": 0.3834,
+          "dialogue_word_count": 27,
+          "dialogue_excerpt": "Ghost fluid's hard enough to find, let alone beat. You think it's that easy? All right, enough talk."
+        },
+        {
+          "start": 6360,
+          "end": 6370,
+          "rms_mean": 0.04405,
+          "onsets_per_second": 4.7,
+          "silence_ratio": 0.6294,
+          "dialogue_word_count": 27,
+          "dialogue_excerpt": "other highway must be out of gold rush town by now. Maybe they all got wiped out. Could be. But we n"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "pZFpvKz3X3o": {
       "timeline_path": "evidence/media/pZFpvKz3X3o/pZFpvKz3X3o.timeline.jsonl",
       "title": "Mad Queen | Fantasy Movie",
@@ -29619,6 +29955,26 @@
         "sparse_reconsolidation": 14.39,
         "mixed": 35.96,
         "dialogue_forward": 31.91
+      }
+    },
+    "Star Anime": {
+      "video_count": 3,
+      "video_ids": [
+        "_A5R61n3R-I",
+        "_K4ULtrzNus",
+        "PurOUAP0EXo"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 3240,
+        "dialogue_forward": 12110,
+        "mixed": 7825,
+        "action_or_event_dense": 313
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 13.79,
+        "dialogue_forward": 51.56,
+        "mixed": 33.31,
+        "action_or_event_dense": 1.33
       }
     },
     "HeartScene": {

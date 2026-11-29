@@ -81,3 +81,8 @@ This means an empty dialogue-dependent sound mode can be the correct result for 
 ## QueenDrama-us vertical microdrama envelopes
 
 QueenDrama hit/fresh/low vertical binge uploads are all dialogue-dense rather than quiet cinematic films: hit `buWgk4uZvvs` is 52.5% dialogue-forward/37.2% mixed/10.2% sparse; fresh `VNM1hFkfCgg` is 42.3% dialogue-forward/44.5% mixed; low `rAOQMLIZqeA` is 55.1% dialogue-forward with the highest motion/action share. These are within-format reference envelopes only. The low upload is not sparse or underwritten; discovery differences cannot be reduced to dialogue density or craft weakness.
+
+
+## Star Anime vehicle-survival envelopes
+
+The road-survival hit `_K4ULtrzNus` is 47.8% dialogue-forward, 36.0% mixed, 15.2% sparse, with occasional action/event-dense windows; Season 2 `PurOUAP0EXo` shifts to 55.4% dialogue-forward, 36.7% mixed, 7.2% sparse and higher visual motion; low comparator `_A5R61n3R-I` is 52.2% dialogue-forward, 27.2% mixed, 18.4% sparse. These are within-format descriptive envelopes only. The low film is not sparse or weakly written; it spends more time in conversational commerce/service spaces, while the hit distributes more energy through mixed vehicle-action and synthesis sequences.
