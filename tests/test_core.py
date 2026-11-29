@@ -7910,3 +7910,37 @@ def test_missing_dialogue_videos_skips_rejected_existing_transcript(tmp_path):
     (processed / "usable_machine_transcript_segments.jsonl").write_text("".join(json.dumps(r)+chr(10) for r in usable), encoding="utf-8")
 
     assert module.missing_dialogue_videos(index, media) == ["usable"]
+
+
+def test_mixed_chinese_interjection_is_substantive():
+    from studio.transcript_quality import is_low_information_interjection
+
+    assert not is_low_information_interjection("Oh, 我们今晚必须离开这里")
+    assert is_low_information_interjection("啊啊啊啊")
+
+
+def test_repeated_cjk_cries_do_not_inflate_dialogue_quality():
+    from studio.transcript_quality import assess_machine_transcript
+
+    rows = [{"start": i, "end": i + 1, "text": "啊啊啊啊"} for i in range(20)]
+    quality = assess_machine_transcript(rows)
+    assert quality["dialogue_evidence_reliable"] is False
+
+
+def test_missing_sound_model_upgrade_includes_rejected_transcript(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("missing_sound_upgrade", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    processed = tmp_path / "processed"; processed.mkdir()
+    media = tmp_path / "media"; media.mkdir(); (media / "vid.mp4").write_bytes(b"video")
+    index = processed / "index.json"
+    index.write_text(json.dumps({"videos": {"vid": {"mode_seconds": {}}}}), encoding="utf-8")
+    transcript = processed / "vid_machine_transcript_segments.jsonl"
+    transcript.write_text("".join(json.dumps({"start": i, "end": i+1, "text": "Run fast"})+chr(10) for i in range(20)), encoding="utf-8")
+    transcript.with_suffix(".meta.json").write_text(json.dumps({"model": "tiny.en", "beam_size": 1}), encoding="utf-8")
+
+    assert module.missing_dialogue_videos(index, media, model="tiny.en", beam_size=1) == []
+    assert module.missing_dialogue_videos(index, media, model="base.en", beam_size=1) == ["vid"]

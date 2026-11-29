@@ -8,8 +8,16 @@ from typing import Any
 _NON_SPEECH = {"music", "oh", "no", "hey", "ha", "ah", "aah", "aaah", "aaaah", "yeah", "wow", "ooh"}
 
 
+_CJK_RE = r"[㐀-䶿一-鿿぀-ヿ가-힯]"
+
+
 def is_low_information_interjection(text: str) -> bool:
     normalized = " ".join(str(text).lower().split()).strip(" .!?")
+    if not normalized:
+        return True
+    if re.search(_CJK_RE, normalized):
+        compact = re.sub(r"[\s,.!?;:'\"-]+", "", normalized)
+        return len(compact) > 1 and len(set(compact)) == 1
     if normalized in _NON_SPEECH:
         return True
     if re.fullmatch(r"(a+|o+|h+)[ah]*", normalized):
@@ -21,7 +29,13 @@ def is_low_information_interjection(text: str) -> bool:
 def transcript_tokens(text: str) -> list[str]:
     value = str(text).lower()
     latin = re.findall(r"[a-z']+", value)
-    cjk = re.findall(r"[㐀-䶿一-鿿぀-ヿ가-힯]", value)
+    cjk = []
+    for match in re.finditer(_CJK_RE + "+", value):
+        previous = None
+        for char in match.group(0):
+            if char != previous:
+                cjk.append(char)
+            previous = char
     return latin + cjk
 
 

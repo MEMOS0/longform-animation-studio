@@ -12,7 +12,25 @@ from pathlib import Path
 from studio.transcript_quality import assess_machine_transcript
 
 
-def missing_dialogue_videos(index_path: Path, media_dir: Path) -> list[str]:
+def transcript_rows(path: Path) -> list[dict]:
+    try:
+        return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    except (OSError, json.JSONDecodeError):
+        return []
+
+
+def generation_matches(transcript: Path, model: str | None, beam_size: int | None) -> bool:
+    meta_path = transcript.with_suffix(".meta.json")
+    if not meta_path.exists():
+        return False
+    try:
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return False
+    return (model is None or meta.get("model") == model) and (beam_size is None or meta.get("beam_size") == beam_size)
+
+
+def missing_dialogue_videos(index_path: Path, media_dir: Path, model: str | None = None, beam_size: int | None = None) -> list[str]:
     index = json.loads(index_path.read_text(encoding="utf-8"))
     result = []
     for video_id, row in index.get("videos", {}).items():
@@ -22,11 +40,8 @@ def missing_dialogue_videos(index_path: Path, media_dir: Path) -> list[str]:
             continue
         transcript = index_path.parent / f"{video_id}_machine_transcript_segments.jsonl"
         if transcript.exists():
-            try:
-                rows = [json.loads(line) for line in transcript.read_text(encoding="utf-8").splitlines() if line.strip()]
-            except json.JSONDecodeError:
-                rows = []
-            if rows and not assess_machine_transcript(rows)["dialogue_evidence_reliable"]:
+            rows = transcript_rows(transcript)
+            if rows and not assess_machine_transcript(rows)["dialogue_evidence_reliable"] and (model is None or generation_matches(transcript, model, beam_size)):
                 continue
         result.append(video_id)
     return result
@@ -34,8 +49,11 @@ def missing_dialogue_videos(index_path: Path, media_dir: Path) -> list[str]:
 
 def process_one(repo: Path, video_id: str, model: str, beam_size: int, media_dir: Path | None = None) -> dict:
     transcript = repo / "data" / "processed" / f"{video_id}_machine_transcript_segments.jsonl"
+    rows = transcript_rows(transcript) if transcript.exists() else []
+    rejected_existing = bool(rows) and not assess_machine_transcript(rows)["dialogue_evidence_reliable"]
+    regenerate = not transcript.exists() or (rejected_existing and not generation_matches(transcript, model, beam_size))
     commands = []
-    if not transcript.exists():
+    if regenerate:
         commands.append([sys.executable, "tools/transcribe_machine.py", "--video-id", video_id, "--model", model, "--beam-size", str(beam_size)] + (["--media-dir", str(media_dir)] if media_dir else []))
     commands.append([sys.executable, "tools/backfill_transcript_timeline.py", "--video-id", video_id, "--transcript", str(transcript)])
     outputs = []
@@ -58,7 +76,7 @@ def main() -> None:
     args = parser.parse_args()
 
     repo = Path(__file__).resolve().parents[1]
-    ids = missing_dialogue_videos(repo / args.index, Path(args.media_dir))
+    ids = missing_dialogue_videos(repo / args.index, Path(args.media_dir), model=args.model, beam_size=args.beam_size)
     if args.limit:
         ids = ids[: args.limit]
     results = []
