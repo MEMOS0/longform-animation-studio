@@ -33,6 +33,7 @@ python -m studio.cli evaluate-project \
 - `examples/stormglass_keepers/`: original production example showing how research becomes a validated film package.
 - `examples/generated_concepts/`: generated original social-test melodrama packages with premise/architecture/scenes/director-seed boards/evaluations.
 - `examples/generated_creature_concepts/`: generated creature-economic melodrama packages derived from Spark/ELDSAGA evidence.
+- `examples/generated_creature_lineage_concepts/`: generated creature-lineage recognition package derived from exact Queen Monster dialogue/visual-motif evidence.
 
 ## Evidence policy
 
@@ -113,6 +114,7 @@ Generate evidence-informed original packages without copying reference plots:
 ```bash
 python -m studio.cli generate-premises --output-dir examples/generated_concepts --count 3 --contract social_test_melodrama --target-minutes 42
 python -m studio.cli generate-premises --output-dir examples/generated_creature_concepts --count 2 --contract creature_economic_melodrama --target-minutes 42
+python -m studio.cli generate-premises --output-dir examples/generated_creature_lineage_concepts --count 1 --contract creature_lineage_melodrama --target-minutes 52
 python -m studio.cli generate-premises --output-dir examples/generated_survival_concepts --count 2 --contract compressed_creature_survival --target-minutes 18
 python -m studio.cli generate-premises --output-dir examples/generated_transformation_concepts --count 2 --contract transformation_romance --target-minutes 72
 python -m studio.cli seed-storyboards --scenes examples/generated_creature_concepts/salt_window_garden_scenes --output-dir examples/generated_creature_concepts/salt_window_garden_storyboards
