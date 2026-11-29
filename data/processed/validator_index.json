@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 149,
+  "validator_count": 150,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -776,7 +776,7 @@
       "module": "studio/production_lane_allocation_integrity.py",
       "domain": "general",
       "docstring": "Production-cost lane allocation warnings.",
-      "craft_rule": "Hero spend must follow dramatic/technical need: spectacle, proof-critical inserts, and payoff images; ordinary dialogue/reaction coverage stays draft or mid unless continuity demands otherwise."
+      "craft_rule": "Hero spend must follow dramatic/technical need: spectacle, proof-critical inserts, and payoff images; ordinary dialogue/reaction coverage stays draft or mid unless continuity demands otherwise. Evaluate both shot count and planned seconds because a few long hero shots can consume more budget than many short ones."
     },
     {
       "key": "progression_system_survival_integrity",
@@ -849,6 +849,14 @@
       "domain": "survival/world/format",
       "docstring": "Relational-contract validation for creature romance/protection, social tests, and power-asymmetric bonds.",
       "craft_rule": "Power-asymmetric relationships are strongest when safety or costly kindness precedes power, and the ending repairs consent/personhood rather than rewarding coercion."
+    },
+    {
+      "key": "relational_visual_motif_integrity",
+      "function": "evaluate_relational_visual_motif",
+      "module": "studio/relational_visual_motif_integrity.py",
+      "domain": "survival/world/format",
+      "docstring": "Relational visual-motif transformation integrity.",
+      "craft_rule": "A repeatable relational visual motif must transform across vulnerability, pressure, and final cost/repair/chosen bond; genre icons and spectacle cannot substitute for that transformation chain."
     },
     {
       "key": "relic_expedition_guardian_integrity",

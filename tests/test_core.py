@@ -9880,3 +9880,26 @@ def test_seed_board_carries_post_drop_aftermath_to_prompt_sound():
     scene={'scene_id':'S01','time_range':'0-1 minutes','objective':'survive','protagonist_decision':'release the creature','consequence':'cost visible','final_image':'creature free','first_image':'cage','sound_design':{'silence_or_negative_space':'noise drops into close room tone','post_drop_aftermath_proof':proof,'music_function':'machine noise drops','dialogue_priority':'dialogue close','motif':'metal hum'}}
     board=build_seed_board(scene)
     assert any(proof in shot['sound_design'] for shot in board['shots'])
+
+
+
+def test_relational_visual_motif_transforms_across_generated_scenes():
+    import json
+    from studio.scene_generator import generate_scenes
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    premise=json.load(open('examples/generated_creature_concepts/salt_window_garden_premise.json',encoding='utf8'))
+    arch=json.load(open('examples/generated_creature_concepts/salt_window_garden_architecture.json',encoding='utf8'))
+    scenes=generate_scenes(premise,arch)
+    assert all('relational_visual_motif_state' in (scene.get('visual_action') or {}) for scene in scenes)
+    out=evaluate_relational_visual_motif(premise,scenes)
+    assert out['checks']['early_state_establishes_vulnerable_or_protective_relation']
+    assert out['checks']['middle_state_pressures_exposes_or_reinterprets_the_bond']
+    assert out['checks']['final_state_transforms_into_cost_repair_or_chosen_bond']
+
+
+def test_relational_visual_motif_rejects_missing_transformation():
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    scenes=[{'scene_id':f'S{i:02d}','visual_action':{'relational_visual_motif_state':'the crown looks epic'}} for i in range(1,4)]
+    out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'crown'}},scenes)
+    assert not out['checks']['middle_state_pressures_exposes_or_reinterprets_the_bond']
+    assert not out['checks']['final_state_transforms_into_cost_repair_or_chosen_bond']

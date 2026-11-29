@@ -27,6 +27,18 @@ POWER_START = [
     "morally credible and nearly ready to confront power",
     "able to choose the terms of public repair",
 ]
+RELATIONAL_VISUAL_MOTIF_STATES = [
+    "held or positioned close to the vulnerable body/bond as secret protection",
+    "used inside care labor or shelter behavior without becoming an ownership claim",
+    "gripped, hidden, or controlled when extraction pressure threatens the bond",
+    "revealed to one witness as proof of competence, care, or cost",
+    "publicly exposed, seized, or reinterpreted as evidence against the vulnerable bond",
+    "handled jointly during investigation or preparation while the protagonist keeps agency",
+    "offered, placed, or opened only after consent, restitution, or accountable repair",
+    "left, shared, or opened in the communal/final space as transformed chosen bond rather than possession",
+]
+
+
 POWER_END = [
     "protector with a defined relational duty",
     "worker with a first zone of dignity",
@@ -370,6 +382,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
             "face_reaction": face_reaction_override or f"the protagonist's expression shifts from {emotional_shift.split(' to ')[0]} toward controlled attention when the turn lands",
             "vertical_composition": vertical_override or "vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control",
             "lighting_color_design": lighting_designs,
+            "relational_visual_motif_state": f"{object_name} {RELATIONAL_VISUAL_MOTIF_STATES[index - 1]}",
             "final_image": final_image,
         },
         "dialogue_design": {
