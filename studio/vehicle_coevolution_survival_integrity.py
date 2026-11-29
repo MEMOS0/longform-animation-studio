@@ -24,10 +24,14 @@ def evaluate_vehicle_coevolution_survival_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    vehicle = bool(re.search(r"vehicle|van|rv\b|motorcycle|bike|car\b|truck|mobile fortress|armored vehicle|skateboard|hoverboard", full))
-    progression = bool(re.search(r"evolv|synthesi[sz]e|upgrade|module|level|mobile fortress|vehicle symbiosis", full))
-    survival = bool(re.search(r"survival|survive|sandstorm|apocalypse|wasteland|road|highway|service area|supplies|water|fuel|monster|safe zone", full))
-    if not (vehicle and progression and survival):
+    vehicle = bool(re.search(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full))
+    progression = bool(re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|levels?|leveling|mobile fortress|vehicle symbiosis", full))
+    vehicle_progression = any(
+        re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|levels?|leveling|mobile fortress|vehicle symbiosis", full[max(0, match.start() - 240): match.end() + 240])
+        for match in re.finditer(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full)
+    )
+    survival = bool(re.search(r"\b(?:survival|survive|sandstorm|apocalypse|wasteland|road|highway|service area|supplies|water|fuel|monster|safe zone)\b", full))
+    if not (vehicle and progression and vehicle_progression and survival):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     ending_units = scenes[-max(1, min(4, len(scenes))):] if scenes else []

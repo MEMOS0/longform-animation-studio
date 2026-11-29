@@ -8233,3 +8233,10 @@ def test_incapacitated_validator_cross_scene_exploitation_patient_care_and_adjac
     assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
     assert out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
     assert out['checks']['resolution_makes_future_or_child_a_mutual_choice']
+
+
+def test_vehicle_validator_ignores_nonvehicle_transformation_romance():
+    import json
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    premise=json.load(open('examples/generated_transformation_concepts/saltglass_swim_lesson_premise.json',encoding='utf8'))
+    assert ev(premise,{},[])['applies'] is False
