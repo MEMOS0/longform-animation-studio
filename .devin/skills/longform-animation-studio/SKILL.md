@@ -206,7 +206,7 @@ Required workflow:
 5. Critique each at actual feed size. Do not copy reference composition, characters, typography, or exact expressive content.
 6. Never claim a design causes CTR improvement without impressions/CTR or test data. Prefer YouTube Test & Compare and judge winners by watch time plus surface-specific CTR, not clicks alone.
 
-Channel-specific mechanisms outrank generic advice. Nov Drama’s luminous vulnerability/protection packaging should not be blindly imposed on horror, sci-fi, or franchise creature cinema.
+Channel-specific mechanisms outrank generic advice. Nov Drama’s luminous vulnerability/protection packaging should not be blindly imposed on horror, sci-fi, or franchise creature cinema. For 2026-11-29 fresh breakout examples, read `knowledge/craft/fresh-breakout-thumbnail-direct-inspection-2026-11-29.md`: it separates information-asymmetry, proof-object, relational-scale, consent-risk, and domestic-validation promises without treating thumbnail quality as CTR proof.
 
 ## Cross-channel and format segmentation protocol
 
