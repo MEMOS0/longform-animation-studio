@@ -8782,3 +8782,25 @@ def test_wordless_creature_survival_rephrased_hook_and_modal_closure_regressions
     assert not ev(unreached,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
     question={'logline':base,'ending':'Can the hatchling land safely? What is Station 9 hiding?'}
     assert not ev(question,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_sea_sacrifice_applicability_queenhood_and_climax_scope_regressions():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as ev
+    storm={'logline':'An audience at Stormglass watches a dragon guardian protect an heir by the sea.'}
+    assert not ev(storm,{},[])['applies']
+    coerced={'logline':'A sea god bride is coerced into the offering by her family for inheritance.','ending':'She becomes queen and stays beside her beloved.'}
+    out=ev(coerced,{},[])
+    assert out['applies']
+    assert not out['checks']['ending_lets_victim_choose_realm_or_vocation_beyond_being_queen']
+    assert not out['checks']['romance_or_power_does_not_erase_initial_coercion']
+    solo={'logline':'A sea god bride is forced into the offering for inheritance. Early villagers build a raft together. Later the sea god wins alone.','ending':'The sea god wins alone and crowns his beloved queen.'}
+    assert not ev(solo,{},[])['checks']['climax_is_won_through_coalition_or_reciprocal_trust']
+
+
+def test_wordless_answered_station_mystery_and_observed_escape_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    answered={'logline':base,'ending':'They find out who runs Station 9. They rescue the hatchling and reach sanctuary.'}
+    assert ev(answered,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    observed={'logline':base,'ending':'The rescuers can see the hatchling escape.'}
+    assert ev(observed,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
