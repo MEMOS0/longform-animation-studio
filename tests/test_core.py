@@ -8139,6 +8139,22 @@ def test_package_format_classifier_unicode_separator_season():
     assert terms['season_or_part'] is True
 
 
+def test_package_format_classifier_prequel_is_serialized():
+    import tools.classify_package_format as clf
+    terms=clf.text_terms('The Pale Rider – The Last Assassin Prequel | Dark Fantasy Full Movie')
+    assert terms['season_or_part'] is True
+
+
+def test_package_format_classifier_reads_vtt_cues(tmp_path):
+    import tools.classify_package_format as clf
+    path=tmp_path/'VID.en.ttml'
+    path.write_text('WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nWe are going home together\n\n00:00:04.000 --> 00:00:06.000\nWe are going home together\n',encoding='utf8')
+    out=clf.cue_stats(path)
+    assert out['cue_count']==2
+    assert out['repeated_long_line_count']==1
+    assert out['terminal_closure_like'] is True
+
+
 def test_package_format_classifier_compilation_precedes_episode_chapters(tmp_path, monkeypatch):
     import json
     import tools.classify_package_format as clf

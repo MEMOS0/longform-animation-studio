@@ -25,7 +25,7 @@ def load_json(path: Path) -> Any:
 def text_terms(text: str) -> dict[str, bool]:
     low = text.lower()
     return {
-        "season_or_part": bool(re.search(r"(?<![A-Za-z0-9_])season\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])part\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])episode\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])ep\.?\s*\d+(?![A-Za-z0-9_])", low)),
+        "season_or_part": bool(re.search(r"(?<![A-Za-z0-9_])season\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])part\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])episode\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])ep\.?\s*\d+(?![A-Za-z0-9_])|\bprequel\b|\bsequel\b|\bchapter\s*\d+", low)),
         "compilation_claim": bool(re.search(r"complete series|all episodes?|collection|compilation|marathon|binge|merged|combined|통합본", low)),
         "full_movie_claim": bool(re.search(r"full movie", low)),
         "microdrama_terms": bool(re.search(r"short drama|mini drama|micro drama|short series|vertical drama", low)),
@@ -37,18 +37,41 @@ def cue_stats(ttml_path: Path) -> dict[str, Any]:
     if not ttml_path.exists():
         return {"cue_count": 0, "repeated_long_line_count": 0, "repetition_ratio": 0.0, "opening_recap_like": False}
     text = ttml_path.read_text(encoding="utf-8", errors="ignore")
-    bodies = re.findall(r"<p[^>]*begin=\"([^\"]+)\"[^>]*>(.*?)</p>", text, re.S)
     lines: list[tuple[float, str]] = []
-    for begin, body in bodies:
-        try:
-            h, m, rest = begin.split(":")
-            start = int(h) * 3600 + int(m) * 60 + float(rest.replace(",", "."))
-        except Exception:
-            start = 0.0
-        clean = html.unescape(re.sub(r"<[^>]+>", " ", body))
-        clean = re.sub(r"[^a-z0-9 ]+", " ", clean.lower()).strip()
-        if clean:
-            lines.append((start, clean))
+    if text.lstrip().startswith("WEBVTT"):
+        for block in re.split(r"\n\s*\n", text):
+            block_lines = [line.strip() for line in block.splitlines() if line.strip()]
+            time_index = next((i for i, line in enumerate(block_lines) if "-->" in line), None)
+            if time_index is None or time_index + 1 >= len(block_lines):
+                continue
+            begin = block_lines[time_index].split("-->", 1)[0].strip().split()[0].replace(",", ".")
+            try:
+                parts = begin.split(":")
+                if len(parts) == 3:
+                    start = int(parts[0]) * 3600 + int(parts[1]) * 60 + float(parts[2])
+                else:
+                    start = int(parts[0]) * 60 + float(parts[1])
+            except Exception:
+                start = 0.0
+            clean = " ".join(block_lines[time_index + 1:])
+            clean = re.sub(r"<\d{2}:\d{2}:\d{2}\.\d{3}>", " ", clean)
+            clean = html.unescape(re.sub(r"<[^>]+>", " ", clean))
+            clean = re.sub(r"[^a-z0-9 ]+", " ", clean.lower()).strip()
+            if clean:
+                lines.append((start, clean))
+    else:
+        bodies = re.findall(r"<p[^>]*begin=\"([^\"]+)\"[^>]*>(.*?)</p>", text, re.S)
+        for begin, body in bodies:
+            try:
+                h, m, rest = begin.split(":")
+                start = int(h) * 3600 + int(m) * 60 + float(rest.replace(",", "."))
+            except Exception:
+                start = 0.0
+            clean = html.unescape(re.sub(r"<[^>]+>", " ", body))
+            clean = re.sub(r"[^a-z0-9 ]+", " ", clean.lower()).strip()
+            if clean:
+                lines.append((start, clean))
+    lines.sort(key=lambda item: item[0])
     counts: dict[str, int] = {}
     for _, line in lines:
         if len(line.split()) >= 5:

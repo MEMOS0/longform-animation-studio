@@ -357,3 +357,9 @@ Evidence only, not CTR claims. `El79AEZDO90` centers racialized bridal-shop gate
 Evidence source: `knowledge/market/fatebound-thumbnail-hit-hit-low-analysis.md` and `data/processed/fatebound_thumbnail_reference_index.json`.
 
 Fatebound separates creature packaging into three legibility families: vulnerable creature + caregiver + accusatory crowd, chained creature-family rescue, and destructive monster-scale spectacle. The polished low counterexample shows why spectacle alone is not enough: if the film's actual engine is wrongful protection/procedural reconciliation, a thumbnail dominated by generic destruction can hide the distinctive emotional contract. Original creature-civic concepts should compress one vulnerable/wronged creature subject, one human relational anchor, one concrete accusation/captivity object, one directional touch/gaze relation, and one moral question. Do not copy reference compositions; use the compression logic and validate with watch-time-aware thumbnail tests where available.
+
+## Serialized assassin hunt/duel thumbnail addendum (2026-11-29)
+
+Evidence source: `knowledge/market/whencrowns-thumbnail-hit-breakout-counterexample-analysis.md` and `data/processed/whencrowns_thumbnail_reference_index.json`.
+
+When Crowns Bleed separates three packaging families: quantified hunt compression (one wounded protagonist, surrounding blades/agents, visible bounty), formal duel compression (protagonist plus specific masked opponent plus survival/ritual question), and polished ensemble franchise scale. The lower-discovery prequel uses the third pattern even though the film itself is coherent; its scale poster hides the horse/dog attachment wound and price logic. Original action-serial thumbnails should compress one protagonist, one concrete threat mechanism, one visible price/ritual/relational stake, and one survival or moral question. Do not copy compositions; use the compression logic.

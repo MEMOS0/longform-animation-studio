@@ -1,0 +1,95 @@
+{
+  "rows": [
+    {
+      "video_id": "7FuiN9rr4qM",
+      "package_type": "serialized_installment",
+      "orientation": "landscape",
+      "width": 854,
+      "height": 364,
+      "duration_seconds": 2318.834,
+      "title": "The Chronicles of Bone: The Last Assassin II | Dark Fantasy Full AI Film",
+      "metadata_terms": {
+        "season_or_part": true,
+        "compilation_claim": false,
+        "full_movie_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 324,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false,
+        "terminal_hook_like": false,
+        "terminal_closure_like": false,
+        "terminal_incomplete_like": false,
+        "closure_evidence": "inconclusive_terminal_language",
+        "terminal_lines": "elder crowns   music elder crowns   music  every   last    one    of    them every last one of them every last one of them    yeah"
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "explicit season/part/episode marker"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "bT61W66PS7c",
+      "package_type": "serialized_installment",
+      "orientation": "landscape",
+      "width": 854,
+      "height": 480,
+      "duration_seconds": 2287.394,
+      "title": "The Chronicles of Bone: The Last Assassin IV | Dark Fantasy AI Film",
+      "metadata_terms": {
+        "season_or_part": true,
+        "compilation_claim": false,
+        "full_movie_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 562,
+        "repeated_long_line_count": 1,
+        "repetition_ratio": 0.0018,
+        "opening_recap_like": false,
+        "terminal_hook_like": false,
+        "terminal_closure_like": false,
+        "terminal_incomplete_like": false,
+        "closure_evidence": "inconclusive_terminal_language",
+        "terminal_lines": "and it keeps her out of trouble and it keeps her out of trouble  nothing   keeps    her    out    of    trouble nothing keeps her out of trouble nothing keeps her out of trouble     laughter"
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "explicit season/part/episode marker"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "hqlQQcv2fVE",
+      "package_type": "serialized_installment",
+      "orientation": "landscape",
+      "width": 854,
+      "height": 364,
+      "duration_seconds": 2238.534,
+      "title": "The Chronicles of Bone: The Pale Rider – The Last Assassin Prequel | Dark Fantasy Full Movie",
+      "metadata_terms": {
+        "season_or_part": true,
+        "compilation_claim": false,
+        "full_movie_claim": true,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 0,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "explicit season/part/episode marker"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    }
+  ]
+}
