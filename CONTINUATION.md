@@ -2,8 +2,8 @@
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
 Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
-Latest verified pushed commit: `3dd4d96568de3549cab2592f8b8235037eb85683` — `Add cross-format sound envelope doctrine`  
-Latest verified tests: `735 passed`
+Latest verified pushed commit: `a8f9ecd8c961cecbac1acc3013009b8faf4352f9` — `Complete missing-dialogue sound transcript coverage`  
+Latest verified tests: `737 passed`
 
 ## Standing user instructions
 
@@ -47,22 +47,14 @@ Latest verified tests: `735 passed`
 - `end_triage` was called; PR triage state became idle.
 - A new review was started on `d79237406648348e31db403ef0826c7ea984d3a8`; before applying any findings, verify current PR HEAD. Findings may be stale because `3dd4d96568de3549cab2592f8b8235037eb85683` is now pushed.
 
-## Active background work at checkpoint
+## Completed background work
 
-A batch transcription job was started for 11 videos that had empty sound modes because dialogue evidence was missing:
-
-`6JGkPoF7gKE`, `ALZnZ1jl_sY`, `b90gB-DdNjM`, `DE3HEG5gwxE`, `EDjgVgD0V5I`, `Fmc1I4MhL5U`, `icsZH4sDwTM`, `NHc0KVHtfQo`, `nXgxtduBGUc`, `XJcsQxFtAQs`, `Y3gjfUSTNHE`
-
-It uses faster-whisper `base.en`, beam size 1, max 3 workers. First completed item before checkpoint: `b90gB-DdNjM` (28 cues). After rotation, background shells may be dead; inspect output files under `data/processed/*_machine_transcript_segments.jsonl` and rerun missing IDs as needed.
+The 11-video missing-dialogue transcription batch completed successfully. All 245 indexed videos now have non-empty sound-mode data; `sound_arc_index.json` reports zero errors and zero empty mode profiles. New machine transcripts and backfilled timelines were committed in `a8f9ecd8c961cecbac1acc3013009b8faf4352f9`. Machine transcripts remain machine-assisted evidence, not verbatim truth.
 
 ## Immediate next work
 
 1. If Devin Review findings arrive, triage/fix first.
-2. Finish/backfill the 11 missing-dialogue videos:
-   - transcribe missing IDs with `tools/transcribe_machine.py`;
-   - backfill with `tools/backfill_transcript_timeline.py`;
-   - regenerate `data/processed/sound_arc_index.json`;
-   - update channel reports only where transcript evidence materially changes interpretation.
+2. Use the newly completed transcript/sound coverage to update channel reports where evidence materially changes interpretation.
 3. Prioritize report updates for already-covered channels before new downloads:
    - Veylora soul-debt/revenge hit-low comparison;
    - Dragonveil witch/dragon serial comparison;
