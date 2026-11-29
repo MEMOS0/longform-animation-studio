@@ -8154,3 +8154,22 @@ def test_breakout_dedupe_coverage_handles_outside_directory(tmp_path):
     (outside/'report.md').write_text('analysis of VIDEOID123',encoding='utf8')
     out=coverage_index(outside,['VIDEOID123'])
     assert out['VIDEOID123']
+
+
+def test_incapacitated_validator_ignores_unrelated_creature_care_and_rejects_coercive_reproduction():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    unrelated={
+      'logline':'A conductor uses trust in vulnerable creatures and care for a moth to rescue survivors.',
+      'scene':'The injured survivors cannot move while the protagonist protects a trapped railway pigeon.'
+    }
+    assert ev(unrelated,{},[])['applies'] is False
+
+    coercive={
+      'logline':'A wife marries her comatose husband and uses his body to breed an heir while he cannot answer.',
+      'ending':'They decide together where to move after the inheritance is secured.'
+    }
+    out=ev(coercive,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert not out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
+    assert not out['checks']['resolution_makes_future_or_child_a_mutual_choice']

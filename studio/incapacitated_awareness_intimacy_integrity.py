@@ -51,24 +51,18 @@ def evaluate_incapacitated_awareness_intimacy_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    incapacity = bool(
-        re.search(
-            r"\bcoma\b|comatose|unconscious|cannot move|can't move|could not move|paralyz|incapacitated|sleeping (?:alpha|bride|husband|wife)|unable to (?:move|speak|answer)",
-            full,
-        )
-    )
-    intimate_care_stakes = bool(
-        re.search(r"husband|wife|bride|groom|marry|marriage|romance|mate|spouse|child|heir|baby|intimacy|caregiver|care for|sponge bath", full)
-    )
+    incapacity_pattern = r"\bcoma\b|comatose|unconscious|cannot move|can't move|could not move|paralyz|incapacitated|sleeping (?:alpha|bride|husband|wife)|unable to (?:move|speak|answer)"
+    intimate_pattern = r"husband|wife|bride|groom|marry|marriage|romance|mate|spouse|child|heir|baby|intimacy|caregiver|sponge bath"
+    incapacity = bool(re.search(incapacity_pattern, full))
+    intimate_care_stakes = _near(full, incapacity_pattern, intimate_pattern, 280)
     if not (incapacity and intimate_care_stakes):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
     thought_hearing = bool(
         re.search(r"hear(?:s|ing)? (?:her|his|their|every|inner)? ?thoughts?|inner thoughts?|mind[- ]reading|read(?:s|ing)? (?:her|his|their)? ?mind|hear you.*can(?:not|'t) move", full)
     )
-    reproductive_or_intimate_use = bool(
-        re.search(r"have (?:his|her|their) child|child .*claim|heir .*claim|schedule a baby|father a child|sex with|use (?:his|her) body|reproductive|breed", full)
-    )
+    reproductive_pattern = r"have (?:his|her|their) child|child .*claim|heir .*claim|schedule a baby|father a child|sex with|use (?:his|her) body|reproductive|breed"
+    reproductive_or_intimate_use = _near(full, reproductive_pattern, incapacity_pattern, 300)
     hidden_consciousness = bool(
         re.search(r"secretly (?:awake|conscious)|regained consciousness|pretend(?:s|ing)? (?:to be|he is|she is)? ?(?:coma|asleep|unconscious)|keep .*thinking .*out cold|hides? (?:his|her) awakening", full)
     )
@@ -84,13 +78,19 @@ def evaluate_incapacitated_awareness_intimacy_integrity(
         ),
         "nonconsensual_intimate_or_reproductive_use_is_marked_as_violation": (
             not reproductive_or_intimate_use
-            or bool(
-                re.search(r"can't even answer|cannot consent|can't consent|without consent|violation|that's a problem|this is wrong|not romantic|cannot agree|unable to answer", full)
-                or _near(full, r"child|heir|baby|intimacy|sex", r"can't answer|cannot answer|consent|problem|wrong|violation|wait|recover first|not yet", 180)
+            or _near(
+                full,
+                reproductive_pattern,
+                r"cannot consent|can't consent|without consent|violation|that's a problem|that is a problem|this is wrong|not romantic|cannot agree|recover first|not yet",
+                240,
             )
         ),
         "intimacy_or_reproduction_waits_for_capacity_and_mutual_choice": bool(
-            re.search(r"recover first|the rest can wait|decide together|we will decide|we'll decide|mutual choice|both choose|when (?:he|she|they) can consent|after recovery|until (?:he|she|they) (?:can|could) answer", full)
+            re.search(
+                r"(?:child|heir|baby|intimacy|sex|relationship|future|marriage)[^\n.]{0,140}(?:recover first|the rest can wait|decide together|we will decide|we'll decide|mutual choice|both choose|when (?:he|she|they) can consent|after recovery|until (?:he|she|they) (?:can|could) answer)|"
+                r"(?:recover first|the rest can wait|decide together|we will decide|we'll decide|mutual choice|both choose|when (?:he|she|they) can consent|after recovery|until (?:he|she|they) (?:can|could) answer)[^\n.]{0,140}(?:child|heir|baby|intimacy|sex|relationship|future|marriage)",
+                full,
+            )
         ),
         "thought_hearing_produces_moral_reversal_not_voyeuristic_impunity": (
             not thought_hearing
@@ -107,7 +107,11 @@ def evaluate_incapacitated_awareness_intimacy_integrity(
             )
         ),
         "resolution_makes_future_or_child_a_mutual_choice": bool(
-            re.search(r"decide together|we will decide|we'll decide|both choose|mutual choice|choose .*himself|choose .*herself|with consent|informed choice|ask (?:him|her|them) first", end)
+            re.search(
+                r"(?:child|baby|heir|future|relationship|intimacy|marriage)[^\n.]{0,140}(?:decide together|we will decide|we'll decide|both choose|mutual choice|with consent|informed choice|ask (?:him|her|them) first)|"
+                r"(?:decide together|we will decide|we'll decide|both choose|mutual choice|with consent|informed choice|ask (?:him|her|them) first)[^\n.]{0,140}(?:child|baby|heir|future|relationship|intimacy|marriage)",
+                end,
+            )
         ),
     }
     labels = {
