@@ -7793,3 +7793,37 @@ def test_missing_sound_process_one_propagates_media_dir(tmp_path, monkeypatch):
     assert result["ok"] is True
     assert "--media-dir" in calls[0]
     assert str(tmp_path / "custom-media") in calls[0]
+
+
+def test_dialogue_word_count_ignores_standalone_music_cue():
+    from studio.media_analysis import dialogue_word_count
+
+    assert dialogue_word_count("Music") == 0
+    assert dialogue_word_count("music.") == 0
+    assert dialogue_word_count("The music stops") == 3
+
+
+def test_backfill_clamps_transcript_to_video_duration(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool_clamp", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    (media / "vid.timeline.jsonl").write_text(json.dumps({"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid"}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text(json.dumps({"start": 1.5, "end": 4.0, "text": "too late"}) + "\n" + json.dumps({"start": 3.0, "end": 4.0, "text": "after end"}) + "\n", encoding="utf-8")
+
+    module.backfill("vid", tmp_path, transcript)
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["dialogue_cues"] == 1
+    assert len(summary["narrative_markers"]["dialogue_words_per_minute"]) == 1

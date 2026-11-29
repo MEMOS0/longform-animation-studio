@@ -301,6 +301,9 @@ def audio_features(video: Path, output_dir: Path, window: int = 10) -> dict[int,
 
 def dialogue_word_count(text: str) -> int:
     cleaned = re.sub(r"\[[^\]]*\]", " ", text or "")
+    standalone = cleaned.strip().lower().strip(" .!?:;")
+    if standalone in {"music", "applause", "laughter", "laughing", "cheering", "silence"}:
+        return 0
     latin_words = re.findall(r"[A-Za-z']+", cleaned)
     cjk_chars = re.findall(r"[㐀-䶿一-鿿぀-ヿ가-힯]", cleaned)
     return len(latin_words) + len(cjk_chars)

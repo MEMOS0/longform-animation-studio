@@ -30,7 +30,13 @@ def backfill(video_id: str, evidence_root: Path, transcript_path: Path) -> dict:
     old_timeline = load_jsonl(timeline_path)
     transcript_rows = load_jsonl(transcript_path)
 
-    cues = [{"start": float(row.get("t", row.get("start"))), "end": float(row["end"]), "text": row["text"]} for row in transcript_rows]
+    duration = float(len(visual_rows))
+    cues = []
+    for row in transcript_rows:
+        start = max(0.0, float(row.get("t", row.get("start"))))
+        end = min(duration, float(row["end"]))
+        if end > start:
+            cues.append({"start": start, "end": end, "text": row["text"]})
     audio = {}
     for row in old_timeline:
         audio[int(row["start"])] = {
