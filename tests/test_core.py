@@ -8848,3 +8848,13 @@ def test_sea_creature_second_review_semantic_edge_cases():
     assert wev(nb,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
     gate={'logline':base,'ending':'The rescuers can see the hatchling escape from behind a closed gate.'}
     assert wev(gate,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_review_control_byte_and_named_force_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    assert not wev({'logline':base,'ending':'They do not learn who runs Station 9. They reach sanctuary.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    assert not wev({'logline':base,'ending':'The rescuers can only see a closed escape route.'}, {}, [])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    out=sev({'logline':'A priest forces Mira to become the sea god bride as an offering for inheritance.'}, {}, [])
+    assert out['checks']['victim_names_or_shows_that_the_offering_is_involuntary']

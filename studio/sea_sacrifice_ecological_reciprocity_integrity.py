@@ -50,7 +50,7 @@ def evaluate_sea_sacrifice_ecological_reciprocity_integrity(
         return False
 
     involuntary_positive = any(
-        re.search(r"coerced|coercion|forced|thrown|let me go|don't do this|never volunteered|sacrificed against", sent)
+        re.search(r"coerced|coercion|forced|thrown|let me go|don't do this|never volunteered|sacrificed against|forces?\s+[a-z]+\s+to", sent)
         and not re.search(r"\b(?:no|never|without|denies?|denied)\s+(?:\w+\s+){0,2}(?:coercion|coerced|force|forced)\b", sent)
         for sent in re.split(r"[.!?\n]+", full)
     ) or bool(re.search(r"not willingly|volunteered.*lie", full))
