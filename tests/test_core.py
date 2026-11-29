@@ -8821,3 +8821,30 @@ def test_sea_and_creature_review_edge_cases_epilogue_force_negation_route():
     assert not wev(unresolved,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
     blocked={'logline':base,'ending':'The rescuers can see the blocked escape route.'}
     assert not wev(blocked,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_surveillance_epistemology_scope_positive_negative():
+    from studio.surveillance_epistemology_care_protection_integrity import evaluate_surveillance_epistemology_care_protection_integrity as ev
+    assert not ev({'logline':'A dragon island survival story'}, {}, [])['applies']
+    good={'logline':'A nanny is accused after the nursery camera is switched off. A teddy bear backup camera and kitchen security system show her stepping in front of a hand at 11:40 every night. White thread, black thread, a ring, witnesses, and a care log prove protection, but the father needs judge-admissible evidence.','ending':'The theft charge is gone. Wages and spring semester are repaired, she returns to nursing school, he apologizes for watching through a screen, and they agree he will come home and stand in it. Somebody is watching together.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.55
+    bad={'logline':'A nanny is accused after camera footage and is instantly believed innocent because the billionaire loves her.'}
+    assert ev(bad,{},[])['warnings']
+
+
+def test_sea_creature_second_review_semantic_edge_cases():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    named={'logline':'A priest forces Mira to become the sea god bride and take her place as the offering for inheritance.'}
+    assert sev(named,{},[])['applies']
+    denial={'logline':'A sea bride says there was no coercion and she volunteered as the offering.'}
+    assert not sev({'logline':'A sea god bride is offered for inheritance. There was no coercion; she volunteered.'}, {}, [])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+    collapsed={'logline':'A sea god bride is coerced into the offering for inheritance.','sequences':[{'event':'The alliance collapses before the battle.'},{'event':'The sea god wins alone and makes her queen.'}]}
+    assert not sev({'logline':collapsed['logline']},{'sequences':collapsed['sequences']},[])['checks']['climax_is_won_through_coalition_or_reciprocal_trust']
+
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    nb={'logline':base,'ending':'They learn who runs Station 9 from a notebook. They rescue the hatchling and reach sanctuary.'}
+    assert wev(nb,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    gate={'logline':base,'ending':'The rescuers can see the hatchling escape from behind a closed gate.'}
+    assert wev(gate,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']

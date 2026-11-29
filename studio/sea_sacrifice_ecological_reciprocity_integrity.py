@@ -25,7 +25,7 @@ def evaluate_sea_sacrifice_ecological_reciprocity_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     sea = bool(re.search(r"sea god|ocean|sea\b|mermaid|merman|deep sea|marine|siren|trident", full))
     sacrifice = bool(re.search(r"sacrific|offering|bride|thrown into|offered|volunteered to take|take her place", full))
-    coercion = bool(re.search(r"coerc\w*|forced|forcing|forces?\s+(?:her|him|them|the\s+(?:bride|woman|girl))|unwilling|not willingly|inheritance|betray|family.*sacrific|thrown|let me go|\bdie\b", full))
+    coercion = bool(re.search(r"coerc\w*|forced|forcing|forces?\s+(?:her|him|them|the\s+(?:bride|woman|girl)|\w+\s+to\s+(?:become|be|marry|enter))|unwilling|not willingly|inheritance|betray|family.*sacrific|thrown|let me go|\bdie\b", full))
     if not (sea and sacrifice and coercion):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
@@ -39,9 +39,25 @@ def evaluate_sea_sacrifice_ecological_reciprocity_integrity(
         ending_units.extend(architecture["sequences"][-2:])
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
+    ending_sentences = [x.strip() for x in re.split(r"[.!?\n]+", ending) if x.strip()]
+    def positive_clause(pattern: str, negative_pattern: str | None = None) -> bool:
+        for sentence in ending_sentences:
+            if not re.search(pattern, sentence):
+                continue
+            if negative_pattern and re.search(negative_pattern, sentence):
+                continue
+            return True
+        return False
+
+    involuntary_positive = any(
+        re.search(r"coerced|coercion|forced|thrown|let me go|don't do this|never volunteered|sacrificed against", sent)
+        and not re.search(r"\b(?:no|never|without|denies?|denied)\s+(?:\w+\s+){0,2}(?:coercion|coerced|force|forced)\b", sent)
+        for sent in re.split(r"[.!?\n]+", full)
+    ) or bool(re.search(r"not willingly|volunteered.*lie", full))
+
     checks = {
         "sacrifice_has_material_betrayal_motive_not_generic_cruelty": bool(re.search(r"inheritance|money|debt|land|title|take her place|instead of|family.*benefit|fortune", full)),
-        "victim_names_or_shows_that_the_offering_is_involuntary": bool(re.search(r"not willingly|coerced|coercion|let me go|don't do this|thrown|forced|volunteered.*lie|never volunteered|sacrificed against", full)),
+        "victim_names_or_shows_that_the_offering_is_involuntary": involuntary_positive,
         "sea_power_initially_distrusts_or_tests_motive_before_intimacy": bool(re.search(r"liar|real purpose|test|gold|jewels|power|mirror|spare me the act|don't trust|distrust", full)),
         "victim_maintains_boundary_and_personhood_before_romance": bool(re.search(r"strike|slap|refuse|humiliated|no\b|not yours|choice|won't seduce|person|not a prize", full)),
         "care_is_risky_material_action_not_instant_adoration": bool(re.search(r"herb|heal|medicine|deep sea|danger|pain|food|shelter|tends?|protects?|risk", full)),
@@ -49,8 +65,8 @@ def evaluate_sea_sacrifice_ecological_reciprocity_integrity(
         "ecological_crisis_has_perceptible_systemic_signs": bool(re.search(r"sea turns black|black sea|stench|rotten|no fish|tsunami|beasts|mutant|parasit|siren|heart|corruption", full)),
         "victim_becomes_diplomatic_bridge_not_only rescued_prize": bool(re.search(r"ask for help|communicate with sea creatures|beg.*help|alliance|territory|trust|speak|bridge|diplom", full)),
         "nonhuman_allies_have_reasonable_distrust_and_independent_interests": bool(re.search(r"humans.*slaughter|sweet talk|can't let you|territory|chieftain|creatures.*help|behemoth|ocean.*survival", full)),
-        "climax_is_won_through_coalition_or_reciprocal_trust": bool(re.search(r"behemoth|creatures|together|trust me|plotted.*together|alliance|help.*hold|army|clan", ending)),
-        "ending_lets_victim_choose_realm_or_vocation_beyond_being_queen": bool(re.search(r"ocean suits me|choose|chose|land needs|take care of the land|vocation|freedom|her own|independent|diplomat|steward|protects? the ocean|leads? the (?:ocean|sea)|not only.*queen", ending)),
+        "climax_is_won_through_coalition_or_reciprocal_trust": positive_clause(r"behemoth|creatures|together|trust me|plotted.*together|alliance|help.*hold|army|clan", r"fail(?:s|ed|ure)?|collaps\w*|betray\w*|abandon\w*|alone|without them"),
+        "ending_lets_victim_choose_realm_or_vocation_beyond_being_queen": positive_clause(r"ocean suits me|choose|chose|land needs|take care of the land|vocation|freedom|her own|independent|diplomat|steward|protects? the ocean|leads? the (?:ocean|sea)|not only.*queen", r"fail(?:s|ed|ure)?|collaps\w*|offered but|choice.*unmade"),
         "romance_or_power_does_not_erase_initial_coercion": bool(re.search(r"choice|willingly|apolog|truth|freedom|not.*property|not.*prize|renewed consent|accountab", ending)) or not re.search(r"bride|wife|queen|beloved|romance", ending),
     }
     labels = {
