@@ -1,0 +1,159 @@
+{
+  "scene_id": "S05",
+  "time_range": "23.4-30.2 minutes",
+  "objective": "midpoint public accusation and maximum shame",
+  "conflict": "the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence",
+  "power_position_start": "publicly accused and close to maximum powerlessness",
+  "power_position_end": "stripped of status but in possession of the decisive question",
+  "turn": "the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence",
+  "protagonist_decision": "defend truth without exposing or endangering the vulnerable ally",
+  "subtext": "Public shame is an attack on identity before it is an attack on facts.",
+  "meaning_carrier": {
+    "object_or_space": "paired bronze scale-medallion",
+    "opening_meaning": "one half is a midwife's birth token dismissed as superstition",
+    "closing_reversal": "the paired halves prove two children of the same endangered line survived the culling",
+    "final_sequence_use": "the paired object is opened/matched publicly before the creature freely enters or leaves the sealed rookery reopened as a sanctuary where creature and human children are protected together"
+  },
+  "character_psychology": {
+    "mask_pressure": "public mask collapses under accusation",
+    "misbelief_test": "silence feels safer than exposing the vulnerable anchor",
+    "defensive_behavior": "tries to absorb punishment alone",
+    "change_seed": "protects truth without surrendering the vulnerable anchor"
+  },
+  "visual_action": {
+    "first_image": "years later, old cloth and the surviving paired bronze scale-medallion pass into younger hands",
+    "face_reaction": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect",
+    "vertical_composition": "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level",
+    "lighting_color_design": {
+      "key_light": "harsh public/exposure light flattens the accused or protective body",
+      "color_temperature": "overbright public color against shadowed witness or vulnerable anchor",
+      "contrast": "maximum public contrast",
+      "visibility_motivation": "humiliation, attack, accusation, or exposure",
+      "final_light_change": "the decisive proof/object/vulnerable body stays visible at low or marginalized level"
+    },
+    "relational_visual_motif_state": "paired bronze scale-medallion publicly exposed, seized, or reinterpreted as evidence against the vulnerable bond",
+    "final_image": "the grown heir carries the unanswered care debt into the present"
+  },
+  "dialogue_design": {
+    "function": "make choices, objections, and proof implications audible rather than explaining theme",
+    "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
+    "max_exposition_sentences": 2,
+    "key_lines": [
+      "Years bury treason. They do not erase it.",
+      "Years also teach children who stayed.",
+      "Tell him the truth after he is safe."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "the royal culling captain",
+        "dramatic_job": "time is used to erase institutional responsibility",
+        "writing_note": "institutional pressure should sound procedural and objectifying"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "lineage witness",
+        "dramatic_job": "the next generation inherits the cost and demands truth",
+        "writing_note": "the objection must arise from sensory/care knowledge or inherited cost"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "the protagonist delays explanation only to protect the vulnerable first",
+        "writing_note": "decision is embodied protection, pronoun correction, evidence choice, or consent demand"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "paired bronze scale-medallion",
+        "dramatic_job": "the grown heir inherits an unanswered care debt",
+        "writing_note": "end with proof that changes what violence or authority can no longer erase"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "the royal culling captain",
+        "line": "Years bury treason. They do not erase it.",
+        "action": "old concealment returns as political threat",
+        "subtext": "power tries to define the vulnerable body before anyone can know it",
+        "voice_signature": "objectifying institutional grammar: law, target, order, contraband, treason; threat is procedural rather than emotional",
+        "withheld_need": "preserve authority and avoid admitting that the institution ordered violence against a child",
+        "power_move": "political erasure of old care",
+        "listening_response": "political erasure of old care; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "dry political warning",
+        "status_shift": "political erasure of old care; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "old papers, fire crackle, generational silence"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "the elder midwife Maren",
+        "line": "Years also teach children who stayed.",
+        "action": "the elder midwife Maren carries memory forward instead of absolving power",
+        "subtext": "the objection comes from concrete sensory or relational knowledge, not abstract virtue",
+        "voice_signature": "sensory care grammar: breath, milk, fear, memory, contact, timing; knowledge comes from hands and attention",
+        "withheld_need": "keep the vulnerable alive without letting protection become possession or absolution",
+        "power_move": "memory is transferred without absolution; concrete relational or bodily cost",
+        "listening_response": "memory is transferred without absolution; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "quiet intergenerational memory",
+        "status_shift": "memory is transferred without absolution; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "old papers, fire crackle, generational silence"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Sira",
+        "line": "Tell him the truth after he is safe.",
+        "action": "Sira chooses protection before explanation",
+        "subtext": "the protagonist answers pressure by changing what her body or hands do",
+        "voice_signature": "short embodied choices and pronoun corrections: touch, block, hide, open, wait; conviction appears as behavior",
+        "withheld_need": "protect the creature without repeating the coercive control that created the wound",
+        "power_move": "protect before explaining lineage",
+        "listening_response": "protect before explaining lineage; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "protective restraint",
+        "status_shift": "protect before explaining lineage; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "old papers, fire crackle, generational silence"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "the grown heir",
+        "line": "Then truth has teeth. Who fed him?",
+        "action": "the medallion marks and aged cloth make the next generation's inherited care debt visible proof",
+        "subtext": "the final turn proves something verbal control can no longer erase",
+        "voice_signature": "inherited wound grammar: direct accusation, bodily challenge, questions about who fed or betrayed the bond",
+        "withheld_need": "turn inherited grief into truth rather than reproduce the violence that caused it",
+        "power_move": "the next generation inherits unanswered care debt",
+        "listening_response": "the next generation inherits unanswered care debt; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "hard inherited question",
+        "status_shift": "the next generation inherits unanswered care debt; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "old papers, fire crackle, generational silence"
+      }
+    ],
+    "scene_rhythm": "slow the public rupture enough for shame/exposure to become bodily, then cut on protective choice; generational memory; truth is delayed only to protect the vulnerable, then inherited",
+    "rewrite_directives": [
+      "track pronouns as power: it/thing/beast versus him/her/child/name",
+      "collide care commands with institutional commands instead of writing thematic debate",
+      "let paired objects, breath, marks, and voluntary movement interrupt violence",
+      "keep aftermath small only after danger and guilt are explicit"
+    ]
+  },
+  "sound_design": {
+    "mode_intent": "mixed",
+    "sonic_subject": "public noise drops into a thin close perspective during the decisive accusation; keep the listener with vulnerable bodies/bonds and the narrative object paired bronze scale-medallion beneath the institutional or spectacle layer",
+    "vulnerable_audibility": "breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of paired bronze scale-medallion must remain audible rather than being swallowed by machinery, crowd, or score",
+    "post_dynamic_drop_reframe": "after pressure drops, use public noise drops into a thin close perspective during the decisive accusation to reveal recognition, cost, care, or belonging rather than procedure alone",
+    "post_drop_aftermath_proof": "first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of paired bronze scale-medallion, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping",
+    "dialogue_priority": "close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "music_function": "do not drown inherited truth in nostalgia",
+    "silence_or_negative_space": "old papers, fire crackle, and generational silence carry memory transfer",
+    "motif": "paired scale-medallion scrape, infant breath, wingcloth friction, threshold chain, and open-door wind"
+  },
+  "edit_hook": {
+    "entry_hook": "enter on the visible consequence of the prior turn — the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack — while the unanswered question remains: will the audience see the trap before the protagonist does?",
+    "exit_hook": "who planted the proof, and can the victim author the reversal?"
+  },
+  "failure_checks": [
+    "Does the scene change power, trust, evidence, capability, or relational obligation?",
+    "Is the object/space doing narrative work rather than decorative worldbuilding?",
+    "Is public or institutional pressure expressed through visible behavior rather than exposition?",
+    "Does the protagonist retain agency instead of being rescued into passivity?"
+  ]
+}

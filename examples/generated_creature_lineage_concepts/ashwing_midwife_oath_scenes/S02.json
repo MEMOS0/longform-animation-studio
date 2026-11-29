@@ -1,0 +1,159 @@
+{
+  "scene_id": "S02",
+  "time_range": "5.2-10.4 minutes",
+  "objective": "care network, work identity, and dignity economy",
+  "conflict": "the elder midwife Maren offers shelter, milk, and silence before knowing what the infant is before status, reward, or legal protection exists; help becomes work and shelter rather than humiliating charity",
+  "power_position_start": "dependent on care but beginning to act",
+  "power_position_end": "worker with a first zone of dignity",
+  "turn": "the elder midwife Maren offers shelter, milk, and silence before knowing what the infant is before status, reward, or legal protection exists; help becomes work and shelter rather than humiliating charity",
+  "protagonist_decision": "accept costly honest work while refusing payment that would commodify humiliation",
+  "subtext": "Help becomes dignity when it creates work rather than dependence.",
+  "meaning_carrier": {
+    "object_or_space": "paired bronze scale-medallion",
+    "opening_meaning": "one half is a midwife's birth token dismissed as superstition",
+    "closing_reversal": "the paired halves prove two children of the same endangered line survived the culling",
+    "final_sequence_use": "the paired object is opened/matched publicly before the creature freely enters or leaves the sealed rookery reopened as a sanctuary where creature and human children are protected together"
+  },
+  "character_psychology": {
+    "mask_pressure": "self-reliance is tested by shelter/work",
+    "misbelief_test": "help appears possible but is misread as debt or control",
+    "defensive_behavior": "tries to pay immediately or refuse care",
+    "change_seed": "accepts work/boundary without surrendering dignity"
+  },
+  "visual_action": {
+    "first_image": "care baskets and lamps become suspicious objects while the medallion stays hidden inside the feeding cloth",
+    "face_reaction": "her jaw tightens while her hands continue the practical task instead of pleading for permission",
+    "vertical_composition": "horizontal labor, care, shelter, or threshold surfaces answer the opening hierarchy with shared practical ground",
+    "lighting_color_design": {
+      "key_light": "lower practical/work light moves closer to hand, body, shelter, or care labor",
+      "color_temperature": "cold edges warmed only by chosen labor or protection",
+      "contrast": "softening horizontal contrast",
+      "visibility_motivation": "work and care must remain practically visible",
+      "final_light_change": "object/body contact becomes easier to read without romanticizing scarcity"
+    },
+    "relational_visual_motif_state": "paired bronze scale-medallion used inside care labor or shelter behavior without becoming an ownership claim",
+    "final_image": "the creature's hidden movement bends lamplight across the medallion's bronze edge"
+  },
+  "dialogue_design": {
+    "function": "make choices, objections, and proof implications audible rather than explaining theme",
+    "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
+    "max_exposition_sentences": 2,
+    "key_lines": [
+      "Open every basket. The tower hides contraband.",
+      "Milk first. Questions after he stops shaking.",
+      "Take the lamp, not the child."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "the royal culling captain",
+        "dramatic_job": "inspection converts ordinary care objects into contraband",
+        "writing_note": "institutional pressure should sound procedural and objectifying"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "the elder midwife Maren",
+        "dramatic_job": "sudden exposure may panic or kill the creature",
+        "writing_note": "the objection must arise from sensory/care knowledge or inherited cost"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "the protagonist sacrifices a tool or safety margin to conceal the child",
+        "writing_note": "decision is embodied protection, pronoun correction, evidence choice, or consent demand"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "paired bronze scale-medallion",
+        "dramatic_job": "the creature's behavior accidentally alters light/sound and makes hiding costly",
+        "writing_note": "end with proof that changes what violence or authority can no longer erase"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "the royal culling captain",
+        "line": "Open every basket. The tower hides contraband.",
+        "action": "inspection turns care objects into threats",
+        "subtext": "power tries to define the vulnerable body before anyone can know it",
+        "voice_signature": "objectifying institutional grammar: law, target, order, contraband, treason; threat is procedural rather than emotional",
+        "withheld_need": "preserve authority and avoid admitting that the institution ordered violence against a child",
+        "power_move": "inspection pressure against hidden care",
+        "listening_response": "inspection pressure against hidden care; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "clipped inspection order",
+        "status_shift": "inspection pressure against hidden care; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "basket slats, lamp smoke, cupboard breath"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "the elder midwife Maren",
+        "line": "Milk first. Questions after he stops shaking.",
+        "action": "the elder midwife Maren places herself between basket and guard",
+        "subtext": "the objection comes from concrete sensory or relational knowledge, not abstract virtue",
+        "voice_signature": "sensory care grammar: breath, milk, fear, memory, contact, timing; knowledge comes from hands and attention",
+        "withheld_need": "keep the vulnerable alive without letting protection become possession or absolution",
+        "power_move": "bodily fear outranks interrogation; concrete relational or bodily cost",
+        "listening_response": "bodily fear outranks interrogation; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "low sensory urgency",
+        "status_shift": "bodily fear outranks interrogation; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "basket slats, lamp smoke, cupboard breath"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Sira",
+        "line": "Take the lamp, not the child.",
+        "action": "Sira hides the ashwing infant beneath the cloth",
+        "subtext": "the protagonist answers pressure by changing what her body or hands do",
+        "voice_signature": "short embodied choices and pronoun corrections: touch, block, hide, open, wait; conviction appears as behavior",
+        "withheld_need": "protect the creature without repeating the coercive control that created the wound",
+        "power_move": "trade exposure of a tool for concealment of the child",
+        "listening_response": "trade exposure of a tool for concealment of the child; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "quick practical substitution",
+        "status_shift": "trade exposure of a tool for concealment of the child; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "basket slats, lamp smoke, cupboard breath"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "tower witness",
+        "line": "Your lamp is smoking. The creature moved it.",
+        "action": "the hidden creature accidentally alters the room's light as visible proof",
+        "subtext": "the final turn proves something verbal control can no longer erase",
+        "voice_signature": "observational evidence grammar: what is seen, matched, heard, or physically undeniable",
+        "withheld_need": "tell the truth without letting violence decide what the evidence means",
+        "power_move": "creature behavior exposes hidden presence",
+        "listening_response": "creature behavior exposes hidden presence; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "startled visual recognition",
+        "status_shift": "creature behavior exposes hidden presence; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "basket slats, lamp smoke, cupboard breath"
+      }
+    ],
+    "scene_rhythm": "compress care into repeatable labor or shelter behavior rather than gratitude speeches; inspection pressure; care routines become contraband; creature behavior exposes presence",
+    "rewrite_directives": [
+      "track pronouns as power: it/thing/beast versus him/her/child/name",
+      "collide care commands with institutional commands instead of writing thematic debate",
+      "let paired objects, breath, marks, and voluntary movement interrupt violence",
+      "keep aftermath small only after danger and guilt are explicit"
+    ]
+  },
+  "sound_design": {
+    "mode_intent": "dialogue_forward",
+    "sonic_subject": "warm practical labor textures replace dining-room laughter; keep the listener with vulnerable bodies/bonds and the narrative object paired bronze scale-medallion beneath the institutional or spectacle layer",
+    "vulnerable_audibility": "breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of paired bronze scale-medallion must remain audible rather than being swallowed by machinery, crowd, or score",
+    "post_dynamic_drop_reframe": "",
+    "post_drop_aftermath_proof": "",
+    "dialogue_priority": "close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "music_function": "a restrained care rhythm may form only through repeated labor",
+    "silence_or_negative_space": "basket slats, lamp smoke, cupboard breath, and soft feeding sounds replace exposition",
+    "motif": "paired scale-medallion scrape, infant breath, wingcloth friction, threshold chain, and open-door wind"
+  },
+  "edit_hook": {
+    "entry_hook": "enter on the visible consequence of the prior turn — the forced status ritual is interrupted when the ashwing infant, whose trust is earned through feeding, warmth, and protective separation; the elder midwife Maren offers shelter, milk, and silence before knowing what the infant is physically crosses toward the humiliated protagonist — while the unanswered question remains: why does the powerless ally trust the person every powerful adult rejects?",
+    "exit_hook": "can honest work create safety before power notices?"
+  },
+  "failure_checks": [
+    "Does the scene change power, trust, evidence, capability, or relational obligation?",
+    "Is the object/space doing narrative work rather than decorative worldbuilding?",
+    "Is public or institutional pressure expressed through visible behavior rather than exposition?",
+    "Does the protagonist retain agency instead of being rescued into passivity?"
+  ]
+}

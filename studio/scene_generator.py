@@ -12,10 +12,12 @@ from pathlib import Path
 from typing import Any
 
 from .creature_dialogue import creature_dialogue_materials
+from .creature_lineage_dialogue import creature_lineage_scene_materials
 from .social_dialogue import social_test_dialogue_materials
 from .survival_scene import compressed_survival_scene_materials
 from .transformation_scene import transformation_scene_materials
 from .sound_music_arc_integrity import has_dynamic_drop as has_directed_dynamic_drop
+from .relational_visual_motif_integrity import object_meaning_tokens
 
 POWER_START = [
     "socially exposed and institutionally powerless",
@@ -131,6 +133,16 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         {"beat": "protagonist_decision", "voice": "protagonist", "dramatic_job": sequence.get("protagonist_choice", "act despite cost"), "writing_note": "the answer is a choice or refusal, not a theme statement"},
         {"beat": "evidence_or_cost", "voice": "object, proof, or consequence", "dramatic_job": clue, "writing_note": "the scene must leave a visible cost or proof implication"},
     ]
+    if premise.get("channel_contract") == "creature_lineage_melodrama":
+        lineage_materials = creature_lineage_scene_materials(premise, index, object_name)
+        key_lines = lineage_materials["key_lines"]
+        spoken_exchange = lineage_materials["spoken_exchange"]
+        scene_rhythm = lineage_materials["scene_rhythm"]
+        rewrite_directives = lineage_materials["rewrite_directives"]
+        opposition_beats = lineage_materials["opposition_beats"]
+        sound_override = lineage_materials["sound_override"]
+        first_image_override = lineage_materials["first_image_override"]
+        final_image_override = lineage_materials["final_image_override"]
     if premise.get("channel_contract") == "creature_economic_melodrama":
         contract_text = json.dumps(premise, ensure_ascii=False).lower()
         heat_based = any(term in contract_text for term in ["oven", "ember", "fire", "coal", "volcanic"])
@@ -353,13 +365,13 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
     dialogue_value = (sound_override or {}).get("dialogue_priority", "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture")
     music_value = (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension")
     negative_value = (sound_override or {}).get("silence_or_negative_space", sound)
-    sound_transition_source = " ".join([str(sound), str(negative_value)]).lower()
+    sound_transition_source = " ".join([str(sound), str(negative_value), str(music_value)]).lower()
     has_dynamic_drop = has_directed_dynamic_drop(sound_transition_source)
     default_post_drop = f"after pressure drops, use {sound} to reveal recognition, cost, care, or belonging rather than procedure alone" if has_dynamic_drop else ""
     default_aftermath_proof = f"first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of {object_name}, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping" if has_dynamic_drop else ""
     default_sonic_subject = f"{sound}; keep the listener with vulnerable bodies/bonds and the narrative object {object_name} beneath the institutional or spectacle layer"
     default_vulnerable_audibility = f"breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of {object_name} must remain audible rather than being swallowed by machinery, crowd, or score"
-    object_tokens = [token for token in re.findall(r"[a-z0-9]+", object_name.lower()) if len(token) >= 4]
+    object_tokens = object_meaning_tokens(object_name)
     visible_staging_text = " ".join([
         str(first_image),
         str(final_image),

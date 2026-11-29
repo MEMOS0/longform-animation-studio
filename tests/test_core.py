@@ -9970,5 +9970,64 @@ def test_thumbnail_concepts_include_dignified_domestic_validation():
     from studio.thumbnail_concepts import generate_concepts
     concepts=generate_concepts({'title':'The Comeback Mother','genre':'family drama','emotional_promise':'domestic restoration','logline':'a devalued wife becomes the center of chosen family belonging'})
     row=next(c for c in concepts if c['concept_id']=='domestic_validation_centering')
-    assert 'body-shaming' in row['text_direction']
+    assert 'degrading body label' in row['text_direction']
     assert 'restored belonging' in row['composition']
+
+
+
+def test_creature_lineage_generated_package_has_integrated_power_sound_and_motif():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    from studio.relational_visual_motif_integrity import evaluate_relational_visual_motif
+    premise=generate_premises('creature_lineage_melodrama',1,52)[0]
+    arch=generate_architecture(premise)
+    scenes=generate_scenes(premise,arch)
+    assert len(scenes)==8
+    assert evaluate_creature_lineage_recognition_integrity(premise,arch,scenes)['score_0_to_1']==1.0
+    assert evaluate_dialogue_power_turns(scenes,premise)['score_0_to_1']>=0.95
+    assert evaluate_sound_music_arc(premise,scenes)['score_0_to_1']==1.0
+    assert evaluate_relational_visual_motif(premise,scenes)['score_0_to_1']==1.0
+    assert 'pronoun correction' in scenes[2]['visual_action']['final_image']
+
+def test_meaning_carrier_tokens_do_not_credit_ordinary_light_for_lens():
+    from studio.relational_visual_motif_integrity import object_meaning_tokens,evaluate_relational_visual_motif
+    assert object_meaning_tokens('brake-light lens')==['brake','lens']
+    scene={'scene_id':'S01','objective':'cross the cave in ordinary light','turn':'lamp flickers','protagonist_decision':'walk','visual_action':{'first_image':'ordinary light fills the tunnel','final_image':'the ordinary light fades','relational_visual_motif_state':'brake-light lens held close as vulnerable protection'}}
+    out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'brake-light lens'}},[scene])
+    assert not out['motif_states'][0]['staging_object_hit']
+
+
+def test_short_key_meaning_carrier_can_generate_motif_state():
+    from studio.scene_generator import scene_from_sequence
+    premise={'channel_contract':'social_test','meaning_carrier':{'object_or_space':'key'},'title':'proof story'}
+    seq={'function':'hide key','turn':'key threatened','choice':'protect key','clue':'clue','ally':'ally','secret':'secret','shift':'shift','visual':'the key is hidden in her hand','sound':'quiet room','hook':'hook'}
+    scene=scene_from_sequence(seq,premise,1,seq)
+    assert scene['visual_action']['relational_visual_motif_state'].startswith('key ')
+
+
+def test_creature_lineage_ignores_sound_metadata_and_threat_only_credit():
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    grounded={'protagonist':{'identity':'Mara, daughter of a mother'},'logline':'public exposure tests a grounded romance'}
+    scene={'scene_id':'S01','objective':'romance','visual_action':{},'sound_design':{'vulnerable_audibility':'creature/child breath remains audible'}}
+    assert not evaluate_creature_lineage_recognition_integrity(grounded,{},[scene])['applies']
+    threat={'logline':'A mother hides a baby dragon because soldiers will kill it and say it is not her son.'}
+    out=evaluate_creature_lineage_recognition_integrity(threat,{'ending':'the dragon becomes a weapon'},[{'scene_id':'S01','objective':'hide','turn':'soldiers kill it','protagonist_decision':'wait'}])
+    assert not out['checks']['institutional violence_is_answered_with_bodily_protection']
+    assert not out['checks']['separation_is_framed_as_protection_not_abandonment']
+    assert not out['checks']['caregiver_claims_creature_as_person_or_child']
+
+
+def test_thumbnail_concepts_do_not_invent_sensory_or_domestic_beats():
+    from studio.thumbnail_concepts import generate_concepts,critique_concept
+    salt={'title':'Salt Window Garden','genre':'creature economic melodrama','emotional_promise':'creature care and fabricated debt reversal','logline':'fabricated debt threatens her home'}
+    salt_ids={c['concept_id'] for c in generate_concepts(salt)}
+    assert 'sensory_proof_reversal' not in salt_ids
+    paper={'title':'Paper Lantern Understudy','genre':'grounded romance drama','emotional_promise':'romantic repair','logline':'her mother once worked in the theater'}
+    paper_ids={c['concept_id'] for c in generate_concepts(paper)}
+    assert 'domestic_validation_centering' not in paper_ids
+    domestic=next(c for c in generate_concepts({'title':'The Comeback Mother','genre':'family drama','emotional_promise':'domestic restoration','logline':'a devalued wife becomes the center of chosen family belonging'}) if c['concept_id']=='domestic_validation_centering')
+    assert 'body-shaming shorthand may create cheap spectacle instead of dignified reversal' not in critique_concept(domestic)['risks']

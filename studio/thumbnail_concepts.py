@@ -191,7 +191,7 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify protagonist, tools, and the future design/product she controls",
             "reference_categories_to_study": ["transformation_rebirth", "general_emotional_drama"],
         })
-    if any(k in premise_text for k in ("blind", "deaf", "mute", "scam", "fraud", "evidence", "investigation", "secretly saw", "saw it all")):
+    if any(k in premise_text for k in ("blind", "deaf", "mute", "scam", "fraud", "secretly saw", "saw it all", "perceived blind", "thought she was blind")):
         concepts.append({
             "concept_id": "sensory_proof_reversal",
             "category": "general_emotional_drama",
@@ -203,7 +203,7 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify protagonist control, sensory-reveal object, proof object, and shocked opposing witnesses",
             "reference_categories_to_study": ["general_emotional_drama", "romantic_family_betrayal"],
         })
-    if any(k in premise_text for k in ("comeback", "family validation", "chosen family", "children", "domestic restoration", "belonging", "wife", "mother")):
+    if any(k in premise_text for k in ("comeback", "family validation", "chosen family", "children", "domestic restoration", "devalued wife", "family belonging")):
         concepts.append({
             "concept_id": "domestic_validation_centering",
             "category": "romantic_family_betrayal",
@@ -211,7 +211,7 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "composition": "protagonist centered and physically relaxed; children, partner, kin, or community members orient toward her with care; use home/status objects such as photographs, meal table, doorway, garden, or workspace to show restored belonging; avoid making wealth clutter the proof of worth",
             "emotion": "being seen, chosen, and safe after exclusion; warmth with boundaries rather than submission",
             "palette": "warm domestic palette with one high-status accent separated from darker threat memory; preserve skin/body dignity",
-            "text_direction": "short comeback/belonging/family promise; never use a body-shaming label as the value proposition",
+            "text_direction": "short comeback/belonging/family promise; never use a degrading body label as the value proposition",
             "mobile_test": "at feed size, viewer can identify the centered protagonist, at least two orienting family/community figures, and the restored domestic space",
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })

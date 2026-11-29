@@ -1,0 +1,159 @@
+{
+  "scene_id": "S01",
+  "time_range": "0-5.2 minutes",
+  "objective": "spatial humiliation, vulnerable alliance, and promise payoff",
+  "conflict": "the forced status ritual is interrupted when the ashwing infant, whose trust is earned through feeding, warmth, and protective separation; the elder midwife Maren offers shelter, milk, and silence before knowing what the infant is physically crosses toward the humiliated protagonist",
+  "power_position_start": "socially exposed and institutionally powerless",
+  "power_position_end": "protector with a defined relational duty",
+  "turn": "the forced status ritual is interrupted when the ashwing infant, whose trust is earned through feeding, warmth, and protective separation; the elder midwife Maren offers shelter, milk, and silence before knowing what the infant is physically crosses toward the humiliated protagonist",
+  "protagonist_decision": "protect the vulnerable ally or preserve dignity before protecting personal safety",
+  "subtext": "Care is meaningful only when it crosses a social boundary at cost.",
+  "meaning_carrier": {
+    "object_or_space": "paired bronze scale-medallion",
+    "opening_meaning": "one half is a midwife's birth token dismissed as superstition",
+    "closing_reversal": "the paired halves prove two children of the same endangered line survived the culling",
+    "final_sequence_use": "the paired object is opened/matched publicly before the creature freely enters or leaves the sealed rookery reopened as a sanctuary where creature and human children are protected together"
+  },
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
+  "visual_action": {
+    "first_image": "the birth cloth hides a trembling creature infant while the culling order is read",
+    "face_reaction": "her eyes drop under pressure, then fix on the vulnerable person's hands or body rather than the dominant crowd",
+    "vertical_composition": "status height, predator scale, or audience control dominates the frame while vulnerable figures remain legible in the foreground",
+    "lighting_color_design": {
+      "key_light": "cold overhead or public practicals press downward while the vulnerable figure remains readable",
+      "color_temperature": "cold/neutral public light with one small warm or saturated object glint",
+      "contrast": "hard vertical contrast",
+      "visibility_motivation": "status spectacle and exposure",
+      "final_light_change": "the meaning-carrier catches a small readable glint despite hostile light"
+    },
+    "relational_visual_motif_state": "paired bronze scale-medallion held or positioned close to the vulnerable body/bond as secret protection",
+    "final_image": "the protagonist wraps the child and closes a hand around the paired bronze scale-medallion"
+  },
+  "dialogue_design": {
+    "function": "make choices, objections, and proof implications audible rather than explaining theme",
+    "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
+    "max_exposition_sentences": 2,
+    "key_lines": [
+      "The law says beast. End it before the bells.",
+      "Newborn blood is on your hands either way.",
+      "Then my hands choose differently."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "the royal culling captain",
+        "dramatic_job": "the birth/culling order turns the creature infant into disposable evidence",
+        "writing_note": "institutional pressure should sound procedural and objectifying"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "the elder midwife Maren",
+        "dramatic_job": "caregiver knowledge reveals that the infant is already bonded and vulnerable",
+        "writing_note": "the objection must arise from sensory/care knowledge or inherited cost"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "the protagonist chooses protective custody before legal safety",
+        "writing_note": "decision is embodied protection, pronoun correction, evidence choice, or consent demand"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "paired bronze scale-medallion",
+        "dramatic_job": "breath, cloth, blood, and the paired object prove vulnerable personhood",
+        "writing_note": "end with proof that changes what violence or authority can no longer erase"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "the royal culling captain",
+        "line": "The law says beast. End it before the bells.",
+        "action": "the culling order is delivered as procedure",
+        "subtext": "power tries to define the vulnerable body before anyone can know it",
+        "voice_signature": "objectifying institutional grammar: law, target, order, contraband, treason; threat is procedural rather than emotional",
+        "withheld_need": "preserve authority and avoid admitting that the institution ordered violence against a child",
+        "power_move": "legal objectification and death command",
+        "listening_response": "legal objectification and death command; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "cold legal command",
+        "status_shift": "legal objectification and death command; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "birth cloth, rain/room tone, distant bells"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "the elder midwife Maren",
+        "line": "Newborn blood is on your hands either way.",
+        "action": "the elder midwife Maren refuses to take the infant",
+        "subtext": "the objection comes from concrete sensory or relational knowledge, not abstract virtue",
+        "voice_signature": "sensory care grammar: breath, milk, fear, memory, contact, timing; knowledge comes from hands and attention",
+        "withheld_need": "keep the vulnerable alive without letting protection become possession or absolution",
+        "power_move": "birth/care cost made morally visible; concrete relational or bodily cost",
+        "listening_response": "birth/care cost made morally visible; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "grave maternal warning",
+        "status_shift": "birth/care cost made morally visible; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "birth cloth, rain/room tone, distant bells"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Sira",
+        "line": "Then my hands choose differently.",
+        "action": "Sira wraps the ashwing infant in cloth",
+        "subtext": "the protagonist answers pressure by changing what her body or hands do",
+        "voice_signature": "short embodied choices and pronoun corrections: touch, block, hide, open, wait; conviction appears as behavior",
+        "withheld_need": "protect the creature without repeating the coercive control that created the wound",
+        "power_move": "choose protective custody through action",
+        "listening_response": "choose protective custody through action; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "barely audible protective choice",
+        "status_shift": "choose protective custody through action; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "birth cloth, rain/room tone, distant bells"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "tower witness",
+        "line": "It breathes like a child. Look at the chest.",
+        "action": "the infant creature's breath and paired bronze scale-medallion glint become visible",
+        "subtext": "the final turn proves something verbal control can no longer erase",
+        "voice_signature": "observational evidence grammar: what is seen, matched, heard, or physically undeniable",
+        "withheld_need": "tell the truth without letting violence decide what the evidence means",
+        "power_move": "breath/object glint proves vulnerable life",
+        "listening_response": "breath/object glint proves vulnerable life; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "hushed observation",
+        "status_shift": "breath/object glint proves vulnerable life; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "birth cloth, rain/room tone, distant bells"
+      }
+    ],
+    "scene_rhythm": "enter inside the status/threat procedure before exposition and let protection become spatial; birth command first; objectification is answered by hands, breath, and protective choice",
+    "rewrite_directives": [
+      "track pronouns as power: it/thing/beast versus him/her/child/name",
+      "collide care commands with institutional commands instead of writing thematic debate",
+      "let paired objects, breath, marks, and voluntary movement interrupt violence",
+      "keep aftermath small only after danger and guilt are explicit"
+    ]
+  },
+  "sound_design": {
+    "mode_intent": "mixed",
+    "sonic_subject": "public laughter and clatter thin into close breath/contact silence at the moment of alliance; keep the listener with vulnerable bodies/bonds and the narrative object paired bronze scale-medallion beneath the institutional or spectacle layer",
+    "vulnerable_audibility": "breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of paired bronze scale-medallion must remain audible rather than being swallowed by machinery, crowd, or score",
+    "post_dynamic_drop_reframe": "after pressure drops, use public laughter and clatter thin into close breath/contact silence at the moment of alliance to reveal recognition, cost, care, or belonging rather than procedure alone",
+    "post_drop_aftermath_proof": "first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of paired bronze scale-medallion, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping",
+    "dialogue_priority": "close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "music_function": "no triumphant theme; the first care choice must sound fragile",
+    "silence_or_negative_space": "birth breath, cloth, rain/room tone, and distant bells isolate the infant before scale or spectacle",
+    "motif": "paired scale-medallion scrape, infant breath, wingcloth friction, threshold chain, and open-door wind"
+  },
+  "edit_hook": {
+    "entry_hook": "enter inside Sira is ordered to carry the newborn creature to the dawn pyre while mothers watch from the birthing stair; establish paired bronze scale-medallion, power geography, and the cost of attention before explanation",
+    "exit_hook": "why does the powerless ally trust the person every powerful adult rejects?"
+  },
+  "failure_checks": [
+    "Does the scene change power, trust, evidence, capability, or relational obligation?",
+    "Is the object/space doing narrative work rather than decorative worldbuilding?",
+    "Is public or institutional pressure expressed through visible behavior rather than exposition?",
+    "Does the protagonist retain agency instead of being rescued into passivity?"
+  ]
+}

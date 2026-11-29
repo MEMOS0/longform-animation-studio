@@ -14,6 +14,22 @@ VULNERABLE_TERMS = re.compile(r"vulnerable|secret protection|held|close|care|she
 PRESSURE_TERMS = re.compile(r"pressure|extraction|hidden|controlled|exposed|seized|reinterpreted|proof|witness|investigation|preparation|agency", re.I)
 FINAL_TERMS = re.compile(r"consent|restitution|repair|cost|shared|opened|communal|chosen bond|belonging|return|left|transformed", re.I)
 GENERIC_SPECTACLE_ONLY = re.compile(r"^(?:epic|beautiful|spectacular|dramatic|cinematic)\W*$", re.I)
+GENERIC_OBJECT_TOKENS = {"object", "space", "light", "lights", "color", "colour"}
+
+
+def object_meaning_tokens(object_name: str) -> list[str]:
+    """Return identity tokens specific enough to stage a meaning-carrier object.
+
+    Multiword objects should not earn credit from generic words such as "light";
+    short object names such as "key" still count when they are the whole identity.
+    """
+    tokens = re.findall(r"[a-z0-9]+", object_name.lower())
+    specific = [token for token in tokens if len(token) >= 4 and token not in GENERIC_OBJECT_TOKENS]
+    if specific:
+        return specific
+    fallback = [token for token in tokens if token not in GENERIC_OBJECT_TOKENS]
+    return fallback or tokens
+
 
 
 def _scene_staging_text(scene: dict[str, Any], visual: dict[str, Any]) -> str:
@@ -33,7 +49,7 @@ def evaluate_relational_visual_motif(premise: dict[str, Any], scenes: list[dict[
     if not scenes:
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}, "craft_rule": "A repeatable relational visual motif must transform across vulnerability, pressure, and final cost/repair/chosen bond."}
     object_name = str((premise.get("meaning_carrier") or {}).get("object_or_space") or "").lower()
-    object_tokens = [token for token in re.findall(r"[a-z0-9]+", object_name) if len(token) >= 4]
+    object_tokens = object_meaning_tokens(object_name)
     rows = []
     for scene in scenes:
         visual = scene.get("visual_action") or {}

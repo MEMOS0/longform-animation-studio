@@ -21,11 +21,20 @@ def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _without_technical_metadata(value: Any) -> Any:
+    if isinstance(value, dict):
+        skip = {"sound_design", "dialogue_design", "rewrite_directives", "production_lane", "shot_list", "prompt"}
+        return {k: _without_technical_metadata(v) for k, v in value.items() if k not in skip}
+    if isinstance(value, list):
+        return [_without_technical_metadata(v) for v in value]
+    return value
+
+
 def evaluate_creature_lineage_recognition_integrity(premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     creature = bool(re.search(r"dragon|creature|monster|beast|hatchling|serpent|wolf|griffin|phoenix", full))
     kinship = bool(re.search(r"mother|son|daughter|child|infant|baby|brother|lineage|bloodline|midwife|delivered", full))
-    coercive_threat = bool(re.search(r"drown|kill it|kill the|expose|destroy|execute|hunt|burn|bring it down|not my son|not your child", full))
+    coercive_threat = bool(re.search(r"drown|kill it|kill the|cull|destroy|execute|bring it down|not my son|not your child", full))
     if not (creature and kinship and coercive_threat):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}, "craft_rule": "Creature lineage melodrama requires vulnerable personhood, coercive kinship denial, care-transfer, object/evidence recognition, and non-possessive aftermath."}
 
@@ -42,12 +51,12 @@ def evaluate_creature_lineage_recognition_integrity(premise: dict[str, Any], arc
 
     checks = {
         "creature_enters_as_vulnerable_body_before_spectacle": bool(re.search(r"birth|born|infant|baby|hatchling|blood|cloth|nest|hide|conceal|feed|care|midwife|delivered", opening)),
-        "caregiver_claims_creature_as_person_or_child": bool(re.search(r"he'?s my son|she'?s my child|my son|my child|kept him|kept her|good boy|good girl|little one|not a monster", full)),
-        "authority_denies_kinship_or_personhood": bool(re.search(r"not my son|not your child|that is not|it is not|kill it|drown it|destroy it|bring it down|only a beast|just a monster", full)),
+        "caregiver_claims_creature_as_person_or_child": bool(re.search(r"he'?s my son|she'?s my child|(?<!not )my son|(?<!not )my child|kept him|kept her|good boy|good girl|little one|not a monster", full)),
+        "authority_denies_kinship_or_personhood": bool(re.search(r"not my son|not your child|that is not|it is not|kill it|drown it|destroy it|bring it down|only a beast|just a monster|calls? .*beast|defines? .*beast|says beast", full)),
         "concealment_is_motivated_by_credible_destruction_threat": bool(re.search(r"drown|kill|burn|execute|destroy|exposure|if they find|hide.*(?:because|before)|conceal.*(?:because|before)", full)),
         "care_labor_precedes_large_scale_creature_power": bool(re.search(r"feed|cloth|nest|carry|hold|touch|comfort|hide|protect|clean|heal|watch over", opening)),
-        "separation_is_framed_as_protection_not_abandonment": bool(re.search(r"fly|run|hide|find your brother|find your sister|go.*(?:please|now)|escape.*(?:for|to)|save yourself", full)),
-        "institutional violence_is_answered_with_bodily_protection": bool(re.search(r"move.*no|stands? between|arms? out|body before|shield|restrain|archers|soldiers|loose|bring it down", full)),
+        "separation_is_framed_as_protection_not_abandonment": bool(re.search(r"fly|run|find your brother|find your sister|go.*(?:please|now)|escape.*(?:for|to)|save yourself", full)),
+        "institutional violence_is_answered_with_bodily_protection": bool(re.search(r"move.*no|stands? between|arms? out|body before|shield|restrain|protect|blocks?|interpose", full)),
         "generational_transfer_carries_the_bond_forward": bool(re.search(r"years? later|generational|grown|adult child|son returns|daughter returns|next generation|twenty winters|after the grave|inherit", full)),
         "paired_object_or_bodily_mark_mediatizes_recognition": bool(re.search(r"medallion|pendant|locket|paired|two of|same as mine|birthmark|scar|token|ring|amulet|she had two", full)),
         "recognition_interrupts_revenge_or_combat": bool(re.search(r"where did you get this|same as mine|she had two|recognition|realizes?|fight me.*(?:then|before)|combat.*(?:object|token|medallion)|revenge.*(?:proof|recognition)", full)),

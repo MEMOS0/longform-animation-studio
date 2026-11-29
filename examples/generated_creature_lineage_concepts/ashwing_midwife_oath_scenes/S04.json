@@ -1,0 +1,159 @@
+{
+  "scene_id": "S04",
+  "time_range": "16.6-23.4 minutes",
+  "objective": "competence deepens while antagonist reaches for irreversible control",
+  "conflict": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack",
+  "power_position_start": "competent but not yet publicly believed",
+  "power_position_end": "dangerous enough to provoke the antagonist",
+  "turn": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack",
+  "protagonist_decision": "tell a partial truth to protect someone weaker even though it increases personal risk",
+  "subtext": "Competence threatens people whose power depends on others remaining illegible.",
+  "meaning_carrier": {
+    "object_or_space": "paired bronze scale-medallion",
+    "opening_meaning": "one half is a midwife's birth token dismissed as superstition",
+    "closing_reversal": "the paired halves prove two children of the same endangered line survived the culling",
+    "final_sequence_use": "the paired object is opened/matched publicly before the creature freely enters or leaves the sealed rookery reopened as a sanctuary where creature and human children are protected together"
+  },
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
+  "visual_action": {
+    "first_image": "archers draw while the creature panics behind the protector and the medallion hangs beneath the cloth",
+    "face_reaction": "her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion",
+    "vertical_composition": "doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence",
+    "lighting_color_design": {
+      "key_light": "task lighting follows hands, tools, movement, or creature response rather than heroic faces",
+      "color_temperature": "mixed work colors, neither glamorous nor uniformly dark",
+      "contrast": "competence pools against door/lock/predator/authority shadow",
+      "visibility_motivation": "procedure and risk must be spatially legible",
+      "final_light_change": "a completed action or proof detail remains visible as control interrupts the space"
+    },
+    "relational_visual_motif_state": "paired bronze scale-medallion revealed to one witness as proof of competence, care, or cost",
+    "final_image": "the creature flies toward safety carrying the medallion as the protagonist remains inside the weapon line"
+  },
+  "dialogue_design": {
+    "function": "make choices, objections, and proof implications audible rather than explaining theme",
+    "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
+    "max_exposition_sentences": 2,
+    "key_lines": [
+      "Stand aside. Archers, take the target.",
+      "He hears wings before he hears words.",
+      "Fly. Find the high nest. Now."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "the royal culling captain",
+        "dramatic_job": "military procedure turns the creature into a target",
+        "writing_note": "institutional pressure should sound procedural and objectifying"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "lineage witness",
+        "dramatic_job": "panic and flight can kill him even if separation is necessary",
+        "writing_note": "the objection must arise from sensory/care knowledge or inherited cost"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "the protagonist blocks bodily harm while commanding protective escape",
+        "writing_note": "decision is embodied protection, pronoun correction, evidence choice, or consent demand"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "paired bronze scale-medallion",
+        "dramatic_job": "her body inside the weapon line makes protection undeniable",
+        "writing_note": "end with proof that changes what violence or authority can no longer erase"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "the royal culling captain",
+        "line": "Stand aside. Archers, take the target.",
+        "action": "military grammar converts the child into a target",
+        "subtext": "power tries to define the vulnerable body before anyone can know it",
+        "voice_signature": "objectifying institutional grammar: law, target, order, contraband, treason; threat is procedural rather than emotional",
+        "withheld_need": "preserve authority and avoid admitting that the institution ordered violence against a child",
+        "power_move": "military target procedure",
+        "listening_response": "military target procedure; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "barked military procedure",
+        "status_shift": "military target procedure; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "bowstrings, wing panic, cloth, heartbeat"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "the elder midwife Maren",
+        "line": "He hears wings before he hears words.",
+        "action": "the elder midwife Maren warns that panic can cost him his life",
+        "subtext": "the objection comes from concrete sensory or relational knowledge, not abstract virtue",
+        "voice_signature": "sensory care grammar: breath, milk, fear, memory, contact, timing; knowledge comes from hands and attention",
+        "withheld_need": "keep the vulnerable alive without letting protection become possession or absolution",
+        "power_move": "panic and sensory reality complicate rescue; concrete relational or bodily cost",
+        "listening_response": "panic and sensory reality complicate rescue; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "urgent creature-behavior warning",
+        "status_shift": "panic and sensory reality complicate rescue; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "bowstrings, wing panic, cloth, heartbeat"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Sira",
+        "line": "Fly. Find the high nest. Now.",
+        "action": "Sira blocks the line of fire while giving separation purpose",
+        "subtext": "the protagonist answers pressure by changing what her body or hands do",
+        "voice_signature": "short embodied choices and pronoun corrections: touch, block, hide, open, wait; conviction appears as behavior",
+        "withheld_need": "protect the creature without repeating the coercive control that created the wound",
+        "power_move": "separate the child protectively while blocking fire",
+        "listening_response": "separate the child protectively while blocking fire; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "compressed protective command",
+        "status_shift": "separate the child protectively while blocking fire; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "bowstrings, wing panic, cloth, heartbeat"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "tower witness",
+        "line": "She is inside the arrow line.",
+        "action": "bodily protection becomes publicly undeniable",
+        "subtext": "the final turn proves something verbal control can no longer erase",
+        "voice_signature": "observational evidence grammar: what is seen, matched, heard, or physically undeniable",
+        "withheld_need": "tell the truth without letting violence decide what the evidence means",
+        "power_move": "body inside weapon line proves protection",
+        "listening_response": "body inside weapon line proves protection; answers the preceding threat, fear, object, or bodily movement rather than speaking adjacent theme",
+        "delivery": "alarmed witness call",
+        "status_shift": "body inside weapon line proves protection; power moves through objecthood/personhood, evidence, bodily protection, or consent rather than speech volume",
+        "room_sound": "bowstrings, wing panic, cloth, heartbeat"
+      }
+    ],
+    "scene_rhythm": "alternate competence procedure with institutional obstruction so skill becomes dangerous visibly; military compression; care command and target command collide over one body",
+    "rewrite_directives": [
+      "track pronouns as power: it/thing/beast versus him/her/child/name",
+      "collide care commands with institutional commands instead of writing thematic debate",
+      "let paired objects, breath, marks, and voluntary movement interrupt violence",
+      "keep aftermath small only after danger and guilt are explicit"
+    ]
+  },
+  "sound_design": {
+    "mode_intent": "action_or_event_dense",
+    "sonic_subject": "competence rhythm interrupted by institutional silence and door/lock sounds; keep the listener with vulnerable bodies/bonds and the narrative object paired bronze scale-medallion beneath the institutional or spectacle layer",
+    "vulnerable_audibility": "breath, cloth/contact, small human/creature vocal sounds, and the tactile sound of paired bronze scale-medallion must remain audible rather than being swallowed by machinery, crowd, or score",
+    "post_dynamic_drop_reframe": "after pressure drops, use competence rhythm interrupted by institutional silence and door/lock sounds to reveal recognition, cost, care, or belonging rather than procedure alone",
+    "post_drop_aftermath_proof": "first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of paired bronze scale-medallion, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping",
+    "dialogue_priority": "close dialogue remains intelligible beneath institutional echo, weapon noise, weather, or labor texture; creature breath/contact remains specific rather than generic cute noise",
+    "music_function": "action sound should stay bodily; creature fear remains specific",
+    "silence_or_negative_space": "bowstrings, wing panic, cloth, and heartbeat compress into one held silence around protective separation",
+    "motif": "paired scale-medallion scrape, infant breath, wingcloth friction, threshold chain, and open-door wind"
+  },
+  "edit_hook": {
+    "entry_hook": "enter on the visible consequence of the prior turn — the antagonist repeats the original spatial punishment and raises the economic/social cost — while the unanswered question remains: what does the object know that powerful people do not?",
+    "exit_hook": "will the audience see the trap before the protagonist does?"
+  },
+  "failure_checks": [
+    "Does the scene change power, trust, evidence, capability, or relational obligation?",
+    "Is the object/space doing narrative work rather than decorative worldbuilding?",
+    "Is public or institutional pressure expressed through visible behavior rather than exposition?",
+    "Does the protagonist retain agency instead of being rescued into passivity?"
+  ]
+}
