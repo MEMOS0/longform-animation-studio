@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures
+import hashlib
 import json
 import re
 import shutil
@@ -90,7 +91,8 @@ def download_ranged(url: str, target: Path, content_length: int, workers: int = 
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists() and target.stat().st_size == content_length:
         return target
-    chunk_dir = target.parent / (target.name + ".chunks")
+    stream_key = hashlib.sha256((url + "|" + str(content_length)).encode("utf-8")).hexdigest()[:16]
+    chunk_dir = target.parent / (target.name + "." + stream_key + ".chunks")
     chunk_dir.mkdir(exist_ok=True)
     ranges = []
     for start in range(0, content_length, chunk_size):

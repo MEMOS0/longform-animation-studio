@@ -9638,3 +9638,24 @@ def test_piped_archive_download_failure_tries_later_instance(tmp_path, monkeypat
     assert out['ok'] is True and out['api_base']=='https://second.invalid'
     assert out['media_bytes']==100
     assert len(calls)==2
+
+
+
+def test_piped_ranged_chunk_cache_is_stream_specific(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    class Response:
+        def __init__(self, payload): self.payload=payload
+        def __enter__(self): return self
+        def __exit__(self,*args): return False
+        def read(self): return self.payload
+    def fake_urlopen(req, timeout=0):
+        start,end=[int(x) for x in req.headers['Range'].split('=')[1].split('-')]
+        return Response(b'x'*(end-start+1))
+    monkeypatch.setattr(dl.urllib.request,'urlopen',fake_urlopen)
+    target=tmp_path/'vid.mp4'
+    dl.download_ranged('https://maxtube-proxy.lawrie.co.nz/videoplayback?one=1',target,5,workers=1,chunk_size=5)
+    first=sorted(p.name for p in tmp_path.glob('vid.mp4.*.chunks'))
+    target.unlink()
+    dl.download_ranged('https://maxtube-proxy.lawrie.co.nz/videoplayback?two=2',target,5,workers=1,chunk_size=5)
+    second=sorted(p.name for p in tmp_path.glob('vid.mp4.*.chunks'))
+    assert first and second and first[0]!=second[0]
