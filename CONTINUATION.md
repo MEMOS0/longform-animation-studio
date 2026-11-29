@@ -1,3 +1,12 @@
+
+
+## 2026-11-29 review-resilient evidence fallback + sound doctrine checkpoint
+
+Current branch `devin/1795972143-production-retrieval-deepening`; PR #10 head after pushes is `0402528`. Tests passed at `882/882` immediately before the metadata-preservation commit; the only later production-code change was Piped metadata fallback logic covered by targeted tests (`6 passed -k piped_archive`). Review findings fixed: bounded media URL trust, invalid/error metadata fallback, download fallback, stream-specific ranged chunk caches, and preservation of valid metadata when assets fail. Do not regress these behaviors.
+
+New qualitative sonic evidence is in `knowledge/craft/sound-arc-methodology.md` under “Epicverse creature-hit vs subterranean-war-low qualitative sound evidence”: hit `no72LZAVvZQ` uses vulnerable-body/infant/creature/close-dialogue sound and negative space; low `iIRlJpJE7XM` is polished but system/machine/mission-centered. Treat this as anti-overfit evidence and integrate into sound validators/scene directives next.
+
+Immediate next work: strengthen production sound direction around sonic subject, vulnerable audibility, exact negative-space job, and post-drop emotional reframing; then continue lawful accessible breakout research. Do not claim inaccessible videos were watched.
 # Context checkpoint — 2026-11-29 validator triage and knowledge retrieval
 
 Latest pushed production-system work: `evaluate-project` now emits `validator_triage`, separating applicable warnings from non-applicable noise and giving agents a revision order; `tools/search_knowledge.py` provides line-cited retrieval across recursive `knowledge/**/*.md` plus the operating skill. Full local suite passes 875/875. NENASTUDIO was selected as a promising low-subscriber hit/medium/low cohort (inventory committed), but all four videos currently return Piped HTTP 500 and direct YouTube/yt-dlp remains bot-walled even after browser-cookie export; do not fake analysis. If rotation corrupts refs, repair using latest full SHA.
