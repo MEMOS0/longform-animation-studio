@@ -26862,5 +26862,1757 @@
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     }
   },
+  "channels": {
+    "NEXORA CINEMA": {
+      "video_count": 4,
+      "video_ids": [
+        "-5YdZLLKMqY",
+        "HgK61ikF4YI",
+        "KcaifB7MhwQ",
+        "XJcsQxFtAQs"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 3371,
+        "dialogue_forward": 2330,
+        "mixed": 2320,
+        "sparse_reconsolidation": 1020
+      },
+      "mode_percent": {
+        "action_or_event_dense": 37.29,
+        "dialogue_forward": 25.77,
+        "mixed": 25.66,
+        "sparse_reconsolidation": 11.28
+      }
+    },
+    "Lovelle drama": {
+      "video_count": 3,
+      "video_ids": [
+        "-8bu-jppGrY",
+        "OqlYd_2SYTE",
+        "SIQAfUtHHB8"
+      ],
+      "mode_seconds": {
+        "mixed": 3740,
+        "sparse_reconsolidation": 2052,
+        "dialogue_forward": 2745,
+        "action_or_event_dense": 70
+      },
+      "mode_percent": {
+        "mixed": 43.45,
+        "sparse_reconsolidation": 23.84,
+        "dialogue_forward": 31.89,
+        "action_or_event_dense": 0.81
+      }
+    },
+    "Maximus Studio": {
+      "video_count": 3,
+      "video_ids": [
+        "-cgot871WE4",
+        "Bln_1ErzN2s",
+        "cOasMsUf2Yo"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 740,
+        "mixed": 2324,
+        "dialogue_forward": 1820,
+        "action_or_event_dense": 850
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 12.91,
+        "mixed": 40.53,
+        "dialogue_forward": 31.74,
+        "action_or_event_dense": 14.82
+      }
+    },
+    "Odin Drama": {
+      "video_count": 2,
+      "video_ids": [
+        "-CmUqMydh5E",
+        "Czvjo6yZwLg"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 750,
+        "mixed": 5150,
+        "dialogue_forward": 5850,
+        "sparse_reconsolidation": 1608
+      },
+      "mode_percent": {
+        "action_or_event_dense": 5.61,
+        "mixed": 38.55,
+        "dialogue_forward": 43.79,
+        "sparse_reconsolidation": 12.04
+      }
+    },
+    "Paris AI Drama": {
+      "video_count": 3,
+      "video_ids": [
+        "-XHKhzR5gWw",
+        "hkswU7fj9zE",
+        "Xp1yjZhnU1w"
+      ],
+      "mode_seconds": {
+        "mixed": 9400,
+        "action_or_event_dense": 720,
+        "sparse_reconsolidation": 3871,
+        "dialogue_forward": 8620
+      },
+      "mode_percent": {
+        "mixed": 41.57,
+        "action_or_event_dense": 3.18,
+        "sparse_reconsolidation": 17.12,
+        "dialogue_forward": 38.12
+      }
+    },
+    "Xixi Drama Studio": {
+      "video_count": 3,
+      "video_ids": [
+        "-ZjrrDmMPuU",
+        "dfFh29pkNHw",
+        "dIdeZ4yh_z0"
+      ],
+      "mode_seconds": {
+        "mixed": 9130,
+        "dialogue_forward": 8710,
+        "sparse_reconsolidation": 3176,
+        "action_or_event_dense": 223
+      },
+      "mode_percent": {
+        "mixed": 42.99,
+        "dialogue_forward": 41.01,
+        "sparse_reconsolidation": 14.95,
+        "action_or_event_dense": 1.05
+      }
+    },
+    "Beyond Black & Gold": {
+      "video_count": 2,
+      "video_ids": [
+        "025_DDWiohg",
+        "LERWEsVkh80"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 250,
+        "mixed": 779,
+        "dialogue_forward": 1020,
+        "action_or_event_dense": 24
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 12.06,
+        "mixed": 37.58,
+        "dialogue_forward": 49.2,
+        "action_or_event_dense": 1.16
+      }
+    },
+    "Heart Flush Drama": {
+      "video_count": 3,
+      "video_ids": [
+        "02sdQyBKqiY",
+        "2ZS07psGajY",
+        "6CDxL1ueUbs"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 2816,
+        "dialogue_forward": 5210,
+        "mixed": 6037,
+        "action_or_event_dense": 220
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 19.72,
+        "dialogue_forward": 36.48,
+        "mixed": 42.27,
+        "action_or_event_dense": 1.54
+      }
+    },
+    "Verse Drama": {
+      "video_count": 3,
+      "video_ids": [
+        "0dkR7SDNG-o",
+        "F9aPpyMOcFA",
+        "MIWOa0KvVjY"
+      ],
+      "mode_seconds": {
+        "mixed": 9480,
+        "dialogue_forward": 9880,
+        "action_or_event_dense": 180,
+        "sparse_reconsolidation": 3008
+      },
+      "mode_percent": {
+        "mixed": 42.04,
+        "dialogue_forward": 43.82,
+        "action_or_event_dense": 0.8,
+        "sparse_reconsolidation": 13.34
+      }
+    },
+    "Nightfall Drama": {
+      "video_count": 8,
+      "video_ids": [
+        "0qpb2zqqsc8",
+        "_NBPFI1oAJs",
+        "a8kR-u1SilY",
+        "GJK-iy4jPVA",
+        "gt8nXFcjkJE",
+        "pT9NHcgjJnI",
+        "qVXG1XlPYcw",
+        "WflBuJrL1v0"
+      ],
+      "mode_seconds": {
+        "mixed": 9929,
+        "sparse_reconsolidation": 2300,
+        "dialogue_forward": 8229,
+        "action_or_event_dense": 373
+      },
+      "mode_percent": {
+        "mixed": 47.66,
+        "sparse_reconsolidation": 11.04,
+        "dialogue_forward": 39.5,
+        "action_or_event_dense": 1.79
+      }
+    },
+    "SeoulFate Studios": {
+      "video_count": 3,
+      "video_ids": [
+        "1CWrxsVxfUM",
+        "mDwMmlc0yJk",
+        "mLKolnzGaU0"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 383,
+        "mixed": 1759,
+        "dialogue_forward": 2250,
+        "action_or_event_dense": 40
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 8.64,
+        "mixed": 39.69,
+        "dialogue_forward": 50.77,
+        "action_or_event_dense": 0.9
+      }
+    },
+    "NeoDrama AI": {
+      "video_count": 5,
+      "video_ids": [
+        "1iojuD4CoUE",
+        "it3DAkGGrnk",
+        "oMXQt5Kg1YQ",
+        "w8kMs_zxJZQ",
+        "ZRPomf9v2aY"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 12938,
+        "mixed": 7470,
+        "sparse_reconsolidation": 2699,
+        "action_or_event_dense": 1053
+      },
+      "mode_percent": {
+        "dialogue_forward": 53.55,
+        "mixed": 30.92,
+        "sparse_reconsolidation": 11.17,
+        "action_or_event_dense": 4.36
+      }
+    },
+    "36 Drakenhart Studio": {
+      "video_count": 3,
+      "video_ids": [
+        "1Nv2aGUgIG4",
+        "kFqZzvNygZI",
+        "VMEe1V2RYO4"
+      ],
+      "mode_seconds": {
+        "mixed": 1340,
+        "sparse_reconsolidation": 616,
+        "dialogue_forward": 780,
+        "action_or_event_dense": 1336
+      },
+      "mode_percent": {
+        "mixed": 32.91,
+        "sparse_reconsolidation": 15.13,
+        "dialogue_forward": 19.16,
+        "action_or_event_dense": 32.81
+      }
+    },
+    "Artilleon Films": {
+      "video_count": 3,
+      "video_ids": [
+        "1olqdVhhRWk",
+        "QaHCJFg8HLs",
+        "r0HRn1bJ2hA"
+      ],
+      "mode_seconds": {
+        "mixed": 1046,
+        "action_or_event_dense": 1961,
+        "sparse_reconsolidation": 530,
+        "dialogue_forward": 1290
+      },
+      "mode_percent": {
+        "mixed": 21.67,
+        "action_or_event_dense": 40.63,
+        "sparse_reconsolidation": 10.98,
+        "dialogue_forward": 26.72
+      }
+    },
+    "CineAI": {
+      "video_count": 3,
+      "video_ids": [
+        "1UZTrfkp9n8",
+        "gw1SsVcha0Y",
+        "i1abCTNAaxg"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 80,
+        "sparse_reconsolidation": 350,
+        "dialogue_forward": 1849,
+        "mixed": 1498
+      },
+      "mode_percent": {
+        "action_or_event_dense": 2.12,
+        "sparse_reconsolidation": 9.27,
+        "dialogue_forward": 48.95,
+        "mixed": 39.66
+      }
+    },
+    "Kingly Kung Fu": {
+      "video_count": 3,
+      "video_ids": [
+        "20M5XdFPr7I",
+        "msyn8ytI-d0",
+        "vWxm79RpHpE"
+      ],
+      "mode_seconds": {
+        "mixed": 4500,
+        "action_or_event_dense": 3310,
+        "dialogue_forward": 2940,
+        "sparse_reconsolidation": 1173
+      },
+      "mode_percent": {
+        "mixed": 37.74,
+        "action_or_event_dense": 27.76,
+        "dialogue_forward": 24.66,
+        "sparse_reconsolidation": 9.84
+      }
+    },
+    "Maple Street Stories": {
+      "video_count": 3,
+      "video_ids": [
+        "26p5QeLQzhQ",
+        "K7utjnLZffc",
+        "YkTX6NIJ72o"
+      ],
+      "mode_seconds": {
+        "mixed": 6535,
+        "sparse_reconsolidation": 2476,
+        "dialogue_forward": 7990,
+        "action_or_event_dense": 93
+      },
+      "mode_percent": {
+        "mixed": 38.23,
+        "sparse_reconsolidation": 14.48,
+        "dialogue_forward": 46.74,
+        "action_or_event_dense": 0.54
+      }
+    },
+    "Celine Drama TV": {
+      "video_count": 2,
+      "video_ids": [
+        "2bxYdqDDueY",
+        "aZJUCYFiT_A"
+      ],
+      "mode_seconds": {
+        "mixed": 4200,
+        "dialogue_forward": 3770,
+        "sparse_reconsolidation": 1453,
+        "action_or_event_dense": 140
+      },
+      "mode_percent": {
+        "mixed": 43.92,
+        "dialogue_forward": 39.42,
+        "sparse_reconsolidation": 15.19,
+        "action_or_event_dense": 1.46
+      }
+    },
+    "Crownrift Studios": {
+      "video_count": 3,
+      "video_ids": [
+        "2sHq_yw14_8",
+        "4DAlnoJuSl4",
+        "WTAbCm4RFTI"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 610,
+        "action_or_event_dense": 2641,
+        "mixed": 1630,
+        "dialogue_forward": 3170
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 7.58,
+        "action_or_event_dense": 32.8,
+        "mixed": 20.25,
+        "dialogue_forward": 39.37
+      }
+    },
+    "Zephyr Drama": {
+      "video_count": 2,
+      "video_ids": [
+        "3Kb6hBUwq0o",
+        "YdN5ESTxUNc"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 6950,
+        "mixed": 6930,
+        "action_or_event_dense": 193,
+        "sparse_reconsolidation": 2704
+      },
+      "mode_percent": {
+        "dialogue_forward": 41.43,
+        "mixed": 41.31,
+        "action_or_event_dense": 1.15,
+        "sparse_reconsolidation": 16.12
+      }
+    },
+    "KJ NOVA FRAME STUDIOS": {
+      "video_count": 3,
+      "video_ids": [
+        "3m67-a0B9MM",
+        "eRUwisrG5wk",
+        "hePvxjegpL0"
+      ],
+      "mode_seconds": {
+        "mixed": 810,
+        "sparse_reconsolidation": 110,
+        "action_or_event_dense": 506,
+        "dialogue_forward": 670
+      },
+      "mode_percent": {
+        "mixed": 38.65,
+        "sparse_reconsolidation": 5.25,
+        "action_or_event_dense": 24.14,
+        "dialogue_forward": 31.97
+      }
+    },
+    "Sudo Film Drama": {
+      "video_count": 2,
+      "video_ids": [
+        "4A4uUorFaHg",
+        "IXz1DZqkFtI"
+      ],
+      "mode_seconds": {
+        "mixed": 2490,
+        "dialogue_forward": 3710,
+        "sparse_reconsolidation": 830,
+        "action_or_event_dense": 281
+      },
+      "mode_percent": {
+        "mixed": 34.06,
+        "dialogue_forward": 50.75,
+        "sparse_reconsolidation": 11.35,
+        "action_or_event_dense": 3.84
+      }
+    },
+    "QueenDrama-us": {
+      "video_count": 3,
+      "video_ids": [
+        "4embgTAi0eA",
+        "6n96h6UzZ-w",
+        "MwGUl0hgmfY"
+      ],
+      "mode_seconds": {
+        "mixed": 4759,
+        "sparse_reconsolidation": 1370,
+        "dialogue_forward": 6150,
+        "action_or_event_dense": 45
+      },
+      "mode_percent": {
+        "mixed": 38.62,
+        "sparse_reconsolidation": 11.12,
+        "dialogue_forward": 49.9,
+        "action_or_event_dense": 0.37
+      }
+    },
+    "Hushfall Drama": {
+      "video_count": 4,
+      "video_ids": [
+        "4m3u8UMUgDg",
+        "bdRJZ2669ks",
+        "Hv8PNJrmsgA",
+        "JuqUukcOJBY"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 416,
+        "mixed": 2154,
+        "dialogue_forward": 4870,
+        "action_or_event_dense": 2
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 5.59,
+        "mixed": 28.94,
+        "dialogue_forward": 65.44,
+        "action_or_event_dense": 0.03
+      }
+    },
+    "Fated Romance Drama": {
+      "video_count": 2,
+      "video_ids": [
+        "5KGeFs4I1IU",
+        "B8bd364FM-8"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 650,
+        "dialogue_forward": 3666,
+        "mixed": 5306,
+        "action_or_event_dense": 480
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 6.43,
+        "dialogue_forward": 36.29,
+        "mixed": 52.52,
+        "action_or_event_dense": 4.75
+      }
+    },
+    "Seven Clover": {
+      "video_count": 3,
+      "video_ids": [
+        "5KtRrhhwRzs",
+        "jxYPDAACBN8",
+        "NDZc_6T4h6E"
+      ],
+      "mode_seconds": {
+        "mixed": 6330,
+        "dialogue_forward": 7080,
+        "action_or_event_dense": 147,
+        "sparse_reconsolidation": 2464
+      },
+      "mode_percent": {
+        "mixed": 39.51,
+        "dialogue_forward": 44.19,
+        "action_or_event_dense": 0.92,
+        "sparse_reconsolidation": 15.38
+      }
+    },
+    "TeawithJay ☕️": {
+      "video_count": 5,
+      "video_ids": [
+        "5N7u9AfdPzA",
+        "9PB2M2UwASM",
+        "aS6SI32fNc4",
+        "vchwaA94DcM",
+        "Y3gjfUSTNHE"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 854,
+        "sparse_reconsolidation": 1117,
+        "mixed": 3210,
+        "dialogue_forward": 2180
+      },
+      "mode_percent": {
+        "action_or_event_dense": 11.6,
+        "sparse_reconsolidation": 15.17,
+        "mixed": 43.61,
+        "dialogue_forward": 29.62
+      }
+    },
+    "PrimeFate": {
+      "video_count": 3,
+      "video_ids": [
+        "5UUh-vADVko",
+        "dKQ9lMEaibw",
+        "TKfoKnpHpsw"
+      ],
+      "mode_seconds": {
+        "mixed": 6954,
+        "dialogue_forward": 5580,
+        "action_or_event_dense": 302,
+        "sparse_reconsolidation": 3070
+      },
+      "mode_percent": {
+        "mixed": 43.72,
+        "dialogue_forward": 35.08,
+        "action_or_event_dense": 1.9,
+        "sparse_reconsolidation": 19.3
+      }
+    },
+    "Mythora Realm": {
+      "video_count": 1,
+      "video_ids": [
+        "5vGUIhUlt0A"
+      ],
+      "mode_seconds": {
+        "mixed": 1300,
+        "sparse_reconsolidation": 252,
+        "dialogue_forward": 2190
+      },
+      "mode_percent": {
+        "mixed": 34.74,
+        "sparse_reconsolidation": 6.73,
+        "dialogue_forward": 58.52
+      }
+    },
+    "LESO STUDIO": {
+      "video_count": 2,
+      "video_ids": [
+        "62vBW1_B92Y",
+        "AyK_H1NA1GE"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 380,
+        "dialogue_forward": 1370,
+        "mixed": 1400,
+        "action_or_event_dense": 416
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 10.66,
+        "dialogue_forward": 38.42,
+        "mixed": 39.26,
+        "action_or_event_dense": 11.67
+      }
+    },
+    "Peachmora Drama": {
+      "video_count": 3,
+      "video_ids": [
+        "6d0MSRYbVr8",
+        "PODqYkpg0Ks",
+        "sR8vV6xjkVo"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 441,
+        "mixed": 5380,
+        "dialogue_forward": 4067,
+        "sparse_reconsolidation": 1104
+      },
+      "mode_percent": {
+        "action_or_event_dense": 4.01,
+        "mixed": 48.94,
+        "dialogue_forward": 37.0,
+        "sparse_reconsolidation": 10.04
+      }
+    },
+    "Lennard Smith": {
+      "video_count": 2,
+      "video_ids": [
+        "6D4_ZMnPx7I",
+        "P6y6bITmn08"
+      ],
+      "mode_seconds": {
+        "mixed": 380,
+        "action_or_event_dense": 330,
+        "dialogue_forward": 370,
+        "sparse_reconsolidation": 170
+      },
+      "mode_percent": {
+        "mixed": 30.4,
+        "action_or_event_dense": 26.4,
+        "dialogue_forward": 29.6,
+        "sparse_reconsolidation": 13.6
+      }
+    },
+    "Dragonveil Films": {
+      "video_count": 2,
+      "video_ids": [
+        "6JGkPoF7gKE",
+        "Fmc1I4MhL5U"
+      ],
+      "mode_seconds": {},
+      "mode_percent": {}
+    },
+    "CrushLoop Drama": {
+      "video_count": 2,
+      "video_ids": [
+        "6k_W9eG6mAU",
+        "VNGlfEh_BrI"
+      ],
+      "mode_seconds": {
+        "mixed": 4140,
+        "sparse_reconsolidation": 1760,
+        "action_or_event_dense": 541,
+        "dialogue_forward": 2778
+      },
+      "mode_percent": {
+        "mixed": 44.91,
+        "sparse_reconsolidation": 19.09,
+        "action_or_event_dense": 5.87,
+        "dialogue_forward": 30.13
+      }
+    },
+    "Tales By Amy": {
+      "video_count": 2,
+      "video_ids": [
+        "6P7hP16FqtU",
+        "YLOZ6D_F2IQ"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 1486,
+        "mixed": 2920,
+        "sparse_reconsolidation": 700,
+        "action_or_event_dense": 173
+      },
+      "mode_percent": {
+        "dialogue_forward": 28.15,
+        "mixed": 55.31,
+        "sparse_reconsolidation": 13.26,
+        "action_or_event_dense": 3.28
+      }
+    },
+    "Drama Aura": {
+      "video_count": 3,
+      "video_ids": [
+        "6TUtWHGCBxM",
+        "BXEb8g0sopQ",
+        "W0vENP6p5Eg"
+      ],
+      "mode_seconds": {
+        "mixed": 4970,
+        "dialogue_forward": 4730,
+        "sparse_reconsolidation": 2303,
+        "action_or_event_dense": 150
+      },
+      "mode_percent": {
+        "mixed": 40.9,
+        "dialogue_forward": 38.92,
+        "sparse_reconsolidation": 18.95,
+        "action_or_event_dense": 1.23
+      }
+    },
+    "Fantasy Empire Dramas": {
+      "video_count": 3,
+      "video_ids": [
+        "6YxpGGAGtw4",
+        "8XXoFrjzc0A",
+        "X1VR2CLipXk"
+      ],
+      "mode_seconds": {
+        "mixed": 5147,
+        "dialogue_forward": 4309,
+        "sparse_reconsolidation": 2070,
+        "action_or_event_dense": 723
+      },
+      "mode_percent": {
+        "mixed": 42.02,
+        "dialogue_forward": 35.18,
+        "sparse_reconsolidation": 16.9,
+        "action_or_event_dense": 5.9
+      }
+    },
+    "Purple Grape Drama": {
+      "video_count": 3,
+      "video_ids": [
+        "76ZsC67fsoY",
+        "CiEfupibVy8",
+        "VomDIP4eI_I"
+      ],
+      "mode_seconds": {
+        "mixed": 8889,
+        "dialogue_forward": 6840,
+        "sparse_reconsolidation": 3351,
+        "action_or_event_dense": 760
+      },
+      "mode_percent": {
+        "mixed": 44.8,
+        "dialogue_forward": 34.48,
+        "sparse_reconsolidation": 16.89,
+        "action_or_event_dense": 3.83
+      }
+    },
+    "ElowenTale": {
+      "video_count": 3,
+      "video_ids": [
+        "7mnQP1GwnIw",
+        "jikV6HP6BdY",
+        "xK9NcPoHLOo"
+      ],
+      "mode_seconds": {
+        "mixed": 4969,
+        "sparse_reconsolidation": 1284,
+        "dialogue_forward": 4400,
+        "action_or_event_dense": 360
+      },
+      "mode_percent": {
+        "mixed": 45.12,
+        "sparse_reconsolidation": 11.66,
+        "dialogue_forward": 39.95,
+        "action_or_event_dense": 3.27
+      }
+    },
+    "Velvet Drama - Full Movies": {
+      "video_count": 3,
+      "video_ids": [
+        "7oFjQGjn5sM",
+        "cea1U5Dopi4",
+        "g7V8GknPtTg"
+      ],
+      "mode_seconds": {
+        "mixed": 5690,
+        "dialogue_forward": 3640,
+        "action_or_event_dense": 430,
+        "sparse_reconsolidation": 1938
+      },
+      "mode_percent": {
+        "mixed": 48.64,
+        "dialogue_forward": 31.12,
+        "action_or_event_dense": 3.68,
+        "sparse_reconsolidation": 16.57
+      }
+    },
+    "Smith drama-US": {
+      "video_count": 3,
+      "video_ids": [
+        "7wYIEIaWjYw",
+        "omWFzVKpuQM",
+        "vnSVXshL2aQ"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 1735,
+        "dialogue_forward": 5250,
+        "mixed": 4765,
+        "action_or_event_dense": 133
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 14.6,
+        "dialogue_forward": 44.18,
+        "mixed": 40.1,
+        "action_or_event_dense": 1.12
+      }
+    },
+    "Fableheart Films": {
+      "video_count": 1,
+      "video_ids": [
+        "83i28EMbqqk"
+      ],
+      "mode_seconds": {
+        "mixed": 290,
+        "dialogue_forward": 330,
+        "sparse_reconsolidation": 100,
+        "action_or_event_dense": 182
+      },
+      "mode_percent": {
+        "mixed": 32.15,
+        "dialogue_forward": 36.59,
+        "sparse_reconsolidation": 11.09,
+        "action_or_event_dense": 20.18
+      }
+    },
+    "MoistenAI": {
+      "video_count": 4,
+      "video_ids": [
+        "9VmlQyhxWUo",
+        "GoHBerLLesI",
+        "HT2ygV5_zzo",
+        "RPtG2lLlBXI"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 1500,
+        "sparse_reconsolidation": 1216,
+        "mixed": 3040,
+        "dialogue_forward": 2697
+      },
+      "mode_percent": {
+        "action_or_event_dense": 17.75,
+        "sparse_reconsolidation": 14.39,
+        "mixed": 35.96,
+        "dialogue_forward": 31.91
+      }
+    },
+    "HeartScene": {
+      "video_count": 3,
+      "video_ids": [
+        "_HLmAkqGbIs",
+        "AYLn92GSDOU",
+        "JtGekV-gp08"
+      ],
+      "mode_seconds": {
+        "mixed": 2920,
+        "dialogue_forward": 2620,
+        "sparse_reconsolidation": 1269,
+        "action_or_event_dense": 700
+      },
+      "mode_percent": {
+        "mixed": 38.89,
+        "dialogue_forward": 34.89,
+        "sparse_reconsolidation": 16.9,
+        "action_or_event_dense": 9.32
+      }
+    },
+    "Payback Stories": {
+      "video_count": 3,
+      "video_ids": [
+        "_u1i8lfizF8",
+        "F-NMKe7X8eE",
+        "fx7eZ9U4UPk"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 1484,
+        "dialogue_forward": 5880,
+        "mixed": 4070,
+        "action_or_event_dense": 40
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 12.93,
+        "dialogue_forward": 51.25,
+        "mixed": 35.47,
+        "action_or_event_dense": 0.35
+      }
+    },
+    "晚茉短劇Jasmine Drama": {
+      "video_count": 1,
+      "video_ids": [
+        "AaLngUHEqVY"
+      ],
+      "mode_seconds": {
+        "mixed": 4280,
+        "sparse_reconsolidation": 2444,
+        "dialogue_forward": 2830,
+        "action_or_event_dense": 150
+      },
+      "mode_percent": {
+        "mixed": 44.11,
+        "sparse_reconsolidation": 25.19,
+        "dialogue_forward": 29.16,
+        "action_or_event_dense": 1.55
+      }
+    },
+    "Drama Fox": {
+      "video_count": 3,
+      "video_ids": [
+        "agId27tPoo8",
+        "EC4tlNX66Y8",
+        "T2CKL2NwxlY"
+      ],
+      "mode_seconds": {
+        "mixed": 4990,
+        "sparse_reconsolidation": 2151,
+        "dialogue_forward": 3800,
+        "action_or_event_dense": 1300
+      },
+      "mode_percent": {
+        "mixed": 40.76,
+        "sparse_reconsolidation": 17.57,
+        "dialogue_forward": 31.04,
+        "action_or_event_dense": 10.62
+      }
+    },
+    "Meem AI Creations": {
+      "video_count": 3,
+      "video_ids": [
+        "ALZnZ1jl_sY",
+        "Cyoy7gkdCH0",
+        "Rz9_zx_7r-s"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 610,
+        "mixed": 770,
+        "action_or_event_dense": 678,
+        "sparse_reconsolidation": 230
+      },
+      "mode_percent": {
+        "dialogue_forward": 26.66,
+        "mixed": 33.65,
+        "action_or_event_dense": 29.63,
+        "sparse_reconsolidation": 10.05
+      }
+    },
+    "Moon Outlaw": {
+      "video_count": 3,
+      "video_ids": [
+        "anj7PEI0ni4",
+        "LECUG1uVlzE",
+        "pZFpvKz3X3o"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 1020,
+        "dialogue_forward": 1250,
+        "mixed": 893,
+        "sparse_reconsolidation": 274
+      },
+      "mode_percent": {
+        "action_or_event_dense": 29.68,
+        "dialogue_forward": 36.37,
+        "mixed": 25.98,
+        "sparse_reconsolidation": 7.97
+      }
+    },
+    "Veylora Studios": {
+      "video_count": 4,
+      "video_ids": [
+        "b90gB-DdNjM",
+        "DE3HEG5gwxE",
+        "EDjgVgD0V5I",
+        "XlqFh7ejQEU"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 350,
+        "mixed": 690,
+        "action_or_event_dense": 806,
+        "sparse_reconsolidation": 350
+      },
+      "mode_percent": {
+        "dialogue_forward": 15.94,
+        "mixed": 31.42,
+        "action_or_event_dense": 36.7,
+        "sparse_reconsolidation": 15.94
+      }
+    },
+    "AI SweetDrama": {
+      "video_count": 1,
+      "video_ids": [
+        "bAjeNeQ9DGc"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 2830,
+        "mixed": 2000,
+        "sparse_reconsolidation": 590,
+        "action_or_event_dense": 1
+      },
+      "mode_percent": {
+        "dialogue_forward": 52.2,
+        "mixed": 36.89,
+        "sparse_reconsolidation": 10.88,
+        "action_or_event_dense": 0.02
+      }
+    },
+    "Tempting Dramas": {
+      "video_count": 3,
+      "video_ids": [
+        "bat2E2Z4YrE",
+        "FNHoa5KGaIw",
+        "Jk6GB9CJUls"
+      ],
+      "mode_seconds": {
+        "mixed": 3395,
+        "dialogue_forward": 4260,
+        "sparse_reconsolidation": 1357,
+        "action_or_event_dense": 20
+      },
+      "mode_percent": {
+        "mixed": 37.59,
+        "dialogue_forward": 47.17,
+        "sparse_reconsolidation": 15.02,
+        "action_or_event_dense": 0.22
+      }
+    },
+    "HerDrama Era": {
+      "video_count": 3,
+      "video_ids": [
+        "bOXKEXBgVX4",
+        "EDS_SpNPGT0",
+        "U4Bfiv6s_w0"
+      ],
+      "mode_seconds": {
+        "mixed": 4207,
+        "dialogue_forward": 4429,
+        "sparse_reconsolidation": 1610,
+        "action_or_event_dense": 113
+      },
+      "mode_percent": {
+        "mixed": 40.61,
+        "dialogue_forward": 42.76,
+        "sparse_reconsolidation": 15.54,
+        "action_or_event_dense": 1.09
+      }
+    },
+    "Heart Secrets": {
+      "video_count": 3,
+      "video_ids": [
+        "bw5j82rWcKQ",
+        "dgf7PZgcVEw",
+        "XWVh_NFnvzM"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 440,
+        "mixed": 7310,
+        "dialogue_forward": 6060,
+        "sparse_reconsolidation": 995
+      },
+      "mode_percent": {
+        "action_or_event_dense": 2.97,
+        "mixed": 49.38,
+        "dialogue_forward": 40.93,
+        "sparse_reconsolidation": 6.72
+      }
+    },
+    "Beluluga Film": {
+      "video_count": 3,
+      "video_ids": [
+        "bzcogxvjSvk",
+        "GfoZJb_Pjuk",
+        "ldmdIfToq-s"
+      ],
+      "mode_seconds": {
+        "mixed": 1980,
+        "action_or_event_dense": 812,
+        "dialogue_forward": 1310,
+        "sparse_reconsolidation": 614
+      },
+      "mode_percent": {
+        "mixed": 41.98,
+        "action_or_event_dense": 17.22,
+        "dialogue_forward": 27.78,
+        "sparse_reconsolidation": 13.02
+      }
+    },
+    "Puffy Drama": {
+      "video_count": 3,
+      "video_ids": [
+        "CDAabCNKfgs",
+        "dW9dA7WTkJE",
+        "WYXFGegjuL0"
+      ],
+      "mode_seconds": {
+        "mixed": 6270,
+        "dialogue_forward": 3910,
+        "sparse_reconsolidation": 2553,
+        "action_or_event_dense": 340
+      },
+      "mode_percent": {
+        "mixed": 47.96,
+        "dialogue_forward": 29.91,
+        "sparse_reconsolidation": 19.53,
+        "action_or_event_dense": 2.6
+      }
+    },
+    "Drama Spotlight": {
+      "video_count": 3,
+      "video_ids": [
+        "d4Z-yWtYOIc",
+        "itNnFyAXKPs",
+        "NytJWQA-cb0"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 800,
+        "mixed": 2112,
+        "dialogue_forward": 4420
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 10.91,
+        "mixed": 28.81,
+        "dialogue_forward": 60.28
+      }
+    },
+    "The Binge Bench": {
+      "video_count": 1,
+      "video_ids": [
+        "DD35huaUIa8"
+      ],
+      "mode_seconds": {
+        "mixed": 1440,
+        "dialogue_forward": 1390,
+        "action_or_event_dense": 116,
+        "sparse_reconsolidation": 540
+      },
+      "mode_percent": {
+        "mixed": 41.31,
+        "dialogue_forward": 39.87,
+        "action_or_event_dense": 3.33,
+        "sparse_reconsolidation": 15.49
+      }
+    },
+    "Lotus Crown Drama": {
+      "video_count": 1,
+      "video_ids": [
+        "dHdkaKb3_S8"
+      ],
+      "mode_seconds": {
+        "mixed": 2160,
+        "action_or_event_dense": 50,
+        "dialogue_forward": 2610,
+        "sparse_reconsolidation": 832
+      },
+      "mode_percent": {
+        "mixed": 38.22,
+        "action_or_event_dense": 0.88,
+        "dialogue_forward": 46.18,
+        "sparse_reconsolidation": 14.72
+      }
+    },
+    "HUACE GLOBAL NOVA STUDIO": {
+      "video_count": 3,
+      "video_ids": [
+        "DnhouSFc_h4",
+        "QK56XAHXLb4",
+        "UV0KiJM97TM"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 1108,
+        "action_or_event_dense": 2630,
+        "mixed": 1130,
+        "dialogue_forward": 1180
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 18.32,
+        "action_or_event_dense": 43.49,
+        "mixed": 18.68,
+        "dialogue_forward": 19.51
+      }
+    },
+    "The Story Vault Unlimited": {
+      "video_count": 5,
+      "video_ids": [
+        "El79AEZDO90",
+        "PM7Mgf4iFvo",
+        "qN2_gzeK69I",
+        "RurEkZOmRjc",
+        "Wf7ABZw-AH4"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 7290,
+        "mixed": 8210,
+        "action_or_event_dense": 535,
+        "sparse_reconsolidation": 1936
+      },
+      "mode_percent": {
+        "dialogue_forward": 40.57,
+        "mixed": 45.68,
+        "action_or_event_dense": 2.98,
+        "sparse_reconsolidation": 10.77
+      }
+    },
+    "Fated Queen Drama": {
+      "video_count": 3,
+      "video_ids": [
+        "F9XTdDXGg08",
+        "O3rnb4bZw4Q",
+        "rWLYaSQL_1E"
+      ],
+      "mode_seconds": {
+        "mixed": 7040,
+        "dialogue_forward": 6310,
+        "sparse_reconsolidation": 2379,
+        "action_or_event_dense": 670
+      },
+      "mode_percent": {
+        "mixed": 42.93,
+        "dialogue_forward": 38.48,
+        "sparse_reconsolidation": 14.51,
+        "action_or_event_dense": 4.09
+      }
+    },
+    "Endless Heartbeat": {
+      "video_count": 3,
+      "video_ids": [
+        "Fcecr7O95tY",
+        "L3J53p_lCGA",
+        "VjE_UAhhFBs"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 2725,
+        "mixed": 8567,
+        "action_or_event_dense": 190,
+        "dialogue_forward": 8470
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 13.66,
+        "mixed": 42.94,
+        "action_or_event_dense": 0.95,
+        "dialogue_forward": 42.45
+      }
+    },
+    "HiddenCrown Drama👑": {
+      "video_count": 3,
+      "video_ids": [
+        "fDSwHRABMLw",
+        "Gbrxi3uM05U",
+        "gi39-n75wAI"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 2338,
+        "mixed": 4740,
+        "dialogue_forward": 3028,
+        "action_or_event_dense": 372
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 22.31,
+        "mixed": 45.24,
+        "dialogue_forward": 28.9,
+        "action_or_event_dense": 3.55
+      }
+    },
+    "Sienna Brooks": {
+      "video_count": 3,
+      "video_ids": [
+        "FXCu3e7Ysw0",
+        "PRnC5o30VjE",
+        "vohHK_Ed3eI"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 2100,
+        "mixed": 5700,
+        "dialogue_forward": 6979,
+        "action_or_event_dense": 201
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 14.02,
+        "mixed": 38.05,
+        "dialogue_forward": 46.59,
+        "action_or_event_dense": 1.34
+      }
+    },
+    "Vintage Verse Studio": {
+      "video_count": 3,
+      "video_ids": [
+        "g_9Y9s1j3Qw",
+        "p2TCUbkpxyQ",
+        "sLTONdmoJOE"
+      ],
+      "mode_seconds": {
+        "mixed": 5130,
+        "dialogue_forward": 3090,
+        "sparse_reconsolidation": 1987,
+        "action_or_event_dense": 140
+      },
+      "mode_percent": {
+        "mixed": 49.58,
+        "dialogue_forward": 29.86,
+        "sparse_reconsolidation": 19.2,
+        "action_or_event_dense": 1.35
+      }
+    },
+    "Gracie Dramas": {
+      "video_count": 3,
+      "video_ids": [
+        "GM2jQmZlbxw",
+        "kQ4G1jHXOV0",
+        "tQHAwqGfhyo"
+      ],
+      "mode_seconds": {
+        "mixed": 8569,
+        "sparse_reconsolidation": 4512,
+        "dialogue_forward": 7430,
+        "action_or_event_dense": 150
+      },
+      "mode_percent": {
+        "mixed": 41.47,
+        "sparse_reconsolidation": 21.84,
+        "dialogue_forward": 35.96,
+        "action_or_event_dense": 0.73
+      }
+    },
+    "Legendary Story House": {
+      "video_count": 3,
+      "video_ids": [
+        "Gn8JTn7g2sI",
+        "onYYE1iOKgU",
+        "oU-1fJN7HlA"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 2850,
+        "dialogue_forward": 5638,
+        "mixed": 6235,
+        "action_or_event_dense": 310
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 18.96,
+        "dialogue_forward": 37.5,
+        "mixed": 41.48,
+        "action_or_event_dense": 2.06
+      }
+    },
+    "AI Drama Tales": {
+      "video_count": 2,
+      "video_ids": [
+        "GYTTd7QNr1Y",
+        "LnC8oYdSf54"
+      ],
+      "mode_seconds": {
+        "mixed": 4096,
+        "action_or_event_dense": 450,
+        "sparse_reconsolidation": 1849,
+        "dialogue_forward": 3120
+      },
+      "mode_percent": {
+        "mixed": 43.05,
+        "action_or_event_dense": 4.73,
+        "sparse_reconsolidation": 19.43,
+        "dialogue_forward": 32.79
+      }
+    },
+    "Drama Encore": {
+      "video_count": 3,
+      "video_ids": [
+        "hyBOIgqce6Y",
+        "SmlX3W4Oj9I",
+        "tJ6sB3UIgfk"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 728,
+        "mixed": 1820,
+        "dialogue_forward": 1910,
+        "sparse_reconsolidation": 700
+      },
+      "mode_percent": {
+        "action_or_event_dense": 14.11,
+        "mixed": 35.28,
+        "dialogue_forward": 37.03,
+        "sparse_reconsolidation": 13.57
+      }
+    },
+    "Neural Pictures": {
+      "video_count": 3,
+      "video_ids": [
+        "IawfLHr5K1k",
+        "icsZH4sDwTM",
+        "wn4WwhxTebE"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 731,
+        "sparse_reconsolidation": 300,
+        "mixed": 762,
+        "dialogue_forward": 680
+      },
+      "mode_percent": {
+        "action_or_event_dense": 29.56,
+        "sparse_reconsolidation": 12.13,
+        "mixed": 30.81,
+        "dialogue_forward": 27.5
+      }
+    },
+    "Library of Premium Short-Form Dramas": {
+      "video_count": 3,
+      "video_ids": [
+        "iQbriEGoaGg",
+        "U-fEBDUY58Q",
+        "W08Nvwu0rPY"
+      ],
+      "mode_seconds": {
+        "mixed": 2927,
+        "action_or_event_dense": 493,
+        "dialogue_forward": 2520,
+        "sparse_reconsolidation": 1070
+      },
+      "mode_percent": {
+        "mixed": 41.75,
+        "action_or_event_dense": 7.03,
+        "dialogue_forward": 35.95,
+        "sparse_reconsolidation": 15.26
+      }
+    },
+    "Evening Star": {
+      "video_count": 2,
+      "video_ids": [
+        "iqCNxQ2_jSI",
+        "nw4JMSvyWJA"
+      ],
+      "mode_seconds": {
+        "mixed": 2380,
+        "sparse_reconsolidation": 719,
+        "action_or_event_dense": 50,
+        "dialogue_forward": 3200
+      },
+      "mode_percent": {
+        "mixed": 37.49,
+        "sparse_reconsolidation": 11.32,
+        "action_or_event_dense": 0.79,
+        "dialogue_forward": 50.4
+      }
+    },
+    "王者剧场 King's Theater": {
+      "video_count": 2,
+      "video_ids": [
+        "iz5WnsFSv5g",
+        "qFV7Ts_B7XQ"
+      ],
+      "mode_seconds": {
+        "mixed": 6980,
+        "sparse_reconsolidation": 3096,
+        "dialogue_forward": 7030,
+        "action_or_event_dense": 250
+      },
+      "mode_percent": {
+        "mixed": 40.22,
+        "sparse_reconsolidation": 17.84,
+        "dialogue_forward": 40.5,
+        "action_or_event_dense": 1.44
+      }
+    },
+    "Gilded Myth Pictures": {
+      "video_count": 4,
+      "video_ids": [
+        "JGJqirpmMyI",
+        "kKyxvpnKnHw",
+        "vYFKZBuHo_0",
+        "zBu7YoN5-GM"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 1254,
+        "mixed": 840,
+        "sparse_reconsolidation": 389,
+        "dialogue_forward": 420
+      },
+      "mode_percent": {
+        "action_or_event_dense": 43.2,
+        "mixed": 28.94,
+        "sparse_reconsolidation": 13.4,
+        "dialogue_forward": 14.47
+      }
+    },
+    "YNA DRAMA HUB": {
+      "video_count": 3,
+      "video_ids": [
+        "kEETG0Plx0A",
+        "RkbntGOHSNU",
+        "UYPP1XrjaTs"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 1470,
+        "dialogue_forward": 8850,
+        "action_or_event_dense": 2234,
+        "mixed": 10627
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 6.34,
+        "dialogue_forward": 38.18,
+        "action_or_event_dense": 9.64,
+        "mixed": 45.84
+      }
+    },
+    "EchoDrama": {
+      "video_count": 3,
+      "video_ids": [
+        "kUjychTP7U8",
+        "lBhjowuJURw",
+        "vjTsO9aavbc"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 2062,
+        "mixed": 5020,
+        "dialogue_forward": 5140,
+        "action_or_event_dense": 435
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 16.29,
+        "mixed": 39.66,
+        "dialogue_forward": 40.61,
+        "action_or_event_dense": 3.44
+      }
+    },
+    "Danush Nandha": {
+      "video_count": 1,
+      "video_ids": [
+        "lrl8KyAFDhk"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 1490,
+        "dialogue_forward": 1620,
+        "mixed": 3300,
+        "action_or_event_dense": 540
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 21.44,
+        "dialogue_forward": 23.31,
+        "mixed": 47.48,
+        "action_or_event_dense": 7.77
+      }
+    },
+    "Bellavere Storyworks": {
+      "video_count": 3,
+      "video_ids": [
+        "lZk283J-AV8",
+        "vlscTIgeL4Q",
+        "ZGWlJkW5Rk0"
+      ],
+      "mode_seconds": {
+        "mixed": 5840,
+        "dialogue_forward": 6020,
+        "action_or_event_dense": 140,
+        "sparse_reconsolidation": 1948
+      },
+      "mode_percent": {
+        "mixed": 41.87,
+        "dialogue_forward": 43.16,
+        "action_or_event_dense": 1.0,
+        "sparse_reconsolidation": 13.97
+      }
+    },
+    "StarKiss Drama": {
+      "video_count": 2,
+      "video_ids": [
+        "NC5484vIt4o",
+        "zXZuLkLeBTk"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 1529,
+        "dialogue_forward": 3160,
+        "mixed": 4140,
+        "action_or_event_dense": 100
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 17.12,
+        "dialogue_forward": 35.39,
+        "mixed": 46.37,
+        "action_or_event_dense": 1.12
+      }
+    },
+    "Ghibli Cozy Journey": {
+      "video_count": 2,
+      "video_ids": [
+        "NHc0KVHtfQo",
+        "nXgxtduBGUc"
+      ],
+      "mode_seconds": {},
+      "mode_percent": {}
+    },
+    "VistaVerse Drama": {
+      "video_count": 2,
+      "video_ids": [
+        "Oxfe8p-NkK0",
+        "sEMJhfFe9pc"
+      ],
+      "mode_seconds": {
+        "mixed": 3710,
+        "action_or_event_dense": 310,
+        "sparse_reconsolidation": 1479,
+        "dialogue_forward": 4470
+      },
+      "mode_percent": {
+        "mixed": 37.22,
+        "action_or_event_dense": 3.11,
+        "sparse_reconsolidation": 14.84,
+        "dialogue_forward": 44.84
+      }
+    },
+    "Bill's Films": {
+      "video_count": 3,
+      "video_ids": [
+        "QvWbWBous34",
+        "urn7J81yp_Q",
+        "XZpkPT9JoaI"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 2445,
+        "mixed": 6270,
+        "dialogue_forward": 4710,
+        "action_or_event_dense": 1230
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 16.68,
+        "mixed": 42.78,
+        "dialogue_forward": 32.14,
+        "action_or_event_dense": 8.39
+      }
+    },
+    "Spf Drama": {
+      "video_count": 1,
+      "video_ids": [
+        "rsfOUtnzUiU"
+      ],
+      "mode_seconds": {
+        "mixed": 760,
+        "dialogue_forward": 670,
+        "sparse_reconsolidation": 280,
+        "action_or_event_dense": 31
+      },
+      "mode_percent": {
+        "mixed": 43.65,
+        "dialogue_forward": 38.48,
+        "sparse_reconsolidation": 16.08,
+        "action_or_event_dense": 1.78
+      }
+    },
+    "KellyCine Studios": {
+      "video_count": 1,
+      "video_ids": [
+        "ssbZ2hIPY_E"
+      ],
+      "mode_seconds": {
+        "mixed": 840,
+        "sparse_reconsolidation": 190,
+        "dialogue_forward": 3198
+      },
+      "mode_percent": {
+        "mixed": 19.87,
+        "sparse_reconsolidation": 4.49,
+        "dialogue_forward": 75.64
+      }
+    },
+    "ThroneFlix": {
+      "video_count": 3,
+      "video_ids": [
+        "tG07iLiIV7M",
+        "xhG6BqDb07A",
+        "xxrUKQJ1cgY"
+      ],
+      "mode_seconds": {
+        "dialogue_forward": 5420,
+        "mixed": 7130,
+        "sparse_reconsolidation": 3086,
+        "action_or_event_dense": 360
+      },
+      "mode_percent": {
+        "dialogue_forward": 33.88,
+        "mixed": 44.57,
+        "sparse_reconsolidation": 19.29,
+        "action_or_event_dense": 2.25
+      }
+    },
+    "Karma Keeps Score": {
+      "video_count": 1,
+      "video_ids": [
+        "TKUd7hWPMD8"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 90,
+        "mixed": 2550,
+        "dialogue_forward": 2050,
+        "sparse_reconsolidation": 206
+      },
+      "mode_percent": {
+        "action_or_event_dense": 1.84,
+        "mixed": 52.08,
+        "dialogue_forward": 41.87,
+        "sparse_reconsolidation": 4.21
+      }
+    },
+    "Epic Cinema": {
+      "video_count": 3,
+      "video_ids": [
+        "vjAO_JZiuS4",
+        "XhOb_myamfc",
+        "xVpOjI50BMY"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 190,
+        "mixed": 1719,
+        "dialogue_forward": 2370,
+        "sparse_reconsolidation": 508
+      },
+      "mode_percent": {
+        "action_or_event_dense": 3.97,
+        "mixed": 35.91,
+        "dialogue_forward": 49.51,
+        "sparse_reconsolidation": 10.61
+      }
+    },
+    "DramaShine AI": {
+      "video_count": 1,
+      "video_ids": [
+        "XL0d9SmAA1M"
+      ],
+      "mode_seconds": {
+        "mixed": 1680,
+        "sparse_reconsolidation": 936,
+        "action_or_event_dense": 30,
+        "dialogue_forward": 1380
+      },
+      "mode_percent": {
+        "mixed": 41.73,
+        "sparse_reconsolidation": 23.25,
+        "action_or_event_dense": 0.75,
+        "dialogue_forward": 34.28
+      }
+    },
+    "Mini Series Drama": {
+      "video_count": 1,
+      "video_ids": [
+        "yA_UfmmVAG0"
+      ],
+      "mode_seconds": {
+        "mixed": 2070,
+        "sparse_reconsolidation": 748,
+        "action_or_event_dense": 130,
+        "dialogue_forward": 1600
+      },
+      "mode_percent": {
+        "mixed": 45.51,
+        "sparse_reconsolidation": 16.45,
+        "action_or_event_dense": 2.86,
+        "dialogue_forward": 35.18
+      }
+    }
+  },
+  "metadata_missing": [],
   "errors": {}
 }

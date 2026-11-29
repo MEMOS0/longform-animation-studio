@@ -25,9 +25,25 @@ def compact_peak(row: dict) -> dict:
     }
 
 
-def build_index(evidence_root: Path) -> dict:
+def summarize_channels(videos: dict) -> dict:
+    grouped = {}
+    for video_id, video in videos.items():
+        channel = video.get("uploader") or "unknown"
+        entry = grouped.setdefault(channel, {"video_count": 0, "video_ids": [], "mode_seconds": {}})
+        entry["video_count"] += 1
+        entry["video_ids"].append(video_id)
+        for mode, seconds in video.get("mode_seconds", {}).items():
+            entry["mode_seconds"][mode] = entry["mode_seconds"].get(mode, 0) + seconds
+    for entry in grouped.values():
+        total = sum(entry["mode_seconds"].values()) or 1
+        entry["mode_percent"] = {mode: round(seconds * 100 / total, 2) for mode, seconds in entry["mode_seconds"].items()}
+    return grouped
+
+
+def build_index(evidence_root: Path, metadata_fallback: dict | None = None) -> dict:
     videos = {}
     errors = {}
+    metadata_fallback = metadata_fallback or {}
     for timeline_path in sorted(evidence_root.glob("*/*.timeline.jsonl")):
         video_id = timeline_path.parent.name
         try:
@@ -53,6 +69,9 @@ def build_index(evidence_root: Path) -> dict:
                     }
                 except Exception:
                     metadata = {}
+            if not metadata:
+                fallback = metadata_fallback.get(video_id, {})
+                metadata = {key: fallback.get(key) for key in ("title", "uploader", "duration_seconds", "views", "likes", "upload_date", "category") if fallback.get(key) is not None}
             videos[video_id] = {
                 "timeline_path": timeline_path.as_posix(),
                 **metadata,
@@ -72,6 +91,8 @@ def build_index(evidence_root: Path) -> dict:
         "interpretation_warning": "Relative descriptive machine audio evidence only; not retention, emotion, CTR, or audience-response causality.",
         "video_count": len(videos),
         "videos": videos,
+        "channels": summarize_channels(videos),
+        "metadata_missing": sorted(video_id for video_id, video in videos.items() if not video.get("title") or not video.get("uploader")),
         "errors": errors,
     }
 
@@ -81,8 +102,14 @@ def main() -> None:
     parser.add_argument("--evidence-root", default="evidence/media")
     parser.add_argument("--output", default="data/processed/sound_arc_index.json")
     args = parser.parse_args()
-    result = build_index(Path(args.evidence_root))
     output = Path(args.output)
+    fallback = {}
+    if output.exists():
+        try:
+            fallback = json.loads(output.read_text(encoding="utf-8")).get("videos", {})
+        except Exception:
+            fallback = {}
+    result = build_index(Path(args.evidence_root), metadata_fallback=fallback)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({"output": str(output), "video_count": result["video_count"], "error_count": len(result["errors"])}))

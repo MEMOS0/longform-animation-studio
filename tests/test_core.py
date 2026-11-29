@@ -7644,3 +7644,19 @@ def test_sound_index_caption_speech_gate_ignores_music_only_captions():
     arc = summarize_sound_arc(rows, dialogue_evidence_available=available)
     assert available is False
     assert arc["mode_seconds"] == {}
+
+
+def test_sound_index_uses_existing_metadata_fallback(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("sound_index_tool", "tools/build_sound_arc_index.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    media_dir = tmp_path / "vid1"
+    media_dir.mkdir()
+    row = {"start": 0, "end": 10, "audio_rms_mean": 0.1, "audio_onsets_per_second": 5, "audio_silence_ratio": 0.1, "dialogue_word_count": 10, "dialogue_text": "hello"}
+    (media_dir / "vid1.timeline.jsonl").write_text(json.dumps(row) + "\n", encoding="utf-8")
+    result = module.build_index(tmp_path, metadata_fallback={"vid1": {"title": "Title", "uploader": "Channel", "views": 10}})
+    assert result["videos"]["vid1"]["title"] == "Title"
+    assert result["metadata_missing"] == []
