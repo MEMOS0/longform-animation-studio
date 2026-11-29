@@ -19,6 +19,8 @@ DYNAMIC_DROP_PATTERNS = [
     re.compile(r"\b(?:noise|music|crowd|machinery|score|sound|clatter|laughter)\s+(?:drops?|falls? away|recedes?|withdraws|thins?)\b", re.I),
     re.compile(r"\b(?:drops?|falls?|recedes?|withdraws|thins?)\s+(?:into|to|toward)\s+(?:close|quiet|silence|hush|room tone|breath)", re.I),
     re.compile(r"\b(?:near-silent|held silence|decisive silence|negative space|public noise drops|music withdraws|falls away)\b", re.I),
+    re.compile(r"\b(?:crescendo|spectacle|chaos|noise|action|music|machine noise)\s+pauses?\b", re.I),
+    re.compile(r"\bpauses?\s+(?:around|for|into)\s+(?:the exact|a|one|close|quiet|silence|breath)", re.I),
 ]
 RELATIONAL_RESTORATION_TERMS = re.compile(r"restor\w+\s+(?:her|his|their|the|a)?\s*(?:family member\'?s|family|kin|mother\'?s?|father\'?s?|child\'?s?|sibling\'?s?)?\s*(?:mutual\s+)?(?:place at the table|seat at the table|place|seat|bond|trust|dignity|belonging)\b", re.I)
 
@@ -31,6 +33,7 @@ def has_relational_reframe(text: str) -> bool:
     return bool(RELATIONAL_REFRAME_TERMS.search(text) or RELATIONAL_RESTORATION_TERMS.search(text))
 QUIET_RESOLUTION_TERMS = re.compile(r"breath|contact|home|communal|community|environmental|air|consent|recognition|free|return|open|shared|room tone|quiet|silence|sparse", re.I)
 ACTION_SILENCE_TERMS = re.compile(r"silence|pause|click|breath|held|drop|thin|negative space|withhold|quiet", re.I)
+AFTERMATH_TIME_TERMS = re.compile(r"first five seconds|first seconds|immediately after|after the drop|after pressure drops", re.I)
 AFTERMATH_MATERIAL_TERMS = re.compile(r"breath|footstep|contact|object|cloth|water|metal|room tone|voice|cry|injury|hand|repair|gravel|fabric|creature|child|infant", re.I)
 AFTERMATH_PROOF_TERMS = re.compile(r"cost|care|recognition|belonging|grief|survival|injury|protection|aftermath|consequence|home|trust", re.I)
 GENERIC_MUSIC_TERMS = re.compile(r"constant music|music wallpaper|generic epic|uplifting throughout|heroic score throughout|triumphant music throughout", re.I)
@@ -104,7 +107,7 @@ def evaluate_sound_music_arc(premise: dict[str, Any], scenes: list[dict[str, Any
         "vulnerable_sound_is_named_beneath_pressure": all(VULNERABLE_AUDIBILITY_TERMS.search(row["sonic_subject"] + chr(10) + row["vulnerable_audibility"] + chr(10) + row["silence"]) for row in rows),
         "post_drop_aftermath_proof_is_material_and_emotional": all(
             (not has_dynamic_drop(row["music"] + chr(10) + row["silence"]))
-            or (AFTERMATH_MATERIAL_TERMS.search(row["post_drop_aftermath_proof"] + chr(10) + row["post_dynamic_drop_reframe"]) and AFTERMATH_PROOF_TERMS.search(row["post_drop_aftermath_proof"] + chr(10) + row["post_dynamic_drop_reframe"]))
+            or (AFTERMATH_TIME_TERMS.search(row["post_drop_aftermath_proof"]) and AFTERMATH_MATERIAL_TERMS.search(row["post_drop_aftermath_proof"]) and AFTERMATH_PROOF_TERMS.search(row["post_drop_aftermath_proof"]))
             for row in rows
         ),
         "dynamic_drops_reframe_relation_not_only_procedure": all(

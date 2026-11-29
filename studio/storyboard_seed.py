@@ -184,6 +184,8 @@ def build_seed_board(scene: dict[str, Any], continuity_dependencies: list[str] |
             "sparse motif": sound.get("music_function", "sparse motif"),
             "motif unresolved": str(sound.get("motif", "motif")) + " unresolved",
         }.get(sound_key, sound_key)
+        if sound.get("post_drop_aftermath_proof") and (sound_key == "negative_space" or i == shot_count):
+            sound_text = str(sound_text) + "; post-drop aftermath proof: " + str(sound.get("post_drop_aftermath_proof"))
         if exchange_turn and exchange_turn.get("room_sound"):
             sound_text = str(exchange_turn["room_sound"]) + "; " + str(sound.get("dialogue_priority", "dialogue first"))
         lighting = (scene.get("visual_action") or {}).get("lighting_color_design") or {}

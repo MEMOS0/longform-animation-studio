@@ -15,6 +15,7 @@ from .creature_dialogue import creature_dialogue_materials
 from .social_dialogue import social_test_dialogue_materials
 from .survival_scene import compressed_survival_scene_materials
 from .transformation_scene import transformation_scene_materials
+from .sound_music_arc_integrity import has_dynamic_drop as has_directed_dynamic_drop
 
 POWER_START = [
     "socially exposed and institutionally powerless",
@@ -341,7 +342,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
     music_value = (sound_override or {}).get("music_function", "music enters only when relational power changes; it must not paper over unresolved tension")
     negative_value = (sound_override or {}).get("silence_or_negative_space", sound)
     sound_transition_source = " ".join([str(sound), str(negative_value)]).lower()
-    has_dynamic_drop = bool(re.search(r"drop|thin|silence|quiet|pause|room tone|breath|negative space|withhold|sparse", sound_transition_source))
+    has_dynamic_drop = has_directed_dynamic_drop(sound_transition_source)
     default_post_drop = f"after pressure drops, use {sound} to reveal recognition, cost, care, or belonging rather than procedure alone" if has_dynamic_drop else ""
     default_aftermath_proof = f"first five seconds after pressure drops isolate breath, footstep/contact, room tone, and the tactile sound of {object_name}, so aftermath proves cost, care, recognition, grief, or survival rather than merely the danger stopping" if has_dynamic_drop else ""
     default_sonic_subject = f"{sound}; keep the listener with vulnerable bodies/bonds and the narrative object {object_name} beneath the institutional or spectacle layer"

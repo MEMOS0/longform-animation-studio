@@ -9841,3 +9841,42 @@ def test_sound_arc_requires_material_aftermath_after_dynamic_drop():
     scene={'scene_id':'S01','sound_design':dict(base['sound_design'],post_drop_aftermath_proof='first five seconds isolate breath, footstep contact, and metal object texture so survival and cost are visible')}
     proven=evaluate_sound_music_arc({},[scene])
     assert proven['checks']['post_drop_aftermath_proof_is_material_and_emotional']
+
+
+
+def test_sound_drop_detection_catches_spectacle_pause_not_steady_quiet_labor():
+    from studio.sound_music_arc_integrity import has_dynamic_drop
+    assert has_dynamic_drop('creature mass and machine crescendo build, then the loudest spectacle pauses around the exact release decision')
+    assert not has_dynamic_drop('quiet concentrated labor, location-specific reverberation, and proof-object texture')
+
+
+def test_quiet_investigation_does_not_generate_post_drop_aftermath_cue():
+    from studio.scene_generator import scene_from_sequence
+    premise={'channel_contract':'social_test','meaning_carrier':{'object_or_space':'ledger'},'title':'proof story'}
+    seq={'function':'agency reconstruction and first proof chain movement','turn':'turn','choice':'choice','clue':'clue','ally':'ally','secret':'secret','shift':'shift','visual':'visual','sound':'quiet concentrated labor, location-specific reverberation, and proof-object texture','hook':'hook'}
+    scene=scene_from_sequence(seq,premise,6,seq)
+    assert scene['sound_design']['post_dynamic_drop_reframe']==''
+    assert scene['sound_design']['post_drop_aftermath_proof']==''
+
+
+def test_aftermath_validator_requires_explicit_first_five_second_proof_field():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    scene={'scene_id':'S01','sound_design':{
+      'mode_intent':'action_or_event_dense',
+      'music_function':'machine noise drops into close room tone',
+      'silence_or_negative_space':'noise drops into close room tone',
+      'post_dynamic_drop_reframe':'breath and object contact reveal recognition and cost',
+      'post_drop_aftermath_proof':'',
+      'motif':'generator hum',
+      'dialogue_priority':'dialogue close'
+    }}
+    out=evaluate_sound_music_arc({},[scene])
+    assert not out['checks']['post_drop_aftermath_proof_is_material_and_emotional']
+
+
+def test_seed_board_carries_post_drop_aftermath_to_prompt_sound():
+    from studio.storyboard_seed import build_seed_board
+    proof='first five seconds after pressure drops isolate breath, footstep contact, room tone, and metal object texture so survival and cost are visible'
+    scene={'scene_id':'S01','time_range':'0-1 minutes','objective':'survive','protagonist_decision':'release the creature','consequence':'cost visible','final_image':'creature free','first_image':'cage','sound_design':{'silence_or_negative_space':'noise drops into close room tone','post_drop_aftermath_proof':proof,'music_function':'machine noise drops','dialogue_priority':'dialogue close','motif':'metal hum'}}
+    board=build_seed_board(scene)
+    assert any(proof in shot['sound_design'] for shot in board['shots'])
