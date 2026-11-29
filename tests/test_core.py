@@ -8017,3 +8017,15 @@ def test_vampire_visibility_oath_review_regressions():
 
     professor_only=case('Only she can see them at the murder scene.',extra='A professor appears in the school cast.')
     assert professor_only['checks']['social_proof_complicates_mass_panic'] is False
+
+
+def test_vampire_opening_turn_and_ancient_character_regressions():
+    from studio.vampire_visibility_oath_coexistence_integrity import evaluate_vampire_visibility_oath_coexistence_integrity as ev
+    premise={'logline':'A vampire blood oath public coexistence story.'}
+    arch={'sequences':[{'function':'A witness enters the club after the impossible murder.','turn':'Only she can see him while police find no witnesses.'}], 'ending':'open coexistence law, transparent audit, witness testimony, reparative foundation, family dinner'}
+    out=ev(premise,arch,[])
+    assert out['checks']['opening_uses_perception_anomaly_before_lore_dump'] is True
+
+    arch['sequences'][0]['function']='An ancient vampire watches the witness enter the club.'
+    out=ev(premise,arch,[])
+    assert out['checks']['opening_uses_perception_anomaly_before_lore_dump'] is True

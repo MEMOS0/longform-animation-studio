@@ -49,20 +49,15 @@ def _opening_narrative(premise: dict[str, Any], architecture: dict[str, Any], sc
     if scenes:
         first = scenes[0]
         if isinstance(first, dict):
-            for key in ("action", "summary", "beat", "description"):
-                if first.get(key):
-                    return str(first[key]).lower()
+            return " ".join(str(first.get(key, "")) for key in ("action", "summary", "beat", "description")).lower()
         return _text(first).lower()
     if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
         first = architecture["sequences"][0]
         if isinstance(first, dict):
-            for key in ("function", "beat", "opening", "summary", "description"):
-                if first.get(key):
-                    return str(first[key]).lower()
+            return " ".join(str(first.get(key, "")) for key in ("function", "beat", "opening", "summary", "description", "turn")).lower()
         return _text(first).lower()
-    for key in ("opening", "opening_sequence", "logline", "premise", "summary"):
-        if isinstance(premise, dict) and premise.get(key):
-            return str(premise[key]).lower()
+    if isinstance(premise, dict):
+        return " ".join(str(premise.get(key, "")) for key in ("opening", "opening_sequence", "logline", "premise", "summary")).lower()
     return _text(premise).lower()
 
 
@@ -84,7 +79,7 @@ def evaluate_vampire_visibility_oath_coexistence_integrity(
     ]).lower()
     opening_narrative = _opening_narrative(premise, architecture, scenes)
     anomaly = re.search(r"only .* can see|can't see|cannot see|invisible|no witnesses|police find nothing|not reacting|why .* no one|sees? (?:them|him|her|us)", opening_narrative)
-    lore = re.search(r"centuries ago|long ago|in the beginning|ancient|clan history|history of|for centuries|founded|council was formed|prologue", opening_narrative)
+    lore = re.search(r"centuries ago|long ago|in the beginning|clan history|history of|for centuries|ancient (?:clan|covenant|council|war|history|bloodline|law)|founded|council was formed|prologue", opening_narrative)
     opening_anomaly_first = bool(anomaly) and (not lore or anomaly.start() < lore.start())
     end = _ending_text(architecture, scenes, full)
 
