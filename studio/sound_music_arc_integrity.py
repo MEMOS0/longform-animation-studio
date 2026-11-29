@@ -20,7 +20,7 @@ DYNAMIC_DROP_PATTERNS = [
     re.compile(r"\b(?:drops?|falls?|recedes?|withdraws|thins?)\s+(?:into|to|toward)\s+(?:close|quiet|silence|hush|room tone|breath)", re.I),
     re.compile(r"\b(?:near-silent|held silence|decisive silence|negative space|public noise drops|music withdraws|falls away)\b", re.I),
 ]
-RELATIONAL_RESTORATION_TERMS = re.compile(r"restor\w+\s+(?:her|his|their|the|a)?\s*(?:family member\'?s|family|kin|mother\'?s?|father\'?s?|child\'?s?|sibling\'?s?)?\s*(?:place at the table|seat at the table|place|seat|bond|trust|dignity|belonging)\b", re.I)
+RELATIONAL_RESTORATION_TERMS = re.compile(r"restor\w+\s+(?:her|his|their|the|a)?\s*(?:family member\'?s|family|kin|mother\'?s?|father\'?s?|child\'?s?|sibling\'?s?)?\s*(?:mutual\s+)?(?:place at the table|seat at the table|place|seat|bond|trust|dignity|belonging)\b", re.I)
 
 
 def has_dynamic_drop(text: str) -> bool:
