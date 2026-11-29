@@ -148,3 +148,21 @@ Additional anti-overfit rules:
 3. Do not treat powerlessness as enough; *Nothing to Take* shows that inversion needs personal cost and a motif-level emotional closure to become memorable.
 4. A trauma object is not enough unless it changes behavior under pressure. The strongest version is procedural: count, carve, listen, hide, repeat, then weaponize the procedure.
 5. If the story offers supernatural revenge power, name the price before the miracle and pay it after the victory.
+
+## Sound-arc evidence after full transcript backfill
+
+The earlier table's zero subtitle counts refer to platform subtitle availability. `EDjgVgD0V5I` and `DE3HEG5gwxE` now have quality-passing local machine transcripts backfilled into the media timelines. They remain machine-assisted evidence, not verbatim transcription. Sound-arc modes are descriptive within-video categories, not audience-response evidence.
+
+| Video | Mode distribution | Interpretation boundary |
+|---|---|---|
+| Hit `EDjgVgD0V5I` | action/event-dense 1,139s, mixed 1,100s, dialogue-forward 1,000s, sparse 370s | Balanced tragic-revenge envelope; action is strong but does not erase warning, memory, temptation, or cost dialogue |
+| Medium `XlqFh7ejQEU` | action/event-dense 806s, mixed 690s, dialogue-forward 350s, sparse 350s | More combat/magic-forward; identity meaning survives in quiet dialogue islands |
+| Low `DE3HEG5gwxE` | mixed 900s, dialogue-forward 540s, action/event-dense 270s, sparse 255s | More dialogue/procedure-forward than the hit despite low discovery; strong anti-overfit evidence |
+
+In the hit, high-onset windows include hunter doctrine such as “Never hunt angry” around 11.7m and “A hunter's arms are his second weapon” around 10.3m. Loudness supports tactical combat (“Stone doesn't bleed. Find the joint” around 36.3m) and the late revenge/collection sequence. Quiet dense windows carry voice mimicry and psychological cost, especially “It used her voice. I know. I almost let it take me” around 33.8m.
+
+In the low Forbidden Forest comparator, quiet dense dialogue is procedurally excellent: “Left. Only left. Never go right. Drink everyone. Small sips” around 2.8m, “Why is it so quiet? Because everything here learned to leave” around 4.5m, and “I have never done anything brave. Let me” around 26.2m. High-onset windows include bait/rope survival coordination around 14.5m and the learning-predator realization around 10.5m. This low film is not sonically empty or procedurally weak; if anything, it is more dialogue/procedure-forward than the hit.
+
+### Ensemble survival sound doctrine addition
+
+For intelligent-predator/ensemble survival, quiet procedural dialogue should carry navigation rules, resource rationing, predator-learning deductions, and volunteer/sacrifice decisions. Loudness should puncture those procedures when the creature weaponizes the plan. A distributed ensemble can be sonically strong without producing the same concentrated wound-price chain as a tragic revenge hit; do not interpret that difference as automatic quality inferiority.
