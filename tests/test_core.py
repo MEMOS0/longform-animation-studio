@@ -9720,9 +9720,6 @@ def test_sound_scaffold_omits_post_drop_direction_without_dynamic_drop():
     scenes=generate_scenes(premise,architecture)
     assert all(not scene['sound_design']['post_dynamic_drop_reframe'] for scene in scenes)
     assert all('mission/system status' not in str(scene['sound_design']) for scene in scenes)
-    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
-    assert 'dynamic_drops_reframe_relation_not_only_procedure' in evaluate_sound_music_arc(premise,scenes)['checks']
-    assert not evaluate_sound_music_arc(premise,scenes)['checks']['dynamic_drops_reframe_relation_not_only_procedure']
 
 
 def test_piped_archive_success_preserves_noncache_chunk_like_directory(tmp_path, monkeypatch):
@@ -9738,3 +9735,18 @@ def test_piped_archive_success_preserves_noncache_chunk_like_directory(tmp_path,
     out=dl.fetch_one('vid',media_dir,tmp_path/'raw',skip_media=False,api_bases=['https://one.invalid'])
     assert out['ok'] is True
     assert (keep/'notes.txt').read_text()=='keep'
+
+
+
+def test_sound_drop_reframe_applies_by_acoustic_evidence_not_mode_or_equipment_restore():
+    from studio.sound_music_arc_integrity import evaluate_sound_music_arc
+    scene={'scene_id':'S01','sound_design':{
+      'mode_intent':'dialogue_forward',
+      'music_function':'no score; machinery dominates until the room noise drops',
+      'silence_or_negative_space':'public noise drops when the generator restores power',
+      'post_dynamic_drop_reframe':'the generator restores power',
+      'motif':'generator hum',
+      'dialogue_priority':'dialogue close'
+    }}
+    out=evaluate_sound_music_arc({'channel_contract':'default'},[scene])
+    assert not out['checks']['dynamic_drops_reframe_relation_not_only_procedure']
