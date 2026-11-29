@@ -54,3 +54,8 @@ The ending moves through a golden lantern/object, woman closeups, riders in suns
 ## Direction checklist
 
 For each film, define one relational visual motif before production: a repeated hand/object/body/spatial configuration that can change meaning. Track at least three transformations: first vulnerable state, pressured/inverted state, final cost/repair/chosen-bond state. Genre icons may support the film, but they cannot substitute for this transformation chain.
+
+
+## Timestamped extension
+
+For exact sampled timeline evidence from the hit film, use `knowledge/market/vndl-queen-monster-timestamped-visual-timeline.md`. It provides 20-second-interval visual observations across the full runtime and should be read before designing creature-family scale progression.
