@@ -1,3 +1,9 @@
+# Continuation checkpoint — current
+
+Latest pushed: `e86329c` — `Add time jump reorientation intelligence`; tests `858 passed`. Completed since BingeClip access block: new `time_jump_reorientation` validator wired/indexed/documented. Next: either find a working video-access path for BingeClip/Fatebound/NENASTUDIO or implement shot-level reaction/insert/proof semantic coverage. Branch refs corrupt after rotation; repair with latest full SHA as before.
+
+---
+
 # Continuation checkpoint — post-rotation current
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
