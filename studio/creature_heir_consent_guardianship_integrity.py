@@ -48,33 +48,45 @@ def evaluate_creature_heir_consent_guardianship_integrity(
     sentences = [part.strip() for part in re.split(r"(?<=[.!?])\s+|\n+", full + " " + ending) if part.strip()]
     ritual = r"seal|gate|ritual|prophecy|spell|ceremony|bloodline magic|ancient magic"
 
+    ruled_out_blood_ritual = r"without (?:a )?blood ritual|no blood ritual|not a blood ritual|instead of (?:a )?blood ritual"
+
+    def names_in_blood_reference(sentence: str) -> bool:
+        return any(f"{name}'s blood" in sentence or f"{name}’s blood" in sentence for name in creature_names)
+
     sacrifice_pressure = False
     for sentence in sentences:
         if re.search(r"sacrifice|must die|owe(?:s)? the world|use the child|weapon|tool|key", sentence):
             sacrifice_pressure = True
-        if "blood" in sentence and re.search(ritual, sentence) and re.search(
-            r"child'?s blood|(?:his|her|their) blood|heir blood|blood ritual|blood of the (?:heir|child)|(?:with|using) [^.!?]*(?:child'?s|his|her|their|heir) blood|requires?|demands?|needs?|costs?|price|must be spilled",
+        ruled_out = bool(re.search(ruled_out_blood_ritual, sentence))
+        possessed_blood = bool(re.search(
+            r"child'?s blood|(?:his|her|their) blood|heir blood|blood of the (?:heir|child)|(?:with|using) [^.!?]*(?:child'?s|his|her|their|heir) blood|requires?|demands?|needs?|costs?|price|must be spilled",
             sentence,
-        ):
+        )) or names_in_blood_reference(sentence)
+        threatened_blood_ritual = bool(re.search(r"blood ritual", sentence) and re.search(r"avoid|threat|demand|required|only way|face", sentence))
+        if "blood" in sentence and re.search(ritual, sentence) and (possessed_blood or threatened_blood_ritual) and not ruled_out:
             sacrifice_pressure = True
 
-    non_sacrificial_method = bool(re.search(r"without (?:blood|sacrifice)|bloodless|instead of blood|song instead|voice instead|music instead|freely seals?|seals? the gate without", full + " " + ending))
+    non_sacrificial_method = bool(re.search(r"without (?:a )?(?:blood|blood ritual|sacrifice)|bloodless|instead of blood|song instead|voice instead|music instead|freely seals?|seals? the gate without", full + " " + ending))
     anti_sacrifice = bool(
         re.search(r"not a sacrifice|another way|brings everyone home|does not owe|not a weapon|not yours to control|refuse(?:d)? to sacrifice|spare(?:d)? the child", full)
         or non_sacrificial_method
     )
 
     coercion_words = r"unwillingly|forced|ordered|under orders|coerced|against (?:his|her|their) will|compelled"
-    voluntary_words = r"free|freely|voluntar|of (?:his|her|their) own accord"
+    voluntary_override = r"freely|voluntar|of (?:his|her|their) own accord|defying orders"
+    negated_choice = r"no free choice|not a free choice|without free choice|no choice|never consents?|does not consent|refuses? to consent"
     heir_free_choice = False
     for sentence in sentences:
-        if re.search(coercion_words, sentence) and not re.search(voluntary_words, sentence):
+        if re.search(negated_choice, sentence):
+            continue
+        if re.search(coercion_words, sentence) and not re.search(voluntary_override, sentence):
             continue
         if re.search(r"free choice|informed consent|freely consent|choice is yours", sentence):
             heir_free_choice = True
         if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:[a-z]+ly\s+){0,2}chooses?\b", sentence):
             heir_free_choice = True
-        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:[a-z]+ly\s+){0,2}consents?\b", sentence):
+        relevant_consent = r"consents?\s+to\s+(?:sing|song|seal|sealing|close|closing|the seal|the ritual|use|using|give|giving|offer|offering)"
+        if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+(?:[a-z]+ly\s+){0,2}" + relevant_consent, sentence):
             heir_free_choice = True
         if re.search(r"(?:^|\b)(?:the\s+)?(?:" + heir_terms + r")\s+freely\s+(?:sing|sings|seal|seals|give|gives|offer|offers|step|steps|act|acts|help|helps)\b", sentence):
             heir_free_choice = True
