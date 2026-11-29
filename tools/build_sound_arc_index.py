@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from studio.media_analysis import dialogue_word_count
 from studio.sound_arc import summarize_sound_arc
 
 
@@ -31,12 +32,30 @@ def build_index(evidence_root: Path) -> dict:
         video_id = timeline_path.parent.name
         try:
             rows = [json.loads(line) for line in timeline_path.open(encoding="utf-8")]
-            arc = summarize_sound_arc(rows)
+            dialogue_available = any(dialogue_word_count(str(row.get("dialogue_text", ""))) > 0 for row in rows)
+            arc = summarize_sound_arc(rows, dialogue_evidence_available=dialogue_available)
             if not arc.get("available"):
                 continue
             total = sum(arc.get("mode_seconds", {}).values()) or 1
+            metadata = {}
+            piped_path = Path("data/raw/piped") / f"{video_id}.piped.json"
+            if piped_path.exists():
+                try:
+                    piped = json.loads(piped_path.read_text(encoding="utf-8"))
+                    metadata = {
+                        "title": piped.get("title"),
+                        "uploader": piped.get("uploader"),
+                        "duration_seconds": piped.get("duration"),
+                        "views": piped.get("views"),
+                        "likes": piped.get("likes"),
+                        "upload_date": piped.get("uploadDate"),
+                        "category": piped.get("category"),
+                    }
+                except Exception:
+                    metadata = {}
             videos[video_id] = {
                 "timeline_path": timeline_path.as_posix(),
+                **metadata,
                 "window_count": arc.get("window_count"),
                 "mode_seconds": arc.get("mode_seconds", {}),
                 "mode_percent": {key: round(value * 100 / total, 2) for key, value in arc.get("mode_seconds", {}).items()},

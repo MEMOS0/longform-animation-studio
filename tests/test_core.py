@@ -7625,3 +7625,22 @@ def test_sound_only_captions_do_not_count_as_dialogue_evidence():
 
     assert dialogue_word_count("[Music]") == 0
     assert dialogue_word_count("[screaming]") == 0
+
+
+def test_sound_index_caption_speech_gate_ignores_music_only_captions():
+    from studio.media_analysis import dialogue_word_count
+    from studio.sound_arc import summarize_sound_arc
+
+    rows = [{
+        "start": 0,
+        "end": 10,
+        "audio_rms_mean": 0.1,
+        "audio_onsets_per_second": 7.0,
+        "audio_silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_text": "[Music]",
+    }]
+    available = any(dialogue_word_count(str(row.get("dialogue_text", ""))) > 0 for row in rows)
+    arc = summarize_sound_arc(rows, dialogue_evidence_available=available)
+    assert available is False
+    assert arc["mode_seconds"] == {}
