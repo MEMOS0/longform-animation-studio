@@ -2,6 +2,30 @@
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
 Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified local commit: `eecaad7` — `Add creature civic reciprocity intelligence`  
+Latest verified tests: `856 passed`
+
+## Just completed after restart
+
+1. **36 Dark Fairy Tales hit/low full evidence comparison** — selected genuinely uncovered low-subscriber lead `XF4kl1Y6l3M` from the dedupe queue; collected both public channel videos. Piped returned HTTP 500, so direct yt-dlp fallback was used and provenance is explicit in `data/processed/darkfairy_media_provenance.json`.
+2. **Full audiovisual evidence archived** — contact sheets, second-resolution indexes, media summaries, machine/platform subtitle TTML conversions, thumbnails, and channel inventory committed under `data/processed/media_batch/`, `data/raw/piped/`, and `data/raw/thumbnails/36_dark_fairy_tales/`. Full media remains outside repo.
+3. **New market report** — `knowledge/market/dark-fairy-tales-dragon-egg-frost-legion-hit-low-comparison.md`: dragon-egg hit versus frost-legion low. Key anti-overfit finding: the low upload is visually polished, active, and similarly paced; the hit advantage is hypothesized relational/civic architecture, not quality/editing speed.
+4. **Dedicated thumbnail report** — `knowledge/market/darkfairy-thumbnail-hit-low-analysis.md`: hit thumbnail compresses vulnerable object, protector motion, threat source, emotional direction, and object-title unity; low thumbnail is polished but more static/iconic. No CTR causality claimed.
+5. **New production validator** — `studio/creature_civic_reciprocity_integrity.py`, wired into `studio/production.py`, indexed in validator index, documented in skill/craft doctrine, with positive/negative tests. It warns when creature power becomes a consentless weapon/pet/power-up instead of a wronged subject inside material civic conflict.
+
+## Immediate next work
+
+1. Push this work if not yet pushed; if rotation corrupts refs again, resolve latest short SHA with `git rev-parse` and write the full SHA into `.git/refs/heads/devin/1795869000-drama-spotlight-exit-autonomy` and the matching origin ref.
+2. Handle real Devin Review findings only if actionable; routine skipped/failed review infrastructure is ignored per user.
+3. Continue fresh-breakout analysis using `data/processed/fresh_breakout_dedupe_report.json`; next strong uncovered candidates include BingeClip `xbbiNGbW0zI`, Avery Stories `1skVt1mnsZU`, Fatebound Realms `2yJJpxgOat0`, and NENASTUDIO `M7_GIY6yp5I`, but check saturation/coverage before choosing.
+4. Retry Slay zombie evidence later; do not pretend inaccessible videos were watched.
+
+---
+
+# Continuation checkpoint — post-rotation current
+
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
 Latest verified pushed commit: `c624b7a` — `Add end-to-end handoff validation`  
 Latest verified tests: `854 passed`
 
