@@ -7473,3 +7473,11 @@ def test_thumbnail_concepts_include_tragic_bargain_memory_object():
     concept=next(c for c in concepts if c['concept_id']=='tragic_bargain_memory_object')
     assert 'memory object' in concept['core_mechanic']
     assert 'creditor mark' in concept['composition']
+
+
+def test_tragic_bargain_thumbnail_requires_supernatural_terms_and_reads_logline():
+    from studio.thumbnail_concepts import generate_concepts
+    grounded=generate_concepts({'title':'A Marriage Bargain','genre':'family drama','emotional_promise':'revenge and repair'})
+    assert all(c['concept_id']!='tragic_bargain_memory_object' for c in grounded)
+    supernatural=generate_concepts({'title':'Hunter of Ashworth','genre':'fantasy drama','emotional_promise':'tragic reversal','logline':'After his family is murdered, he sells his soul for revenge.'})
+    assert any(c['concept_id']=='tragic_bargain_memory_object' for c in supernatural)

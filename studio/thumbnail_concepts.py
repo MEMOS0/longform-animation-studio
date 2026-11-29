@@ -93,6 +93,7 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
     protector = premise.get("protector") or _compact_actor_label(relational.get("safety_or_kindness_before_power"), "")
     wound = premise.get("wound") or _compact_stakes(engine.get("wound"), "visible injustice")
     promise = premise.get("emotional_promise") or premise.get("audience_promise") or "reversal and belonging"
+    logline = premise.get("logline") or ""
 
     concepts: list[dict[str, Any]] = []
     if creature or any(k in genre for k in ("fantasy", "dragon", "wolf", "mermaid")):
@@ -284,7 +285,12 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "at feed size, viewer can identify ordinary labor object, one central worker, and one impossible power cue without reading the title",
             "reference_categories_to_study": ["romantic_family_betrayal", "general_emotional_drama"],
         })
-    if any(k in (promise + " " + title.lower() + " " + genre + " " + wound.lower()) for k in ("soul", "revenge", "bargain", "demon deal", "sold his soul", "sold her soul", "vengeance")):
+    bargain_text = " ".join(str(value or "") for value in (promise, title, genre, wound, logline)).lower()
+    explicit_soul_bargain = bool(re.search(
+        r"(?:(?:sold|sells|traded|trades)\s+(?:his|her|their)\s+soul|soul[-\s](?:debt|bargain|contract|sale)|deal\s+with\s+(?:a\s+|the\s+)?(?:demon|devil)|demonic\s+bargain|supernatural\s+bargain|devil'?s\s+bargain|arch-demon|exact-letter\s+(?:deal|bargain|contract))",
+        bargain_text,
+    ))
+    if explicit_soul_bargain:
         concepts.append({
             "concept_id": "tragic_bargain_memory_object",
             "category": "dark_fantasy_revenge",
