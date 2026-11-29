@@ -8125,7 +8125,9 @@ def test_package_format_classifier_uses_probe_duration(tmp_path, monkeypatch):
     root=tmp_path
     monkeypatch.setattr(clf,'ROOT',root)
     (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped').mkdir(parents=True)
     (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':3700,'width':1280,'height':720}}),encoding='utf8')
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'Original film','duration':3700}),encoding='utf8')
     out=clf.classify_video('VID')
     assert out['duration_seconds']==3700
     assert out['package_type']=='standalone_longform_candidate'
@@ -8173,3 +8175,32 @@ def test_incapacitated_validator_ignores_unrelated_creature_care_and_rejects_coe
     assert not out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
     assert not out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
     assert not out['checks']['resolution_makes_future_or_child_a_mutual_choice']
+
+
+def test_vehicle_coevolution_survival_integrity():
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    good={
+      'logline':'In a road survival wasteland, a broken van evolves into a mobile fortress through vehicle symbiosis.',
+      'rules':'For every vehicle level the driver gains a sequence, but fortune manipulation consumes mental power. Synthesis uses damaged parts, fuel, road coins and mutually exclusive module choices.',
+      'care':'The RV interior adds a kitchen, bathroom, shower, water tank, shelter and climate control; the protagonist cooks, shares water and protects passengers.',
+      'team':'A support crowd-control sequence, archer, mechanic, scout and driver complement the armored vehicle during sandstorm route decisions and service-area trades.',
+      'ending':'They reach the safe zone, secure an upgrade and form an alliance before entering the arena hook. The villain who says a woman belongs to him is called a creep and defeated.'
+    }
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert all(out['checks'].values()),out['warnings']
+    bad={'logline':'A car survival upgrade game makes the hero stronger for free.','ending':'He wins.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not all(out['checks'].values())
+    assert ev({'logline':'A dragon protects a village.'},{},[])['applies'] is False
+
+
+def test_package_format_probe_only_is_unclassified_not_standalone(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path
+    monkeypatch.setattr(clf,'ROOT',root)
+    (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'evidence/media/VID/VID.media_summary.json').write_text(json.dumps({'probe':{'duration':5400,'width':1280,'height':720}}),encoding='utf8')
+    assert clf.classify_video('VID')['package_type']=='unclassified_longform_video'

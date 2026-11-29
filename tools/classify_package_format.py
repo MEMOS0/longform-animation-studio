@@ -97,9 +97,12 @@ def classify_video(video_id: str) -> dict[str, Any]:
     elif duration and duration < 35 * 60:
         package_type = "compressed_standalone_or_special"
         reasons.append("short runtime relative to 60-120 minute features")
-    elif duration:
+    elif duration and (title or description or tags or cues["cue_count"]):
         package_type = "standalone_longform_candidate"
         reasons.append("no compilation or serial marker detected")
+    elif duration:
+        package_type = "unclassified_longform_video"
+        reasons.append("probe runtime exists, but metadata/subtitle evidence is insufficient to distinguish standalone film from compilation")
     else:
         package_type = "insufficient_evidence"
         reasons.append("missing duration and media analysis")
