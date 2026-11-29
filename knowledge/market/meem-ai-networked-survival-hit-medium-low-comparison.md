@@ -120,3 +120,21 @@ These are packaging hypotheses, not CTR claims. The key reusable lesson is relat
 ## Validator integration
 
 `studio/networked_apocalypse_child_interface_integrity.py` operationalizes this doctrine as a creative warning system. It is not a performance predictor. The low comparator is not treated as proof that jungle/dinosaur material cannot work; it demonstrates that visual polish alone does not create narrative necessity.
+
+## Sound-arc evidence after transcript quality gating
+
+Machine sound-arc modes are descriptive within-video categories, not audience-response evidence. `ALZnZ1jl_sY` now uses a quality-passing local machine transcript after low-information interjections are removed; it remains machine-assisted evidence.
+
+| Video | Mode distribution | Interpretation boundary |
+|---|---|---|
+| Hit `Rz9_zx_7r-s` | mixed 36.3%, action/event-dense 29.5%, dialogue-forward 21.8%, sparse 12.4% | Sensory-network survival alternates attack/event pressure with investigation and child-interface dialogue |
+| Medium `Cyoy7gkdCH0` | dialogue-forward 34.0%, action/event-dense 29.8%, mixed 29.6%, sparse 6.6% | More dialogue-forward but less system-transformative; cabin survival speech often tracks escape rather than network meaning |
+| Low `ALZnZ1jl_sY` | mixed 38.0%, sparse 25.0%, action/event-dense 24.9%, dialogue-forward 12.0% | Expedition/creature adventure is visual/event-forward with sparse procedural dialogue; low discovery is not proof of weak craft |
+
+In the hit, quiet dense windows carry system evidence: “I used to work here. Then you know what happened in this place” around 16.2–16.3m and the post-rupture “They're free now. And so [are we]” around 22.2m. High-onset windows include domestic care at 2.2m and tactical movement around 15.5m. The sound envelope therefore supports the report's central mechanism: sensory threat + culpability investigation + child-interface agency.
+
+In the low expedition comparator, quiet dense dialogue is genuinely procedural: “Why did everything go quiet?” around 2.3m, “no known animal leaves a track this big” around 2.8m, and the bird/track warning before flight around 3.7m. High-onset windows are mostly pursuit commands. This supports a narrower craft reading: the film has competent expedition procedure, but less systemic transformation and fewer reversible moral/social turns than the hit.
+
+### Sensory-network sound doctrine addition
+
+For sound-based monster systems, silence is not enough. The audience must hear rules being learned: quiet investigation, forbidden-noise discipline, signals, station/memory evidence, and the child/interface interpreting the network. Loud attack peaks work best when they interrupt or weaponize those rules.

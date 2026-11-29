@@ -69,3 +69,13 @@ The low film is visually polished. Its lower discovery cannot be treated as proo
 ## Thumbnail intelligence
 
 Archived thumbnails under `thumbnails/reference/neural-pictures/` with metadata in `thumbnails/index.jsonl`. Use them as same-channel references for three distinct promise types: moral sports reversal, creature survival ecology, and alien epic scale. Compare promise clarity before assuming CTR causality; no private CTR data exists.
+
+## Insect-island machine-transcript quality audit
+
+`icsZH4sDwTM` was locally machine-transcribed because no English subtitle stream was archived. The output failed the repository transcript-quality gate: dense repetitive short exclamations and low-diversity loops dominated, consistent with near-wordless creature/action audio. It was therefore not merged into dialogue timelines or dialogue-dependent sound modes. This is evidence-quality discipline, not proof that the film has no speech.
+
+The acoustic evidence that remains is dialogue-independent: high-onset windows around 4.5m, 7.8m, and 14.2m with no reliable dialogue alignment. They should be interpreted only as action/event-density peaks pending manual inspection. The film's near-wordless visual ecology remains a formal choice, not a defect.
+
+### Short creature-sound doctrine addition
+
+In compressed creature survival, a visual/near-wordless sound envelope can work when threat, helper species, terrain, tools, and bodily escape form legible behavioral chains. Do not hallucinate dialogue into the analysis. Evaluate whether acoustic peaks correspond to predator pursuit, ecological discovery, tool use, or release/escape; use manual inspection before making screenplay claims.
