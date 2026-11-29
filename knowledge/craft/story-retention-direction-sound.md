@@ -183,3 +183,11 @@ The media-analysis system should track:
 - Nov Drama archive outcomes are necessary but insufficient evidence. The strongest conclusions will come from converging evidence across full-video analysis, comments, packaging comparisons, and replication in other channels.
 
 Related empirical sound evidence: `knowledge/craft/third-pass-sound-evidence.md`.
+
+## Director-seed pacing integration (2026-11-29)
+
+The storyboard seed generator now treats shot pacing as a mode-specific directing decision rather than a fixed scaffold. `sound_design.mode_intent` changes the target average shot length: action/event-dense scenes cut faster, mixed scenes use moderate coverage, dialogue-forward scenes hold long enough for exact power turns, and sparse reconsolidation may hold longer only when new emotional information is visible.
+
+The expanded 20-beat seed grammar includes environment detail, witness reaction, objection detail, decision gesture, turn reaction, cost detail, proof insert, sensory bridge, and evidence reaction. This prevents a four-line exchange from becoming four static talking shots. `studio/storyboard_pacing.py` now validates pacing after generation: slow dialogue without reaction/detail coverage, overlong non-sparse shots, missing insert coverage, and mismatch between mode intent and average shot length are warnings.
+
+Current regenerated 42-minute creature-economic examples allocate 205 director-seed shots across exact continuous coverage, averaging about 12.3 seconds per shot with shorter detail/reaction inserts and longer final-image or reconsolidation holds. This is a scaffold norm, not a causal retention target; directors must still adjust cutting to performance, generated-image quality, and sound.

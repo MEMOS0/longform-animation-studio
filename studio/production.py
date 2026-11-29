@@ -19,6 +19,7 @@ from .dialogue_craft import evaluate_scenes_dialogue
 from .agency_intelligence import evaluate_agency
 from .sound_design import evaluate_sound_design
 from .sound_envelope_planning import evaluate_sound_envelope_plan
+from .storyboard_pacing import evaluate_storyboard_pacing
 from .meaning_carrier import evaluate_meaning_carrier
 from .relational_contract import evaluate_relational_contract
 from .spatial_status import evaluate_spatial_status
@@ -404,6 +405,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "production_economics": estimate_video_budget(premise.get("target_minutes")),
         "shot_pipeline": shot_pipeline,
         "storyboard_coverage": board_report,
+        "storyboard_pacing": evaluate_storyboard_pacing(scenes, boards),
         "dialogue_craft": evaluate_scenes_dialogue(scenes),
         "agency_intelligence": evaluate_agency(premise, scenes),
         "sound_design_quality": evaluate_sound_design(scenes),

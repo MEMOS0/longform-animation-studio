@@ -118,6 +118,7 @@ These validators are creative warning systems, not audience/CTR/retention predic
 | `sound_design_quality` | general | Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation. |
 | `sound_envelope_planning` | general | Evidence-informed sound-envelope planning and validation. |
 | `spatial_status_intelligence` | survival/world/format | Spatial-status grammar intelligence. |
+| `storyboard_pacing` | general | Director-seed pacing should be intentionally varied: dialogue/power turns need reaction and insert coverage, action needs shorter kinetic shots, sparse scenes may hold longer only when new information or emotional reconsolidation is visible. |
 | `strategic_romantic_deception_integrity` | general | Strategic romantic deception works when the deception is materially motivated and professionally legible, bounded by terms or exit, met by partner agency rather than gullibility, intimacy is consented through uncertainty and trust, rejection is not punished… |
 | `supernatural_child_witness` | family/kinship/care | Supernatural child-witness thrillers work when care precedes knowledge, knowledge creates danger, adults test competing explanations, clues become procedure, institutions resist, exposure costs the child, and the ending restores ordinary safety after moral… |
 | `supernatural_consent_rules_integrity` | general | Creative warnings for supernatural coercive-consent rule stories. |

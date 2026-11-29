@@ -1028,6 +1028,10 @@ Before interpreting channel-internal performance, verify whether a long upload i
 
 Hidden owner/CEO/chairman/founder workplace reversals are strongest as institutional integrity stories, not wealth-reveal fantasies. Prove competence or principle before status; give at least one status-independent process defender; make the central abuse procedural (vendor fraud, duplicate invoices, conflict of interest, blacklisting, retaliation); do not let the reveal erase misconduct; use independent audit/evidence systems for consequences; repair deception or transactional leverage before romance/trust; and end by converting power into employee dignity, transparent process, appeal/protection, and procedural fairness. Use `hidden_company_institutional_reversal_integrity` as a warning surface; it is not a performance predictor.
 
+## Director-Seed Pacing Rule
+
+Do not treat storyboard shot count as a cosmetic scaffold. Use `sound_design.mode_intent` to pace coverage: action/event-dense scenes cut faster, mixed scenes balance wides with inserts/reactions, dialogue-forward scenes protect exact power turns, and sparse reconsolidation may hold longer only when emotional information changes visibly. The seed grammar must include environment detail, witness reaction, objection detail, decision gesture, turn reaction, cost detail, proof insert, sensory bridge, and evidence reaction. `studio/storyboard_pacing.py` warnings mean the board is becoming static theatre or uncontrolled montage; revise before production.
+
 ## Sound-Envelope Planning Rule
 
 Before directing a scene plan, choose the sonic contract explicitly: testimony/dialogue, care labor, creature action, ecological procedure, procedural investigation, or serial migration. `studio/sound_envelope_planning.py` now validates whether loud scenes are justified, quiet scenes protect consent/recognition/proof/aftermath, action is followed by reconsolidation, and the ending leaves sonic room for consequence. These are descriptive reference envelopes, never retention targets. For creature-economic scaffolds, preserve explicit `sound_design.mode_intent`; do not infer sonic design only from dialogue count.

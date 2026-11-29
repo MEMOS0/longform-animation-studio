@@ -8962,3 +8962,40 @@ def test_sound_envelope_planning_accepts_creature_economic_alternation():
     out=ev(premise,{},scenes)
     assert out['dialogue_or_mixed_ratio']>=.6
     assert not any('one inferred sound mode' in w for w in out['warnings'])
+
+
+def test_storyboard_seed_pacing_follows_sound_mode_intent():
+    import json
+    from studio.storyboard_seed import build_seed_board
+    base=json.load(open('examples/generated_creature_concepts/emberseed_oven_cart_scenes/S01.json',encoding='utf8'))
+    mixed=dict(base)
+    mixed['sound_design']=dict(base['sound_design'],mode_intent='mixed')
+    sparse=dict(base)
+    sparse['sound_design']=dict(base['sound_design'],mode_intent='sparse_reconsolidation')
+    action=dict(base)
+    action['sound_design']=dict(base['sound_design'],mode_intent='action_or_event_dense')
+    bm=build_seed_board(mixed);bs=build_seed_board(sparse);ba=build_seed_board(action)
+    assert len(ba['shots'])>len(bm['shots'])>len(bs['shots'])
+    assert 8<=sum(x['duration_seconds'] for x in ba['shots'])/len(ba['shots'])<=13
+    assert all(abs((float(x['timecode'].split('-')[1])-float(x['timecode'].split('-')[0]))-x['duration_seconds'])<.03 for x in bm['shots'])
+
+
+def test_storyboard_pacing_flags_slow_dialogue_without_detail_coverage():
+    from studio.storyboard_pacing import evaluate_storyboard_pacing as ev
+    scene={"scene_id":"S01","sound_design":{"mode_intent":"dialogue_forward"}}
+    shots=[{"duration_seconds":30,"shot_size":"wide","dialogue":"line"} for _ in range(5)]
+    out=ev([scene],{"S01":{"shots":shots}})
+    assert any('too slow' in w for w in out['warnings'])
+    assert any('insert/reaction/detail' in w for w in out['warnings'])
+
+
+def test_storyboard_pacing_accepts_regenerated_creature_boards():
+    import json,glob
+    from pathlib import Path
+    from studio.production import load_storyboards
+    from studio.storyboard_pacing import evaluate_storyboard_pacing as ev
+    scenes=[json.load(open(p,encoding='utf8')) for p in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    boards=load_storyboards(Path('examples/generated_creature_concepts/emberseed_oven_cart_storyboards'))
+    out=ev(scenes,boards)
+    assert not out['warnings'],out['warnings']
+    assert out['rows'][0]['detail_or_reaction_ratio']>=.25

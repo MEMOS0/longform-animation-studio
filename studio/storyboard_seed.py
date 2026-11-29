@@ -14,19 +14,26 @@ from typing import Any
 
 BEATS = [
     ("wide establishing", "slow push", "first_image", "", "negative_space", "hero", 1.20, "open on the scene image"),
+    ("environment detail", "insert drift", "first_image", "", "object/room texture", "draft", 0.54, "establish labor, class, weather, or institutional texture before explanation"),
     ("intimate closeup", "settle", "face_reaction", "", "breath/room tone", "mid", 0.72, "read emotion before exposition"),
     ("action wide", "lateral track", "objective", "", "environmental action foley", "draft", 0.95, "objective as visible movement"),
+    ("witness reaction", "reaction insert", "face_reaction", "", "crowd/room response", "draft", 0.48, "let the room register pressure without dialogue"),
     ("power two-shot", "slow tightening", "conflict", "exchange:external_pressure", "dialogue first", "mid", 1.12, "conflict through voices and positions"),
     ("pressure insert", "macro", "conflict", "", "object/room texture", "draft", 0.62, "insert pressure detail"),
     ("vertical composition", "high or low angle", "vertical_composition", "", "negative space", "draft", 0.78, "spatial power relationship"),
     ("subtext two-shot", "slow lateral drift", "subtext", "exchange:witness_objection", "sparse motif", "mid", 1.05, "subtext not explanation"),
+    ("objection detail", "insert or handheld detail", "conflict", "", "breath/object texture", "draft", 0.58, "make the safe betrayal physically reasonable"),
     ("decision closeup", "static intimate", "protagonist_decision", "exchange:protagonist_decision", "music drops before decision", "mid", 0.82, "decision must be visible"),
+    ("decision gesture insert", "macro", "protagonist_decision", "", "contact/object sound", "draft", 0.54, "hands and objects carry agency"),
     ("turn wide", "reframe", "turn", "", "sound motif shifts", "hero", 1.34, "power turn in space"),
+    ("turn wide", "witness/relationship reaction", "turn", "", "breath/room tone shift", "mid", 0.58, "show who understands the power shift first"),
     ("consequence wide", "backward track", "consequence", "", "consequence foley", "draft", 0.92, "cost becomes physical"),
+    ("cost detail", "macro insert", "consequence", "", "material consequence texture", "draft", 0.55, "show what the choice damaged, opened, or spent"),
+    ("proof insert", "macro evidence detail", "final_image", "", "object/motif texture", "draft", 0.58, "proof/object detail before resolution"),
     ("sensory bridge", "insert or detail", "final_image", "", "object/motif texture", "draft", 0.58, "sensory transition"),
+    ("evidence reaction", "slow push", "subtext", "", "dialogue first", "mid", 0.84, "confirmation by witness, object, opponent, or environment"),
     ("final image", "slow pull-back", "final_image", "exchange:evidence_or_cost", "motif unresolved", "hero", 1.46, "exit on changed power"),
 ]
-
 
 def minutes_range(value: str) -> tuple[float, float]:
     match = re.search(r"(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)", value or "")
@@ -82,7 +89,14 @@ def scene_value(scene: dict[str, Any], key: str) -> str:
 def build_seed_board(scene: dict[str, Any], continuity_dependencies: list[str] | None = None) -> dict[str, Any]:
     start, end = minutes_range(str(scene.get("time_range", "")))
     duration = round((end - start) * 60.0, 2)
-    shot_count = max(12, min(22, round(duration / 18)))
+    mode_intent = str((scene.get("sound_design") or {}).get("mode_intent") or "mixed")
+    average_shot_seconds = {
+        "action_or_event_dense": 8.5,
+        "mixed": 11.0,
+        "dialogue_forward": 12.5,
+        "sparse_reconsolidation": 15.0,
+    }.get(mode_intent, 12.0)
+    shot_count = max(14, min(32, round(duration / average_shot_seconds)))
     dialogue_design = scene.get("dialogue_design") or {}
     keys = list(dialogue_design.get("key_lines") or []) + ["", "", ""]
     exchange_turns = {turn.get("beat"): turn for turn in (dialogue_design.get("spoken_exchange") or []) if isinstance(turn, dict)}

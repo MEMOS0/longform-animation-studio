@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 131,
+  "validator_count": 132,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -913,6 +913,14 @@
       "domain": "survival/world/format",
       "docstring": "Spatial-status grammar intelligence.",
       "craft_rule": ""
+    },
+    {
+      "key": "storyboard_pacing",
+      "function": "evaluate_storyboard_pacing",
+      "module": "studio/storyboard_pacing.py",
+      "domain": "general",
+      "docstring": "Storyboard pacing validation for director-seed boards.",
+      "craft_rule": "Director-seed pacing should be intentionally varied: dialogue/power turns need reaction and insert coverage, action needs shorter kinetic shots, sparse scenes may hold longer only when new information or emotional reconsolidation is visible."
     },
     {
       "key": "strategic_romantic_deception_integrity",

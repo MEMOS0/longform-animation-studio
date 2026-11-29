@@ -5,8 +5,8 @@
   "shots": [
     {
       "shot_id": "S07_DS001",
-      "timecode": "0.00-22.33",
-      "duration_seconds": 22.33,
+      "timecode": "0.00-21.60",
+      "duration_seconds": 21.6,
       "scene_id": "S07",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
@@ -25,8 +25,28 @@
     },
     {
       "shot_id": "S07_DS002",
-      "timecode": "22.33-35.74",
-      "duration_seconds": 13.4,
+      "timecode": "21.60-31.31",
+      "duration_seconds": 9.72,
+      "scene_id": "S07",
+      "shot_size": "environment detail",
+      "camera_intent": "insert drift",
+      "visual_action": "the protagonist lays ledger, salt trace, witness statement, and blue glass salt vial in one line; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
+      "dialogue": "",
+      "sound_design": "object/room texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
+    },
+    {
+      "shot_id": "S07_DS003",
+      "timecode": "31.31-44.27",
+      "duration_seconds": 12.96,
       "scene_id": "S07",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
@@ -44,9 +64,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
-      "shot_id": "S07_DS003",
-      "timecode": "35.74-49.14",
-      "duration_seconds": 13.4,
+      "shot_id": "S07_DS004",
+      "timecode": "44.27-57.23",
+      "duration_seconds": 12.96,
       "scene_id": "S07",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
@@ -64,9 +84,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
-      "shot_id": "S07_DS004",
-      "timecode": "49.14-66.82",
-      "duration_seconds": 17.68,
+      "shot_id": "S07_DS005",
+      "timecode": "57.23-74.33",
+      "duration_seconds": 17.1,
       "scene_id": "S07",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -84,15 +104,15 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
-      "shot_id": "S07_DS005",
-      "timecode": "66.82-84.50",
-      "duration_seconds": 17.68,
+      "shot_id": "S07_DS006",
+      "timecode": "74.33-82.97",
+      "duration_seconds": 8.64,
       "scene_id": "S07",
-      "shot_size": "action wide",
-      "camera_intent": "lateral track",
-      "visual_action": "proof chain completion and relational repair before public victory; alternate coverage: movement/detail coverage of the objective",
+      "shot_size": "witness reaction",
+      "camera_intent": "reaction insert",
+      "visual_action": "the protagonist's expression shifts from fear toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
-      "sound_design": "environmental action foley",
+      "sound_design": "crowd/room response",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -101,12 +121,12 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
     },
     {
-      "shot_id": "S07_DS006",
-      "timecode": "84.50-105.34",
-      "duration_seconds": 20.85,
+      "shot_id": "S07_DS007",
+      "timecode": "82.97-103.12",
+      "duration_seconds": 20.16,
       "scene_id": "S07",
       "shot_size": "power two-shot",
       "camera_intent": "slow tightening",
@@ -124,33 +144,13 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: the institution prefers a rescue narrative that preserves its authority instead of making restitution"
     },
     {
-      "shot_id": "S07_DS007",
-      "timecode": "105.34-126.19",
-      "duration_seconds": 20.85,
-      "scene_id": "S07",
-      "shot_size": "power two-shot",
-      "camera_intent": "slow tightening",
-      "visual_action": "the proof chain shows the land trust fabricated the debt and diverted the water system",
-      "dialogue": "",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
-    },
-    {
       "shot_id": "S07_DS008",
-      "timecode": "126.19-137.73",
-      "duration_seconds": 11.54,
+      "timecode": "103.12-114.28",
+      "duration_seconds": 11.16,
       "scene_id": "S07",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
-      "visual_action": "the proof chain shows the land trust fabricated the debt and diverted the water system; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
+      "visual_action": "the proof chain shows the land trust fabricated the debt and diverted the water system",
       "dialogue": "",
       "sound_design": "object/room texture",
       "generation_lane": "draft",
@@ -165,8 +165,8 @@
     },
     {
       "shot_id": "S07_DS009",
-      "timecode": "137.73-152.25",
-      "duration_seconds": 14.52,
+      "timecode": "114.28-128.32",
+      "duration_seconds": 14.04,
       "scene_id": "S07",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -185,8 +185,8 @@
     },
     {
       "shot_id": "S07_DS010",
-      "timecode": "152.25-166.76",
-      "duration_seconds": 14.52,
+      "timecode": "128.32-142.36",
+      "duration_seconds": 14.04,
       "scene_id": "S07",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -205,8 +205,8 @@
     },
     {
       "shot_id": "S07_DS011",
-      "timecode": "166.76-186.31",
-      "duration_seconds": 19.54,
+      "timecode": "142.36-161.25",
+      "duration_seconds": 18.9,
       "scene_id": "S07",
       "shot_size": "subtext two-shot",
       "camera_intent": "slow lateral drift",
@@ -225,15 +225,15 @@
     },
     {
       "shot_id": "S07_DS012",
-      "timecode": "186.31-205.85",
-      "duration_seconds": 19.54,
+      "timecode": "161.25-171.69",
+      "duration_seconds": 10.44,
       "scene_id": "S07",
-      "shot_size": "subtext two-shot",
-      "camera_intent": "slow lateral drift",
-      "visual_action": "Forgiveness is not owed before conduct changes.",
+      "shot_size": "objection detail",
+      "camera_intent": "insert or handheld detail",
+      "visual_action": "the proof chain shows the land trust fabricated the debt and diverted the water system; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
-      "sound_design": "a restrained motif can answer earlier care sounds but must not become triumph before consent repair",
-      "generation_lane": "mid",
+      "sound_design": "breath/object texture",
+      "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -241,12 +241,12 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
     {
       "shot_id": "S07_DS013",
-      "timecode": "205.85-221.11",
-      "duration_seconds": 15.26,
+      "timecode": "171.69-186.45",
+      "duration_seconds": 14.76,
       "scene_id": "S07",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -265,8 +265,28 @@
     },
     {
       "shot_id": "S07_DS014",
-      "timecode": "221.11-246.05",
-      "duration_seconds": 24.94,
+      "timecode": "186.45-196.17",
+      "duration_seconds": 9.72,
+      "scene_id": "S07",
+      "shot_size": "decision gesture insert",
+      "camera_intent": "macro",
+      "visual_action": "present the proof publicly while refusing ownership of the creature as a reward",
+      "dialogue": "",
+      "sound_design": "contact/object sound",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
+    },
+    {
+      "shot_id": "S07_DS015",
+      "timecode": "196.17-220.28",
+      "duration_seconds": 24.12,
       "scene_id": "S07",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -284,9 +304,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S07_DS015",
-      "timecode": "246.05-270.99",
-      "duration_seconds": 24.94,
+      "shot_id": "S07_DS016",
+      "timecode": "220.28-244.40",
+      "duration_seconds": 24.12,
       "scene_id": "S07",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -304,9 +324,29 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S07_DS016",
-      "timecode": "270.99-288.11",
-      "duration_seconds": 17.12,
+      "shot_id": "S07_DS017",
+      "timecode": "244.40-254.84",
+      "duration_seconds": 10.44,
+      "scene_id": "S07",
+      "shot_size": "turn wide",
+      "camera_intent": "witness/relationship reaction",
+      "visual_action": "the proof chain shows the land trust fabricated the debt and diverted the water system; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
+      "dialogue": "",
+      "sound_design": "breath/room tone shift",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
+    },
+    {
+      "shot_id": "S07_DS018",
+      "timecode": "254.84-271.39",
+      "duration_seconds": 16.56,
       "scene_id": "S07",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -324,15 +364,15 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
-      "shot_id": "S07_DS017",
-      "timecode": "288.11-305.24",
-      "duration_seconds": 17.12,
+      "shot_id": "S07_DS019",
+      "timecode": "271.39-281.29",
+      "duration_seconds": 9.9,
       "scene_id": "S07",
-      "shot_size": "consequence wide",
-      "camera_intent": "backward track",
+      "shot_size": "cost detail",
+      "camera_intent": "macro insert",
       "visual_action": "visible consequence of present the proof publicly while refusing ownership of the creature as a reward; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
-      "sound_design": "consequence foley",
+      "sound_design": "material consequence texture",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -341,52 +381,92 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
-    },
-    {
-      "shot_id": "S07_DS018",
-      "timecode": "305.24-316.03",
-      "duration_seconds": 10.79,
-      "scene_id": "S07",
-      "shot_size": "sensory bridge",
-      "camera_intent": "insert or detail",
-      "visual_action": "the moonfin child steps forward by choice as the protagonist refuses to claim ownership; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
-      "dialogue": "",
-      "sound_design": "object/motif texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
-    },
-    {
-      "shot_id": "S07_DS019",
-      "timecode": "316.03-326.83",
-      "duration_seconds": 10.79,
-      "scene_id": "S07",
-      "shot_size": "sensory bridge",
-      "camera_intent": "insert or detail",
-      "visual_action": "the moonfin child steps forward by choice as the protagonist refuses to claim ownership; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
-      "dialogue": "",
-      "sound_design": "object/motif texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
     {
       "shot_id": "S07_DS020",
-      "timecode": "326.83-354.00",
-      "duration_seconds": 27.17,
+      "timecode": "281.29-291.73",
+      "duration_seconds": 10.44,
+      "scene_id": "S07",
+      "shot_size": "proof insert",
+      "camera_intent": "macro evidence detail",
+      "visual_action": "the moonfin child steps forward by choice as the protagonist refuses to claim ownership; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
+    },
+    {
+      "shot_id": "S07_DS021",
+      "timecode": "291.73-302.17",
+      "duration_seconds": 10.44,
+      "scene_id": "S07",
+      "shot_size": "sensory bridge",
+      "camera_intent": "insert or detail",
+      "visual_action": "the moonfin child steps forward by choice as the protagonist refuses to claim ownership; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
+    },
+    {
+      "shot_id": "S07_DS022",
+      "timecode": "302.17-312.61",
+      "duration_seconds": 10.44,
+      "scene_id": "S07",
+      "shot_size": "sensory bridge",
+      "camera_intent": "insert or detail",
+      "visual_action": "the moonfin child steps forward by choice as the protagonist refuses to claim ownership; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
+    },
+    {
+      "shot_id": "S07_DS023",
+      "timecode": "312.61-327.72",
+      "duration_seconds": 15.12,
+      "scene_id": "S07",
+      "shot_size": "evidence reaction",
+      "camera_intent": "slow push",
+      "visual_action": "Forgiveness is not owed before conduct changes.",
+      "dialogue": "",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
+    },
+    {
+      "shot_id": "S07_DS024",
+      "timecode": "327.72-354.00",
+      "duration_seconds": 26.28,
       "scene_id": "S07",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",

@@ -6275,7 +6275,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 14
+        "shot_count": 23
       },
       {
         "scene_id": "S02",
@@ -6285,7 +6285,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 14
+        "shot_count": 20
       },
       {
         "scene_id": "S03",
@@ -6295,7 +6295,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 17
+        "shot_count": 27
       },
       {
         "scene_id": "S04",
@@ -6305,7 +6305,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 18
+        "shot_count": 26
       },
       {
         "scene_id": "S05",
@@ -6313,7 +6313,7 @@
         "actual_seconds": 330.0,
         "valid": true,
         "warnings": [],
-        "shot_count": 18
+        "shot_count": 26
       },
       {
         "scene_id": "S06",
@@ -6321,7 +6321,7 @@
         "actual_seconds": 402.0,
         "valid": true,
         "warnings": [],
-        "shot_count": 22
+        "shot_count": 32
       },
       {
         "scene_id": "S07",
@@ -6329,7 +6329,7 @@
         "actual_seconds": 354.0,
         "valid": true,
         "warnings": [],
-        "shot_count": 20
+        "shot_count": 24
       },
       {
         "scene_id": "S08",
@@ -6337,13 +6337,111 @@
         "actual_seconds": 300.0,
         "valid": true,
         "warnings": [],
-        "shot_count": 17
+        "shot_count": 27
       }
     ],
     "missing": [],
     "invalid": [],
     "duration_mismatch": [],
     "warnings": []
+  },
+  "storyboard_pacing": {
+    "score_0_to_1": 1.0,
+    "rows": [
+      {
+        "scene_id": "S01",
+        "mode_intent": "mixed",
+        "shot_count": 23,
+        "average_shot_seconds": 10.96,
+        "median_shot_seconds": 10.57,
+        "longest_shot_seconds": 19.78,
+        "detail_or_reaction_ratio": 0.565,
+        "dialogue_shot_count": 4
+      },
+      {
+        "scene_id": "S02",
+        "mode_intent": "dialogue_forward",
+        "shot_count": 20,
+        "average_shot_seconds": 12.6,
+        "median_shot_seconds": 11.63,
+        "longest_shot_seconds": 22.64,
+        "detail_or_reaction_ratio": 0.55,
+        "dialogue_shot_count": 4
+      },
+      {
+        "scene_id": "S03",
+        "mode_intent": "mixed",
+        "shot_count": 27,
+        "average_shot_seconds": 11.11,
+        "median_shot_seconds": 10.83,
+        "longest_shot_seconds": 20.28,
+        "detail_or_reaction_ratio": 0.593,
+        "dialogue_shot_count": 4
+      },
+      {
+        "scene_id": "S04",
+        "mode_intent": "dialogue_forward",
+        "shot_count": 26,
+        "average_shot_seconds": 12.69,
+        "median_shot_seconds": 11.69,
+        "longest_shot_seconds": 22.75,
+        "detail_or_reaction_ratio": 0.538,
+        "dialogue_shot_count": 4
+      },
+      {
+        "scene_id": "S05",
+        "mode_intent": "dialogue_forward",
+        "shot_count": 26,
+        "average_shot_seconds": 12.69,
+        "median_shot_seconds": 11.69,
+        "longest_shot_seconds": 22.75,
+        "detail_or_reaction_ratio": 0.538,
+        "dialogue_shot_count": 4
+      },
+      {
+        "scene_id": "S06",
+        "mode_intent": "mixed",
+        "shot_count": 32,
+        "average_shot_seconds": 12.56,
+        "median_shot_seconds": 10.91,
+        "longest_shot_seconds": 23.78,
+        "detail_or_reaction_ratio": 0.625,
+        "dialogue_shot_count": 4
+      },
+      {
+        "scene_id": "S07",
+        "mode_intent": "sparse_reconsolidation",
+        "shot_count": 24,
+        "average_shot_seconds": 14.75,
+        "median_shot_seconds": 13.5,
+        "longest_shot_seconds": 26.28,
+        "detail_or_reaction_ratio": 0.542,
+        "dialogue_shot_count": 4
+      },
+      {
+        "scene_id": "S08",
+        "mode_intent": "mixed",
+        "shot_count": 27,
+        "average_shot_seconds": 11.11,
+        "median_shot_seconds": 10.83,
+        "longest_shot_seconds": 20.28,
+        "detail_or_reaction_ratio": 0.593,
+        "dialogue_shot_count": 4
+      }
+    ],
+    "warnings": [],
+    "strengths": [
+      "S01: varied pacing with reaction/detail coverage",
+      "S02: varied pacing with reaction/detail coverage",
+      "S03: varied pacing with reaction/detail coverage",
+      "S04: varied pacing with reaction/detail coverage",
+      "S05: varied pacing with reaction/detail coverage",
+      "S06: varied pacing with reaction/detail coverage",
+      "S07: varied pacing with reaction/detail coverage",
+      "S08: varied pacing with reaction/detail coverage"
+    ],
+    "craft_rule": "Director-seed pacing should be intentionally varied: dialogue/power turns need reaction and insert coverage, action needs shorter kinetic shots, sparse scenes may hold longer only when new information or emotional reconsolidation is visible.",
+    "evidence_boundary": "Shot-length norms are craft heuristics informed by analyzed media, not causal retention targets."
   },
   "dialogue_craft": {
     "scenes": [
