@@ -25,7 +25,7 @@ def evaluate_mutual_protection_hidden_kin_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
 
     hidden_power = bool(re.search(r"hidden identity|secretly|true head|deadliest|warden|assassin|mafia|ghost|killer|war god|bodyguard|undercover|no one knows", full))
-    chosen_kin = bool(re.search(r"chosen family|not related by blood|non-blood|orphanage|children's home|found family|seven sisters|sibling network|non-blood sisters?|non-blood brothers?", full))
+    chosen_kin = bool(re.search(r"chosen family|not related by blood|non-blood|orphanage|children's home|found family|seven sisters|sibling network|non-blood sisters?|non-blood brothers?|foster sisters?|foster brothers?|foster family", full))
     mutual_protection = bool(re.search(r"protect|protecting|care|take care|defend|save|home|shelter|guard", full))
     return_home = bool(re.search(r"return|comes? home|came home|home at last|back home|reunited|missing .*years?|vanished .*years?", full))
     if not (hidden_power and chosen_kin and mutual_protection and return_home):
@@ -48,8 +48,8 @@ def evaluate_mutual_protection_hidden_kin_integrity(
         "protection_is_reciprocal_not_one_way_rescue": bool(
             re.search(r"mutual|our turn to take care|protecting you is never an act", full)
             or (
-                re.search(r"(?:sisters?|brothers?|family|they)[^.!?]{0,40}(?:protect|care|take care|defend)[^.!?]{0,25}(?:him|her|ethan|protagonist)", full)
-                and re.search(r"(?:he|she|protagonist|ethan)[^.!?]{0,40}(?:protect|care|take care|defend)[^.!?]{0,25}(?:them|sisters?|brothers?|family)", full)
+                re.search(r"(?:sisters?|brothers?|family|they)[^.!?]{0,40}(?:protect|protecting|care|take care|defend|save|rescue)[^.!?]{0,25}(?:\bhim\b|\bher\b|\bethan\b|\bprotagonist\b)", full)
+                and re.search(r"(?:\bhe\b|\bshe\b|\bprotagonist\b|\bethan\b)[^.!?]{0,40}(?:protect|protecting|care|take care|defend|save|rescue)[^.!?]{0,25}(?:\bthem\b|\bsisters?\b|\bbrothers?\b|\bfamily\b)", full)
             )
         ),
         "protagonist_accepts_care_or_dependence": bool(re.search(r"take care of me|our turn to take care|rest|hospital|care for a few days|not allowed to move|let them help|depend", full)),
