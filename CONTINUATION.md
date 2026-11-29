@@ -66,3 +66,11 @@ Latest verified tests: `723 passed`
 - Remove `audio_16k.wav` before committing evidence.
 - `data/raw/thumbnails` and `data/raw/piped` may be gitignored; use `git add -f`.
 - After rotation, verify git refs and background processes. Do not assume pre-rotation shells survived.
+
+## Post-checkpoint addition — SeoulFate
+
+Latest working addition not yet fully checkpointed before rotation: SeoulFate procedural-evidence romance hit/medium/low comparison.
+- Report: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`
+- Videos analyzed end-to-end with contact sheets/subtitles: hit `1CWrxsVxfUM`, medium `mDwMmlc0yJk`, low `mLKolnzGaU0`.
+- Key doctrine: procedural-evidence romance. Low upload is strong writing/procedural craft despite low views; do not treat low discovery as weak-writing evidence.
+- Evidence artifacts exist locally under `evidence/media/`, `data/processed/`, `data/raw/piped/`, `data/raw/thumbnails/seoulfate/` and should be committed with this report.

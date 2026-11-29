@@ -953,3 +953,8 @@ The Mermaid's Tear cross-channel pair shows why: Bill's lower-subscriber upload 
 ## Witness-chain institutional corruption doctrine
 
 For authoritarian-order or institutional fantasy, do not expose corruption through a single villain speech. Build a witness chain: official record, accused but genuinely implicated person, victim, observers, cover-up labor, falsified record, and beneficiaries. Force adversaries to cooperate under a concrete threat before testimony persuades them. Preserve residual moral cost on both sides. A short can resolve the epistemic question even if the larger political conflict continues; a feature can expand one falsified record into an entire corrupted archive/order. Evidence: `knowledge/market/lennard-institutional-truth-proof-of-concept-comparison.md`.
+
+
+## Procedural-evidence romance doctrine
+
+In professional workplace romance, romantic credibility should be earned through evidence-handling rather than wealth, rescue, or status. Put the heroine inside a real operational system with inspectable artifacts — receipts, access logs, maintenance records, photographs, model numbers, gate entries, personnel files — and let her competence create career risk before reward. The powerful man becomes desirable only by submitting to evidence, admitting fault, paying repair costs, and accepting independent review. Separate institutional repair from romantic repair: records, wages, resident safety, and public accountability must be fixed even if romance remains conditional. Convert a technical object into the emotional motif, but do not reduce it to decoration. Evidence: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`.
