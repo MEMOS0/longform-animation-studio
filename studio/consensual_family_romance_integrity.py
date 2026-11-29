@@ -23,7 +23,7 @@ def evaluate_consensual_family_romance_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    romance = bool(re.search(r"romance|love|marriage|nikah|wedding|bride|groom|husband|wife|proposal|engagement|relationship", full))
+    romance = bool(re.search(r"romance|romantic|in love|love interest|courtship|couple|marriage|nikah|wedding|bride|groom|husband|wife|proposal|engagement|relationship", full))
     family = bool(re.search(r"family|mother|father|parents|amma|abba|mom|dad|guardian|household", full))
     emotional = bool(re.search(r"care|grief|trauma|consent|choice|permission|feelings|heart|emotional|ordinary|shop|work", full))
     if not (romance and family and emotional):
@@ -40,7 +40,10 @@ def evaluate_consensual_family_romance_integrity(
 
     coercion = bool(re.search(r"kidnap|abduct|force(?:d|s)? (?:her|him|them)|coerce|blackmail|threaten|against (?:her|his|their) will|unconscious.*(?:marry|nikah|wedding)|if you refuse", full))
     coercion_condemned = bool(re.search(r"wrong|violation|crime|cannot consent|without consent|unforgivable|guilt|apolog|repent|answer for|consequence|not love", full))
-    coercion_repaired = bool(re.search(r"release|free|let(?:ting)? (?:her|him|them) go|accept(?:ed)? refusal|no means no|choice|consent|truth|accountability|restitution", full))
+    release = bool(re.search(r"release|free|let(?:ting)? (?:her|him|them) go|return(?:s|ed)? home|no longer captive|allowed to leave", full))
+    accountability = bool(re.search(r"apolog|admit|confess|truth|answer for|accept(?:ed)? punishment|restitution|crime|wrong|unforgivable", full))
+    renewed_or_justice = bool(re.search(r"renewed consent|freely chose|chooses? freely|annul|divorce|new choice|without threat|asked again|she leaves|he leaves|reported|arrested|imprisoned|justice", full))
+    coercion_repaired = bool(release and accountability and renewed_or_justice)
 
     checks = {
         "ordinary_life_and_work_identity_are_established_before_romance": bool(re.search(r"shop|work|job|market|home|mother|father|breakfast|bicycle|routine|rent|small business|ordinary", full)),
@@ -49,7 +52,10 @@ def evaluate_consensual_family_romance_integrity(
         "care_during_grief_or_illness_is_not_romantic_payment": bool(re.search(r"grief|trauma|faint|hospital|ill|cries?|loss|mother.*(?:death|truth)|rest", full) and re.search(r"not owe|no repayment|does not demand|care|stay|support|you are not alone|without asking", full)),
         "family_arrangement_conflict_is_refused_explicitly_before_crisis_pressure": bool(re.search(r"arranged|engagement|family chose|parents decided|business partner.*daughter|refuse|won't marry|will not marry|my choice|cannot accept", full)),
         "proposal_is_processual_family_consent_not_surprise_ownership": bool(re.search(r"ask.*hand|bring.*proposal|family.*proposal|if .*agrees|consent|willing|accept|permission|blessing", full)),
-        "marriage_or_commitment_has_explicit_mutual_verbal_consent": bool(re.search(r"do you accept|i accept|qabool|consent|both agree|mutual choice|she says yes|he says yes|vows?", ending)),
+        "marriage_or_commitment_has_explicit_mutual_verbal_consent": bool(
+            re.search(r"both (?:agree|accept|say)|each (?:accepts?|says)|mutual (?:choice|consent)", ending)
+            or len(re.findall(r"\bi accept\b|\bi do\b|qabool(?: hai)?|\bshe says yes\b|\bhe says yes\b", ending)) >= 2
+        ),
         "coercion_or_abduction_is_not_redeemed_by_care_alone": (not coercion) or (coercion_condemned and coercion_repaired),
         "ending_restores_family_blessing_and_ordinary_shared_life": bool(re.search(r"blessing|forgive|family|breakfast|home|together|peace|happiness|ordinary life|parents|mother|father", ending)),
         "romance_preserves_agency_beyond_capture_or_rescue": bool(re.search(r"choice|consent|refuse|decide|work|shop|dream|independent|permission|not forcing|mutual", full)),
