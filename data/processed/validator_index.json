@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 150,
+  "validator_count": 151,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -321,6 +321,14 @@
       "domain": "creature/fantasy",
       "docstring": "Creature-heir consent guardianship integrity checks.",
       "craft_rule": "A creature-heir fantasy works when the bond precedes lore, the creature remains a feeling child rather than a power object, caretakers protect without owning destiny, guardianship is distinguished from control, darkness is personalized rather than reduced to evil, seals require free choice instead of child sacrifice, opposing powers are integrated, violence is not the only solution, and the ending gives both community peace and the heir a self-authored future."
+    },
+    {
+      "key": "creature_lineage_recognition_integrity",
+      "function": "evaluate_creature_lineage_recognition_integrity",
+      "module": "studio/creature_lineage_recognition_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creature lineage/recognition melodrama integrity.",
+      "craft_rule": "Creature lineage melodrama works when the creature enters as a vulnerable child/body, a caregiver claims personhood against coercive kinship denial, care labor precedes spectacle, separation is protective, institutional violence meets bodily protection, generational transfer and material proof produce recognition, and the ending preserves contact/freedom/cost rather than ownership."
     },
     {
       "key": "creature_pacing_integrity",

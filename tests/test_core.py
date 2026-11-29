@@ -9928,3 +9928,30 @@ def test_relational_visual_motif_rejects_switching_props_between_phases():
     ]
     out=evaluate_relational_visual_motif({'meaning_carrier':{'object_or_space':'brass key'}},scenes)
     assert not out['checks']['same_motif_recurs_in_staged_action_across_phases']
+
+
+
+def test_creature_lineage_recognition_accepts_queen_monster_mechanism():
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    premise={'logline':'A queen hides a baby dragon after the king orders drown it because that is not my son. A midwife delivered the infant child and helps conceal him.'}
+    arch={'sequences':[{'turn':'she feeds and protects the infant creature in a nest'}], 'ending':'years later the adult son meets the dragon; easy, I have got you, contact and free chosen belonging after grief and cost'}
+    scenes=[
+      {'scene_id':'S01','objective':'birth care','turn':'kill it','protagonist_decision':'hide him','visual_action':{'first_image':'blood cloth infant creature','final_image':'she carries him'}},
+      {'scene_id':'S02','objective':'separation','turn':'archers bring it down','protagonist_decision':'she stands between soldiers and says move no he is my son','visual_action':{'first_image':'archers','final_image':'she shields him'}},
+      {'scene_id':'S03','objective':'recognition','turn':'years later fight me then where did you get this medallion same as mine she had two','protagonist_decision':'contact and free belonging','visual_action':{'first_image':'two medallions','final_image':'easy contact rest'}}]
+    out=evaluate_creature_lineage_recognition_integrity(premise,arch,scenes)
+    assert out['applies']
+    assert out['score_0_to_1'] >= 0.9
+    assert out['checks']['paired_object_or_bodily_mark_mediatizes_recognition']
+    assert out['checks']['recognition_interrupts_revenge_or_combat']
+
+
+def test_creature_lineage_recognition_warns_without_object_recognition_or_transfer():
+    from studio.creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
+    premise={'logline':'A mother hides a baby dragon because soldiers will kill it and say it is not her son.'}
+    arch={'ending':'the dragon wins the battle and becomes a royal weapon'}
+    scenes=[{'scene_id':'S01','objective':'hide','turn':'kill it','protagonist_decision':'protect him'}]
+    out=evaluate_creature_lineage_recognition_integrity(premise,arch,scenes)
+    assert out['applies']
+    assert not out['checks']['paired_object_or_bodily_mark_mediatizes_recognition']
+    assert not out['checks']['generational_transfer_carries_the_bond_forward']

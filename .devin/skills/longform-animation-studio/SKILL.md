@@ -1146,6 +1146,12 @@ For compressed horizontal revenge/restoration stories, do not confuse compressio
 
 
 
+
+
+## Creature lineage recognition melodrama
+
+For non-romantic creature-family stories, distinguish creature spectacle from lineage recognition. The creature/child should enter as a vulnerable body inside care labor; the caregiver must claim personhood against explicit kinship denial; separation must be protective; institutional violence must collide with bodily protection; generational transfer and paired objects/marks should mediate recognition; endings must return to contact, freedom, grief, cost, or chosen belonging rather than ownership. Machine gate: `creature_lineage_recognition_integrity`. Exact evidence: `knowledge/market/vndl-queen-monster-timestamped-visual-timeline.md`.
+
 ## Relational visual motif transformation
 
 Before storyboard production, define one repeatable relational visual motif (hand/object/body/spatial configuration) and transform it at least three times: vulnerable state, pressured/inverted state, final cost/repair/chosen-bond state. Genre icons, spectacle scale, artifacts, and beautiful silhouettes cannot substitute for this chain. Evidence and anti-overfit comparison: `knowledge/craft/vndl-visual-motif-hitlow-evidence.md`.

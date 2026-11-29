@@ -22,6 +22,7 @@ from .sound_envelope_planning import evaluate_sound_envelope_plan
 from .sound_music_arc_integrity import evaluate_sound_music_arc
 from .visual_causality_continuity_integrity import evaluate_visual_causality_continuity
 from .relational_visual_motif_integrity import evaluate_relational_visual_motif
+from .creature_lineage_recognition_integrity import evaluate_creature_lineage_recognition_integrity
 from .full_runtime_pacing_integrity import evaluate_full_runtime_pacing
 from .lighting_color_arc_integrity import evaluate_lighting_color_arc
 from .edit_hook_causality_integrity import evaluate_edit_hook_causality
@@ -442,6 +443,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "sound_music_arc": evaluate_sound_music_arc(premise, scenes),
         "visual_causality_continuity": evaluate_visual_causality_continuity(scenes),
         "relational_visual_motif_integrity": evaluate_relational_visual_motif(premise, scenes),
+        "creature_lineage_recognition_integrity": evaluate_creature_lineage_recognition_integrity(premise, architecture, scenes),
         "full_runtime_pacing": evaluate_full_runtime_pacing(premise, scenes),
         "lighting_color_arc": evaluate_lighting_color_arc(scenes),
         "edit_hook_causality": evaluate_edit_hook_causality(scenes),
