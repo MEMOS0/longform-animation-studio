@@ -9514,3 +9514,31 @@ def test_package_format_classifier_detects_meta_outro(tmp_path):
     path=tmp_path/'VID.en.ttml'
     path.write_text('WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nYour debts are closed\n\n00:00:04.000 --> 00:00:06.000\nThat is a wrap. Like the film, subscribe\n',encoding='utf8')
     assert clf.cue_stats(path)['non_narrative_outro_like'] is True
+
+
+
+def test_validator_result_triage_prioritizes_applicable_warnings():
+    from studio.validator_result_triage import triage_validator_results
+    result={
+      'creature_civic_reciprocity_integrity':{'applies':True,'score_0_to_1':.4,'warnings':['public care is missing','creature power has no civic consequence']},
+      'mpreg_reproductive_autonomy_integrity':{'applies':False,'score_0_to_1':.1,'warnings':['irrelevant warning']},
+      'sound_music_arc':{'score_0_to_1':1,'warnings':[]},
+    }
+    out=triage_validator_results(result)
+    attention=[row['key'] for row in out['attention_validators']]
+    assert 'creature_civic_reciprocity_integrity' in attention
+    assert 'mpreg_reproductive_autonomy_integrity' not in attention
+    assert 'sound_music_arc' in out['passing_applicable_keys']
+    assert out['reading_order'][0]=='creature_civic_reciprocity_integrity'
+
+
+def test_production_evaluation_includes_validator_triage():
+    import json
+    from pathlib import Path
+    from studio.production import evaluate_project
+    root=Path('examples/generated_creature_concepts')
+    out=evaluate_project(root/'emberseed_oven_cart_premise.json',root/'emberseed_oven_cart_architecture.json',root/'emberseed_oven_cart_scenes',[],root/'emberseed_oven_cart_storyboards')
+    triage=out['validator_triage']
+    assert triage['validator_count']==json.load(open('data/processed/validator_index.json',encoding='utf8'))['validator_count']
+    assert triage['evaluated_count']==triage['validator_count']
+    assert triage['attention_count'] < triage['applicable_count']

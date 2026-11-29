@@ -158,6 +158,7 @@ from .music_mediated_testimony_care_integrity import evaluate_music_mediated_tes
 from .handwriting_forensics_service_autonomy_integrity import evaluate_handwriting_forensics_service_autonomy_integrity
 from .undervalued_craft_leverage_restoration_integrity import evaluate_undervalued_craft_leverage_restoration_integrity
 from .civic_procedure_reciprocity_integrity import evaluate_civic_procedure_reciprocity_integrity
+from .validator_result_triage import triage_validator_results
 from .mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity
 from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
@@ -413,7 +414,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     if board_report["complete_exact_coverage"]:
         shot_pipeline["warnings"] = ["exact continuous storyboards cover the scaffold; validate generated frames, continuity assets, and edit timing before paid production"]
         shot_pipeline["coverage_scope"] = "exact_storyboard_coverage_validated_over_scaffold"
-    return {
+    result = {
         "premise_id": premise.get("premise_id"),
         "schema_errors": schema_errors,
         "failure_intelligence": failure,
@@ -578,3 +579,5 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},
         "gates": gate_report(schema_errors, failure, scene_report, architecture_report, bool(architecture), bool(scenes), board_report),
     }
+    result["validator_triage"] = triage_validator_results(result)
+    return result
