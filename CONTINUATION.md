@@ -15,6 +15,11 @@ Latest verified tests: `856 passed`
 3. **BingeClip thumbnails downloaded and indexed** in `data/processed/bingeclip_thumbnail_reference_index.json`; do not re-download. Initial visual reading: hit thumbnail combines child vulnerability, proof object/map, weather/jeopardy, caregiver reach, and background rival; medium is polished public-shock spectacle; low is a static polished family tableau with less immediate causal question. This is not CTR causality.
 4. **Media access currently blocked, not analyzed:** direct yt-dlp returned YouTube `Sign in to confirm you’re not a bot`; configured Piped returned HTTP 500 for all three IDs. Do not pretend these videos were watched. Retry later or choose another uncovered candidate after checking dedupe.
 
+
+## Access diagnostic update
+
+After rotation, Piped access was retested for `2yJJpxgOat0`, `M7_GIY6yp5I`, and `xbbiNGbW0zI`: configured host still returns HTTP 500. Alternate instances tested for `2yJJpxgOat0`: kavin.rocks timeout, adminforge 403, reallyaweso/leptons 502, r4fo DNS failure, private.coffee 500. Do not waste time retrying the same hosts immediately; either use a new working access path or shift to production-system work.
+
 ## Immediate next work
 
 1. Commit/push this checkpoint if not already done.
