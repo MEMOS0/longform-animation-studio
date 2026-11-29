@@ -7485,3 +7485,19 @@ def test_tragic_bargain_thumbnail_requires_supernatural_terms_and_reads_logline(
     assert any(c['concept_id']=='tragic_bargain_memory_object' for c in demon_deal)
     investor=generate_concepts({'title':'The Investor','genre':'family drama','emotional_promise':'romantic reversal','logline':'She makes a deal with a devilishly charming investor.'})
     assert all(c['concept_id']!='tragic_bargain_memory_object' for c in investor)
+
+
+def test_terminal_static_segment_detects_trailing_filler_candidate():
+    from studio.media_analysis import terminal_static_segment
+    rows=[]
+    for t in range(130):
+        rows.append({'t':t,'shot_id':0 if t<40 else 1,'histogram_diff':0.4 if t==40 else 0.01})
+    out=terminal_static_segment(rows,[])
+    assert out['start_seconds']==40
+    assert out['duration_seconds']==90
+    assert out['candidate_terminal_static_segment'] is True
+    assert out['effective_narrative_end_seconds']==40
+    dialogue=terminal_static_segment(rows,[{'start':50,'end':80,'text':'this is still real story dialogue'}])
+    assert dialogue['candidate_terminal_static_segment'] is False
+    music_only=terminal_static_segment(rows,[{'start':50,'end':80,'text':'[music]'}])
+    assert music_only['candidate_terminal_static_segment'] is True

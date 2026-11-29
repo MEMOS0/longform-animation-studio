@@ -349,6 +349,45 @@ def merge_timeline(visual_rows: list[dict[str, Any]], audio: dict[int, dict[str,
     return timeline
 
 
+def terminal_static_segment(visual_rows: list[dict[str, Any]], cues: list[dict[str, Any]]) -> dict[str, Any]:
+    if not visual_rows:
+        return {
+            "start_seconds": None,
+            "duration_seconds": 0,
+            "candidate_terminal_static_segment": False,
+            "effective_narrative_end_seconds": 0,
+            "trailing_dialogue_cues": 0,
+            "mean_histogram_diff": None,
+        }
+    end_seconds = len(visual_rows)
+    final_shot = visual_rows[-1].get("shot_id")
+    start = 0
+    for row in visual_rows:
+        if row.get("shot_id") == final_shot:
+            start = int(row["t"])
+            break
+    trailing_rows = visual_rows[start:]
+    duration = end_seconds - start
+    trailing_texts = [
+        re.sub(r"\[[^\]]*\]", " ", str(cue.get("text", "")))
+        for cue in cues
+        if cue.get("start", 0) < end_seconds and cue.get("end", 0) > start
+    ]
+    trailing_words = sum(len(re.findall(r"[A-Za-z']+", text)) for text in trailing_texts)
+    trailing_cues = [text for text in trailing_texts if re.search(r"[A-Za-z]", text)]
+    hist_values = [row.get("histogram_diff", 0.0) for row in trailing_rows[1:]]
+    candidate = duration >= 90 and trailing_words < 5
+    return {
+        "start_seconds": start,
+        "duration_seconds": duration,
+        "candidate_terminal_static_segment": candidate,
+        "effective_narrative_end_seconds": start if candidate else end_seconds,
+        "trailing_dialogue_cues": len(trailing_cues),
+        "trailing_dialogue_words": trailing_words,
+        "mean_histogram_diff": float(np.mean(hist_values)) if hist_values else None,
+    }
+
+
 def summarize(timeline: list[dict[str, Any]], visual_rows: list[dict[str, Any]], cues: list[dict[str, Any]]) -> dict[str, Any]:
     shot_lengths = []
     last = 0
@@ -367,6 +406,7 @@ def summarize(timeline: list[dict[str, Any]], visual_rows: list[dict[str, Any]],
         "visual_motion_mean": float(np.mean([r["motion_mean_abs_diff"] for r in visual_rows])) if visual_rows else None,
         "visual_brightness_mean": float(np.mean([r["brightness"] for r in visual_rows])) if visual_rows else None,
         "dialogue_cues": len(cues),
+        "terminal_static_segment": terminal_static_segment(visual_rows, cues),
         "narrative_markers": narrative_markers(cues),
     }
 
