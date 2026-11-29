@@ -1,3 +1,43 @@
+# Continuation checkpoint — 2026-11-29 current rotation
+
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `088b360` — `Add production validator navigation index`  
+Latest verified tests: `820 passed`
+
+## Most recent completed work
+
+1. **Odin duplicate packaging evidence strengthened**
+   - `I0_5F2mvMXs` full media analysis completed and committed.
+   - Platform-subtitle normalized sequence similarity is 0.9972 across 2,488 vs 2,484 cues; positional mismatch is mostly segmentation/timing, not different dialogue.
+   - Per-second visual fingerprints independently corroborate the duplicate: .9999 brightness, 1.0000 motion-difference, .9995 histogram-difference, .9993 edge-density, .9999 colorfulness, .9966 warm-ratio, .9776 saturation.
+   - Updated report: `knowledge/market/odindrama-dragon-daughter-packaging-natural-experiment.md`.
+   - Evidence: `data/processed/odin_duplicate_subtitle_alignment.json`, `data/processed/odin_duplicate_visual_correlation.json`, and `evidence/media/I0_5F2mvMXs/`.
+
+2. **Breakout dedupe improved**
+   - `tools/dedupe_breakout_candidates.py` now scans recursively, excludes inventory-like filenames, detects channel-level coverage separately from exact-video coverage, and marks `channel_covered_exact_video_uncovered` leads instead of treating them as clean new mechanisms.
+   - Report regenerated: `knowledge/market/fresh-breakout-dedupe-report.md`.
+   - Current counts after regeneration: 337 candidates; 169 uncovered; 148 dedicated/comparative report; 20 channel-covered exact-video uncovered.
+
+3. **Validator navigation index added**
+   - New generator: `tools/build_validator_index.py`.
+   - Outputs: `data/processed/validator_index.json` and `knowledge/craft/production-validator-index.md`.
+   - 130 production-wired validators indexed with domain/module/craft-rule summary.
+   - README and skill now tell agents to choose mechanism-specific validators instead of blindly stacking all gates.
+
+## Review/CI state
+
+Devin Review on PR #9 repeatedly reports `skipped` rather than actionable findings. User instructed to ignore routine review/CI status; if real findings arrive, verify PR HEAD matches the reviewed commit, fix/triage/end triage, then continue research.
+
+## Immediate next work
+
+1. Retry Slay Drama zombie-apocalypse evidence access later. Earlier Piped/YouTube returned bot/500 errors; do not pretend those videos were watched.
+2. Choose genuinely uncovered mechanisms from `fresh-breakout-dedupe-report.md`; prefer rows in “Highest-priority uncovered leads,” not “Exact-video uncovered, channel already covered” unless intentionally doing within-channel comparison.
+3. Continue deepening sound/screenplay/structure/minute-level craft. Possible next system task: use the validator index to improve generated premise architecture validation and documentation.
+4. Update this file and push before every context rotation.
+
+---
+
 # Continuation checkpoint — 2026-11-29
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
