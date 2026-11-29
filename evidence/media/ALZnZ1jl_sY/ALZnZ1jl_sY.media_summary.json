@@ -76,7 +76,7 @@
         "end": 20,
         "duration_seconds": 20,
         "mode": "sparse_reconsolidation",
-        "mean_dialogue_words": 0.5,
+        "mean_dialogue_words": 0.0,
         "mean_rms": 0.01391,
         "mean_onsets_per_second": 2.1,
         "mean_silence_ratio": 0.6789
