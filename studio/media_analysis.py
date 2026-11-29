@@ -357,7 +357,12 @@ def terminal_static_segment(visual_rows: list[dict[str, Any]], cues: list[dict[s
             "candidate_terminal_static_segment": False,
             "effective_narrative_end_seconds": 0,
             "trailing_dialogue_cues": 0,
+            "trailing_dialogue_words": 0,
             "mean_histogram_diff": None,
+            "p90_histogram_diff": None,
+            "brightness_range": None,
+            "edge_density_range": None,
+            "colorfulness_range": None,
         }
     end_seconds = len(visual_rows)
     final_shot = visual_rows[-1].get("shot_id")
@@ -376,7 +381,26 @@ def terminal_static_segment(visual_rows: list[dict[str, Any]], cues: list[dict[s
     trailing_words = sum(len(re.findall(r"[A-Za-z']+", text)) for text in trailing_texts)
     trailing_cues = [text for text in trailing_texts if re.search(r"[A-Za-z]", text)]
     hist_values = [row.get("histogram_diff", 0.0) for row in trailing_rows[1:]]
-    candidate = duration >= 90 and trailing_words < 5
+
+    def feature_range(key: str) -> float:
+        values = [float(row.get(key, 0.0)) for row in trailing_rows]
+        return max(values) - min(values) if values else 0.0
+
+    mean_hist = float(np.mean(hist_values)) if hist_values else None
+    p90_hist = float(np.percentile(hist_values, 90)) if hist_values else None
+    brightness_range = feature_range("brightness")
+    edge_range = feature_range("edge_density")
+    colorfulness_range = feature_range("colorfulness")
+    visually_static = bool(
+        mean_hist is not None
+        and mean_hist <= 0.04
+        and p90_hist is not None
+        and p90_hist <= 0.08
+        and brightness_range <= 0.08
+        and edge_range <= 0.05
+        and colorfulness_range <= 0.05
+    )
+    candidate = duration >= 90 and trailing_words < 5 and visually_static
     return {
         "start_seconds": start,
         "duration_seconds": duration,
@@ -384,7 +408,11 @@ def terminal_static_segment(visual_rows: list[dict[str, Any]], cues: list[dict[s
         "effective_narrative_end_seconds": start if candidate else end_seconds,
         "trailing_dialogue_cues": len(trailing_cues),
         "trailing_dialogue_words": trailing_words,
-        "mean_histogram_diff": float(np.mean(hist_values)) if hist_values else None,
+        "mean_histogram_diff": mean_hist,
+        "p90_histogram_diff": p90_hist,
+        "brightness_range": brightness_range,
+        "edge_density_range": edge_range,
+        "colorfulness_range": colorfulness_range,
     }
 
 

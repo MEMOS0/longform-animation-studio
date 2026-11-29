@@ -7495,7 +7495,7 @@ def test_terminal_static_segment_detects_trailing_filler_candidate():
     from studio.media_analysis import terminal_static_segment
     rows=[]
     for t in range(130):
-        rows.append({'t':t,'shot_id':0 if t<40 else 1,'histogram_diff':0.4 if t==40 else 0.01})
+        rows.append({'t':t,'shot_id':0 if t<40 else 1,'histogram_diff':0.4 if t==40 else 0.01,'brightness':0.4,'edge_density':0.1,'colorfulness':0.5})
     out=terminal_static_segment(rows,[])
     assert out['start_seconds']==40
     assert out['duration_seconds']==90
@@ -7505,3 +7505,11 @@ def test_terminal_static_segment_detects_trailing_filler_candidate():
     assert dialogue['candidate_terminal_static_segment'] is False
     music_only=terminal_static_segment(rows,[{'start':50,'end':80,'text':'[music]'}])
     assert music_only['candidate_terminal_static_segment'] is True
+
+    moving=[]
+    for t in range(130):
+        tail=t>=40
+        moving.append({'t':t,'shot_id':0 if not tail else 1,'histogram_diff':0.2 if tail else 0.01,'brightness':0.2+((t%20)/100) if tail else 0.3,'edge_density':0.1,'colorfulness':0.4+((t%10)/100) if tail else 0.4})
+    moving_out=terminal_static_segment(moving,[])
+    assert moving_out['candidate_terminal_static_segment'] is False
+    assert moving_out['effective_narrative_end_seconds']==130
