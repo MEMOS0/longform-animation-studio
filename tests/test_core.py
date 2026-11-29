@@ -8129,3 +8129,9 @@ def test_package_format_classifier_uses_probe_duration(tmp_path, monkeypatch):
     out=clf.classify_video('VID')
     assert out['duration_seconds']==3700
     assert out['package_type']=='standalone_longform_candidate'
+
+
+def test_package_format_classifier_unicode_separator_season():
+    import tools.classify_package_format as clf
+    terms=clf.text_terms('【DUB】Season 2丨Road survival: my broken van evolves')
+    assert terms['season_or_part'] is True
