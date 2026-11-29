@@ -8266,3 +8266,10 @@ def test_systemic_venture_progression_integrity():
     assert not out['checks']['gendered_transaction_is_not_unexamined_romance_reward']
     assert not out['checks']['system_arc_reaches_closure_or_meaningful_choice']
     assert ev({'logline':'A dragon protects a village.'},{},[])['applies'] is False
+
+
+def test_systemic_venture_validator_ignores_institutional_wealth_romance():
+    import json
+    from studio.systemic_venture_progression_integrity import evaluate_systemic_venture_progression_integrity as ev
+    premise=json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json',encoding='utf8'))
+    assert ev(premise,{},[])['applies'] is False

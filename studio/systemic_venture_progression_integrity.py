@@ -23,7 +23,16 @@ def evaluate_systemic_venture_progression_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    system = bool(re.search(r"\bsystem\b|mission|reward|cashback|skill acquisition|activated", full))
+    system = bool(
+        re.search(
+            r"\b(?:billionaire|dream girl|youth reboot|life reversal|reboot|buffet|cultivation|venture)\s+system\b|\bsystem\s+(?:activated|host|linked|reward|rule|detected)\b|cashback received|system multiplies",
+            full,
+        )
+        or any(
+            re.search(r"activat|host|linked|reward|mission|cashback|multiplies|unlock|cheat", full[max(0, match.start() - 80): match.end() + 80])
+            for match in re.finditer(r"\bsystem\b", full)
+        )
+    )
     venture = bool(re.search(r"billionaire|millionaire|empire|company|startup|business|venture|investor|wealth|rich|cashback|luxury|bugatti|asset", full))
     progression = bool(re.search(r"upgrade|level|unlock|reward|mission|system|progression|reboot|skill", full))
     if not (system and venture and progression):
