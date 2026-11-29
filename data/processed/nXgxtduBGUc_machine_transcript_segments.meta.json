@@ -1,0 +1,13 @@
+{
+  "video_id": "nXgxtduBGUc",
+  "source_media": "C:\\Users\\Administrator\\evidence_tmp\\media_queue\\nXgxtduBGUc.mp4",
+  "output": "data\\processed\\nXgxtduBGUc_machine_transcript_segments.jsonl",
+  "model": "base.en",
+  "beam_size": 1,
+  "segment_count": 25,
+  "language": "en",
+  "language_probability": 1,
+  "duration_seconds": 904.812,
+  "elapsed_seconds": 29.115,
+  "evidence_warning": "Machine-assisted audio transcription; not independently verified verbatim."
+}

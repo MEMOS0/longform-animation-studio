@@ -3923,9 +3923,19 @@
       "upload_date": "2026-11-25T12:47:17-08:00",
       "category": "People & Blogs",
       "window_count": 196,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "action_or_event_dense": 1080,
+        "sparse_reconsolidation": 295,
+        "dialogue_forward": 240,
+        "mixed": 340
+      },
+      "mode_percent": {
+        "action_or_event_dense": 55.24,
+        "sparse_reconsolidation": 15.09,
+        "dialogue_forward": 12.28,
+        "mixed": 17.39
+      },
+      "segment_count": 38,
       "onset_peaks": [
         {
           "start": 560,
@@ -3933,8 +3943,8 @@
           "rms_mean": 0.0677,
           "onsets_per_second": 7.9,
           "silence_ratio": 0.2812,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 6,
+          "dialogue_excerpt": "Ha! Ha! Ha! Ha! Ha! Ha!"
         },
         {
           "start": 1220,
@@ -3942,8 +3952,8 @@
           "rms_mean": 0.07852,
           "onsets_per_second": 7.9,
           "silence_ratio": 0.1981,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "Oh"
         },
         {
           "start": 430,
@@ -3971,8 +3981,8 @@
           "rms_mean": 0.1713,
           "onsets_per_second": 2.3,
           "silence_ratio": 0.1086,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "Oh"
         },
         {
           "start": 150,
@@ -3984,7 +3994,35 @@
           "dialogue_excerpt": ""
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 480,
+          "end": 490,
+          "rms_mean": 0.0415,
+          "onsets_per_second": 2.6,
+          "silence_ratio": 0.4089,
+          "dialogue_word_count": 14,
+          "dialogue_excerpt": "I can't get back. They're over there. Don't you... Me? I can't get back."
+        },
+        {
+          "start": 470,
+          "end": 480,
+          "rms_mean": 0.0429,
+          "onsets_per_second": 2.3,
+          "silence_ratio": 0.6709,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Go! Let's do it first. I can't get back."
+        },
+        {
+          "start": 490,
+          "end": 500,
+          "rms_mean": 0.04374,
+          "onsets_per_second": 2.7,
+          "silence_ratio": 0.6102,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": "I can't get back. Stop right now. You're in the road. No, I'm not. No, I'm not. No, I'm not. No, I'm"
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "6k_W9eG6mAU": {
@@ -6123,9 +6161,19 @@
       "upload_date": "2026-10-31T07:42:08-07:00",
       "category": "Entertainment",
       "window_count": 100,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "sparse_reconsolidation": 250,
+        "action_or_event_dense": 249,
+        "mixed": 380,
+        "dialogue_forward": 120
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 25.03,
+        "action_or_event_dense": 24.92,
+        "mixed": 38.04,
+        "dialogue_forward": 12.01
+      },
+      "segment_count": 24,
       "onset_peaks": [
         {
           "start": 250,
@@ -6133,8 +6181,8 @@
           "rms_mean": 0.06942,
           "onsets_per_second": 7.1,
           "silence_ratio": 0.0096,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "What an hour! Keep running!"
         },
         {
           "start": 280,
@@ -6142,8 +6190,8 @@
           "rms_mean": 0.07369,
           "onsets_per_second": 7.1,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "This way! Over the tree!"
         },
         {
           "start": 590,
@@ -6151,8 +6199,8 @@
           "rms_mean": 0.07071,
           "onsets_per_second": 7.1,
           "silence_ratio": 0.0415,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 3,
+          "dialogue_excerpt": "What's that? No!"
         }
       ],
       "loudness_peaks": [
@@ -6162,8 +6210,8 @@
           "rms_mean": 0.11339,
           "onsets_per_second": 4.7,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "Run!"
         },
         {
           "start": 900,
@@ -6171,8 +6219,8 @@
           "rms_mean": 0.11252,
           "onsets_per_second": 2.0,
           "silence_ratio": 0.2077,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 7,
+          "dialogue_excerpt": "We're going back to the forest. Run!"
         },
         {
           "start": 880,
@@ -6180,11 +6228,39 @@
           "rms_mean": 0.11126,
           "onsets_per_second": 3.2,
           "silence_ratio": 0.0032,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 6,
+          "dialogue_excerpt": "We're going back to the forest."
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 140,
+          "end": 150,
+          "rms_mean": 0.0181,
+          "onsets_per_second": 4.8,
+          "silence_ratio": 0.6581,
+          "dialogue_word_count": 10,
+          "dialogue_excerpt": "Looks like we're on foot. Why did everything go quiet?"
+        },
+        {
+          "start": 170,
+          "end": 180,
+          "rms_mean": 0.02114,
+          "onsets_per_second": 3.6,
+          "silence_ratio": 0.3355,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Maya, no known animal leaves a track this big."
+        },
+        {
+          "start": 220,
+          "end": 230,
+          "rms_mean": 0.02162,
+          "onsets_per_second": 2.4,
+          "silence_ratio": 0.3227,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Daniel, what kind of bird is this? Maya, run!"
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "anj7PEI0ni4": {
@@ -6867,9 +6943,19 @@
       "upload_date": "2026-11-07T09:14:22-08:00",
       "category": "Film & Animation",
       "window_count": 54,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "sparse_reconsolidation": 100,
+        "action_or_event_dense": 240,
+        "mixed": 160,
+        "dialogue_forward": 40
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 18.52,
+        "action_or_event_dense": 44.44,
+        "mixed": 29.63,
+        "dialogue_forward": 7.41
+      },
+      "segment_count": 13,
       "onset_peaks": [
         {
           "start": 390,
@@ -6877,8 +6963,8 @@
           "rms_mean": 0.05379,
           "onsets_per_second": 7.2,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "1891, we robbed a train."
         },
         {
           "start": 70,
@@ -6915,8 +7001,8 @@
           "rms_mean": 0.05379,
           "onsets_per_second": 7.2,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "1891, we robbed a train."
         },
         {
           "start": 400,
@@ -6924,11 +7010,39 @@
           "rms_mean": 0.04801,
           "onsets_per_second": 3.8,
           "silence_ratio": 0.099,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "1891, we robbed a train. This town caught us. They killed us both."
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 220,
+          "end": 230,
+          "rms_mean": 0.01873,
+          "onsets_per_second": 2.4,
+          "silence_ratio": 0.2045,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "You shouldn't have come back. Where's my brother?"
+        },
+        {
+          "start": 130,
+          "end": 140,
+          "rms_mean": 0.02,
+          "onsets_per_second": 2.8,
+          "silence_ratio": 0.1757,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "You're late. You came looking for your brother."
+        },
+        {
+          "start": 440,
+          "end": 450,
+          "rms_mean": 0.0204,
+          "onsets_per_second": 1.6,
+          "silence_ratio": 0.2971,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "You were never the one hunting the dead. You were the dead."
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "bAjeNeQ9DGc": {
@@ -8727,9 +8841,19 @@
       "upload_date": "2026-11-20T01:15:16-08:00",
       "category": "Film & Animation",
       "window_count": 197,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "sparse_reconsolidation": 255,
+        "action_or_event_dense": 270,
+        "dialogue_forward": 540,
+        "mixed": 900
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 12.98,
+        "action_or_event_dense": 13.74,
+        "dialogue_forward": 27.48,
+        "mixed": 45.8
+      },
+      "segment_count": 41,
       "onset_peaks": [
         {
           "start": 870,
@@ -8737,8 +8861,8 @@
           "rms_mean": 0.03324,
           "onsets_per_second": 7.4,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Pre-ac, stay with me. I'm dropping a rope."
         },
         {
           "start": 1710,
@@ -8746,8 +8870,8 @@
           "rms_mean": 0.03782,
           "onsets_per_second": 7.0,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "It knows now. The smart can you move!"
         },
         {
           "start": 630,
@@ -8755,8 +8879,8 @@
           "rms_mean": 0.01537,
           "onsets_per_second": 6.9,
           "silence_ratio": 0.0927,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 11,
+          "dialogue_excerpt": "He left him alive. He's bait. He wants us to try."
         }
       ],
       "loudness_peaks": [
@@ -8766,8 +8890,8 @@
           "rms_mean": 0.08436,
           "onsets_per_second": 1.1,
           "silence_ratio": 0.0415,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 3,
+          "dialogue_excerpt": "Look at me!"
         },
         {
           "start": 820,
@@ -8775,8 +8899,8 @@
           "rms_mean": 0.07067,
           "onsets_per_second": 2.5,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "Pre-ac, hold on!"
         },
         {
           "start": 1850,
@@ -8784,11 +8908,39 @@
           "rms_mean": 0.0668,
           "onsets_per_second": 5.3,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "You learned the flair."
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 170,
+          "end": 180,
+          "rms_mean": 0.00792,
+          "onsets_per_second": 3.7,
+          "silence_ratio": 0.7157,
+          "dialogue_word_count": 10,
+          "dialogue_excerpt": "Left. Only left. Never go right. Drink everyone. Small sips."
+        },
+        {
+          "start": 270,
+          "end": 280,
+          "rms_mean": 0.01084,
+          "onsets_per_second": 2.8,
+          "silence_ratio": 0.2013,
+          "dialogue_word_count": 11,
+          "dialogue_excerpt": "Why is it so quiet? Because everything here learned to leave."
+        },
+        {
+          "start": 1570,
+          "end": 1580,
+          "rms_mean": 0.01136,
+          "onsets_per_second": 4.6,
+          "silence_ratio": 0.3291,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "I have never done anything brave. Let me."
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "dfFh29pkNHw": {
@@ -9697,9 +9849,19 @@
       "upload_date": "2026-11-24T09:57:26-08:00",
       "category": "Film & Animation",
       "window_count": 361,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "dialogue_forward": 1000,
+        "mixed": 1100,
+        "sparse_reconsolidation": 370,
+        "action_or_event_dense": 1139
+      },
+      "mode_percent": {
+        "dialogue_forward": 27.71,
+        "mixed": 30.48,
+        "sparse_reconsolidation": 10.25,
+        "action_or_event_dense": 31.56
+      },
+      "segment_count": 81,
       "onset_peaks": [
         {
           "start": 1520,
@@ -9707,8 +9869,8 @@
           "rms_mean": 0.02552,
           "onsets_per_second": 7.9,
           "silence_ratio": 0.0799,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "Two."
         },
         {
           "start": 700,
@@ -9716,8 +9878,8 @@
           "rms_mean": 0.02135,
           "onsets_per_second": 7.8,
           "silence_ratio": 0.0064,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 3,
+          "dialogue_excerpt": "Never hunt angry."
         },
         {
           "start": 1010,
@@ -9736,8 +9898,8 @@
           "rms_mean": 0.08927,
           "onsets_per_second": 4.5,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 6,
+          "dialogue_excerpt": "Stone doesn't bleed. Find the joint."
         },
         {
           "start": 3410,
@@ -9758,7 +9920,35 @@
           "dialogue_excerpt": ""
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 2030,
+          "end": 2040,
+          "rms_mean": 0.00806,
+          "onsets_per_second": 1.1,
+          "silence_ratio": 0.9233,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "It used her voice. I know. I almost let it take me."
+        },
+        {
+          "start": 1760,
+          "end": 1770,
+          "rms_mean": 0.00812,
+          "onsets_per_second": 5.1,
+          "silence_ratio": 0.7859,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "You are the worst traveler I have ever met."
+        },
+        {
+          "start": 1290,
+          "end": 1300,
+          "rms_mean": 0.00955,
+          "onsets_per_second": 4.4,
+          "silence_ratio": 0.6677,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "That is the most honest lie you have ever told. Night Stalker."
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "EDS_SpNPGT0": {
@@ -10663,9 +10853,19 @@
       "upload_date": "2026-11-26T14:19:11-08:00",
       "category": "People & Blogs",
       "window_count": 137,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "mixed": 390,
+        "dialogue_forward": 50,
+        "action_or_event_dense": 660,
+        "sparse_reconsolidation": 267
+      },
+      "mode_percent": {
+        "mixed": 28.53,
+        "dialogue_forward": 3.66,
+        "action_or_event_dense": 48.28,
+        "sparse_reconsolidation": 19.53
+      },
+      "segment_count": 30,
       "onset_peaks": [
         {
           "start": 680,
@@ -10673,8 +10873,8 @@
           "rms_mean": 0.06328,
           "onsets_per_second": 9.5,
           "silence_ratio": 0.1054,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 11,
+          "dialogue_excerpt": "No! They're not safe! No! They're not safe! Oh, no! Workshop!"
         },
         {
           "start": 1040,
@@ -10682,8 +10882,8 @@
           "rms_mean": 0.20929,
           "onsets_per_second": 8.5,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "I'm not! Yeah! Get down!"
         },
         {
           "start": 100,
@@ -10691,8 +10891,8 @@
           "rms_mean": 0.07555,
           "onsets_per_second": 8.0,
           "silence_ratio": 0.2204,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "Hey!"
         }
       ],
       "loudness_peaks": [
@@ -10702,8 +10902,8 @@
           "rms_mean": 0.21467,
           "onsets_per_second": 7.8,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "There's some grease on her! Sully, get down!"
         },
         {
           "start": 1040,
@@ -10711,8 +10911,8 @@
           "rms_mean": 0.20929,
           "onsets_per_second": 8.5,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "I'm not! Yeah! Get down!"
         },
         {
           "start": 120,
@@ -10720,11 +10920,39 @@
           "rms_mean": 0.19366,
           "onsets_per_second": 7.9,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "Hey! Hey! Hey! Hey! Hello!"
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 440,
+          "end": 450,
+          "rms_mean": 0.06094,
+          "onsets_per_second": 4.4,
+          "silence_ratio": 0.4824,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "Nets first. I want the big one alive."
+        },
+        {
+          "start": 680,
+          "end": 690,
+          "rms_mean": 0.06328,
+          "onsets_per_second": 9.5,
+          "silence_ratio": 0.1054,
+          "dialogue_word_count": 11,
+          "dialogue_excerpt": "No! They're not safe! No! They're not safe! Oh, no! Workshop!"
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "rms_mean": 0.06394,
+          "onsets_per_second": 3.7,
+          "silence_ratio": 0.2588,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Good! All right. Good. Good. All right. All right."
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "FNHoa5KGaIw": {
@@ -13309,9 +13537,19 @@
       "upload_date": "2026-11-23T16:56:41-08:00",
       "category": "Film & Animation",
       "window_count": 103,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "sparse_reconsolidation": 150,
+        "action_or_event_dense": 497,
+        "mixed": 250,
+        "dialogue_forward": 130
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 14.61,
+        "action_or_event_dense": 48.39,
+        "mixed": 24.34,
+        "dialogue_forward": 12.66
+      },
+      "segment_count": 20,
       "onset_peaks": [
         {
           "start": 470,
@@ -13319,8 +13557,8 @@
           "rms_mean": 0.0317,
           "onsets_per_second": 8.3,
           "silence_ratio": 0.0543,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "Oh..."
         },
         {
           "start": 270,
@@ -13328,8 +13566,8 @@
           "rms_mean": 0.07202,
           "onsets_per_second": 8.2,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "Ah! Ah! Ah! Aaah! Aaah!"
         },
         {
           "start": 850,
@@ -13357,8 +13595,8 @@
           "rms_mean": 0.08862,
           "onsets_per_second": 3.0,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "Oh"
         },
         {
           "start": 960,
@@ -13370,7 +13608,35 @@
           "dialogue_excerpt": ""
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 580,
+          "end": 590,
+          "rms_mean": 0.00767,
+          "onsets_per_second": 4.9,
+          "silence_ratio": 0.869,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "No. The Police Police Police, and the police police, sax listed from the children's orders."
+        },
+        {
+          "start": 360,
+          "end": 370,
+          "rms_mean": 0.01498,
+          "onsets_per_second": 5.9,
+          "silence_ratio": 0.3419,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "No one will be exBlogged. Look up. ry"
+        },
+        {
+          "start": 680,
+          "end": 690,
+          "rms_mean": 0.01622,
+          "onsets_per_second": 6.2,
+          "silence_ratio": 0.4121,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "No! No! No! No! No! No! No! No! No! No! Hold! Ahh!"
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "iQbriEGoaGg": {
@@ -17185,9 +17451,19 @@
       "upload_date": "2026-11-21T04:20:08-08:00",
       "category": "Film & Animation",
       "window_count": 89,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "sparse_reconsolidation": 103,
+        "mixed": 350,
+        "action_or_event_dense": 340,
+        "dialogue_forward": 90
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 11.66,
+        "mixed": 39.64,
+        "action_or_event_dense": 38.51,
+        "dialogue_forward": 10.19
+      },
+      "segment_count": 20,
       "onset_peaks": [
         {
           "start": 880,
@@ -17195,8 +17471,8 @@
           "rms_mean": 0.01271,
           "onsets_per_second": 8.023,
           "silence_ratio": 0.5784,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "A sandstorm is coming."
         },
         {
           "start": 420,
@@ -17204,8 +17480,8 @@
           "rms_mean": 0.0176,
           "onsets_per_second": 8.0,
           "silence_ratio": 0.4824,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "Together now, Tafsut, slowly, slowly."
         },
         {
           "start": 400,
@@ -17213,8 +17489,8 @@
           "rms_mean": 0.01366,
           "onsets_per_second": 7.9,
           "silence_ratio": 0.4313,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "Together now, Tafsut, slowly, slowly."
         }
       ],
       "loudness_peaks": [
@@ -17224,8 +17500,8 @@
           "rms_mean": 0.04919,
           "onsets_per_second": 5.5,
           "silence_ratio": 0.0703,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "A sandstorm is coming."
         },
         {
           "start": 760,
@@ -17233,8 +17509,8 @@
           "rms_mean": 0.04725,
           "onsets_per_second": 4.9,
           "silence_ratio": 0.1278,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 13,
+          "dialogue_excerpt": "A sandstorm is coming. Sleep, little star. The wind will tire before morning."
         },
         {
           "start": 200,
@@ -17242,11 +17518,39 @@
           "rms_mean": 0.0446,
           "onsets_per_second": 3.5,
           "silence_ratio": 0.0639,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 16,
+          "dialogue_excerpt": "Now, Yuba, gather the dry pom fronds from the corner over there. My name is Tazroot."
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 180,
+          "end": 190,
+          "rms_mean": 0.01389,
+          "onsets_per_second": 2.6,
+          "silence_ratio": 0.4569,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "I lost my uncle's caravan. There is a well, but no rope."
+        },
+        {
+          "start": 280,
+          "end": 290,
+          "rms_mean": 0.01496,
+          "onsets_per_second": 6.3,
+          "silence_ratio": 0.1917,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Eat, child. You are safe with us now. Aaaah!"
+        },
+        {
+          "start": 620,
+          "end": 630,
+          "rms_mean": 0.01539,
+          "onsets_per_second": 7.0,
+          "silence_ratio": 0.2875,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "A wind like this took me from my uncle."
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "nw4JMSvyWJA": {
@@ -17369,9 +17673,19 @@
       "upload_date": "2026-11-27T04:46:31-08:00",
       "category": "Film & Animation",
       "window_count": 91,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "sparse_reconsolidation": 150,
+        "action_or_event_dense": 195,
+        "mixed": 280,
+        "dialogue_forward": 280
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 16.57,
+        "action_or_event_dense": 21.55,
+        "mixed": 30.94,
+        "dialogue_forward": 30.94
+      },
+      "segment_count": 25,
       "onset_peaks": [
         {
           "start": 70,
@@ -17379,8 +17693,8 @@
           "rms_mean": 0.03447,
           "onsets_per_second": 8.4,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 10,
+          "dialogue_excerpt": "Tonight, that boat will have to go into the water."
         },
         {
           "start": 290,
@@ -17408,8 +17722,8 @@
           "rms_mean": 0.11773,
           "onsets_per_second": 4.8,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "Oh, oh, oh. And emergency services are reporting widespread outages across the region due to the sev"
         },
         {
           "start": 80,
@@ -17417,8 +17731,8 @@
           "rms_mean": 0.07162,
           "onsets_per_second": 5.9,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 10,
+          "dialogue_excerpt": "Tonight, that boat will have to go into the water."
         },
         {
           "start": 660,
@@ -17426,11 +17740,39 @@
           "rms_mean": 0.06643,
           "onsets_per_second": 2.1,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 17,
+          "dialogue_excerpt": "Choose the tatami. Mats can be made again. Sleep now, little ones. The storm is tired too."
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 690,
+          "end": 700,
+          "rms_mean": 0.01383,
+          "onsets_per_second": 4.5,
+          "silence_ratio": 0.7029,
+          "dialogue_word_count": 19,
+          "dialogue_excerpt": "Sleep now, little ones. The storm is tired too. Let me come, father. Fish gather at the southwest cu"
+        },
+        {
+          "start": 760,
+          "end": 770,
+          "rms_mean": 0.01509,
+          "onsets_per_second": 4.9,
+          "silence_ratio": 0.7827,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "Stay seated. Slowly, Taro. Let him tire himself out."
+        },
+        {
+          "start": 710,
+          "end": 720,
+          "rms_mean": 0.01641,
+          "onsets_per_second": 4.9,
+          "silence_ratio": 0.2332,
+          "dialogue_word_count": 10,
+          "dialogue_excerpt": "Let me come, father. Fish gather at the southwest culvert."
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "NytJWQA-cb0": {
@@ -25047,9 +25389,19 @@
       "upload_date": "2026-10-22T23:55:32-07:00",
       "category": "Film & Animation",
       "window_count": 72,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "mixed": 325,
+        "dialogue_forward": 220,
+        "action_or_event_dense": 120,
+        "sparse_reconsolidation": 50
+      },
+      "mode_percent": {
+        "mixed": 45.45,
+        "dialogue_forward": 30.77,
+        "action_or_event_dense": 16.78,
+        "sparse_reconsolidation": 6.99
+      },
+      "segment_count": 17,
       "onset_peaks": [
         {
           "start": 40,
@@ -25057,8 +25409,8 @@
           "rms_mean": 0.01792,
           "onsets_per_second": 6.0,
           "silence_ratio": 0.1725,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 7,
+          "dialogue_excerpt": "Now you can actually help me work."
         },
         {
           "start": 490,
@@ -25066,8 +25418,8 @@
           "rms_mean": 0.00569,
           "onsets_per_second": 5.9,
           "silence_ratio": 0.4633,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "I think we're going to like it here."
         },
         {
           "start": 200,
@@ -25075,8 +25427,8 @@
           "rms_mean": 0.00483,
           "onsets_per_second": 5.7,
           "silence_ratio": 0.1118,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 6,
+          "dialogue_excerpt": "What the hell is this place?"
         }
       ],
       "loudness_peaks": [
@@ -25086,8 +25438,8 @@
           "rms_mean": 0.23912,
           "onsets_per_second": 0.6,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "There you go little."
         },
         {
           "start": 70,
@@ -25108,7 +25460,35 @@
           "dialogue_excerpt": ""
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 470,
+          "end": 480,
+          "rms_mean": 0.00223,
+          "onsets_per_second": 3.0,
+          "silence_ratio": 0.9073,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "What? I think we're going to like it here."
+        },
+        {
+          "start": 480,
+          "end": 490,
+          "rms_mean": 0.00258,
+          "onsets_per_second": 1.7,
+          "silence_ratio": 0.869,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "I think we're going to like it here."
+        },
+        {
+          "start": 440,
+          "end": 450,
+          "rms_mean": 0.00441,
+          "onsets_per_second": 2.8,
+          "silence_ratio": 0.0032,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "Oh, I could get used to this. Yes."
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "xK9NcPoHLOo": {
@@ -26015,9 +26395,19 @@
       "upload_date": "2026-11-03T17:39:23-08:00",
       "category": "People & Blogs",
       "window_count": 145,
-      "mode_seconds": {},
-      "mode_percent": {},
-      "segment_count": 0,
+      "mode_seconds": {
+        "action_or_event_dense": 360,
+        "dialogue_forward": 460,
+        "mixed": 520,
+        "sparse_reconsolidation": 110
+      },
+      "mode_percent": {
+        "action_or_event_dense": 24.83,
+        "dialogue_forward": 31.72,
+        "mixed": 35.86,
+        "sparse_reconsolidation": 7.59
+      },
+      "segment_count": 32,
       "onset_peaks": [
         {
           "start": 100,
@@ -26025,8 +26415,8 @@
           "rms_mean": 0.02601,
           "onsets_per_second": 7.6,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 3,
+          "dialogue_excerpt": "Father! Father! Mother!"
         },
         {
           "start": 290,
@@ -26043,8 +26433,8 @@
           "rms_mean": 0.06222,
           "onsets_per_second": 7.0,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 5,
+          "dialogue_excerpt": "She'd be proud. Go home."
         }
       ],
       "loudness_peaks": [
@@ -26054,8 +26444,8 @@
           "rms_mean": 0.08368,
           "onsets_per_second": 3.9,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "In my life. Father!"
         },
         {
           "start": 1290,
@@ -26063,8 +26453,8 @@
           "rms_mean": 0.07559,
           "onsets_per_second": 4.9,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "Just cloth, sir. No!"
         },
         {
           "start": 1300,
@@ -26072,11 +26462,39 @@
           "rms_mean": 0.06675,
           "onsets_per_second": 3.3,
           "silence_ratio": 0.0,
-          "dialogue_word_count": 0,
-          "dialogue_excerpt": ""
+          "dialogue_word_count": 1,
+          "dialogue_excerpt": "No!"
         }
       ],
-      "quiet_dense_dialogue": [],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1140,
+          "end": 1150,
+          "rms_mean": 0.00567,
+          "onsets_per_second": 2.2,
+          "silence_ratio": 0.6134,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "Patience. Let them come to you. I kept it. I never sold it. You sold us once. I did. I have paid eve"
+        },
+        {
+          "start": 480,
+          "end": 490,
+          "rms_mean": 0.00594,
+          "onsets_per_second": 1.8,
+          "silence_ratio": 0.8243,
+          "dialogue_word_count": 13,
+          "dialogue_excerpt": "Don't watch your hands. What am I about to do? That's not fair."
+        },
+        {
+          "start": 800,
+          "end": 810,
+          "rms_mean": 0.0086,
+          "onsets_per_second": 2.3,
+          "silence_ratio": 0.4696,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "A copy. Good enough for Romans. I'll do it always. Like Han?"
+        }
+      ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
     "yA_UfmmVAG0": {
@@ -26986,16 +27404,16 @@
         "XJcsQxFtAQs"
       ],
       "mode_seconds": {
-        "action_or_event_dense": 3371,
-        "dialogue_forward": 2330,
-        "mixed": 2320,
-        "sparse_reconsolidation": 1020
+        "action_or_event_dense": 3491,
+        "dialogue_forward": 2550,
+        "mixed": 2645,
+        "sparse_reconsolidation": 1070
       },
       "mode_percent": {
-        "action_or_event_dense": 37.29,
-        "dialogue_forward": 25.77,
-        "mixed": 25.66,
-        "sparse_reconsolidation": 11.28
+        "action_or_event_dense": 35.78,
+        "dialogue_forward": 26.14,
+        "mixed": 27.11,
+        "sparse_reconsolidation": 10.97
       }
     },
     "Lovelle drama": {
@@ -27510,16 +27928,16 @@
         "Y3gjfUSTNHE"
       ],
       "mode_seconds": {
-        "action_or_event_dense": 854,
-        "sparse_reconsolidation": 1117,
-        "mixed": 3210,
-        "dialogue_forward": 2180
+        "action_or_event_dense": 1214,
+        "sparse_reconsolidation": 1227,
+        "mixed": 3730,
+        "dialogue_forward": 2640
       },
       "mode_percent": {
-        "action_or_event_dense": 11.6,
-        "sparse_reconsolidation": 15.17,
-        "mixed": 43.61,
-        "dialogue_forward": 29.62
+        "action_or_event_dense": 13.78,
+        "sparse_reconsolidation": 13.93,
+        "mixed": 42.33,
+        "dialogue_forward": 29.96
       }
     },
     "PrimeFate": {
@@ -27622,8 +28040,18 @@
         "6JGkPoF7gKE",
         "Fmc1I4MhL5U"
       ],
-      "mode_seconds": {},
-      "mode_percent": {}
+      "mode_seconds": {
+        "action_or_event_dense": 1740,
+        "sparse_reconsolidation": 562,
+        "dialogue_forward": 290,
+        "mixed": 730
+      },
+      "mode_percent": {
+        "action_or_event_dense": 52.38,
+        "sparse_reconsolidation": 16.92,
+        "dialogue_forward": 8.73,
+        "mixed": 21.97
+      }
     },
     "CrushLoop Drama": {
       "video_count": 2,
@@ -27908,16 +28336,16 @@
         "Rz9_zx_7r-s"
       ],
       "mode_seconds": {
-        "dialogue_forward": 610,
-        "mixed": 770,
-        "action_or_event_dense": 678,
-        "sparse_reconsolidation": 230
+        "sparse_reconsolidation": 480,
+        "action_or_event_dense": 927,
+        "mixed": 1150,
+        "dialogue_forward": 730
       },
       "mode_percent": {
-        "dialogue_forward": 26.66,
-        "mixed": 33.65,
-        "action_or_event_dense": 29.63,
-        "sparse_reconsolidation": 10.05
+        "sparse_reconsolidation": 14.6,
+        "action_or_event_dense": 28.2,
+        "mixed": 34.99,
+        "dialogue_forward": 22.21
       }
     },
     "Moon Outlaw": {
@@ -27949,16 +28377,16 @@
         "XlqFh7ejQEU"
       ],
       "mode_seconds": {
-        "dialogue_forward": 350,
-        "mixed": 690,
-        "action_or_event_dense": 806,
-        "sparse_reconsolidation": 350
+        "sparse_reconsolidation": 1075,
+        "action_or_event_dense": 2455,
+        "mixed": 2850,
+        "dialogue_forward": 1930
       },
       "mode_percent": {
-        "dialogue_forward": 15.94,
-        "mixed": 31.42,
-        "action_or_event_dense": 36.7,
-        "sparse_reconsolidation": 15.94
+        "sparse_reconsolidation": 12.94,
+        "action_or_event_dense": 29.54,
+        "mixed": 34.3,
+        "dialogue_forward": 23.23
       }
     },
     "AI SweetDrama": {
@@ -28362,16 +28790,16 @@
         "wn4WwhxTebE"
       ],
       "mode_seconds": {
-        "action_or_event_dense": 731,
-        "sparse_reconsolidation": 300,
-        "mixed": 762,
-        "dialogue_forward": 680
+        "action_or_event_dense": 1228,
+        "sparse_reconsolidation": 450,
+        "mixed": 1012,
+        "dialogue_forward": 810
       },
       "mode_percent": {
-        "action_or_event_dense": 29.56,
-        "sparse_reconsolidation": 12.13,
-        "mixed": 30.81,
-        "dialogue_forward": 27.5
+        "action_or_event_dense": 35.09,
+        "sparse_reconsolidation": 12.86,
+        "mixed": 28.91,
+        "dialogue_forward": 23.14
       }
     },
     "Library of Premium Short-Form Dramas": {
@@ -28556,8 +28984,18 @@
         "NHc0KVHtfQo",
         "nXgxtduBGUc"
       ],
-      "mode_seconds": {},
-      "mode_percent": {}
+      "mode_seconds": {
+        "sparse_reconsolidation": 253,
+        "mixed": 630,
+        "action_or_event_dense": 535,
+        "dialogue_forward": 370
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 14.15,
+        "mixed": 35.23,
+        "action_or_event_dense": 29.92,
+        "dialogue_forward": 20.69
+      }
     },
     "VistaVerse Drama": {
       "video_count": 2,

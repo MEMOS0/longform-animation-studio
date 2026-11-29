@@ -20,12 +20,452 @@
   "shot_length_p90_seconds": 76.19999999999999,
   "visual_motion_mean": 0.12975470298715966,
   "visual_brightness_mean": 0.3207954237144955,
-  "dialogue_cues": 0,
+  "dialogue_cues": 25,
   "narrative_markers": {
     "first_conflict_language": null,
     "first_power_or_identity_language": null,
-    "first_care_or_belonging_language": null,
-    "dialogue_words_per_minute": [],
-    "cue_count": 0
-  }
+    "first_care_or_belonging_language": {
+      "time": 502.24,
+      "text": "Just enough for tonight. We save the rest."
+    },
+    "dialogue_words_per_minute": [
+      14,
+      31,
+      22,
+      8,
+      1,
+      8,
+      33,
+      8,
+      8,
+      14,
+      15,
+      27,
+      13,
+      9,
+      9
+    ],
+    "cue_count": 25
+  },
+  "terminal_static_segment": {
+    "start_seconds": 889,
+    "duration_seconds": 16,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 905,
+    "trailing_dialogue_cues": 1,
+    "trailing_dialogue_words": 4,
+    "mean_histogram_diff": 0.09410510541022708,
+    "p90_histogram_diff": 0.22789352323476286,
+    "brightness_range": 0.09388566017150879,
+    "edge_density_range": 0.049889929592609406,
+    "colorfulness_range": 0.05605274438858032,
+    "dialogue_evidence_available": true
+  },
+  "sound_arc": {
+    "available": true,
+    "dialogue_evidence_available": true,
+    "window_count": 91,
+    "mode_seconds": {
+      "sparse_reconsolidation": 150,
+      "action_or_event_dense": 195,
+      "mixed": 280,
+      "dialogue_forward": 280
+    },
+    "segments": [
+      {
+        "start": 40,
+        "end": 70,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 11.333,
+        "mean_rms": 0.03889,
+        "mean_onsets_per_second": 4.8,
+        "mean_silence_ratio": 0.0405
+      },
+      {
+        "start": 80,
+        "end": 100,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 11.0,
+        "mean_rms": 0.05536,
+        "mean_onsets_per_second": 4.6,
+        "mean_silence_ratio": 0.0399
+      },
+      {
+        "start": 110,
+        "end": 130,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 12.0,
+        "mean_rms": 0.02927,
+        "mean_onsets_per_second": 6.2,
+        "mean_silence_ratio": 0.1006
+      },
+      {
+        "start": 140,
+        "end": 170,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 14.667,
+        "mean_rms": 0.03314,
+        "mean_onsets_per_second": 5.967,
+        "mean_silence_ratio": 0.2087
+      },
+      {
+        "start": 180,
+        "end": 200,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.03853,
+        "mean_onsets_per_second": 6.3,
+        "mean_silence_ratio": 0.1534
+      },
+      {
+        "start": 200,
+        "end": 230,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 7.333,
+        "mean_rms": 0.03362,
+        "mean_onsets_per_second": 5.733,
+        "mean_silence_ratio": 0.0788
+      },
+      {
+        "start": 230,
+        "end": 270,
+        "duration_seconds": 40,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.75,
+        "mean_rms": 0.03636,
+        "mean_onsets_per_second": 5.55,
+        "mean_silence_ratio": 0.0815
+      },
+      {
+        "start": 270,
+        "end": 290,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.02569,
+        "mean_onsets_per_second": 4.0,
+        "mean_silence_ratio": 0.0559
+      },
+      {
+        "start": 290,
+        "end": 310,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.03934,
+        "mean_onsets_per_second": 6.2,
+        "mean_silence_ratio": 0.0
+      },
+      {
+        "start": 350,
+        "end": 370,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 3.0,
+        "mean_rms": 0.04665,
+        "mean_onsets_per_second": 4.6,
+        "mean_silence_ratio": 0.0399
+      },
+      {
+        "start": 370,
+        "end": 390,
+        "duration_seconds": 20,
+        "mode": "mixed",
+        "mean_dialogue_words": 27.5,
+        "mean_rms": 0.07929,
+        "mean_onsets_per_second": 6.05,
+        "mean_silence_ratio": 0.1901
+      },
+      {
+        "start": 390,
+        "end": 420,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 8.0,
+        "mean_rms": 0.03201,
+        "mean_onsets_per_second": 6.567,
+        "mean_silence_ratio": 0.1427
+      },
+      {
+        "start": 420,
+        "end": 440,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.02755,
+        "mean_onsets_per_second": 4.45,
+        "mean_silence_ratio": 0.2204
+      },
+      {
+        "start": 450,
+        "end": 470,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 8.0,
+        "mean_rms": 0.02062,
+        "mean_onsets_per_second": 5.7,
+        "mean_silence_ratio": 0.377
+      },
+      {
+        "start": 500,
+        "end": 530,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 8.0,
+        "mean_rms": 0.02986,
+        "mean_onsets_per_second": 4.5,
+        "mean_silence_ratio": 0.0873
+      },
+      {
+        "start": 530,
+        "end": 550,
+        "duration_seconds": 20,
+        "mode": "action_or_event_dense",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.03456,
+        "mean_onsets_per_second": 5.15,
+        "mean_silence_ratio": 0.0224
+      },
+      {
+        "start": 570,
+        "end": 590,
+        "duration_seconds": 20,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 12.0,
+        "mean_rms": 0.03097,
+        "mean_onsets_per_second": 3.75,
+        "mean_silence_ratio": 0.0847
+      },
+      {
+        "start": 590,
+        "end": 620,
+        "duration_seconds": 30,
+        "mode": "mixed",
+        "mean_dialogue_words": 5.0,
+        "mean_rms": 0.04509,
+        "mean_onsets_per_second": 4.3,
+        "mean_silence_ratio": 0.0064
+      },
+      {
+        "start": 630,
+        "end": 670,
+        "duration_seconds": 40,
+        "mode": "mixed",
+        "mean_dialogue_words": 11.0,
+        "mean_rms": 0.05488,
+        "mean_onsets_per_second": 4.325,
+        "mean_silence_ratio": 0.012
+      },
+      {
+        "start": 690,
+        "end": 720,
+        "duration_seconds": 30,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 13.0,
+        "mean_rms": 0.01985,
+        "mean_onsets_per_second": 4.9,
+        "mean_silence_ratio": 0.4569
+      },
+      {
+        "start": 720,
+        "end": 740,
+        "duration_seconds": 20,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 0.0,
+        "mean_rms": 0.01462,
+        "mean_onsets_per_second": 3.8,
+        "mean_silence_ratio": 0.5575
+      },
+      {
+        "start": 740,
+        "end": 780,
+        "duration_seconds": 40,
+        "mode": "dialogue_forward",
+        "mean_dialogue_words": 10.0,
+        "mean_rms": 0.0214,
+        "mean_onsets_per_second": 4.375,
+        "mean_silence_ratio": 0.3714
+      },
+      {
+        "start": 780,
+        "end": 820,
+        "duration_seconds": 40,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 3.0,
+        "mean_rms": 0.0191,
+        "mean_onsets_per_second": 4.55,
+        "mean_silence_ratio": 0.373
+      },
+      {
+        "start": 830,
+        "end": 860,
+        "duration_seconds": 30,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 5.0,
+        "mean_rms": 0.01551,
+        "mean_onsets_per_second": 3.4,
+        "mean_silence_ratio": 0.4824
+      },
+      {
+        "start": 870,
+        "end": 900,
+        "duration_seconds": 30,
+        "mode": "sparse_reconsolidation",
+        "mean_dialogue_words": 4.0,
+        "mean_rms": 0.01391,
+        "mean_onsets_per_second": 6.467,
+        "mean_silence_ratio": 0.606
+      }
+    ],
+    "onset_peaks": [
+      {
+        "start": 70,
+        "end": 80,
+        "rms_mean": 0.03447,
+        "onsets_per_second": 8.4,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 10,
+        "dialogue_excerpt": "Tonight, that boat will have to go into the water."
+      },
+      {
+        "start": 290,
+        "end": 300,
+        "rms_mean": 0.04174,
+        "onsets_per_second": 8.1,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 190,
+        "end": 200,
+        "rms_mean": 0.0275,
+        "onsets_per_second": 7.9,
+        "silence_ratio": 0.3067,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 880,
+        "end": 890,
+        "rms_mean": 0.01456,
+        "onsets_per_second": 7.9,
+        "silence_ratio": 0.4537,
+        "dialogue_word_count": 4,
+        "dialogue_excerpt": "Gold like the sun."
+      },
+      {
+        "start": 900,
+        "end": 905,
+        "rms_mean": 0.00919,
+        "onsets_per_second": 7.689,
+        "silence_ratio": 0.8344,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      }
+    ],
+    "loudness_peaks": [
+      {
+        "start": 370,
+        "end": 380,
+        "rms_mean": 0.11773,
+        "onsets_per_second": 4.8,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 25,
+        "dialogue_excerpt": "Oh, oh, oh. And emergency services are reporting widespread outages across the region due to the severe weather conditions so residents are advised to wet."
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "rms_mean": 0.07162,
+        "onsets_per_second": 5.9,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 10,
+        "dialogue_excerpt": "Tonight, that boat will have to go into the water."
+      },
+      {
+        "start": 660,
+        "end": 670,
+        "rms_mean": 0.06643,
+        "onsets_per_second": 2.1,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 17,
+        "dialogue_excerpt": "Choose the tatami. Mats can be made again. Sleep now, little ones. The storm is tired too."
+      },
+      {
+        "start": 630,
+        "end": 640,
+        "rms_mean": 0.06458,
+        "onsets_per_second": 3.8,
+        "silence_ratio": 0.0479,
+        "dialogue_word_count": 11,
+        "dialogue_excerpt": "I've got you. Choose the tatami. Mats can be made again."
+      },
+      {
+        "start": 220,
+        "end": 230,
+        "rms_mean": 0.05472,
+        "onsets_per_second": 4.2,
+        "silence_ratio": 0.2204,
+        "dialogue_word_count": 8,
+        "dialogue_excerpt": "I've climbed these stairs for 50 years dear. Hello."
+      }
+    ],
+    "quiet_dense_dialogue": [
+      {
+        "start": 690,
+        "end": 700,
+        "rms_mean": 0.01383,
+        "onsets_per_second": 4.5,
+        "silence_ratio": 0.7029,
+        "dialogue_word_count": 19,
+        "dialogue_excerpt": "Sleep now, little ones. The storm is tired too. Let me come, father. Fish gather at the southwest culvert."
+      },
+      {
+        "start": 760,
+        "end": 770,
+        "rms_mean": 0.01509,
+        "onsets_per_second": 4.9,
+        "silence_ratio": 0.7827,
+        "dialogue_word_count": 9,
+        "dialogue_excerpt": "Stay seated. Slowly, Taro. Let him tire himself out."
+      },
+      {
+        "start": 710,
+        "end": 720,
+        "rms_mean": 0.01641,
+        "onsets_per_second": 4.9,
+        "silence_ratio": 0.2332,
+        "dialogue_word_count": 10,
+        "dialogue_excerpt": "Let me come, father. Fish gather at the southwest culvert."
+      },
+      {
+        "start": 670,
+        "end": 680,
+        "rms_mean": 0.01707,
+        "onsets_per_second": 5.3,
+        "silence_ratio": 0.4249,
+        "dialogue_word_count": 9,
+        "dialogue_excerpt": "Sleep now, little ones. The storm is tired too."
+      },
+      {
+        "start": 460,
+        "end": 470,
+        "rms_mean": 0.01714,
+        "onsets_per_second": 5.9,
+        "silence_ratio": 0.3834,
+        "dialogue_word_count": 8,
+        "dialogue_excerpt": "It's okay, Kuma. I'm right here. Come on."
+      }
+    ],
+    "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  },
+  "machine_transcript_cues": 25,
+  "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim"
 }
