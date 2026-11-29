@@ -9542,3 +9542,21 @@ def test_production_evaluation_includes_validator_triage():
     assert triage['validator_count']==json.load(open('data/processed/validator_index.json',encoding='utf8'))['validator_count']
     assert triage['evaluated_count']==triage['validator_count']
     assert triage['attention_count'] < triage['applicable_count']
+
+
+
+def test_knowledge_search_returns_line_cited_doctrine_results():
+    from tools.search_knowledge import search
+    dialogue=search('dialogue power turn witness objection',limit=4)
+    assert dialogue and dialogue[0]['file'].endswith('professional-dialogue-power-turn-doctrine.md')
+    assert dialogue[0]['line_start'] < dialogue[0]['line_end']
+    assert 'witness objection' in dialogue[0]['snippet']
+    creature=search('creature care civic power release',limit=4)
+    assert any(row['file'].endswith('fatebound-dragon-care-hit-hit-low-comparison.md') for row in creature)
+    assert all(row['file'].endswith('production-validator-index.md') is False for row in creature)
+
+
+def test_knowledge_search_can_include_generated_validator_index():
+    from tools.search_knowledge import search
+    rows=search('creature civic reciprocity',limit=8,include_index=True)
+    assert any(row['file'].endswith('production-validator-index.md') for row in rows)

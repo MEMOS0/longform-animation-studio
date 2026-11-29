@@ -1054,7 +1054,7 @@ Do not accept generated dialogue scaffolds that reuse the same scene rhythm, par
 
 ## Validator navigation
 
-Before writing or evaluating a premise, consult `knowledge/craft/production-validator-index.md` and `data/processed/validator_index.json`. Choose the one or few mechanism-specific validators that actually apply; these are creative warning systems, not performance predictors. Do not stack every gate onto every story. After `evaluate-project`, read `validator_triage` first: applicable warnings are the revision queue, non-applicable validators are context noise, and passing validators are not audience-response predictions. After research adds a doctrine, wire the validator into `studio/production.py`, regenerate the index with `python tools/build_validator_index.py`, and keep the evidence report linked in the skill.
+Before writing or evaluating a premise, use `python tools/search_knowledge.py "mechanism or craft question" --limit 8` to locate line-cited doctrine, then consult `knowledge/craft/production-validator-index.md` and `data/processed/validator_index.json`. Choose the one or few mechanism-specific validators that actually apply; these are creative warning systems, not performance predictors. Do not stack every gate onto every story. After `evaluate-project`, read `validator_triage` first: applicable warnings are the revision queue, non-applicable validators are context noise, and passing validators are not audience-response predictions. After research adds a doctrine, wire the validator into `studio/production.py`, regenerate the index with `python tools/build_validator_index.py`, and keep the evidence report linked in the skill.
 
 ## Incapacitated-Awareness and Inner-Audition Intimacy Doctrine
 

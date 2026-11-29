@@ -14,8 +14,9 @@ Read this first if you are an AI agent asked to research, plan, write, direct, o
 4. Read `knowledge/craft/story-retention-direction-sound.md` before screenplay, directing, sound, lighting, or edit work.
 5. Read `knowledge/craft/professional-dialogue-power-turn-doctrine.md` before dialogue work.
 6. Read the relevant market report in `knowledge/market/` before borrowing a mechanism. Compare hit/medium/low inside the same channel before cross-channel generalization.
-7. Read `data/processed/fresh-breakout-dedupe-report.md` before choosing a “new” breakout candidate; inventory mention is not analysis coverage.
-8. Read `knowledge/production/ai-provider-inventory.md` before assuming any generation provider works or is licensed for the intended use.
+7. Use `python tools/search_knowledge.py "mechanism or craft question" --limit 8` when you do not know which report or doctrine applies; open the line-cited files instead of trusting the snippet alone.
+8. Read `data/processed/fresh-breakout-dedupe-report.md` before choosing a “new” breakout candidate; inventory mention is not analysis coverage.
+9. Read `knowledge/production/ai-provider-inventory.md` before assuming any generation provider works or is licensed for the intended use.
 
 ## Non-negotiables
 
