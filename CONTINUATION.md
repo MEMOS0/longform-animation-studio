@@ -80,3 +80,11 @@ The 11-video missing-dialogue transcription batch completed successfully. All 24
 ## Uncommitted scan state
 
 `data/processed/recent_breakout_candidates.json` and `knowledge/market/recent-breakout-candidates.md` remain locally modified from a scan refresh. They are not yet committed because dedupe is incomplete.
+
+## Rotation checkpoint 2026-11-29 02:45 UTC
+
+Latest pushed review-fix commit: `df96200503973a25738df0a86f2a18fcf187f4a4`; tests 744 passed. Devin Review findings on repeated rejected transcription, Chinese tokenization, and repeated interjections were fixed, triaged resolved, and triage ended. A new review is running.
+
+IMPORTANT unfinished local work: Prime Movie Studio analysis is partially written in `knowledge/market/prime-movie-anonymous-care-economic-dignity-comparison.md`, but the shell heredoc failed and the report is currently truncated/malformed near the hospital-film romance section. Do not trust/commit it as final. Full evidence is already downloaded/analyzed in `evidence/media/rm8C0KsAG8o` and `evidence/media/5ueSuCd0b-o`; thumbnails/channel inventory are committed. Rebuild the report cleanly from the analysis in the prior conversation/summary, then commit evidence files (excluding audio wav), skill integration, and continuation update.
+
+Uncommitted scan files remain modified. Prime media evidence is uncommitted. Latest sound index includes 247 videos.
