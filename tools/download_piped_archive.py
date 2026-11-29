@@ -16,8 +16,25 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 API = "https://maxtube-api.lawrie.co.nz"
+API_FALLBACKS = [
+    API,
+    "https://pipedapi.kavin.rocks",
+    "https://pipedapi.adminforge.de",
+    "https://pipedapi.ducks.party",
+    "https://api.piped.private.coffee",
+    "https://pipedapi.orangenet.cc",
+]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131 Safari/537.36"
 ALLOWED_MEDIA_HOSTS = {"maxtube-proxy.lawrie.co.nz", "www.youtube.com"}
+TRUSTED_MEDIA_SUFFIXES = {
+    "googlevideo.com",
+    "lawrie.co.nz",
+    "kavin.rocks",
+    "adminforge.de",
+    "ducks.party",
+    "private.coffee",
+    "orangenet.cc",
+}
 
 
 def safe_filename_component(value: str, fallback: str = "unknown") -> str:
@@ -28,7 +45,8 @@ def safe_filename_component(value: str, fallback: str = "unknown") -> str:
 def validate_media_url(url: str) -> str:
     parsed = urlparse(url)
     host = (parsed.hostname or "").lower()
-    allowed = host in ALLOWED_MEDIA_HOSTS or host.endswith(".googlevideo.com")
+    trusted_suffix = any(host == suffix or host.endswith("." + suffix) for suffix in TRUSTED_MEDIA_SUFFIXES)
+    allowed = host in ALLOWED_MEDIA_HOSTS or trusted_suffix
     if parsed.scheme != "https" or parsed.username or parsed.password or not allowed:
         raise ValueError(f"untrusted media URL host: {host or '<missing>'}")
     return url
@@ -111,15 +129,26 @@ def download_ranged(url: str, target: Path, content_length: int, workers: int = 
     return target
 
 
-def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = False) -> dict:
+def fetch_one(video_id: str, media_dir: Path, raw_dir: Path, skip_media: bool = False, api_bases: list[str] | None = None) -> dict:
     video_id = safe_filename_component(video_id)
     raw_dir.mkdir(parents=True, exist_ok=True)
     media_dir.mkdir(parents=True, exist_ok=True)
     meta_path = raw_dir / f"{video_id}.piped.json"
+    data = None
+    api_used = ""
+    errors = []
+    for api_base in (api_bases or [API]):
+        try:
+            data = get_json(f"{api_base.rstrip('/')}/streams/{video_id}", timeout=12)
+            api_used = api_base.rstrip('/')
+            break
+        except Exception as exc:
+            errors.append(f"{api_base}: {exc!r}")
+    if data is None:
+        return {"video_id": video_id, "ok": False, "error": "; ".join(errors)}
     try:
-        data = get_json(f"{API}/streams/{video_id}")
         meta_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-        result = {"video_id": video_id, "ok": True, "metadata_path": str(meta_path), "duration": data.get("duration"), "views": data.get("views")}
+        result = {"video_id": video_id, "ok": True, "metadata_path": str(meta_path), "duration": data.get("duration"), "views": data.get("views"), "api_base": api_used}
 
         subtitles = data.get("subtitles") or []
         if subtitles:
@@ -189,12 +218,14 @@ def main() -> None:
     parser.add_argument("--raw-dir", default="data/raw/piped")
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--skip-media", action="store_true")
+    parser.add_argument("--apis", default="", help="Comma-separated Piped API bases; defaults to the documented fallback list")
     args = parser.parse_args()
     ids = read_ids(args)
+    api_bases = [item.strip().rstrip("/") for item in args.apis.split(",") if item.strip()] or API_FALLBACKS
     output = Path(args.raw_dir) / "download_results.jsonl"
     output.parent.mkdir(parents=True, exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futures = [pool.submit(fetch_one, video_id, Path(args.media_dir), Path(args.raw_dir), args.skip_media) for video_id in ids]
+        futures = [pool.submit(fetch_one, video_id, Path(args.media_dir), Path(args.raw_dir), args.skip_media, api_bases) for video_id in ids]
         with output.open("w", encoding="utf-8") as handle:
             for future in concurrent.futures.as_completed(futures):
                 result = future.result()

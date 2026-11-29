@@ -9560,3 +9560,31 @@ def test_knowledge_search_can_include_generated_validator_index():
     from tools.search_knowledge import search
     rows=search('creature civic reciprocity',limit=8,include_index=True)
     assert any(row['file'].endswith('production-validator-index.md') for row in rows)
+
+
+
+def test_piped_archive_metadata_falls_back_between_instances(tmp_path, monkeypatch):
+    import tools.download_piped_archive as dl
+    calls=[]
+    def fake_get(url, timeout=45):
+        calls.append(url)
+        if 'first.invalid' in url:
+            raise OSError('down')
+        return {'duration':12,'views':3,'subtitles':[],'videoStreams':[]}
+    monkeypatch.setattr(dl,'get_json',fake_get)
+    out=dl.fetch_one('vid',tmp_path/'media',tmp_path/'raw',skip_media=True,api_bases=['https://first.invalid','https://second.invalid'])
+    assert out['ok'] is True
+    assert out['api_base']=='https://second.invalid'
+    assert calls==['https://first.invalid/streams/vid','https://second.invalid/streams/vid']
+
+
+def test_piped_archive_media_host_validation_is_bounded_to_documented_instances():
+    import tools.download_piped_archive as dl
+    assert dl.validate_media_url('https://pipedproxy.adminforge.de/videoplayback?id=x').startswith('https://')
+    assert dl.validate_media_url('https://rr1---sn-example.googlevideo.com/videoplayback?id=x').startswith('https://')
+    for bad in ['http://pipedproxy.adminforge.de/videoplayback','https://evil.example/videoplayback','https://user:pass@pipedproxy.adminforge.de/videoplayback']:
+        try:
+            dl.validate_media_url(bad)
+            raise AssertionError('untrusted URL accepted: '+bad)
+        except ValueError:
+            pass
