@@ -166,7 +166,8 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "reference_categories_to_study": ["romantic_family_betrayal", "localized_family_melodrama"],
         })
     premise_text = " ".join(str(value or "") for value in (title, genre, promise, wound, logline)).lower()
-    if any(k in premise_text for k in ("horror", "dark secret", "haunted", "pursuer", "hunted mermaid")):
+    creature_mystery_anchor = bool(creature) or any(k in premise_text for k in ("mermaid", "dragon", "werewolf", "wolf", "monster", "beast", "creature"))
+    if creature_mystery_anchor and any(k in premise_text for k in ("horror", "dark secret", "haunted", "pursuer", "hunted")):
         concepts.append({
             "concept_id": "creature_secret_pursuer_mystery",
             "category": "creature_power_bond",

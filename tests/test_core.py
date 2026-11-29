@@ -9766,3 +9766,18 @@ def test_thumbnail_critique_flags_coercive_grip_and_body_shame():
     out=critique_concept({'composition':'a possessive hand on her neck holds the fat wife in place','emotion':'desire','palette':'warm contrast','text_direction':'Fat Wife comeback'})
     assert any('coercion' in r for r in out['risks'])
     assert any('body-shaming' in r for r in out['risks'])
+
+
+
+def test_sound_drop_detection_distinguishes_static_silence_transition_and_relational_restore():
+    from studio.sound_music_arc_integrity import has_dynamic_drop, has_relational_reframe
+    assert not has_dynamic_drop('the room stays silent throughout')
+    assert has_dynamic_drop('machine noise falls away into close breathing')
+    assert has_relational_reframe("the silence reveals him restoring a family member's place at the table")
+    assert not has_relational_reframe('the generator restores power')
+
+
+def test_grounded_dark_secret_does_not_generate_creature_thumbnail():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'A Dark Secret at Dinner','genre':'grounded family drama','emotional_promise':'family secret exposed','logline':'a mother hides a family secret'})
+    assert not any(c['concept_id']=='creature_secret_pursuer_mystery' for c in concepts)

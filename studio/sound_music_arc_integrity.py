@@ -15,7 +15,20 @@ from .sound_envelope_planning import classify_scene_sound_mode
 
 VULNERABLE_AUDIBILITY_TERMS = re.compile(r"breath|cry|infant|child|creature|whimper|voice|cloth|contact|heartbeat|footstep|object|proof|water|fabric", re.I)
 RELATIONAL_REFRAME_TERMS = re.compile(r"recognition|care|belonging|cost|contact|home|communal|community|consent|bond|relational|grief|mercy|protection", re.I)
-DYNAMIC_DROP_TERMS = re.compile(r"drop|thin|silence|silent|pause|hush|near-silent|withdraws|negative space", re.I)
+DYNAMIC_DROP_PATTERNS = [
+    re.compile(r"\b(?:noise|music|crowd|machinery|score|sound|clatter|laughter)\s+(?:drops?|falls? away|recedes?|withdraws|thins?)\b", re.I),
+    re.compile(r"\b(?:drops?|falls?|recedes?|withdraws|thins?)\s+(?:into|to|toward)\s+(?:close|quiet|silence|hush|room tone|breath)", re.I),
+    re.compile(r"\b(?:near-silent|held silence|decisive silence|negative space|public noise drops|music withdraws|falls away)\b", re.I),
+]
+RELATIONAL_RESTORATION_TERMS = re.compile(r"restor\w+[^.]{0,60}\b(?:family|kin|mother|father|child|sibling|place at the table|seat at the table|bond|trust|dignity|belonging)\b", re.I)
+
+
+def has_dynamic_drop(text: str) -> bool:
+    return any(pattern.search(text) for pattern in DYNAMIC_DROP_PATTERNS)
+
+
+def has_relational_reframe(text: str) -> bool:
+    return bool(RELATIONAL_REFRAME_TERMS.search(text) or RELATIONAL_RESTORATION_TERMS.search(text))
 QUIET_RESOLUTION_TERMS = re.compile(r"breath|contact|home|communal|community|environmental|air|consent|recognition|free|return|open|shared|room tone|quiet|silence|sparse", re.I)
 ACTION_SILENCE_TERMS = re.compile(r"silence|pause|click|breath|held|drop|thin|negative space|withhold|quiet", re.I)
 GENERIC_MUSIC_TERMS = re.compile(r"constant music|music wallpaper|generic epic|uplifting throughout|heroic score throughout|triumphant music throughout", re.I)
@@ -87,9 +100,9 @@ def evaluate_sound_music_arc(premise: dict[str, Any], scenes: list[dict[str, Any
         "sonic_subject_is_explicit_for_every_scene": all(row["sonic_subject"] for row in rows),
         "vulnerable_sound_is_named_beneath_pressure": all(VULNERABLE_AUDIBILITY_TERMS.search(row["sonic_subject"] + chr(10) + row["vulnerable_audibility"] + chr(10) + row["silence"]) for row in rows),
         "dynamic_drops_reframe_relation_not_only_procedure": all(
-            RELATIONAL_REFRAME_TERMS.search(row["post_dynamic_drop_reframe"] + chr(10) + row["music"] + chr(10) + row["silence"])
+            has_relational_reframe(row["post_dynamic_drop_reframe"] + chr(10) + row["music"] + chr(10) + row["silence"])
             for row in rows
-            if DYNAMIC_DROP_TERMS.search(row["music"] + chr(10) + row["silence"])
+            if has_dynamic_drop(row["music"] + chr(10) + row["silence"])
         ),
         "motif_recurs_and_transforms_in_the_ending": bool(motif_values) and motif_recurs and motif_transforms,
     }
