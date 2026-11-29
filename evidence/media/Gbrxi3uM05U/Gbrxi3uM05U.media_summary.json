@@ -1,0 +1,88 @@
+{
+  "video_id": "Gbrxi3uM05U",
+  "probe": {
+    "duration": 2537.615964,
+    "size": 117054582,
+    "width": 360,
+    "height": 640,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\Gbrxi3uM05U\\contact_sheets\\contact_000.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\Gbrxi3uM05U\\contact_sheets\\contact_001.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\Gbrxi3uM05U\\contact_sheets\\contact_002.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\Gbrxi3uM05U\\contact_sheets\\contact_003.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\Gbrxi3uM05U\\contact_sheets\\contact_004.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\Gbrxi3uM05U\\contact_sheets\\contact_005.jpg",
+    "C:\\Users\\Administrator\\repos\\longform-animation-studio\\evidence\\media\\Gbrxi3uM05U\\contact_sheets\\contact_006.jpg"
+  ],
+  "seconds_indexed": 2538,
+  "shot_count": 78,
+  "shot_length_mean_seconds": 32.53846153846154,
+  "shot_length_median_seconds": 15.0,
+  "shot_length_p90_seconds": 96.6,
+  "visual_motion_mean": 0.15743060713931858,
+  "visual_brightness_mean": 0.2728901137063486,
+  "dialogue_cues": 1122,
+  "narrative_markers": {
+    "first_conflict_language": {
+      "time": 98.47999999999999,
+      "text": "Your application's rejected."
+    },
+    "first_power_or_identity_language": {
+      "time": 37.24,
+      "text": "is Wall Street's god."
+    },
+    "first_care_or_belonging_language": {
+      "time": 117.47999999999999,
+      "text": "Your last name won't save you."
+    },
+    "dialogue_words_per_minute": [
+      107,
+      71,
+      153,
+      159,
+      123,
+      160,
+      127,
+      143,
+      158,
+      190,
+      134,
+      143,
+      165,
+      115,
+      153,
+      176,
+      170,
+      143,
+      154,
+      179,
+      156,
+      179,
+      171,
+      111,
+      119,
+      159,
+      162,
+      146,
+      106,
+      118,
+      140,
+      146,
+      159,
+      118,
+      165,
+      163,
+      125,
+      108,
+      170,
+      144,
+      150,
+      112,
+      40
+    ],
+    "cue_count": 1122
+  }
+}

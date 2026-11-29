@@ -7423,3 +7423,22 @@ def test_bed_sharing_safeguard_not_mistaken_for_coercion():
     arch={'opening_event':'The couple agrees to separate bedrooms and forbids forced bed sharing.'}
     out=ev(premise,arch,[])
     assert out['checks']['sexual_or_romantic_access_is_not_part_of_the_care_transaction'] is True
+
+
+def test_humble_labor_hidden_power_integrity_regressions():
+    from studio.humble_labor_hidden_power_integrity import evaluate_humble_labor_hidden_power_integrity as ev
+    premise={'logline':'A supposedly useless househusband who cooks and cares for his wife family is secretly an immortal master.'}
+    arch={'opening_event':'He cooks dinner, cleans, farms the fields, and cares for the family while they mock him as useless. He hides his power because of a vow.','ending_payoff':'After protecting the family, justice exposes the villains. He chooses dignified autonomy and ordinary home care rather than status.'}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['score_0_to_1']==1.0
+    weak=ev(premise,{'opening_event':'He is secretly powerful.','ending_payoff':'Everyone is amazed.'},[])
+    assert weak['checks']['reveal_creates_concrete_accountability_not_only_awe'] is False
+
+
+def test_thumbnail_concepts_include_humble_labor_power_reveal():
+    from studio.thumbnail_concepts import generate_concepts
+    concepts=generate_concepts({'title':'useless househusband immortal','genre':'modern family drama','emotional_promise':'hidden power reversal'})
+    concept=next(c for c in concepts if c['concept_id']=='humble_labor_power_reveal')
+    assert 'ordinary care labor' in concept['core_mechanic']
+    assert 'avoid crowd collage' in concept['composition']

@@ -912,3 +912,8 @@ Use for lost/undervalued heroines restored to powerful family/protective kin net
 ## Magical-child communal restoration doctrine
 
 For a vulnerable magical child entering a powerful family/organization, introduce personhood and jeopardy before utility. Make visible difference socially costly, use selective nonhuman communication, and direct magic toward concrete infrastructure such as food, water, ports, forests, illness, housing, or family business continuity. Preserve safety protocol/costs, let extraction villains target the magic source, and end with ecological-family continuity. Never reduce the child to pet, mascot, weapon, or owned asset. Preserve Lovelle `SIQAfUtHHB8` as an anti-overfit counterexample: low discovery can coexist with strong consent architecture and polished audiovisual craft.
+
+
+## Humble-labor hidden-power doctrine
+
+When a low-status worker, husband, cleaner, farmer, servant, or caregiver secretly holds mastery or power, dramatize concrete labor before revelation. The labor must feed, repair, protect, or sustain someone; other characters misread it as uselessness or low status. Reveal power through protection/moral boundary, constrain it by vow/cost/rule, convert exposure into concrete accountability, and end in chosen ordinary home or dignified autonomy rather than automatic coronation. Preserve HiddenCrown `Gbrxi3uM05U` as an anti-overfit counterexample: low discovery can coexist with polished, fast, dialogue-dense procedural craft.

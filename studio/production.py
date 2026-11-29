@@ -95,6 +95,7 @@ from .precognitive_child_kinship_integrity import evaluate_precognitive_child_ki
 from .elder_remittance_care_integrity import evaluate_elder_remittance_care_integrity
 from .folk_ecological_reciprocity_integrity import evaluate_folk_ecological_reciprocity_integrity
 from .magical_child_communal_restoration_integrity import evaluate_magical_child_communal_restoration_integrity
+from .humble_labor_hidden_power_integrity import evaluate_humble_labor_hidden_power_integrity
 from .education_theft_false_poverty_integrity import evaluate_education_theft_false_poverty_integrity
 from .funeral_fake_death_reversal_integrity import evaluate_funeral_fake_death_reversal_integrity
 from .supernatural_consent_rules_integrity import evaluate_supernatural_consent_rules_integrity
@@ -461,6 +462,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "elder_remittance_care_integrity": evaluate_elder_remittance_care_integrity(premise, architecture, scenes),
     "folk_ecological_reciprocity_integrity": evaluate_folk_ecological_reciprocity_integrity(premise, architecture, scenes),
     "magical_child_communal_restoration_integrity": evaluate_magical_child_communal_restoration_integrity(premise, architecture, scenes),
+    "humble_labor_hidden_power_integrity": evaluate_humble_labor_hidden_power_integrity(premise, architecture, scenes),
     "education_theft_false_poverty_integrity": evaluate_education_theft_false_poverty_integrity(premise, architecture, scenes),
     "funeral_fake_death_reversal_integrity": evaluate_funeral_fake_death_reversal_integrity(premise, architecture, scenes),
     "supernatural_consent_rules_integrity": evaluate_supernatural_consent_rules_integrity(premise, architecture, scenes),

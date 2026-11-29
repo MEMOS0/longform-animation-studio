@@ -272,6 +272,18 @@ def generate_concepts(premise: dict[str, Any], library: dict[str, list[dict[str,
             "mobile_test": "face expression and object meaning survive shrinkage",
             "reference_categories_to_study": ["general_emotional_drama"],
         })
+    if any(k in (promise + " " + title.lower() + " " + genre + " " + wound.lower()) for k in ("househusband", "farmer", "servant", "cook", "cleaner", "hidden power", "useless husband", "immortal")):
+        concepts.append({
+            "concept_id": "humble_labor_power_reveal",
+            "category": "romantic_family_betrayal",
+            "core_mechanic": "one underestimated service worker visibly contains mythic or martial power while remaining anchored to ordinary care labor",
+            "composition": "center one protagonist in labor clothing with one concrete tool or domestic object; let controlled energy, battlefield memory, or impossible action emerge from the body/object; place home, dependent, partner, or animal small but legible in the background; avoid crowd collage",
+            "emotion": "dignified restraint, quiet competence, and protective resolve rather than humiliation or empty power fantasy",
+            "palette": "earthly workaday base colors split against one supernatural or lightning accent; keep the protagonist silhouette clean",
+            "text_direction": "short useless-to-invincible or walked-away promise; avoid large multi-line typography that hides the central contrast",
+            "mobile_test": "at feed size, viewer can identify ordinary labor object, one central worker, and one impossible power cue without reading the title",
+            "reference_categories_to_study": ["romantic_family_betrayal", "general_emotional_drama"],
+        })
     for concept in concepts:
         concept["source_promise"] = promise
         concept["source_wound"] = wound
