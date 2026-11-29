@@ -1,3 +1,30 @@
+# Continuation checkpoint — post-rotation current
+
+Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
+Current PR: https://github.com/MEMOS0/longform-animation-studio/pull/9  
+Latest verified pushed commit: `119ddcf` — `Add character psychology behavior intelligence`  
+Latest verified tests: `828 passed`
+
+## Just completed after rotation
+
+1. **Cross-scene dialogue anti-template intelligence** — `dialogue_craft.py` now warns when scene rhythm, room-sound descriptions, or delivery/parentheticals repeat as templates across scenes. Creature-economic dialogue now varies rhythm, delivery, and acoustic layers by sequence function. Commit `1a14c19`.
+2. **Evidence-informed sound-envelope planning** — new `studio/sound_envelope_planning.py`; generated creature scenes now carry explicit `sound_design.mode_intent`; examples validate mixed/dialogue/sparse alternation. Commit `4b5d62c`.
+3. **Director-seed pacing intelligence** — storyboard seed grammar expanded to 20 beats with reaction/detail/proof/evidence coverage; pacing follows sound mode intent; new `studio/storyboard_pacing.py`; regenerated examples use 205 shots over 42 minutes, average about 12.3 seconds. Commit `7201209`.
+4. **Character-psychology behavior intelligence** — new `studio/character_psychology_integrity.py`; generated premises now include protagonist/antagonist/vulnerable-anchor psychology matrices; scenes carry mask pressure, misbelief test, defensive behavior, and change seed. Schemas synchronized. Commit `119ddcf`.
+
+## Important regression note
+
+While tightening `public_dignity_transgression_integrity`, Python regex `` was accidentally written as literal backspace through shell layers. This was repaired by replacing control byte `` with escaped `\b`; full tests now pass. When editing regex through nested shell/Python heredocs, inspect for control bytes.
+
+## Immediate next work
+
+1. Handle real Devin Review findings if a completed review notification arrives; current reviews often report `skipped` with no actionable findings.
+2. Continue deepening screenplay structure/minute-level intelligence. Candidate next system gap: emotional polarity/retention-loop validation across sequences, or dialogue subtext/listening-quality validation beyond template repetition.
+3. Retry Slay Drama zombie access later; Piped/YouTube still returns bot/500. Do not pretend those videos were watched.
+4. Fresh scan uncovered leads are mostly saturated; use `fresh-breakout-dedupe-report.md` carefully.
+
+---
+
 # Continuation checkpoint — 2026-11-29 current rotation
 
 Current branch: `devin/1795869000-drama-spotlight-exit-autonomy`  
