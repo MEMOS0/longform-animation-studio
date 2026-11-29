@@ -8308,3 +8308,26 @@ def test_incapacitated_validator_accepts_explicit_bodily_autonomy_condemnation()
     premise={'logline':'A wife considers using her comatose husband body to breed an heir. Her mentor calls her plan a violation of his bodily autonomy.','ending':'They decide together after recovery.'}
     out=ev(premise,{},[])
     assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+
+
+
+def test_artifact_resource_ecology_integrity():
+    from studio.artifact_resource_ecology_integrity import evaluate_artifact_resource_ecology_integrity as ev
+    good={'logline':'A mocked cultivator finds a black pot artifact that duplicates spirit herbs but cannot copy man-made pills.','rules':'Herb consumption is too high, so he studies alchemy, fails for half a year, learns refinement from a master, sells pills in a market with concrete spirit-stone prices, conceals wealth because robbery and murder are common, and faces sect resource politics.','ending':'When a suppressed senior offers spirit stones for protection, he refuses payment because purchased loyalty could be bought by a higher bidder; he promises to protect her and rescue the miners.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'A cultivator artifact copies everything and makes him omnipotent. He peeps at his master in the bath and it is treated as a funny romantic reward.','ending':'He wins.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['artifact_has_explicit_limits']
+    assert not out['checks']['sexual_coercion_is_not_comic_or_romantic_reward']
+    assert ev({'logline':'A dragon protects a village.'},{},[])['applies'] is False
+
+
+def test_vehicle_validator_ignores_cable_car_transformation_romance():
+    import json
+    from studio.vehicle_coevolution_survival_integrity import evaluate_vehicle_coevolution_survival_integrity as ev
+    premise=json.load(open('examples/generated_concepts/clockwork_orphan_bench_premise.json',encoding='utf8'))
+    assert ev(premise,{},[])['applies'] is False

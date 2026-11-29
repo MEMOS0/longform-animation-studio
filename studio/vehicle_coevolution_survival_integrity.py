@@ -25,7 +25,12 @@ def evaluate_vehicle_coevolution_survival_integrity(
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     vehicle = bool(re.search(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full))
-    progression = bool(re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|levels?|leveling|mobile fortress|vehicle symbiosis", full))
+    strong_progression = bool(re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|mobile fortress|vehicle symbiosis", full))
+    level_near_vehicle = any(
+        re.search(r"levels?|leveling", full[max(0, match.start() - 160): match.end() + 160])
+        for match in re.finditer(r"(?:vehicle|van|rv|motorcycle|bike|(?<!cable-)car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)", full)
+    )
+    progression = strong_progression or level_near_vehicle
     vehicle_progression = any(
         re.search(r"evolv\w*|synthesi[sz]\w*|upgrade\w*|module\w*|levels?|leveling|mobile fortress|vehicle symbiosis", full[max(0, match.start() - 240): match.end() + 240])
         for match in re.finditer(r"\b(?:vehicle|van|rv|motorcycle|bike|car|truck|mobile fortress|armored vehicle|skateboard|hoverboard)\b", full)
