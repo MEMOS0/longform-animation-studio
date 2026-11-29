@@ -9652,6 +9652,7 @@ def test_piped_ranged_chunk_cache_is_stream_specific(tmp_path, monkeypatch):
         start,end=[int(x) for x in req.headers['Range'].split('=')[1].split('-')]
         return Response(b'x'*(end-start+1))
     monkeypatch.setattr(dl.urllib.request,'urlopen',fake_urlopen)
+    monkeypatch.setattr(type(tmp_path),'rmdir',lambda self: None)
     target=tmp_path/'vid.mp4'
     dl.download_ranged('https://maxtube-proxy.lawrie.co.nz/videoplayback?one=1',target,5,workers=1,chunk_size=5)
     first=sorted(p.name for p in tmp_path.glob('vid.mp4.*.chunks'))
