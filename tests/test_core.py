@@ -9316,3 +9316,24 @@ def test_visual_sound_export_consistency_flags_dropped_lighting_and_audio():
     evaluation = evaluate_visual_sound_export_consistency([scene], boards, prompts)
     assert evaluation["score_0_to_1"] < 0.8
     assert evaluation["warnings"]
+
+
+def test_handoff_package_integrity_generated_examples_pass():
+    from studio.handoff_package_integrity import evaluate_handoff_package
+    rows = [
+        ("examples/generated_concepts", "clockwork_orphan_bench"),
+        ("examples/generated_creature_concepts", "salt_window_garden"),
+        ("examples/generated_survival_concepts", "brakelight_moth_depths"),
+        ("examples/generated_transformation_concepts", "paper_lantern_understudy"),
+    ]
+    for root, stem in rows:
+        evaluation = evaluate_handoff_package(root, stem)
+        assert evaluation["score_0_to_1"] >= 0.95, (stem, evaluation["warnings"])
+        assert evaluation["warnings"] == []
+
+
+def test_handoff_package_integrity_flags_incomplete_package(tmp_path):
+    from studio.handoff_package_integrity import evaluate_handoff_package
+    evaluation = evaluate_handoff_package(tmp_path, "missing_project")
+    assert evaluation["score_0_to_1"] < 0.4
+    assert "core handoff artifacts are missing" in evaluation["warnings"]

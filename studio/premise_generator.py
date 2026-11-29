@@ -387,5 +387,19 @@ def generate_and_write(output_dir: Path, count: int, target_minutes: float, arch
             (scenes_dir / f"{scene['scene_id']}.json").write_text(json.dumps(scene, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         screenplay_path = output_dir / f"{premise['premise_id']}_screenplay.md"
         write_screenplay(premise, scenes, screenplay_path)
-        rows.append({"premise_id": premise["premise_id"], "path": str(path), "evaluation_path": str(eval_path), "architecture_path": str(arch_path), "scenes_dir": str(scenes_dir), "screenplay_path": str(screenplay_path), "evaluation": evaluation})
+
+        # Cost-free planning artifacts are part of the handoff package. Generate
+        # exact director-seed boards and prompt manifests immediately, then write
+        # a full project evaluation rather than a premise-only preliminary gate.
+        from .storyboard_seed import write_seed_boards
+        from .storyboard_production import export_manifest
+        from .production import evaluate_project
+
+        storyboards_dir = output_dir / f"{premise['premise_id']}_storyboards"
+        write_seed_boards(scenes_dir, storyboards_dir)
+        prompts_dir = output_dir / f"{premise['premise_id']}_production_prompts"
+        export_manifest(storyboards_dir, prompts_dir, premise["premise_id"])
+        evaluation = evaluate_project(path, arch_path, scenes_dir, archive_rows, storyboards_dir)
+        eval_path.write_text(json.dumps(evaluation, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        rows.append({"premise_id": premise["premise_id"], "path": str(path), "evaluation_path": str(eval_path), "architecture_path": str(arch_path), "scenes_dir": str(scenes_dir), "screenplay_path": str(screenplay_path), "storyboards_dir": str(storyboards_dir), "production_prompts_dir": str(prompts_dir), "evaluation": evaluation})
     return {"count": len(rows), "premises": rows}

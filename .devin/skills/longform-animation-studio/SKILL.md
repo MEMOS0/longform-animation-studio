@@ -1175,3 +1175,7 @@ Use `screenplay_prose_integrity` before treating a generated screenplay as a wor
 ## Visual/Sound Export Consistency Rule
 
 Use `visual_sound_export_consistency` before prompt export. Lighting/color direction must survive scene→storyboard→prompt, dialogue shots need scene-specific room acoustics, and prompt audio must match the board exactly. Dropped lighting or generic dialogue sound is a production failure.
+
+## End-to-End Handoff Rule
+
+Use `python -m studio.cli audit-handoff --package-root <dir> --premise-id <id>` before handing any generated concept to another agent. Do not treat premise/scene files alone as production-ready. The package must align scenes, screenplays, storyboards, prompts, reference assets, evaluations, and no-paid-generation warnings.

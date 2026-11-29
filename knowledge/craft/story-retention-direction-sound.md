@@ -243,3 +243,7 @@ Production prompt manifests now convert continuity dependencies into usable refe
 ## Visual/sound export consistency integration (2026-11-29)
 
 Lighting/color direction and scene-specific room acoustics now propagate from scene packets into storyboards and production prompts. Dialogue shots cannot fall back to generic `dialogue first` sound when the screenplay defines concrete acoustic pressure. Machine gate: `visual_sound_export_consistency` / `studio/visual_sound_export_consistency.py`.
+
+## End-to-end handoff completeness integration (2026-11-29)
+
+A generated concept is not handoff-ready when it only has premise/scene files. `generate-premises` now emits the complete cost-free planning chain—premise, architecture, scene packets, annotated screenplay, exact director-seed storyboards, production prompt manifest, and full project evaluation. `audit-handoff` verifies artifact presence, scene/storyboard/prompt alignment, schema cleanliness, modern consistency gates, complete exact coverage, specific reference assets, screenplay coverage, and explicit no-paid-generation status. Machine gate: `studio/handoff_package_integrity.py`.
