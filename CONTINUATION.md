@@ -142,3 +142,9 @@ Next work:
 - Key doctrine: constrained artifact duplication is strongest when it converts abundance into labor/craft/knowledge/security problems, concrete market prices, faction competition, moral refusal of purchasable loyalty, and dependency inversion; sexual coercion/voyeurism is ethical drag, not reward.
 - Review round on `f4ce366` was triaged; fixes pushed through `d002fb9f409070a2328d70b523842c6d5282c38d`; newer review on that commit may arrive.
 - Next: run full tests, remove `audio_16k.wav`, force-add thumbnails/piped evidence, commit/push Grand integration, handle any new review findings, then continue uncovered fresh breakout dedupe (`YtY8xJvu3-k`, `j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`) only after grep/dedupe.
+
+## 2026-11-29 Dark Age Datacore queue checkpoint
+
+- After Grand Drama integration commit `8eb8cdec88676088ba4fa3690ea74fa861730994`, next selected fresh lead is `YtY8xJvu3-k` from Dark Age Datacore: “He Slept for 300 Years... Now the Last Giant Must Save Humanity,” ~334k views/7d, 42:39, unusual dormant-last-giant protector premise.
+- Channel inventory collected to `data/processed/dark_age_datacore_channel_inventory.json`: 17 videos. Channel-relative hit `SXzu-VMzSIc` 11M/51min; mid/high `zvWtPu0j7Hc` 3.8M/69min; low comparator candidates `DJTCxmEPxzs` 86k/32min or `UF2N38QVRNs` 109k/39min. Do not treat giant lead as covered until full audiovisual/channel-relative comparison is complete.
+- Next steps after rotation: download `YtY8xJvu3-k`, `SXzu-VMzSIc`, and one low comparator; collect thumbnails/subtitles; analyze package format/fingerprints/contact sheets/sound arcs; decide whether dormant-ancient-protector/time-displaced ecological guardianship is distinct from existing creature/protection doctrines before writing a validator.
