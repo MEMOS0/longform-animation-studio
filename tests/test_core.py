@@ -8804,3 +8804,20 @@ def test_wordless_answered_station_mystery_and_observed_escape_regressions():
     assert ev(answered,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
     observed={'logline':base,'ending':'The rescuers can see the hatchling escape.'}
     assert ev(observed,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_sea_and_creature_review_edge_cases_epilogue_force_negation_route():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as sev
+    taskforce={'logline':'A mermaid bride joins a naval task force to study the ocean.'}
+    assert not sev(taskforce,{},[])['applies']
+    explicit={'logline':'A sea god bride is coerced into the offering by her family for inheritance.'}
+    assert sev(explicit,{},[])['checks']['victim_names_or_shows_that_the_offering_is_involuntary']
+    epilogue={'logline':'A sea god bride is coerced into the offering for inheritance.','sequences':[{'event':'The behemoth alliance helps them win together.'},{'event':'Years later they share a quiet meal.'}]}
+    assert sev(epilogue['logline'] and {'logline':epilogue['logline']},{'sequences':epilogue['sequences']},[])['checks']['climax_is_won_through_coalition_or_reciprocal_trust']
+
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as wev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    unresolved={'logline':base,'ending':'They never find out who runs Station 9. Later they rescue the hatchling and reach sanctuary.'}
+    assert not wev(unresolved,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    blocked={'logline':base,'ending':'The rescuers can see the blocked escape route.'}
+    assert not wev(blocked,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']

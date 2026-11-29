@@ -25,7 +25,7 @@ def evaluate_sea_sacrifice_ecological_reciprocity_integrity(
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
     sea = bool(re.search(r"sea god|ocean|sea\b|mermaid|merman|deep sea|marine|siren|trident", full))
     sacrifice = bool(re.search(r"sacrific|offering|bride|thrown into|offered|volunteered to take|take her place", full))
-    coercion = bool(re.search(r"coerc\w*|forc(?:e|es|ed|ing)\w*|unwilling|not willingly|inheritance|betray|family.*sacrific|thrown|let me go|\bdie\b", full))
+    coercion = bool(re.search(r"coerc\w*|forced|forcing|forces?\s+(?:her|him|them|the\s+(?:bride|woman|girl))|unwilling|not willingly|inheritance|betray|family.*sacrific|thrown|let me go|\bdie\b", full))
     if not (sea and sacrifice and coercion):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
@@ -36,12 +36,12 @@ def evaluate_sea_sacrifice_ecological_reciprocity_integrity(
                 if key in source:
                     ending_units.append(source[key])
     if isinstance(architecture, dict) and isinstance(architecture.get("sequences"), list) and architecture["sequences"]:
-        ending_units.append(architecture["sequences"][-1])
+        ending_units.extend(architecture["sequences"][-2:])
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
     checks = {
         "sacrifice_has_material_betrayal_motive_not_generic_cruelty": bool(re.search(r"inheritance|money|debt|land|title|take her place|instead of|family.*benefit|fortune", full)),
-        "victim_names_or_shows_that_the_offering_is_involuntary": bool(re.search(r"not willingly|let me go|don't do this|thrown|forced|volunteered.*lie|never volunteered|sacrificed against", full)),
+        "victim_names_or_shows_that_the_offering_is_involuntary": bool(re.search(r"not willingly|coerced|coercion|let me go|don't do this|thrown|forced|volunteered.*lie|never volunteered|sacrificed against", full)),
         "sea_power_initially_distrusts_or_tests_motive_before_intimacy": bool(re.search(r"liar|real purpose|test|gold|jewels|power|mirror|spare me the act|don't trust|distrust", full)),
         "victim_maintains_boundary_and_personhood_before_romance": bool(re.search(r"strike|slap|refuse|humiliated|no\b|not yours|choice|won't seduce|person|not a prize", full)),
         "care_is_risky_material_action_not_instant_adoration": bool(re.search(r"herb|heal|medicine|deep sea|danger|pain|food|shelter|tends?|protects?|risk", full)),

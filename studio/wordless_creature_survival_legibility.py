@@ -54,7 +54,7 @@ def evaluate_wordless_creature_survival_legibility(
                 if pos != -1:
                     sentence_end = min(sentence_end, pos + 1)
             sentence = ending[sentence_start:sentence_end]
-            answered = re.search(r"find out|found out|learn(?:t|ed)?|discover|answer|reveal|solve|explain", prefix)
+            answered = re.search(r"find out|found out|learn(?:t|ed)?|discover|answer|reveal|solve|explain", prefix) and not re.search(r"never|not|no one|nobody|don't|didn't", prefix)
             if not answered:
                 return match
         return None
@@ -73,7 +73,7 @@ def evaluate_wordless_creature_survival_legibility(
                 if pos != -1:
                     sentence_end = min(sentence_end, pos + 1)
             sentence = ending[sentence_start:sentence_end]
-            observed_perception = re.search(r"(?:can|could)\s+(?:see|watch|witness)\s+(?:\w+\s+){0,5}$", prefix)
+            observed_perception = re.search(r"(?:can|could)\s+(?:see|watch|witness)\s+(?:\w+\s+){0,5}$", prefix) and not re.search(r"blocked|closed|cut off|destroyed", prefix) and not re.match(r"(?:route|path|way)", ending[match.end():].lstrip())
             modal_or_negated = re.search(r"(?:not|never|no longer|without)\s+$", prefix) or (not observed_perception and re.search(r"(?:cannot|can't|couldn't|can|could|may|might|will|would)\s+(?:\w+\s+){0,3}$", prefix))
             if "?" not in sentence and not modal_or_negated:
                 return match
