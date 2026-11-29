@@ -8698,3 +8698,17 @@ def test_mpreg_reproductive_autonomy_integrity_positive_negative_and_scope():
     assert not bad['checks']['partner_loves_person_beyond_womb_egg_heir_or_bloodline']
     ordinary={'logline':'A corporate employee is pregnant and her husband denies her role at the company.'}
     assert not ev(ordinary,{},[])['applies']
+
+
+def test_mpreg_applicability_negation_and_unconscious_regressions():
+    from studio.mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity as ev
+    heir_only={'logline':'A dragon guardian protects their heir through a kingdom war, and raises the child through the siege.'}
+    assert not ev(heir_only,{},[])['applies']
+    negated={'logline':'A dragon king drugs a seahorse and impregnates him without consent. The story admits coercion, but there is no apology and no renewed consent.','ending':'He remains royal property.'}
+    out=ev(negated,{},[])
+    assert out['applies']
+    assert not out['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    unconscious={'logline':'A seahorse is unconscious when the dragon king impregnates him, and no one treats it as a violation or asks later consent.','ending':'He becomes queen.'}
+    out2=ev(unconscious,{},[])
+    assert out2['applies']
+    assert not out2['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']

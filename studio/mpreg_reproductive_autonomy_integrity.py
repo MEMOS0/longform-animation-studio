@@ -23,7 +23,7 @@ def evaluate_mpreg_reproductive_autonomy_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    pregnancy = bool(re.search(r"pregnan|mpreg|male pregnancy|brood pouch|dragon egg|egg-bound|expecting|labor|gives? birth|heir", full))
+    pregnancy = bool(re.search(r"pregnan|mpreg|male pregnancy|brood pouch|egg-bound|expecting|\blabor\b|gives? birth", full))
     speculative_body = bool(re.search(r"seahorse|merman|dragon|omegaverse|omega|alpha|mermaid|hybrid|creature|monster|alien|fantasy|magic|royal|bloodline", full))
     romance_or_family = bool(re.search(r"romance|love|consort|mate|husband|wife|queen|king|partner|marriage|family|baby|child", full))
     if not (pregnancy and speculative_body and romance_or_family):
@@ -39,22 +39,33 @@ def evaluate_mpreg_reproductive_autonomy_integrity(
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
     opening = full[: max(1200, len(full) // 3)]
 
+    impaired_conception = bool(re.search(
+        r"(?:conceiv\w*|impregnat\w*|sex(?:ual)?|intimacy|took|used)[^.!?]{0,80}(?:unconscious|asleep|passed out|comatose|incapacitated)|(?:unconscious|asleep|passed out|comatose|incapacitated)[^.!?]{0,80}(?:conceiv\w*|impregnat\w*|sex(?:ual)?|intimacy|took|used)",
+        full,
+    ))
     coercion_present = bool(re.search(
         r"drugged|forced|against (?:his|her|their) will|no time to explain|can't refuse|cannot refuse|heat(?:-| )crisis|compelled|owned|bought|slave|claimed|took (?:him|her|them)|without consent",
         full,
-    ))
+    )) or impaired_conception
     violation_named = bool(re.search(
         r"violation|assault|rape|no consent|without consent|not consent|coercion|coerced|wrong to take|took advantage|stole (?:his|her|their) choice|denied (?:his|her|their) choice",
         full,
     ))
-    accountability = bool(re.search(
-        r"apolog|answer for|admits?|confesses?|accepts? punishment|restitution|makes amends|accountability|asks? forgiveness|tells the truth|reported|justice",
-        full,
-    ))
-    renewed_consent = bool(re.search(
-        r"asks? again|renewed consent|freely chooses?|chooses? freely|informed consent|can say no|allowed to refuse|choice is (?:his|hers|theirs)|without threat|after capacity returns|when sober",
-        full,
-    ))
+
+    def affirmative(pattern: str) -> bool:
+        for sentence in re.split(r"(?<=[.!?])\s+|\n+", full):
+            for match in re.finditer(pattern, sentence):
+                prefix = sentence[max(0, match.start() - 20):match.start()]
+                if not re.search(r"(?:no|without|never|not)\s+(?:\w+\s+){0,2}$", prefix):
+                    return True
+        return False
+
+    accountability = affirmative(
+        r"apolog\w*|answer for|admits?|confesses?|accepts? punishment|restitution|makes amends|accountability|asks? forgiveness|tells the truth|reported|justice"
+    )
+    renewed_consent = affirmative(
+        r"asks? again|renewed consent|freely chooses?|chooses? freely|informed consent|can say no|allowed to refuse|choice is (?:his|hers|theirs)|without threat|after capacity returns|when sober"
+    )
 
     checks = {
         "pregnant_person_has_dignity_work_or_inner_life_before_reproduction": bool(re.search(
