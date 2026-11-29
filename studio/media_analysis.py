@@ -424,7 +424,7 @@ def terminal_static_segment(visual_rows: list[dict[str, Any]], cues: list[dict[s
         if index is None:
             continue
         metrics = suffix_metrics(index, start)
-        if metrics["visually_static"] and metrics["trailing_dialogue_words"] < 5:
+        if cleaned_cues and metrics["visually_static"] and metrics["trailing_dialogue_words"] < 5:
             best_start = start
             best_metrics = metrics
             break
@@ -453,6 +453,7 @@ def terminal_static_segment(visual_rows: list[dict[str, Any]], cues: list[dict[s
         "brightness_range": metrics.get("brightness_range"),
         "edge_density_range": metrics.get("edge_density_range"),
         "colorfulness_range": metrics.get("colorfulness_range"),
+        "dialogue_evidence_available": bool(cleaned_cues),
     }
 
 
