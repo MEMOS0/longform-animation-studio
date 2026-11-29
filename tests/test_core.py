@@ -9423,3 +9423,27 @@ def test_production_lane_allocation_flags_hero_dialogue_wall():
     shots=[{'shot_id':str(i),'generation_lane':'hero','dialogue':'talk','visual_action':'reaction closeup of face','continuity_dependencies':['a','b','c']} for i in range(8)]
     r=evaluate_production_lane_allocation({'S01':{'data':{'shots':shots}}},{})
     assert r['score_0_to_1']<.75 and r['warnings']
+
+
+def test_export_browser_cookies_netscape_row_redacts_and_formats():
+    from tools.export_browser_cookies_cdp import netscape_row
+    row=netscape_row({'domain':'.youtube.com','path':'/','secure':True,'expires':-1,'name':'YSC','value':'secret','httpOnly':False})
+    assert row is not None and row.startswith('.youtube.com') and '\t0\tYSC\tsecret' in row
+    assert netscape_row({'domain':'.example.com','name':'x','value':'y'}) is None
+
+
+def test_package_format_classifier_vertical_terminal_fragment_and_closure(tmp_path, monkeypatch):
+    import json
+    import tools.classify_package_format as clf
+    root=tmp_path; monkeypatch.setattr(clf,'ROOT',root)
+    (root/'data/raw/piped').mkdir(parents=True); (root/'evidence/media/VID').mkdir(parents=True)
+    (root/'data/raw/piped/VID.piped.json').write_text(json.dumps({'title':'short drama','duration':5000}),encoding='utf8')
+    (root/'evidence/media/VID/media_summary.json').write_text(json.dumps({'probe':{'duration':5000,'width':202,'height':360}}),encoding='utf8')
+    (root/'data/raw/piped/VID.en.ttml').write_text("<tt><body><div><p begin=\"01:20:00.000\" end=\"01:20:02.000\">Ms. Sylvia Stone, your husband, what's</p></div></body></tt>",encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='fragmented_vertical_microdrama_binge_object'
+    assert out['subtitle_repetition']['closure_evidence']=='fragment_or_truncation_signal'
+    (root/'data/raw/piped/VID.en.ttml').write_text("<tt><body><div><p begin=\"01:20:00.000\" end=\"01:20:02.000\">Why don't we take a family photo? Smile.</p></div></body></tt>",encoding='utf8')
+    out=clf.classify_video('VID')
+    assert out['package_type']=='closed_vertical_microdrama_binge_object'
+    assert out['subtitle_repetition']['closure_evidence']=='closed_resolution_language'

@@ -58,27 +58,50 @@ def cue_stats(ttml_path: Path) -> dict[str, Any]:
     opening_recap_like = len(opening) > 12 and sum(1 for line in opening if re.search(r"previously|last time|recap|as you know", line)) >= 2
     total = len(lines)
     terminal_text = " ".join(line for _, line in lines[-4:])
+    closure_match = re.search(r"\b(?:safe|saved|free|home|future|ends?|over|resolved|together|family photo|smile|wedding|rebuilt|chosen|forgiven)\b", terminal_text)
     terminal_hook_like = bool(
         terminal_text
         and re.search(
             r"to be continued|continued in part|next episode|next part|what s inside|what is inside|what was that|who are you|did you see that",
             terminal_text,
         )
-        and not re.search(r"\b(?:safe|saved|free|home|future|ends?|over|resolved|together)\b", terminal_text)
+        and not closure_match
     )
+    terminal_closure_like = bool(terminal_text and closure_match)
+    last_line = lines[-1][1] if lines else ""
+    terminal_incomplete_like = bool(
+        last_line
+        and re.search(
+            r"(?:\b(?:what|who|whom|when|where|why|how) s$|\b(?:what|who|whom|when|where|why|how|is|are|was|were|do|does|did|can|could|will|would|should|shall|the|a|an|to|and|but|or|if|because)$)",
+            last_line,
+        )
+    )
+    if terminal_incomplete_like:
+        closure_evidence = "fragment_or_truncation_signal"
+    elif terminal_closure_like:
+        closure_evidence = "closed_resolution_language"
+    elif terminal_hook_like:
+        closure_evidence = "continuation_hook_signal"
+    elif terminal_text:
+        closure_evidence = "inconclusive_terminal_language"
+    else:
+        closure_evidence = "no_terminal_dialogue_evidence"
     return {
         "cue_count": total,
         "repeated_long_line_count": repeated,
         "repetition_ratio": round(repeated / total, 4) if total else 0.0,
         "opening_recap_like": opening_recap_like,
         "terminal_hook_like": terminal_hook_like,
+        "terminal_closure_like": terminal_closure_like,
+        "terminal_incomplete_like": terminal_incomplete_like,
+        "closure_evidence": closure_evidence,
         "terminal_lines": terminal_text[-500:],
     }
 
 
 def classify_video(video_id: str) -> dict[str, Any]:
     piped = load_json(ROOT / "data" / "raw" / "piped" / f"{video_id}.piped.json") or {}
-    summary = load_json(ROOT / "evidence" / "media" / video_id / "media_summary.json") or load_json(ROOT / "evidence" / "media" / video_id / f"{video_id}.media_summary.json") or {}
+    summary = load_json(ROOT / "evidence" / "media" / video_id / "media_summary.json") or load_json(ROOT / "evidence" / "media" / video_id / f"{video_id}.media_summary.json") or load_json(ROOT / "data" / "processed" / "media_batch" / video_id / f"{video_id}.media_summary.json") or {}
     probe = summary.get("probe") if isinstance(summary.get("probe"), dict) else {}
     width = int(probe.get("width") or 0)
     height = int(probe.get("height") or 0)
@@ -98,6 +121,12 @@ def classify_video(video_id: str) -> dict[str, Any]:
     if orientation == "portrait" and (terms["microdrama_terms"] or duration >= 45 * 60):
         package_type = "vertical_microdrama_binge_object"
         reasons.append("portrait frame plus explicit short/mini-drama packaging" if terms["microdrama_terms"] else "portrait frame plus long binge-scale runtime")
+        if cues.get("terminal_incomplete_like"):
+            package_type = "fragmented_vertical_microdrama_binge_object"
+            reasons.append("terminal subtitle ends in an incomplete/function-word fragment")
+        elif cues.get("terminal_closure_like"):
+            package_type = "closed_vertical_microdrama_binge_object"
+            reasons.append("terminal subtitle contains resolution/family closure language")
     elif terms["compilation_claim"] and duration >= 45 * 60:
         package_type = "claimed_compilation_or_binge_object"
         reasons.append("compilation/full-series language plus long container runtime")

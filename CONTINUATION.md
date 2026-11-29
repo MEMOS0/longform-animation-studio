@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 BingeClip child-truth/package-closure evidence
+
+Latest completed work: BingeClip hit/medium/low full-video analysis integrated. Evidence includes closed vs fragmented vertical binge-object classification, full derived media batches, TTML captions, contact sheets, hit/medium/low report, thumbnail report, provenance, cookie-export fallback tool, and tests. Full tests: 864 passed. Key doctrine: child claimant + mission/evidence object chain + procedural verification + care/status alternation + complete public correction. Do not treat fragmented serialized vertical endings as feature-ending models. Next: continue fresh breakout scan or deepen sound/production intelligence; do not duplicate hidden-child validators already covered.
+
 # Continuation checkpoint — current
 
 Latest local work: production lane allocation intelligence; tests `862 passed`. Added `production_lane_allocation` validator, wired into production evaluation, indexed/documented. It warns when hero lanes become default or simple dialogue/reaction consumes expensive generation. Next: commit/push if not done, then return to fresh breakout access or deepen cost estimation with actual lane seconds.

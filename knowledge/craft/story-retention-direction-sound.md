@@ -269,3 +269,5 @@ Director-seed coverage is not merely a pacing ratio. Dialogue scenes need visibl
 ### Production lane allocation intelligence
 
 Generation cost is a creative allocation decision, not a default quality setting. Hero lanes should concentrate on spectacle, proof-critical inserts, payoff images, complex motion, or continuity-critical transformation; ordinary dialogue/reaction coverage should remain draft/mid unless continuity truly demands more. Hero shots require strong continuity dependencies and prompts before paid generation. Machine warning layer: `production_lane_allocation` / `studio/production_lane_allocation_integrity.py`; it is a planning heuristic, never spend authorization.
+
+- BingeClip child-truth binge-object comparison: vulnerable claimant + mission/evidence object + procedural proof + alternating care/status pressure + complete public correction. Treat vertical binge objects as packaged serial evidence, not direct standalone-feature retention proof.

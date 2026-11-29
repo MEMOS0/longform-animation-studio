@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "video_id": "xbbiNGbW0zI",
+      "package_type": "closed_vertical_microdrama_binge_object",
+      "orientation": "portrait",
+      "width": 144,
+      "height": 256,
+      "duration_seconds": 3805.314,
+      "title": "🔥The Billionaire Had Never Married… Until a 3-Year-Old Girl Showed Up Calling Him Daddy! #drama",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": true,
+        "full_movie_claim": false,
+        "microdrama_terms": true,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 1381,
+        "repeated_long_line_count": 3,
+        "repetition_ratio": 0.0022,
+        "opening_recap_like": false,
+        "terminal_hook_like": false,
+        "terminal_closure_like": true,
+        "terminal_incomplete_like": false,
+        "closure_evidence": "closed_resolution_language",
+        "terminal_lines": "today  why don t we take a family photo snorts okay 3 2 1 smile"
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "portrait frame plus explicit short/mini-drama packaging",
+        "terminal subtitle contains resolution/family closure language"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "qebK_VIonw0",
+      "package_type": "fragmented_vertical_microdrama_binge_object",
+      "orientation": "portrait",
+      "width": 144,
+      "height": 256,
+      "duration_seconds": 4672.274,
+      "title": "My Husband Stole My Family's Billion-Dollar Empire, But Our Baby Exposed Him!🏰💥",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": true,
+        "full_movie_claim": false,
+        "microdrama_terms": true,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 2141,
+        "repeated_long_line_count": 2,
+        "repetition_ratio": 0.0009,
+        "opening_recap_like": false,
+        "terminal_hook_like": false,
+        "terminal_closure_like": false,
+        "terminal_incomplete_like": true,
+        "closure_evidence": "fragment_or_truncation_signal",
+        "terminal_lines": "silly me i should have asked first ms  sylvia stone your husband  what s"
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "portrait frame plus explicit short/mini-drama packaging",
+        "terminal subtitle ends in an incomplete/function-word fragment"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "crPkVDrg_4w",
+      "package_type": "vertical_microdrama_binge_object",
+      "orientation": "portrait",
+      "width": 144,
+      "height": 256,
+      "duration_seconds": 4364.234,
+      "title": "I Was Framed by My Own Family and Lost My Baby! Now I'm Back to Take Everything Back!💥",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": true,
+        "full_movie_claim": false,
+        "microdrama_terms": true,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 1505,
+        "repeated_long_line_count": 5,
+        "repetition_ratio": 0.0033,
+        "opening_recap_like": false,
+        "terminal_hook_like": false,
+        "terminal_closure_like": false,
+        "terminal_incomplete_like": false,
+        "closure_evidence": "inconclusive_terminal_language",
+        "terminal_lines": "what are you guys doing here you re being discharged today leo was worried about you he insisted on coming"
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "portrait frame plus explicit short/mini-drama packaging"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    }
+  ]
+}

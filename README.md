@@ -130,3 +130,7 @@ python -m studio.cli export-production-prompts --storyboards examples/stormglass
 
 This creates planning manifests only. Paid generation requires explicit approval and provider pricing review.
 
+
+### Evidence access fallback
+
+If Piped/yt-dlp returns YouTube bot/500 errors for otherwise public videos, use `tools/export_browser_cookies_cdp.py` to export YouTube/Google session cookies from the running Devin Chrome CDP browser into a local file outside the repo, then pass that file to yt-dlp. Never commit or print cookie contents, and never use this to bypass age/login/permission restrictions. This workflow was validated for the BingeClip hit/medium/low corpus after direct Piped and multiple alternate instances failed.

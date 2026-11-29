@@ -1195,3 +1195,7 @@ Check shot function, not only shot length: dialogue requires reaction/listening 
 ### Production lane allocation
 
 Use cost lanes deliberately: draft/mid for blocking and ordinary dialogue/reaction coverage, hero only for spectacle, proof-critical inserts, payoff images, complex motion, or continuity-critical transformation. Validate lane allocation before any generation; this is planning intelligence, never permission to spend.
+
+### BingeClip child-truth melodrama evidence
+
+Use `knowledge/market/bingeclip-hit-medium-low-child-truth-melodrama.md` before generating hidden-child billionaire/family melodrama. Build one legible vulnerable claimant, a mission/evidence object chain, procedural verification, alternating care and status pressure, and complete public correction. Do not treat fragmented serial endings as feature-ending models.
