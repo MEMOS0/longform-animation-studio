@@ -8214,3 +8214,22 @@ def test_breakout_dedupe_cli_relative_paths_resolve_from_cwd(tmp_path):
     target=tmp_path/'knowledge'/'market'
     target.mkdir(parents=True)
     assert resolve_cli_path(Path('../knowledge/market'),cwd)==target.resolve()
+
+
+def test_incapacitated_validator_cross_scene_exploitation_patient_care_and_adjacent_choice():
+    from studio.incapacitated_awareness_intimacy_integrity import evaluate_incapacitated_awareness_intimacy_integrity as ev
+    direct={'logline':'She cares for an unconscious patient whose recovery depends on daily hygiene and dignity.','ending':'They discuss whether intimacy can wait. After recovery, they decide together.'}
+    out=ev(direct,{},[])
+    assert out['applies'] is True
+
+    distant={'logline':'A wife marries a comatose husband. ' + ('The estate and family politics expand. '*30) + 'She uses his body to breed an heir.','ending':'They decide together where to move.'}
+    out=ev(distant,{},[])
+    assert out['applies'] is True
+    assert not out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert not out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
+
+    good={'logline':'A woman cares for her comatose husband, still a person with dignity. When his heir is discussed, the story says using someone who cannot consent is a violation.','ending':'They discuss whether to have a child. After recovery, they decide together.'}
+    out=ev(good,{},[])
+    assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation']
+    assert out['checks']['intimacy_or_reproduction_waits_for_capacity_and_mutual_choice']
+    assert out['checks']['resolution_makes_future_or_child_a_mutual_choice']
