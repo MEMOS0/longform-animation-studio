@@ -1,6 +1,6 @@
 {
   "scene_id": "S06",
-  "time_range": "10.4-13.3 minutes",
+  "time_range": "24.4-31.1 minutes",
   "objective": "occupational preparation and object transformation",
   "conflict": "the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge",
   "power_position_start": "outmatched by the predator",
@@ -8,6 +8,12 @@
   "turn": "the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge",
   "protagonist_decision": "risk noise, light, fire, or machinery that can attract the predator in order to control where it goes",
   "subtext": "Professional identity becomes agency when it converts wreckage into a plan.",
+  "character_psychology": {
+    "mask_pressure": "self-reliance becomes insufficient",
+    "misbelief_test": "help still feels like loss of authorship",
+    "defensive_behavior": "accepts help only after controlling every term",
+    "change_seed": "shares part of the proof process while keeping agency"
+  },
   "visual_action": {
     "first_image": "Noor crawls through the stranded ferry hull and the lighthouse foghorn/lens mechanism, opens panels, pulls wires, braces doors, and tests improvised light or sound barriers",
     "face_reaction": "the protagonist's expression shifts from guilt toward controlled attention when the turn lands",
@@ -70,6 +76,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "mechanical clicks, electrical charge, tool rhythm, metal stress, cloth movement, and brief failed-test silence",
     "silence_or_negative_space": "sound rhythm turns preparation into suspense rather than montage noise",

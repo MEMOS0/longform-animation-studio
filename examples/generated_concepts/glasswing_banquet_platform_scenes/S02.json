@@ -8,6 +8,12 @@
   "turn": "an elderly furnace keeper gives shelter and work before any romantic rescue offers shelter, food, and paid work before knowing his power or status; help becomes work and shelter rather than humiliating charity",
   "protagonist_decision": "accept costly honest work while refusing payment that would commodify humiliation",
   "subtext": "Help becomes dignity when it creates work rather than dependence.",
+  "character_psychology": {
+    "mask_pressure": "self-reliance is tested by shelter/work",
+    "misbelief_test": "help appears possible but is misread as debt or control",
+    "defensive_behavior": "tries to pay immediately or refuse care",
+    "change_seed": "accepts work/boundary without surrendering dignity"
+  },
   "visual_action": {
     "first_image": "small labor ritual with inherited object, care-giver space, and first repeatable customer/ally interaction",
     "face_reaction": "the protagonist's expression shifts from survival fear toward controlled attention when the turn lands",
@@ -19,12 +25,104 @@
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "I will work for my shelter, not sell my shame.",
-      "Take the wage only when the work is real.",
-      "I can help if you let me stand on my own feet."
+      "I don't have charity. I have work no one else will finish.",
+      "Pay me when the work holds, not before.",
+      "I asked for a bench, not a hiding place."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "antagonist or social crowd",
+        "dramatic_job": "an elderly furnace keeper gives shelter and work before any romantic rescue offers shelter, food, and paid work before knowing his power or status; help becomes work and shelter rather than humiliating charity",
+        "writing_note": "pressure must be specific behavior, not generic cruelty"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "caregiver, worker, or vulnerable witness",
+        "dramatic_job": "non-romantic witnesses begin treating the protagonist as a person rather than a servant",
+        "writing_note": "the objection should make the safe choice reasonable"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "accept costly honest work while refusing payment that would commodify humiliation",
+        "writing_note": "the answer is a choice or refusal, not a theme statement"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "object, proof, or consequence",
+        "dramatic_job": "the protagonist demonstrates glasswing smith expertise, proof literacy, persistence, and dignity-preserving work ethic in a small practical problem",
+        "writing_note": "the scene must leave a visible cost or proof implication"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "an elderly furnace keeper",
+        "line": "I don't have charity. I have work no one else will finish.",
+        "action": "an elderly furnace keeper points to unfinished labor instead of offering rescue",
+        "subtext": "help is safest when it offers work rather than ownership or rescue",
+        "voice_signature": "practical sensory risk: work, food, shelter, timing, survival, and the price of sheltering someone vulnerable",
+        "withheld_need": "help without letting charity become ownership or a safer betrayal",
+        "power_move": "procedural exclusion, coercive offer, accusation, or status demand",
+        "listening_response": "answers the immediate threat before the room can hear the larger truth",
+        "delivery": "clipped, public, procedural; power sounds impersonal rather than emotionally loud",
+        "status_shift": "authority controls the room, paperwork, or resource threshold",
+        "room_sound": "crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "the guild heir's six-year-old daughter",
+        "line": "She helped before she knew anyone was watching.",
+        "action": "the guild heir's six-year-old daughter keeps the object within sight without touching it",
+        "subtext": "the witness separates character from usefulness by naming behavior before observation",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "reasonable protective objection or testimony that makes the cost legible",
+        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low, practical, specific; care and evidence sound observed rather than inspirational",
+        "status_shift": "fear or truth moves from abstraction into relational and material consequence",
+        "room_sound": "breath, object contact, work rhythm, and nearby movement replace public certainty"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Sefa",
+        "line": "Then pay me when the work holds, not before.",
+        "action": "Sefa accepts the tools and sets a boundary around pity",
+        "subtext": "the protagonist preserves dignity by tying payment to real work",
+        "voice_signature": "short embodied boundary: what she will test, carry, refuse, repay, or open with her hands now",
+        "withheld_need": "survive without accepting dignity as a gift controlled by the people who harmed her",
+        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "answers the objection by changing behavior rather than winning the argument",
+        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "the protagonist accepts cost and takes moral initiative",
+        "room_sound": "tool contact, footstep, withheld breath, or object placement lands before music resolves the choice"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "an elderly furnace keeper",
+        "line": "Fair. But if they ask, I won't say you're hiding here.",
+        "action": "an elderly furnace keeper leaves the door visible rather than concealing the arrangement",
+        "subtext": "transparent shelter is riskier than hidden charity, which is why it matters",
+        "voice_signature": "practical sensory risk: work, food, shelter, timing, survival, and the price of sheltering someone vulnerable",
+        "withheld_need": "help without letting charity become ownership or a safer betrayal",
+        "power_move": "material proof, witness choice, or irreversible social cost escapes verbal control",
+        "listening_response": "the final speaker reacts to what the room/object/proof has made undeniable",
+        "delivery": "observational and restrained; do not explain what the image or evidence already proves",
+        "status_shift": "truth becomes harder for the institution or crowd to erase",
+        "room_sound": "object resonance, public silence, or communal movement carries the reversal"
+      }
+    ],
+    "scene_rhythm": "enter inside a procedural status move, let a witness or caregiver make the safe cost reasonable, answer through embodied refusal/work, then end on material proof or changed access",
+    "rewrite_directives": [
+      "keep each line short enough to be interrupted by labor, crowd noise, or object movement",
+      "make every answer respond to the previous speaker's concrete pressure rather than restating theme",
+      "let tools, seating, doors, ledgers, witnesses, and work rhythms carry meaning between lines",
+      "avoid naming feelings that spatial action or evidence has already proven"
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "warm practical labor textures replace dining-room laughter",

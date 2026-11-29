@@ -202,3 +202,16 @@ The validator also checks two common failure modes:
 - children/creatures who function as cute objects rather than persons with fear responses, trust signals, autonomy boundaries, and behavioral change proof.
 
 Generated scenes now carry `character_psychology` fields: `mask_pressure`, `misbelief_test`, `defensive_behavior`, and `change_seed`. These are not extra exposition to insert into dialogue. They are directing/writing instructions for how psychology becomes behavior under pressure. The final change must be enacted—opening, sharing, accepting, returning, telling the truth, or letting someone choose—not merely declared through status or victory.
+
+## Emotional polarity and retention-loop integration (2026-11-29)
+
+`studio/emotional_retention_loops_integrity.py` now evaluates sequence architecture as a retention system rather than a list of plot events. It checks:
+
+- whether emotional endpoints are legible and vary among contraction, expansion, mobilizing pressure, or intentional mixtures;
+- whether sequence turns change power, information, or relationship instead of merely making things worse;
+- whether early hooks are concrete, varied, and tied to evidence/relationship/cost/status/threat mechanisms rather than generic "what happens next" cliffhangers;
+- whether hooks are developed or answered later;
+- whether the midpoint creates public, irreversible, or point-of-no-return pressure;
+- whether the ending answers the central dramatic question and repays the opening wound/material stakes.
+
+This validator is deliberately transparent and heuristic. It does not predict audience retention. It catches architecture that uses jeopardy wallpaper, repeated yes/no outcome questions, static turns, or endings that abandon the original promise. Generated social, creature-economic, compressed-survival, and transformation-romance scaffolds now pass the gate; compressed and transformation hooks are allowed to use atmospheric/conceptual specificity rather than forced proof vocabulary.

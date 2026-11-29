@@ -1,6 +1,6 @@
 {
   "scene_id": "S07",
-  "time_range": "13.3-15.8 minutes",
+  "time_range": "31.1-37 minutes",
   "objective": "lure, trap, and spatial climax",
   "conflict": "the protagonist lures a tunnel-sized centipede with a black glass shell into the wrecked inspection train and its working brake-light/horn system or its mechanism and pays a bodily cost to keep the plan aligned",
   "power_position_start": "physically exposed inside the trap",
@@ -8,6 +8,12 @@
   "turn": "the protagonist lures a tunnel-sized centipede with a black glass shell into the wrecked inspection train and its working brake-light/horn system or its mechanism and pays a bodily cost to keep the plan aligned",
   "protagonist_decision": "remain exposed long enough for the trap/rescue mechanism to fire rather than abandoning the captives",
   "subtext": "Learned restraint can defeat force when the predator's rule is understood.",
+  "character_psychology": {
+    "mask_pressure": "control must give way to trust",
+    "misbelief_test": "winning alone feels safer than repair",
+    "defensive_behavior": "wants confession/victory before restitution",
+    "change_seed": "waits for consent and makes restitution precede trust"
+  },
   "visual_action": {
     "first_image": "Ilsa lures a tunnel-sized centipede with a black glass shell into the vehicle/station geometry as light, smoke, sparks, water, or sound transforms the space",
     "face_reaction": "the protagonist's expression shifts from controlled fear toward controlled attention when the turn lands",
@@ -55,6 +61,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "creature mass, machine crescendo, alarm/light hum, impact debris, breath, then one decisive mechanical click or silence",
     "silence_or_negative_space": "the loudest spectacle pauses around the exact release decision so causality is readable",

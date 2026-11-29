@@ -6,7 +6,7 @@ Status: evidence-informed professional working draft. Rewrite for voice, casting
 
 
 
-Target minutes: 18.0
+Target minutes: 42.0
 
 Premise id: brakelight_moth_depths
 
@@ -16,7 +16,7 @@ GLOBAL REWRITE RULES: keep turns interruptible; answer concrete pressure rather 
 
 
 
-## S01 — 0-1.8 minutes
+## S01 — 0-4.2 minutes
 
 OBJECTIVE: role contract, disaster, and immediate survival stakes
 POWER SHIFT: controlled professional routine → injured survivor with protective duty
@@ -47,7 +47,7 @@ SOUND SPACE — Brief silence after impacts lets the audience locate bodies, ani
 
 EXIT HOOK: who is still alive inside the wreck, and what outside force caused the disaster?
 
-## S02 — 1.8-3.6 minutes
+## S02 — 4.2-8.4 minutes
 
 OBJECTIVE: predator reveal and terrain-rule establishment
 POWER SHIFT: hunted and territorially powerless → observant survivor learning the predator rule
@@ -62,7 +62,7 @@ SOUND SPACE — Held silence before each predator reaction makes its sensory rul
 
 EXIT HOOK: what does the predator hunt by — sound, movement, heat, or light?
 
-## S03 — 3.6-5.8 minutes
+## S03 — 8.4-13.4 minutes
 
 OBJECTIVE: creature ecology and moral differentiation
 POWER SHIFT: terrified of every giant creature → cautious participant in a creature alliance
@@ -85,7 +85,7 @@ SOUND SPACE — The alliance forms in shared breathing and reduced movement rath
 
 EXIT HOOK: is the strange creature a threat, a victim, or the first ally?
 
-## S04 — 5.8-8.1 minutes
+## S04 — 13.4-18.9 minutes
 
 OBJECTIVE: quiet animal-care hinge and first relational cost
 POWER SHIFT: escape-focused and exposed → emotionally committed protector
@@ -100,7 +100,7 @@ SOUND SPACE — Music withdraws so care is audible as time lost and risk accepte
 
 EXIT HOOK: why is the animal leading her toward danger instead of away from it?
 
-## S05 — 8.1-10.4 minutes
+## S05 — 18.9-24.4 minutes
 
 OBJECTIVE: hostage discovery and escape-to-rescue conversion
 POWER SHIFT: able to escape but morally implicated → rescue-obligated plan witness
@@ -123,7 +123,7 @@ SOUND SPACE — The protagonist's realization lands in near silence before the r
 
 EXIT HOOK: can she return with a plan before the predator comes back?
 
-## S06 — 10.4-13.3 minutes
+## S06 — 24.4-31.1 minutes
 
 OBJECTIVE: occupational preparation and object transformation
 POWER SHIFT: outmatched by the predator → occupational author of the rescue mechanism
@@ -146,7 +146,7 @@ SOUND SPACE — Sound rhythm turns preparation into suspense rather than montage
 
 EXIT HOOK: will the improvised machine work once, or attract the predator too early?
 
-## S07 — 13.3-15.8 minutes
+## S07 — 31.1-37 minutes
 
 OBJECTIVE: lure, trap, and spatial climax
 POWER SHIFT: physically exposed inside the trap → sacrificial controller of the release moment
@@ -161,7 +161,7 @@ SOUND SPACE — The loudest spectacle pauses around the exact release decision s
 
 EXIT HOOK: will the mechanism save the captives or trap the protagonist with the predator?
 
-## S08 — 15.8-18 minutes
+## S08 — 37-42 minutes
 
 OBJECTIVE: reciprocal rescue, recognition, and chosen survival closure
 POWER SHIFT: survivor with unresolved guilt → recognized protector inside chosen survival community

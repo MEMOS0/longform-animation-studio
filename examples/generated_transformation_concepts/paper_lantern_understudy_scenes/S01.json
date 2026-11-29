@@ -1,6 +1,6 @@
 {
   "scene_id": "S01",
-  "time_range": "0-7.2 minutes",
+  "time_range": "0-4.2 minutes",
   "objective": "future-pressure loop hook, public misreading, and protection-wound contract",
   "conflict": "a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation",
   "power_position_start": "hidden and publicly misread",
@@ -8,6 +8,12 @@
   "turn": "a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation",
   "protagonist_decision": "protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her",
   "subtext": "Protection is meaningful only when it crosses the gaze boundary at cost.",
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
     "first_image": "phones rise while the protagonist steps between a frightened performer and the crowd",
     "face_reaction": "the protagonist's expression shifts from mystery toward controlled attention when the turn lands",
@@ -84,6 +90,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "a polished future-performance sound fragment collapses into phone noise, crowd murmur, breath, and object texture",

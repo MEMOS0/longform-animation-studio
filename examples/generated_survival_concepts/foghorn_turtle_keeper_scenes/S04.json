@@ -1,6 +1,6 @@
 {
   "scene_id": "S04",
-  "time_range": "5.8-8.1 minutes",
+  "time_range": "13.4-18.9 minutes",
   "objective": "quiet animal-care hinge and first relational cost",
   "conflict": "the protagonist slows down to free, feed, warm, or protect an injured seabird chick tangled in radio wire even though the predator may still be near",
   "power_position_start": "escape-focused and exposed",
@@ -8,6 +8,12 @@
   "turn": "the protagonist slows down to free, feed, warm, or protect an injured seabird chick tangled in radio wire even though the predator may still be near",
   "protagonist_decision": "lose escape time to protect a vulnerable life that cannot yet help her",
   "subtext": "Small acts of care cost time but create direction, trust, and identity.",
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
   "visual_action": {
     "first_image": "an injured seabird chick tangled in radio wire trembles in wire, cloth, water, dust, or darkness while danger remains off-screen but audible",
     "face_reaction": "the protagonist's expression shifts from panic toward controlled attention when the turn lands",
@@ -55,6 +61,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "tiny animal vocalization, cloth/wire/water texture, wind or cave tone, footsteps, and close breath at the quietest density",
     "silence_or_negative_space": "music withdraws so care is audible as time lost and risk accepted",

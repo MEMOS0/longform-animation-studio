@@ -6,7 +6,7 @@ Status: evidence-informed professional working draft. Rewrite for voice, casting
 
 
 
-Target minutes: 72.0
+Target minutes: 42.0
 
 Premise id: saltglass_swim_lesson
 
@@ -16,7 +16,7 @@ GLOBAL REWRITE RULES: keep turns interruptible; answer concrete pressure rather 
 
 
 
-## S01 — 0-7.2 minutes
+## S01 — 0-4.2 minutes
 
 OBJECTIVE: future-pressure loop hook, public misreading, and protection-wound contract
 POWER SHIFT: hidden and publicly misread → protector despite social exposure
@@ -47,7 +47,7 @@ SOUND SPACE — A polished future-performance sound fragment collapses into phon
 
 EXIT HOOK: why does the future need the person everyone is trained not to see?
 
-## S02 — 7.2-14.4 minutes
+## S02 — 4.2-8.4 minutes
 
 OBJECTIVE: false rescue, social annihilation, and family accountability
 POWER SHIFT: self-erasing inside a protective family system → person who can name the wound and choose change
@@ -78,7 +78,7 @@ SOUND SPACE — Crowd noise thins into domestic silence and difficult breathing 
 
 EXIT HOOK: can transformation begin as permission rather than self-hatred?
 
-## S03 — 14.4-23 minutes
+## S03 — 8.4-13.4 minutes
 
 OBJECTIVE: behavioral transformation cost and first self-authorship
 POWER SHIFT: ashamed of practice failure → disciplined author of transformation
@@ -99,7 +99,7 @@ SOUND SPACE — Breath, repetitive training rhythm, room tone, and sparse encour
 
 EXIT HOOK: will the new self survive re-entry into the same public space?
 
-## S04 — 23-32.4 minutes
+## S04 — 13.4-18.9 minutes
 
 OBJECTIVE: gaze inversion and morally suspect attention
 POWER SHIFT: object of shallow attention → skeptical observer of the crowd's reversal
@@ -130,7 +130,7 @@ SOUND SPACE — Crowd murmur swells then drops into close footsteps/breath at th
 
 EXIT HOOK: if they knew who she was before, would they still look at her this way?
 
-## S05 — 32.4-41.8 minutes
+## S05 — 18.9-24.4 minutes
 
 OBJECTIVE: second performance/professional engine opens after the first transformation payoff
 POWER SHIFT: validated but professionally unprepared → participant in a second arena of competence
@@ -151,7 +151,7 @@ SOUND SPACE — Institutional instructions, camera/pool/stage machinery, countdo
 
 EXIT HOOK: can she perform being seen without losing control of herself?
 
-## S06 — 41.8-53.3 minutes
+## S06 — 24.4-31.1 minutes
 
 OBJECTIVE: agency violation, protective intimacy, and danger setpiece
 POWER SHIFT: beneficiary of arranged visibility → person who reclaims consent before opportunity
@@ -182,7 +182,7 @@ SOUND SPACE — Lower loudness, higher negative space, fewer words, and faster c
 
 EXIT HOOK: is protection love if it began by taking away her choice?
 
-## S07 — 53.3-63.4 minutes
+## S07 — 31.1-37 minutes
 
 OBJECTIVE: reciprocal memory debt and real confession beneath performance
 POWER SHIFT: uncertain whether love is gratitude or performance → reciprocally recognized partner
@@ -213,7 +213,7 @@ SOUND SPACE — Scene noise drops away; breath and close voice carry more weight
 
 EXIT HOOK: what was real once the performance ends?
 
-## S08 — 63.4-72 minutes
+## S08 — 37-42 minutes
 
 OBJECTIVE: public-space reversal, institutional consequence, and chosen visibility closure
 POWER SHIFT: target of the original gaze → public author and leader in the transformed wound-space

@@ -1,6 +1,6 @@
 {
   "scene_id": "S04",
-  "time_range": "23-32.4 minutes",
+  "time_range": "13.4-18.9 minutes",
   "objective": "gaze inversion and morally suspect attention",
   "conflict": "the same crowd now admires the protagonist without recognizing the person it previously humiliated",
   "power_position_start": "object of shallow attention",
@@ -8,6 +8,12 @@
   "turn": "the same crowd now admires the protagonist without recognizing the person it previously humiliated",
   "protagonist_decision": "walk through the space upright without forgiving or trusting the crowd's shallow reversal",
   "subtext": "The crowd's reversal is power, not recognition.",
+  "character_psychology": {
+    "mask_pressure": "competence becomes visible and therefore dangerous",
+    "misbelief_test": "competence must be hidden or it will be stolen",
+    "defensive_behavior": "keeps proof close and under-explains to allies",
+    "change_seed": "lets one witness verify the work"
+  },
   "visual_action": {
     "first_image": "students raise phones as the transformed protagonist crosses the public staircase or pool gallery",
     "face_reaction": "the protagonist's expression shifts from fear of being seen toward controlled attention when the turn lands",
@@ -83,6 +89,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "crowd murmur swells then drops into close footsteps/breath at the decisive threshold",

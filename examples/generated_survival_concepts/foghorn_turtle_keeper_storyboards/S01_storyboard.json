@@ -1,12 +1,12 @@
 {
   "scene_id": "S01",
-  "duration_seconds": 108.0,
+  "duration_seconds": 252.0,
   "coverage": "continuous_exact_format_director_seed",
   "shots": [
     {
       "shot_id": "S01_DS001",
-      "timecode": "0.00-11.21",
-      "duration_seconds": 11.21,
+      "timecode": "0.00-16.26",
+      "duration_seconds": 16.26,
       "scene_id": "S01",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
@@ -25,8 +25,28 @@
     },
     {
       "shot_id": "S01_DS002",
-      "timecode": "11.21-17.94",
-      "duration_seconds": 6.73,
+      "timecode": "16.26-23.57",
+      "duration_seconds": 7.32,
+      "scene_id": "S01",
+      "shot_size": "environment detail",
+      "camera_intent": "insert drift",
+      "visual_action": "the role/vehicle/location contract reads instantly: the stranded ferry hull and the lighthouse foghorn/lens mechanism breaking apart under the disaster; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
+      "dialogue": "",
+      "sound_design": "object/room texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
+    },
+    {
+      "shot_id": "S01_DS003",
+      "timecode": "23.57-33.33",
+      "duration_seconds": 9.75,
       "scene_id": "S01",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
@@ -44,9 +64,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
-      "shot_id": "S01_DS003",
-      "timecode": "17.94-26.81",
-      "duration_seconds": 8.88,
+      "shot_id": "S01_DS004",
+      "timecode": "33.33-46.20",
+      "duration_seconds": 12.87,
       "scene_id": "S01",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -64,9 +84,49 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
-      "shot_id": "S01_DS004",
-      "timecode": "26.81-37.28",
-      "duration_seconds": 10.46,
+      "shot_id": "S01_DS005",
+      "timecode": "46.20-59.07",
+      "duration_seconds": 12.87,
+      "scene_id": "S01",
+      "shot_size": "action wide",
+      "camera_intent": "lateral track",
+      "visual_action": "role contract, disaster, and immediate survival stakes; alternate coverage: movement/detail coverage of the objective",
+      "dialogue": "",
+      "sound_design": "environmental action foley",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
+    },
+    {
+      "shot_id": "S01_DS006",
+      "timecode": "59.07-65.57",
+      "duration_seconds": 6.5,
+      "scene_id": "S01",
+      "shot_size": "witness reaction",
+      "camera_intent": "reaction insert",
+      "visual_action": "the protagonist's expression shifts from routine control toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "dialogue": "",
+      "sound_design": "crowd/room response",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
+    },
+    {
+      "shot_id": "S01_DS007",
+      "timecode": "65.57-80.75",
+      "duration_seconds": 15.17,
       "scene_id": "S01",
       "shot_size": "power two-shot",
       "camera_intent": "slow tightening",
@@ -84,9 +144,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
     },
     {
-      "shot_id": "S01_DS005",
-      "timecode": "37.28-43.07",
-      "duration_seconds": 5.79,
+      "shot_id": "S01_DS008",
+      "timecode": "80.75-89.15",
+      "duration_seconds": 8.4,
       "scene_id": "S01",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
@@ -104,9 +164,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
-      "shot_id": "S01_DS006",
-      "timecode": "43.07-50.36",
-      "duration_seconds": 7.29,
+      "shot_id": "S01_DS009",
+      "timecode": "89.15-99.72",
+      "duration_seconds": 10.57,
       "scene_id": "S01",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -124,9 +184,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
-      "shot_id": "S01_DS007",
-      "timecode": "50.36-60.17",
-      "duration_seconds": 9.81,
+      "shot_id": "S01_DS010",
+      "timecode": "99.72-113.94",
+      "duration_seconds": 14.23,
       "scene_id": "S01",
       "shot_size": "subtext two-shot",
       "camera_intent": "slow lateral drift",
@@ -144,14 +204,34 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
     },
     {
-      "shot_id": "S01_DS008",
-      "timecode": "60.17-67.83",
-      "duration_seconds": 7.66,
+      "shot_id": "S01_DS011",
+      "timecode": "113.94-121.80",
+      "duration_seconds": 7.86,
+      "scene_id": "S01",
+      "shot_size": "objection detail",
+      "camera_intent": "insert or handheld detail",
+      "visual_action": "Noor is knocked against the radio desk as the ferry breaks apart outside the lighthouse; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
+      "dialogue": "",
+      "sound_design": "breath/object texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
+    },
+    {
+      "shot_id": "S01_DS012",
+      "timecode": "121.80-132.91",
+      "duration_seconds": 11.11,
       "scene_id": "S01",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
-      "visual_action": "Noor steps between the survivor and the shifting wreck",
-      "dialogue": "Stay behind me.",
+      "visual_action": "save whoever can still be reached before understanding what caused the disaster",
+      "dialogue": "",
       "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
@@ -161,12 +241,52 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: protection becomes responsibility before understanding"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
-      "shot_id": "S01_DS009",
-      "timecode": "67.83-80.35",
-      "duration_seconds": 12.52,
+      "shot_id": "S01_DS013",
+      "timecode": "132.91-144.02",
+      "duration_seconds": 11.11,
+      "scene_id": "S01",
+      "shot_size": "decision closeup",
+      "camera_intent": "static intimate",
+      "visual_action": "save whoever can still be reached before understanding what caused the disaster; alternate coverage: gesture/consequence-facing coverage of the same decision",
+      "dialogue": "",
+      "sound_design": "music drops before decision",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
+    },
+    {
+      "shot_id": "S01_DS014",
+      "timecode": "144.02-151.34",
+      "duration_seconds": 7.32,
+      "scene_id": "S01",
+      "shot_size": "decision gesture insert",
+      "camera_intent": "macro",
+      "visual_action": "save whoever can still be reached before understanding what caused the disaster; alternate coverage: gesture/consequence-facing coverage of the same decision",
+      "dialogue": "",
+      "sound_design": "contact/object sound",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
+    },
+    {
+      "shot_id": "S01_DS015",
+      "timecode": "151.34-169.49",
+      "duration_seconds": 18.15,
       "scene_id": "S01",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -184,9 +304,29 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S01_DS010",
-      "timecode": "80.35-88.94",
-      "duration_seconds": 8.6,
+      "shot_id": "S01_DS016",
+      "timecode": "169.49-177.35",
+      "duration_seconds": 7.86,
+      "scene_id": "S01",
+      "shot_size": "turn wide",
+      "camera_intent": "witness/relationship reaction",
+      "visual_action": "Noor is knocked against the radio desk as the ferry breaks apart outside the lighthouse; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
+      "dialogue": "",
+      "sound_design": "breath/room tone shift",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
+    },
+    {
+      "shot_id": "S01_DS017",
+      "timecode": "177.35-189.81",
+      "duration_seconds": 12.46,
       "scene_id": "S01",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -204,9 +344,69 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
-      "shot_id": "S01_DS011",
-      "timecode": "88.94-94.36",
-      "duration_seconds": 5.42,
+      "shot_id": "S01_DS018",
+      "timecode": "189.81-197.26",
+      "duration_seconds": 7.45,
+      "scene_id": "S01",
+      "shot_size": "cost detail",
+      "camera_intent": "macro insert",
+      "visual_action": "visible consequence of save whoever can still be reached before understanding what caused the disaster; alternate coverage: cost-detail coverage showing what materially changed",
+      "dialogue": "",
+      "sound_design": "material consequence texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
+    },
+    {
+      "shot_id": "S01_DS019",
+      "timecode": "197.26-205.12",
+      "duration_seconds": 7.86,
+      "scene_id": "S01",
+      "shot_size": "proof insert",
+      "camera_intent": "macro evidence detail",
+      "visual_action": "Noor reaches an injured seabird chick tangled in radio wire while bent brass foghorn valve key catches a first meaningful glint in the wreckage; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
+    },
+    {
+      "shot_id": "S01_DS020",
+      "timecode": "205.12-212.98",
+      "duration_seconds": 7.86,
+      "scene_id": "S01",
+      "shot_size": "proof insert",
+      "camera_intent": "macro evidence detail",
+      "visual_action": "Noor reaches an injured seabird chick tangled in radio wire while bent brass foghorn valve key catches a first meaningful glint in the wreckage; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
+    },
+    {
+      "shot_id": "S01_DS021",
+      "timecode": "212.98-220.84",
+      "duration_seconds": 7.86,
       "scene_id": "S01",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
@@ -224,9 +424,29 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
-      "shot_id": "S01_DS012",
-      "timecode": "94.36-108.00",
-      "duration_seconds": 13.64,
+      "shot_id": "S01_DS022",
+      "timecode": "220.84-232.22",
+      "duration_seconds": 11.38,
+      "scene_id": "S01",
+      "shot_size": "evidence reaction",
+      "camera_intent": "slow push",
+      "visual_action": "Care means reaching vulnerable life before answers are available.; alternate coverage: alternate angle and detail coverage",
+      "dialogue": "",
+      "sound_design": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
+    },
+    {
+      "shot_id": "S01_DS023",
+      "timecode": "232.22-252.00",
+      "duration_seconds": 19.78,
       "scene_id": "S01",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",

@@ -1,6 +1,6 @@
 {
   "scene_id": "S08",
-  "time_range": "63.4-72 minutes",
+  "time_range": "37-42 minutes",
   "objective": "public-space reversal, institutional consequence, and chosen visibility closure",
   "conflict": "the rival's final attempt to annihilate visibility fails; the protagonist fights back and receives support without surrendering agency",
   "power_position_start": "target of the original gaze",
@@ -8,6 +8,12 @@
   "turn": "the rival's final attempt to annihilate visibility fails; the protagonist fights back and receives support without surrendering agency",
   "protagonist_decision": "step into the original public space as author/leader rather than object of attention",
   "subtext": "Visibility is repaired when the protagonist controls the original public space.",
+  "character_psychology": {
+    "mask_pressure": "the old mask is no longer needed",
+    "misbelief_test": "safety no longer requires possession",
+    "defensive_behavior": "the final temptation is control, revenge, or ownership",
+    "change_seed": "opens/shares the space and lets belonging remain chosen"
+  },
   "visual_action": {
     "first_image": "the rival raises a phone or blocks the final public threshold",
     "face_reaction": "the protagonist's expression shifts from defensive survival toward controlled attention when the turn lands",
@@ -72,6 +78,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "crowd sound returns but no longer overwhelms the close voice/breath/object signature",

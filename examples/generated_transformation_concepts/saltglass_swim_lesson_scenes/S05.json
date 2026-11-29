@@ -1,6 +1,6 @@
 {
   "scene_id": "S05",
-  "time_range": "32.4-41.8 minutes",
+  "time_range": "18.9-24.4 minutes",
   "objective": "second performance/professional engine opens after the first transformation payoff",
   "conflict": "a training documentary about real rescue swimming that turns performance into dangerous physical competence",
   "power_position_start": "validated but professionally unprepared",
@@ -8,6 +8,12 @@
   "turn": "a training documentary about real rescue swimming that turns performance into dangerous physical competence",
   "protagonist_decision": "enter an arena where she must perform visibility rather than merely receive admiration",
   "subtext": "A second arena converts image into competence.",
+  "character_psychology": {
+    "mask_pressure": "public mask collapses under accusation",
+    "misbelief_test": "silence feels safer than exposing the vulnerable anchor",
+    "defensive_behavior": "tries to absorb punishment alone",
+    "change_seed": "protects truth without surrendering the vulnerable anchor"
+  },
   "visual_action": {
     "first_image": "a camera or rescue clock starts while the rival blocks the lane or stage entrance",
     "face_reaction": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands",
@@ -59,6 +65,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "institutional instructions, camera/pool/stage machinery, countdowns, and withheld music",

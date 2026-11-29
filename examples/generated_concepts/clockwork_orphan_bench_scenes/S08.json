@@ -8,6 +8,12 @@
   "turn": "the original audience witnesses the proof; status power reverses through changed conduct and material consequences",
   "protagonist_decision": "choose belonging and forgiveness only after agency, work, and truth are secure",
   "subtext": "Belonging is chosen when the wound-space becomes reversible and shared.",
+  "character_psychology": {
+    "mask_pressure": "the old mask is no longer needed",
+    "misbelief_test": "safety no longer requires possession",
+    "defensive_behavior": "the final temptation is control, revenge, or ownership",
+    "change_seed": "opens/shares the space and lets belonging remain chosen"
+  },
   "visual_action": {
     "first_image": "the grease-pit floor converted into a communal worker breakfast bench where everyone eats or works by choice while the restored object remains visible",
     "face_reaction": "the protagonist's expression shifts from public vindication toward controlled attention when the turn lands",
@@ -19,12 +25,104 @@
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "This floor is not punishment anymore. Everyone sits by choice.",
-      "I refuse revenge without repair.",
-      "We save the legacy by opening the doors, not by becoming the cage."
+      "Open the doors. Pay the hands that built the room.",
+      "Revenge won't feed the people who were locked out.",
+      "I sit here because I choose to, not because you allow it."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "antagonist or social crowd",
+        "dramatic_job": "the original audience witnesses the proof; status power reverses through changed conduct and material consequences",
+        "writing_note": "pressure must be specific behavior, not generic cruelty"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "caregiver, worker, or vulnerable witness",
+        "dramatic_job": "care network, innocent ally, and reformed authority gather as a new community",
+        "writing_note": "the objection should make the safe choice reasonable"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "choose belonging and forgiveness only after agency, work, and truth are secure",
+        "writing_note": "the answer is a choice or refusal, not a theme statement"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "object, proof, or consequence",
+        "dramatic_job": "the object is used openly in the proof/restoration ritual before the final communal meal in the grease-pit floor converted into a communal worker breakfast bench",
+        "writing_note": "the scene must leave a visible cost or proof implication"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "status betrothed",
+        "line": "What would satisfy you?",
+        "action": "status betrothed finally asks because command no longer controls the room",
+        "subtext": "power only asks what would satisfy the victim after losing unilateral control",
+        "voice_signature": "procedural extraction: rules, licenses, seating, confessions, restoration offers, and controlled permission",
+        "withheld_need": "preserve institutional authorship and prevent worker competence from exposing dependence or theft",
+        "power_move": "procedural exclusion, coercive offer, accusation, or status demand",
+        "listening_response": "answers the immediate threat before the room can hear the larger truth",
+        "delivery": "clipped, public, procedural; power sounds impersonal rather than emotionally loud",
+        "status_shift": "authority controls the room, paperwork, or resource threshold",
+        "room_sound": "crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "a night cook",
+        "line": "Revenge won't feed the people who were locked out.",
+        "action": "a night cook turns attention back to material survival",
+        "subtext": "community need interrupts triumph because punishment alone cannot feed or shelter anyone",
+        "voice_signature": "practical sensory risk: work, food, shelter, timing, survival, and the price of sheltering someone vulnerable",
+        "withheld_need": "help without letting charity become ownership or a safer betrayal",
+        "power_move": "reasonable protective objection or testimony that makes the cost legible",
+        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low, practical, specific; care and evidence sound observed rather than inspirational",
+        "status_shift": "fear or truth moves from abstraction into relational and material consequence",
+        "room_sound": "breath, object contact, work rhythm, and nearby movement replace public certainty"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Mina",
+        "line": "Open the doors. Pay the hands that built the room. Let everyone sit by choice.",
+        "action": "Mina converts victory into changed access",
+        "subtext": "the protagonist turns reversal into shared access rather than personal elevation",
+        "voice_signature": "short embodied boundary: what she will test, carry, refuse, repay, or open with her hands now",
+        "withheld_need": "survive without accepting dignity as a gift controlled by the people who harmed her",
+        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "answers the objection by changing behavior rather than winning the argument",
+        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "the protagonist accepts cost and takes moral initiative",
+        "room_sound": "tool contact, footstep, withheld breath, or object placement lands before music resolves the choice"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "the cable-car owner's lonely son",
+        "line": "Then I'll sit here because I want to—not because you allow it.",
+        "action": "the cable-car owner's lonely son chooses the once-shamed place freely",
+        "subtext": "chosen presence in the former shame-space proves the status order has actually changed",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "material proof, witness choice, or irreversible social cost escapes verbal control",
+        "listening_response": "the final speaker reacts to what the room/object/proof has made undeniable",
+        "delivery": "observational and restrained; do not explain what the image or evidence already proves",
+        "status_shift": "truth becomes harder for the institution or crowd to erase",
+        "room_sound": "object resonance, public silence, or communal movement carries the reversal"
+      }
+    ],
+    "scene_rhythm": "enter inside a procedural status move, let a witness or caregiver make the safe cost reasonable, answer through embodied refusal/work, then end on material proof or changed access",
+    "rewrite_directives": [
+      "keep each line short enough to be interrupted by labor, crowd noise, or object movement",
+      "make every answer respond to the previous speaker's concrete pressure rather than restating theme",
+      "let tools, seating, doors, ledgers, witnesses, and work rhythms carry meaning between lines",
+      "avoid naming feelings that spatial action or evidence has already proven"
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "the original humiliation sound motif returns transformed into communal rhythm or completed musical motif",

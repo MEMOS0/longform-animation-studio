@@ -1,6 +1,6 @@
 {
   "scene_id": "S03",
-  "time_range": "3.6-5.8 minutes",
+  "time_range": "8.4-13.4 minutes",
   "objective": "creature ecology and moral differentiation",
   "conflict": "a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat",
   "power_position_start": "terrified of every giant creature",
@@ -8,6 +8,12 @@
   "turn": "a dust-blue giant moth whose wings react to light enters the ecosystem and proves that not every giant creature is the same kind of threat",
   "protagonist_decision": "risk stillness, gentleness, or contact rather than treating every creature as a monster",
   "subtext": "Not every powerful creature carries the same moral meaning.",
+  "character_psychology": {
+    "mask_pressure": "composure is tested by renewed extraction",
+    "misbelief_test": "control feels safer than trust",
+    "defensive_behavior": "controls proof, creature, or access instead of asking for help",
+    "change_seed": "chooses protection even when control becomes costly"
+  },
   "visual_action": {
     "first_image": "a dust-blue giant moth whose wings react to light emerges at giant scale but injured, hesitant, or reactive rather than simply attacking",
     "face_reaction": "the protagonist's expression shifts from terror toward controlled attention when the turn lands",
@@ -70,6 +76,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "hostile creature texture softens into wing/skin/shell movement, exhausted breath, and environmental tone",
     "silence_or_negative_space": "the alliance forms in shared breathing and reduced movement rather than dialogue",

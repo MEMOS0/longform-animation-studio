@@ -9018,3 +9018,29 @@ def test_character_psychology_integrity_generated_creature_examples_pass():
     scenes=[json.load(open(x,encoding='utf8')) for x in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
     out=ev(p,{},scenes)
     assert out['score_0_to_1']==1.0,out['warnings']
+
+
+def test_emotional_retention_loops_flags_generic_monotone_architecture():
+    from studio.emotional_retention_loops_integrity import evaluate_emotional_retention_loops as ev
+    premise={'release_format':'standalone','opening_event':{'first_10_seconds':'a debt ledger is burned in public'},'emotional_engine':{'wound':'debt and home insecurity'}}
+    seq=[]
+    for i in range(8):
+      seq.append({'sequence':i+1,'turn':'things become worse','emotional_shift':'fear to despair','retention_hook':'what happens next?','function':'generic jeopardy'})
+    arch={'central_dramatic_question':'can she save her home without selling the creature?','sequences':seq,'midpoint_reversal':'a larger problem appears','ending_payoff':{'belonging':'a crowd applauds'}}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.5
+    assert any('generic cliffhanger' in w for w in out['warnings'])
+    assert any('polarity' in w for w in out['warnings'])
+    assert any('central dramatic question' in w for w in out['warnings'])
+
+
+def test_emotional_retention_loops_generated_contracts_pass():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.emotional_retention_loops_integrity import evaluate_emotional_retention_loops as ev
+    for contract in ['social_test_melodrama','creature_economic_melodrama','compressed_creature_survival','transformation_romance']:
+      premise=generate_premises(contract,1)[0]
+      architecture=generate_architecture(premise)
+      out=ev(premise,architecture,[])
+      assert out['score_0_to_1']==1.0,(contract,out['warnings'])

@@ -5,8 +5,8 @@
   "shots": [
     {
       "shot_id": "S01_DS001",
-      "timecode": "0.00-22.02",
-      "duration_seconds": 22.02,
+      "timecode": "0.00-16.26",
+      "duration_seconds": 16.26,
       "scene_id": "S01",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
@@ -25,8 +25,28 @@
     },
     {
       "shot_id": "S01_DS002",
-      "timecode": "22.02-35.24",
-      "duration_seconds": 13.21,
+      "timecode": "16.26-23.57",
+      "duration_seconds": 7.32,
+      "scene_id": "S01",
+      "shot_size": "environment detail",
+      "camera_intent": "insert drift",
+      "visual_action": "she is forced to eat scraps beneath the suspended banquet platform while guild guests dine above her; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
+      "dialogue": "",
+      "sound_design": "object/room texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
+    },
+    {
+      "shot_id": "S01_DS003",
+      "timecode": "23.57-33.33",
+      "duration_seconds": 9.75,
       "scene_id": "S01",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
@@ -44,9 +64,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
-      "shot_id": "S01_DS003",
-      "timecode": "35.24-52.68",
-      "duration_seconds": 17.44,
+      "shot_id": "S01_DS004",
+      "timecode": "33.33-46.20",
+      "duration_seconds": 12.87,
       "scene_id": "S01",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -64,36 +84,16 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
-      "shot_id": "S01_DS004",
-      "timecode": "52.68-73.23",
-      "duration_seconds": 20.56,
-      "scene_id": "S01",
-      "shot_size": "power two-shot",
-      "camera_intent": "slow tightening",
-      "visual_action": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist",
-      "dialogue": "Sit here if you choose. No one eats beneath us again.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
-    },
-    {
       "shot_id": "S01_DS005",
-      "timecode": "73.23-93.79",
-      "duration_seconds": 20.56,
+      "timecode": "46.20-59.07",
+      "duration_seconds": 12.87,
       "scene_id": "S01",
-      "shot_size": "power two-shot",
-      "camera_intent": "slow tightening",
-      "visual_action": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist",
-      "dialogue": "Sit here if you choose. No one eats beneath us again.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "generation_lane": "mid",
+      "shot_size": "action wide",
+      "camera_intent": "lateral track",
+      "visual_action": "spatial humiliation, vulnerable alliance, and promise payoff; alternate coverage: movement/detail coverage of the objective",
+      "dialogue": "",
+      "sound_design": "environmental action foley",
+      "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -101,12 +101,52 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
       "shot_id": "S01_DS006",
-      "timecode": "93.79-105.17",
-      "duration_seconds": 11.38,
+      "timecode": "59.07-65.57",
+      "duration_seconds": 6.5,
+      "scene_id": "S01",
+      "shot_size": "witness reaction",
+      "camera_intent": "reaction insert",
+      "visual_action": "the protagonist's expression shifts from shame toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "dialogue": "",
+      "sound_design": "crowd/room response",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
+    },
+    {
+      "shot_id": "S01_DS007",
+      "timecode": "65.57-80.75",
+      "duration_seconds": 15.17,
+      "scene_id": "S01",
+      "shot_size": "power two-shot",
+      "camera_intent": "slow tightening",
+      "visual_action": "guild authority uses the room arrangement to make exclusion feel procedural",
+      "dialogue": "Your floor is below. Guests eat above.",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: public exclusion depends on making status geography look like neutral procedure"
+    },
+    {
+      "shot_id": "S01_DS008",
+      "timecode": "80.75-89.15",
+      "duration_seconds": 8.4,
       "scene_id": "S01",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
@@ -124,49 +164,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
-      "shot_id": "S01_DS007",
-      "timecode": "105.17-120.22",
-      "duration_seconds": 15.05,
-      "scene_id": "S01",
-      "shot_size": "decision closeup",
-      "camera_intent": "static intimate",
-      "visual_action": "protect the vulnerable ally or preserve dignity before protecting personal safety",
-      "dialogue": "I will protect her before I protect myself.",
-      "sound_design": "music drops before decision",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
-    },
-    {
-      "shot_id": "S01_DS008",
-      "timecode": "120.22-144.81",
-      "duration_seconds": 24.59,
-      "scene_id": "S01",
-      "shot_size": "turn wide",
-      "camera_intent": "reframe",
-      "visual_action": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist",
-      "dialogue": "",
-      "sound_design": "sound motif shifts",
-      "generation_lane": "hero",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
-    },
-    {
       "shot_id": "S01_DS009",
-      "timecode": "144.81-159.13",
-      "duration_seconds": 14.32,
+      "timecode": "89.15-99.72",
+      "duration_seconds": 10.57,
       "scene_id": "S01",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -185,13 +185,13 @@
     },
     {
       "shot_id": "S01_DS010",
-      "timecode": "159.13-178.40",
-      "duration_seconds": 19.27,
+      "timecode": "99.72-113.94",
+      "duration_seconds": 14.23,
       "scene_id": "S01",
       "shot_size": "subtext two-shot",
       "camera_intent": "slow lateral drift",
-      "visual_action": "Care is meaningful only when it crosses a social boundary at cost.",
-      "dialogue": "Let them laugh; I won't leave her alone.",
+      "visual_action": "the guild heir's six-year-old daughter lifts a plate and crosses toward Sefa",
+      "dialogue": "Then my plate goes down there too.",
       "sound_design": "music enters only when relational power changes; it must not paper over unresolved tension",
       "generation_lane": "mid",
       "continuity_dependencies": [
@@ -201,18 +201,38 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the child refuses the premise that dignity is allocated by height, wealth, or permission"
     },
     {
       "shot_id": "S01_DS011",
-      "timecode": "178.40-197.67",
-      "duration_seconds": 19.27,
+      "timecode": "113.94-121.80",
+      "duration_seconds": 7.86,
       "scene_id": "S01",
-      "shot_size": "subtext two-shot",
-      "camera_intent": "slow lateral drift",
-      "visual_action": "Care is meaningful only when it crosses a social boundary at cost.",
-      "dialogue": "Let them laugh; I won't leave her alone.",
-      "sound_design": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "shot_size": "objection detail",
+      "camera_intent": "insert or handheld detail",
+      "visual_action": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
+      "dialogue": "",
+      "sound_design": "breath/object texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
+    },
+    {
+      "shot_id": "S01_DS012",
+      "timecode": "121.80-132.91",
+      "duration_seconds": 11.11,
+      "scene_id": "S01",
+      "shot_size": "decision closeup",
+      "camera_intent": "static intimate",
+      "visual_action": "Sefa tries to stop the child without rejecting the kindness",
+      "dialogue": "Don't make yourself small because they're watching.",
+      "sound_design": "music drops before decision",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -221,12 +241,92 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist protects the child's dignity even while needing the protection herself"
     },
     {
-      "shot_id": "S01_DS012",
-      "timecode": "197.67-214.56",
-      "duration_seconds": 16.89,
+      "shot_id": "S01_DS013",
+      "timecode": "132.91-144.02",
+      "duration_seconds": 11.11,
+      "scene_id": "S01",
+      "shot_size": "decision closeup",
+      "camera_intent": "static intimate",
+      "visual_action": "protect the vulnerable ally or preserve dignity before protecting personal safety",
+      "dialogue": "",
+      "sound_design": "music drops before decision",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
+    },
+    {
+      "shot_id": "S01_DS014",
+      "timecode": "144.02-151.34",
+      "duration_seconds": 7.32,
+      "scene_id": "S01",
+      "shot_size": "decision gesture insert",
+      "camera_intent": "macro",
+      "visual_action": "protect the vulnerable ally or preserve dignity before protecting personal safety; alternate coverage: gesture/consequence-facing coverage of the same decision",
+      "dialogue": "",
+      "sound_design": "contact/object sound",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
+    },
+    {
+      "shot_id": "S01_DS015",
+      "timecode": "151.34-169.49",
+      "duration_seconds": 18.15,
+      "scene_id": "S01",
+      "shot_size": "turn wide",
+      "camera_intent": "reframe",
+      "visual_action": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist",
+      "dialogue": "",
+      "sound_design": "sound motif shifts",
+      "generation_lane": "hero",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
+    },
+    {
+      "shot_id": "S01_DS016",
+      "timecode": "169.49-177.35",
+      "duration_seconds": 7.86,
+      "scene_id": "S01",
+      "shot_size": "turn wide",
+      "camera_intent": "witness/relationship reaction",
+      "visual_action": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
+      "dialogue": "",
+      "sound_design": "breath/room tone shift",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
+    },
+    {
+      "shot_id": "S01_DS017",
+      "timecode": "177.35-189.81",
+      "duration_seconds": 12.46,
       "scene_id": "S01",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -244,13 +344,73 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
-      "shot_id": "S01_DS013",
-      "timecode": "214.56-225.20",
-      "duration_seconds": 10.65,
+      "shot_id": "S01_DS018",
+      "timecode": "189.81-197.26",
+      "duration_seconds": 7.45,
+      "scene_id": "S01",
+      "shot_size": "cost detail",
+      "camera_intent": "macro insert",
+      "visual_action": "visible consequence of protect the vulnerable ally or preserve dignity before protecting personal safety; alternate coverage: cost-detail coverage showing what materially changed",
+      "dialogue": "",
+      "sound_design": "material consequence texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
+    },
+    {
+      "shot_id": "S01_DS019",
+      "timecode": "197.26-205.12",
+      "duration_seconds": 7.86,
+      "scene_id": "S01",
+      "shot_size": "proof insert",
+      "camera_intent": "macro evidence detail",
+      "visual_action": "cracked blue measuring cup visible after the power shift, its meaning altered by: cracked blue measuring cup is introduced as emotionally and practically significant; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
+    },
+    {
+      "shot_id": "S01_DS020",
+      "timecode": "205.12-212.98",
+      "duration_seconds": 7.86,
+      "scene_id": "S01",
+      "shot_size": "proof insert",
+      "camera_intent": "macro evidence detail",
+      "visual_action": "cracked blue measuring cup visible after the power shift, its meaning altered by: cracked blue measuring cup is introduced as emotionally and practically significant; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
+    },
+    {
+      "shot_id": "S01_DS021",
+      "timecode": "212.98-220.84",
+      "duration_seconds": 7.86,
       "scene_id": "S01",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
-      "visual_action": "cracked blue measuring cup visible after the power shift, its meaning altered by: cracked blue measuring cup is introduced as emotionally and practically significant",
+      "visual_action": "cracked blue measuring cup visible after the power shift, its meaning altered by: cracked blue measuring cup is introduced as emotionally and practically significant; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
       "generation_lane": "draft",
@@ -264,14 +424,34 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
-      "shot_id": "S01_DS014",
-      "timecode": "225.20-252.00",
-      "duration_seconds": 26.8,
+      "shot_id": "S01_DS022",
+      "timecode": "220.84-232.22",
+      "duration_seconds": 11.38,
+      "scene_id": "S01",
+      "shot_size": "evidence reaction",
+      "camera_intent": "slow push",
+      "visual_action": "Care is meaningful only when it crosses a social boundary at cost.",
+      "dialogue": "",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
+    },
+    {
+      "shot_id": "S01_DS023",
+      "timecode": "232.22-252.00",
+      "duration_seconds": 19.78,
       "scene_id": "S01",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",
       "visual_action": "cracked blue measuring cup visible after the power shift, its meaning altered by: cracked blue measuring cup is introduced as emotionally and practically significant",
-      "dialogue": "Sit here if you choose. No one eats beneath us again.",
+      "dialogue": "You shared yours before anyone told you to.",
       "sound_design": "a restrained tactile sound motif unresolved",
       "generation_lane": "hero",
       "continuity_dependencies": [
@@ -281,7 +461,7 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: kindness becomes evidence because it repeats behavior that predates public advantage"
     }
   ],
   "validation_rules": [

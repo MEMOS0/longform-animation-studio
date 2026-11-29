@@ -2,7 +2,7 @@
   "premise_id": "midnight_lantern_court",
   "failure_intelligence": {
     "candidate": "They Made Her Eat Below Them, Until a Child Sat Beside Her",
-    "risk_score_0_to_1": 0.408,
+    "risk_score_0_to_1": 0.407,
     "confidence": "low_until_script_and_media-evidence comparison is complete",
     "matched_failure_patterns": [],
     "nearest_archive_examples": [
@@ -15,7 +15,7 @@
           "family_child",
           "modern_wealth_power"
         ],
-        "similarity": 0.07192983071114478
+        "similarity": 0.07160638741551649
       },
       {
         "video_id": "j3U5JsLvbLg",
@@ -28,7 +28,7 @@
           "royalty_status",
           "sea_mermaid"
         ],
-        "similarity": 0.06694351394197087
+        "similarity": 0.0666424923691928
       },
       {
         "video_id": "u9acebqxR-8",
@@ -39,7 +39,7 @@
           "rebirth_second_chance",
           "sacred_special_blood"
         ],
-        "similarity": 0.06343614796955513
+        "similarity": 0.06315089779506726
       },
       {
         "video_id": "VhZV-djnfiA",
@@ -50,7 +50,7 @@
           "dragon",
           "family_child"
         ],
-        "similarity": 0.052863456641295936
+        "similarity": 0.052625748162556045
       },
       {
         "video_id": "_I5I1l7DP3E",
@@ -63,7 +63,7 @@
           "sacred_special_blood",
           "wolf_werewolf"
         ],
-        "similarity": 0.045781096383219484
+        "similarity": 0.04557523480193578
       },
       {
         "video_id": "1OXQh5I8m6Y",
@@ -74,7 +74,7 @@
           "modern_wealth_power",
           "royalty_status"
         ],
-        "similarity": 0.04229076531303675
+        "similarity": 0.04210059853004484
       },
       {
         "video_id": "0ofXaXWcfi0",
@@ -85,7 +85,7 @@
           "family_child",
           "sea_mermaid"
         ],
-        "similarity": 0.035188043726484895
+        "similarity": 0.0350298153987232
       },
       {
         "video_id": "KsxgWoFS50I",
@@ -96,7 +96,7 @@
           "revenge_retribution",
           "royalty_status"
         ],
-        "similarity": 0.031718073984777564
+        "similarity": 0.03157544889753363
       }
     ],
     "positive_missing_or_weak": [
@@ -114,6 +114,7 @@
     "inferred_flags": {
       "episodic": false,
       "compilation": false,
+      "compound_expansion": false,
       "serialized": false,
       "continuation_hook": false
     },

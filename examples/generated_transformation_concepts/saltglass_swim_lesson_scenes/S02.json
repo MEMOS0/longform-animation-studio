@@ -1,6 +1,6 @@
 {
   "scene_id": "S02",
-  "time_range": "7.2-14.4 minutes",
+  "time_range": "4.2-8.4 minutes",
   "objective": "false rescue, social annihilation, and family accountability",
   "conflict": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged",
   "power_position_start": "self-erasing inside a protective family system",
@@ -8,6 +8,12 @@
   "turn": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged",
   "protagonist_decision": "stop performing for the crowd and tell the family what the protection strategy has cost",
   "subtext": "Love distorted by fear can become the wound it tries to prevent.",
+  "character_psychology": {
+    "mask_pressure": "self-reliance is tested by shelter/work",
+    "misbelief_test": "help appears possible but is misread as debt or control",
+    "defensive_behavior": "tries to pay immediately or refuse care",
+    "change_seed": "accepts work/boundary without surrendering dignity"
+  },
   "visual_action": {
     "first_image": "the caregiver hides a bright garment while the protagonist stands before a mirror",
     "face_reaction": "the protagonist's expression shifts from romantic hope toward controlled attention when the turn lands",
@@ -84,6 +90,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "crowd noise thins into domestic silence and difficult breathing rather than swelling consolation music",

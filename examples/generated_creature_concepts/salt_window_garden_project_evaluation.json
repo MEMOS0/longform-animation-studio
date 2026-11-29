@@ -1,20 +1,9 @@
 {
   "premise_id": "salt_window_garden",
   "schema_errors": {
-    "premise": [
-      ": Additional properties are not allowed ('character_psychology' was unexpected)"
-    ],
+    "premise": [],
     "architecture": [],
-    "scenes": [
-      "S01.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
-      "S02.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
-      "S03.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
-      "S04.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
-      "S05.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
-      "S06.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
-      "S07.json: : Additional properties are not allowed ('character_psychology' was unexpected)",
-      "S08.json: : Additional properties are not allowed ('character_psychology' was unexpected)"
-    ]
+    "scenes": []
   },
   "failure_intelligence": {
     "candidate": "She Saved the Creature They Called a Treasure — Then Refused to Sell Its Tears",
@@ -6758,6 +6747,51 @@
     "scene_psychology_coverage_ratio": 1.0,
     "craft_rule": "Character psychology works when a public mask, wound, misbelief, defensive strategy, contradiction, moral line, constrained agency, attachment pattern, and behavioral change proof generate scene choices. Antagonists need control psychology rather than flat evil; vulnerable children/creatures need fear/trust/autonomy interiority rather than cute-object function."
   },
+  "emotional_retention_loops": {
+    "applies": true,
+    "score_0_to_1": 1.0,
+    "warnings": [],
+    "checks": {
+      "emotional_endpoints_are_legible": true,
+      "pressure_and_relief_both_exist_before_finale": true,
+      "no_monotone_polarity_run_before_finale": true,
+      "sequence_turns_change_power_information_or_relationship": true,
+      "first_hook_is_specific_and_early": true,
+      "hooks_are_specific_not_generic_cliffhangers": true,
+      "hook_types_vary_across_the_film": true,
+      "questions_are_not_only_yes_no": true,
+      "most_hooks_are_escalated_or_answered_later": true,
+      "midpoint_creates_public_or_irreversible_pressure": true,
+      "ending_addresses_central_dramatic_question": true,
+      "ending_repays_opening_wound_or_material_stakes": true,
+      "standalone_final_hook_repays_instead_of_teasing_unrelated_sequel": true
+    },
+    "emotional_polarity_sequence": [
+      "expansion",
+      "expansion",
+      "contraction",
+      "expansion",
+      "contraction",
+      "mobilizing",
+      "expansion",
+      "expansion"
+    ],
+    "hook_type_sequence": [
+      "relationship_or_belonging",
+      "relationship_or_belonging",
+      "proof_or_investigation",
+      "dramatic_irony_or_secret",
+      "dramatic_irony_or_secret",
+      "proof_or_investigation",
+      "proof_or_investigation",
+      "moral_cost_or_choice"
+    ],
+    "hook_payoff_ratio": 1.0,
+    "weakly_developed_hook_sequences": [],
+    "central_question_ending_overlap": 3,
+    "opening_wound_ending_overlap": 20,
+    "craft_rule": "Retention is not constant jeopardy. Sequence emotion should move between pressure, relief, and mobilizing anger; hooks should be specific and varied; turns should change power, information, or relationship; and the ending must answer the central question while repaying the opening wound/material stakes."
+  },
   "meaning_carrier_intelligence": {
     "mode": "explicit",
     "object_or_space": "blue glass salt vial",
@@ -6937,6 +6971,7 @@
         "sequence": "ending_payoff",
         "closure_hits": [
           "family",
+          "dignity",
           "garden"
         ],
         "sequel_hits": [
@@ -6958,6 +6993,7 @@
       "chosen",
       "choose",
       "repair",
+      "dignity",
       "garden",
       "meal"
     ],
@@ -7773,27 +7809,10 @@
     "craft_rule": "Hidden supernatural kinship works when children open with a concrete mission, child agency has rules and consequences, kinship revelation escalates progressively, concealment is motivated by credible custody/safety fear, evidence verifies lineage, wealth cannot simply seize children, caregivers retain independent competence, supernatural power has exposure risk, status judgment is answered with material truth, romance/family reunion remains chosen, antagonists face accountability, and the ending restores secure belonging rather than mere status."
   },
   "public_dignity_transgression_integrity": {
-    "applies": true,
-    "score_0_to_1": 0.833,
-    "warnings": [
-      "the story isolates blame in one villain without confronting bystanders/enablers",
-      "continuation relies on a generic cliffhanger rather than a specific evidence/procedure hook"
-    ],
-    "checks": {
-      "transgression_is_public_status_violence_not_random_action": true,
-      "target_offers_explanation_or_verification_before_escalation": true,
-      "authority_judges_values_not_status_or_appearance": true,
-      "bystanders_and_enablers_are_confronted": false,
-      "victim_gets_safety_care_documentation_and_choice": true,
-      "helper_or_witness_has_material_cost_and_moral_agency": true,
-      "power_response_is_proportionate_boundary_not_revenge": true,
-      "independent_evidence_controls_truth": true,
-      "transgressor_faces_relational_social_or_procedural_consequence": true,
-      "aftermath_explores_fear_cost_and_values": true,
-      "serial_hook_is_specific_not_generic": false,
-      "chapter_or_film_closes_a_micro_objective": true
-    },
-    "craft_rule": "A public dignity transgression works when status-based violence is met with verification, victim care and choice, proportionate boundaries, independent evidence, confrontation of enablers, material cost for helpers, and a specific procedural continuation hook after a micro-objective closes."
+    "applies": false,
+    "score_0_to_1": 1.0,
+    "warnings": [],
+    "checks": {}
   },
   "serialized_patronage_art_longing_integrity": {
     "applies": false,
@@ -8460,9 +8479,9 @@
     "storyboards": 8
   },
   "gates": {
-    "A_premise": "attention",
+    "A_premise": "pass",
     "B_architecture": "pass",
-    "C_screenplay": "attention",
+    "C_screenplay": "pass",
     "D_direction_storyboard": "pass",
     "E_production": "unknown_until_generated_media_exists",
     "F_release_learning": "unknown_until_release_metadata_exists"

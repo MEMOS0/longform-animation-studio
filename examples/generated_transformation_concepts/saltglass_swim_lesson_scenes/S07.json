@@ -1,6 +1,6 @@
 {
   "scene_id": "S07",
-  "time_range": "53.3-63.4 minutes",
+  "time_range": "31.1-37 minutes",
   "objective": "reciprocal memory debt and real confession beneath performance",
   "conflict": "as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was",
   "power_position_start": "uncertain whether love is gratitude or performance",
@@ -8,6 +8,12 @@
   "turn": "as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was",
   "protagonist_decision": "accept love only after separating gratitude from desire and performance from truth",
   "subtext": "Romance becomes credible when memory proves love before transformation.",
+  "character_psychology": {
+    "mask_pressure": "control must give way to trust",
+    "misbelief_test": "winning alone feels safer than repair",
+    "defensive_behavior": "wants confession/victory before restitution",
+    "change_seed": "waits for consent and makes restitution precede trust"
+  },
   "visual_action": {
     "first_image": "the love interest places a damaged memory object in the protagonist's hand during rehearsal",
     "face_reaction": "the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands",
@@ -84,6 +90,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "scene noise drops away; breath and close voice carry more weight than score",

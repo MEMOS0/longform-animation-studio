@@ -1,6 +1,6 @@
 {
   "scene_id": "S05",
-  "time_range": "8.1-10.4 minutes",
+  "time_range": "18.9-24.4 minutes",
   "objective": "hostage discovery and escape-to-rescue conversion",
   "conflict": "the protagonist finds survivors, victims, or a dust-blue giant moth whose wings react to light trapped inside the predator's web/nest/territory",
   "power_position_start": "able to escape but morally implicated",
@@ -8,6 +8,12 @@
   "turn": "the protagonist finds survivors, victims, or a dust-blue giant moth whose wings react to light trapped inside the predator's web/nest/territory",
   "protagonist_decision": "escape alone or turn back toward the predator center with a rescue obligation",
   "subtext": "Escape without rescue would repeat the original guilt wound.",
+  "character_psychology": {
+    "mask_pressure": "public mask collapses under accusation",
+    "misbelief_test": "silence feels safer than exposing the vulnerable anchor",
+    "defensive_behavior": "tries to absorb punishment alone",
+    "change_seed": "protects truth without surrendering the vulnerable anchor"
+  },
   "visual_action": {
     "first_image": "the nest/cave interior opens as a living map of victims, webs, shells, cages, tunnels, or root-like structures",
     "face_reaction": "the protagonist's expression shifts from tender fear toward controlled attention when the turn lands",
@@ -70,6 +76,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "muffled living bodies, web/cave resonance, distant predator rhythm, dripping or structural creaks, suppressed breath",
     "silence_or_negative_space": "the protagonist's realization lands in near silence before the rescue decision",

@@ -251,7 +251,7 @@ def generate_architecture(premise: dict[str, Any]) -> dict[str, Any]:
                 if premise.get("channel_contract") == "compressed_creature_survival"
                 else "the rival loses control of the public image through consequence while the protagonist gains authorship, consent, and chosen visibility rather than applause alone"
                 if premise.get("channel_contract") == "transformation_romance"
-                else "the true manipulator loses the exact status/property/control they exploited, with material consequences rather than insults alone"
+                else "the proof publicly establishes truth; the true manipulator loses the exact status/property/control they exploited, while the protagonist keeps authorship and dignity rather than becoming dependent on rescue"
             ),
             "belonging": payoff,
             "future_image": f"the protagonist's capability becomes public work/legacy, while {object_name} remains visible as transformed proof rather than nostalgia",

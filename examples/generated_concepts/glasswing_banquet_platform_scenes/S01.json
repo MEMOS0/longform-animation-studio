@@ -8,6 +8,12 @@
   "turn": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist",
   "protagonist_decision": "protect the vulnerable ally or preserve dignity before protecting personal safety",
   "subtext": "Care is meaningful only when it crosses a social boundary at cost.",
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
     "first_image": "she is forced to eat scraps beneath the suspended banquet platform while guild guests dine above her",
     "face_reaction": "the protagonist's expression shifts from shame toward controlled attention when the turn lands",
@@ -19,12 +25,104 @@
     "subtext_rule": "characters negotiate status, debt, permission, blame, and care; they rarely name the theme directly",
     "max_exposition_sentences": 2,
     "key_lines": [
-      "Sit here if you choose. No one eats beneath us again.",
-      "I will protect her before I protect myself.",
-      "Let them laugh; I won't leave her alone."
+      "Your floor is below. Guests eat above.",
+      "Then my plate goes down there too.",
+      "Don't make yourself small because they're watching."
+    ],
+    "opposition_beats": [
+      {
+        "beat": "external_pressure",
+        "voice": "antagonist or social crowd",
+        "dramatic_job": "the forced status ritual is interrupted when the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue physically crosses toward the humiliated protagonist",
+        "writing_note": "pressure must be specific behavior, not generic cruelty"
+      },
+      {
+        "beat": "witness_objection",
+        "voice": "caregiver, worker, or vulnerable witness",
+        "dramatic_job": "the guild heir's six-year-old daughter physically crosses the status boundary; an elderly furnace keeper gives shelter and work before any romantic rescue creates the first morally trustworthy bond",
+        "writing_note": "the objection should make the safe choice reasonable"
+      },
+      {
+        "beat": "protagonist_decision",
+        "voice": "protagonist",
+        "dramatic_job": "protect the vulnerable ally or preserve dignity before protecting personal safety",
+        "writing_note": "the answer is a choice or refusal, not a theme statement"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "voice": "object, proof, or consequence",
+        "dramatic_job": "cracked blue measuring cup is introduced as emotionally and practically significant",
+        "writing_note": "the scene must leave a visible cost or proof implication"
+      }
+    ],
+    "spoken_exchange": [
+      {
+        "beat": "external_pressure",
+        "speaker": "guild authority",
+        "line": "Your floor is below. Guests eat above.",
+        "action": "guild authority uses the room arrangement to make exclusion feel procedural",
+        "subtext": "public exclusion depends on making status geography look like neutral procedure",
+        "voice_signature": "procedural extraction: rules, licenses, seating, confessions, restoration offers, and controlled permission",
+        "withheld_need": "preserve institutional authorship and prevent worker competence from exposing dependence or theft",
+        "power_move": "procedural exclusion, coercive offer, accusation, or status demand",
+        "listening_response": "answers the immediate threat before the room can hear the larger truth",
+        "delivery": "clipped, public, procedural; power sounds impersonal rather than emotionally loud",
+        "status_shift": "authority controls the room, paperwork, or resource threshold",
+        "room_sound": "crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body"
+      },
+      {
+        "beat": "witness_objection",
+        "speaker": "the guild heir's six-year-old daughter",
+        "line": "Then my plate goes down there too.",
+        "action": "the guild heir's six-year-old daughter lifts a plate and crosses toward Sefa",
+        "subtext": "the child refuses the premise that dignity is allocated by height, wealth, or permission",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "reasonable protective objection or testimony that makes the cost legible",
+        "listening_response": "responds to what the pressure physically endangers rather than repeating the protagonist's wish",
+        "delivery": "low, practical, specific; care and evidence sound observed rather than inspirational",
+        "status_shift": "fear or truth moves from abstraction into relational and material consequence",
+        "room_sound": "breath, object contact, work rhythm, and nearby movement replace public certainty"
+      },
+      {
+        "beat": "protagonist_decision",
+        "speaker": "Sefa",
+        "line": "Don't make yourself small because they're watching.",
+        "action": "Sefa tries to stop the child without rejecting the kindness",
+        "subtext": "the protagonist protects the child's dignity even while needing the protection herself",
+        "voice_signature": "short embodied boundary: what she will test, carry, refuse, repay, or open with her hands now",
+        "withheld_need": "survive without accepting dignity as a gift controlled by the people who harmed her",
+        "power_move": "embodied boundary, refusal, or controlled acceptance of cost",
+        "listening_response": "answers the objection by changing behavior rather than winning the argument",
+        "delivery": "quiet, concrete, no pleading; short enough to survive interruption",
+        "status_shift": "the protagonist accepts cost and takes moral initiative",
+        "room_sound": "tool contact, footstep, withheld breath, or object placement lands before music resolves the choice"
+      },
+      {
+        "beat": "evidence_or_cost",
+        "speaker": "the guild heir's six-year-old daughter",
+        "line": "You shared yours before anyone told you to.",
+        "action": "the guild heir's six-year-old daughter sits beside Sefa in full view",
+        "subtext": "kindness becomes evidence because it repeats behavior that predates public advantage",
+        "voice_signature": "observed evidence: what was personally seen, heard, timed, measured, or used; no thematic explanation",
+        "withheld_need": "tell the truth while limiting retaliation and avoiding becoming the institution's spectacle",
+        "power_move": "material proof, witness choice, or irreversible social cost escapes verbal control",
+        "listening_response": "the final speaker reacts to what the room/object/proof has made undeniable",
+        "delivery": "observational and restrained; do not explain what the image or evidence already proves",
+        "status_shift": "truth becomes harder for the institution or crowd to erase",
+        "room_sound": "object resonance, public silence, or communal movement carries the reversal"
+      }
+    ],
+    "scene_rhythm": "enter inside a procedural status move, let a witness or caregiver make the safe cost reasonable, answer through embodied refusal/work, then end on material proof or changed access",
+    "rewrite_directives": [
+      "keep each line short enough to be interrupted by labor, crowd noise, or object movement",
+      "make every answer respond to the previous speaker's concrete pressure rather than restating theme",
+      "let tools, seating, doors, ledgers, witnesses, and work rhythms carry meaning between lines",
+      "avoid naming feelings that spatial action or evidence has already proven"
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "public laughter and clatter thin into close breath/contact silence at the moment of alliance",

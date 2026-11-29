@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 133,
+  "validator_count": 134,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -425,6 +425,14 @@
       "domain": "family/kinship/care",
       "docstring": "Elder remittance/care-delegation integrity checks from Nightfall evidence.",
       "craft_rule": "Elder-remittance exploitation works when apparent financial support coexists with material neglect, the elder retains craft/judgment/selfhood, proxy control is material and procedural, the sender confronts money-as-insufficient-care, unannounced witnessing breaks misinformation, capacity attacks use falsified medical/legal documents, ordinary records and witnesses reverse them, the elder speaks for herself, false authority is revoked, and the ending converts money into consented presence plus community dignity."
+    },
+    {
+      "key": "emotional_retention_loops",
+      "function": "evaluate_emotional_retention_loops",
+      "module": "studio/emotional_retention_loops_integrity.py",
+      "domain": "general",
+      "docstring": "Emotional polarity and retention-loop integrity for long-form architecture.",
+      "craft_rule": "Retention is not constant jeopardy. Sequence emotion should move between pressure, relief, and mobilizing anger; hooks should be specific and varied; turns should change power, information, or relationship; and the ending must answer the central question while repaying the opening wound/material stakes."
     },
     {
       "key": "epic_creature_extraction",

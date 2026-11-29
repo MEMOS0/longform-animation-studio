@@ -1,6 +1,6 @@
 {
   "scene_id": "S01",
-  "time_range": "0-1.8 minutes",
+  "time_range": "0-4.2 minutes",
   "objective": "role contract, disaster, and immediate survival stakes",
   "conflict": "Noor is knocked against the radio desk as the ferry breaks apart outside the lighthouse",
   "power_position_start": "controlled professional routine",
@@ -8,6 +8,12 @@
   "turn": "Noor is knocked against the radio desk as the ferry breaks apart outside the lighthouse",
   "protagonist_decision": "save whoever can still be reached before understanding what caused the disaster",
   "subtext": "Care means reaching vulnerable life before answers are available.",
+  "character_psychology": {
+    "mask_pressure": "public competence mask is pressured by humiliation",
+    "misbelief_test": "accepting help feels like surrendering control",
+    "defensive_behavior": "hides danger and solves the first threat alone",
+    "change_seed": "protects before knowing whether protection is safe"
+  },
   "visual_action": {
     "first_image": "the role/vehicle/location contract reads instantly: the stranded ferry hull and the lighthouse foghorn/lens mechanism breaking apart under the disaster",
     "face_reaction": "the protagonist's expression shifts from routine control toward controlled attention when the turn lands",
@@ -83,6 +89,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "impact metal, debris, wind/water, alarm remnants, breath, and small animal distress; no musical explanation",
     "silence_or_negative_space": "brief silence after impacts lets the audience locate bodies, animal sound, and the first object glint",

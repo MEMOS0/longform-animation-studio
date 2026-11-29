@@ -7,8 +7,8 @@
   ],
   "logline": "After a violent wreck in a storm-cut mountain railway where a night inspection train has crashed inside abandoned mineral tunnels, Ilsa must use freight conductor knowledge, cracked red brake-light lens, and trust in vulnerable creatures to rescue survivors from a tunnel-sized centipede with a black glass shell.",
   "audience_promise": "A compressed visual-first creature-survival film: immediate disaster, giant predator readability, innocent animal stakes, morally differentiated creatures, occupational problem-solving, quiet care, trap preparation, rescue closure, and minimal dialogue.",
-  "target_minutes": 18.0,
-  "release_format": "short_feature",
+  "target_minutes": 42.0,
+  "release_format": "mid_length_feature",
   "channel_contract": "compressed_creature_survival",
   "survival_engine": {
     "occupation": "freight conductor",
@@ -71,7 +71,13 @@
     "thumbnail_single_read": "Ilsa in occupational costume fleeing or standing before a tunnel-sized centipede with a black glass shell, with the wrecked inspection train and its working brake-light/horn system and scale contrast instantly visible",
     "curiosity_gap": "how can a freight conductor survive a creature that owns the terrain?",
     "visual_before_after": "wrecked vehicle/station becomes the wrecked train transformed from crash site into a lighted rescue shelter; cracked red brake-light lens changes from routine tool into rescue mechanism",
-    "title_thumbnail_mismatch_risk": "generic monster packaging would hide the stronger occupational-care-rescue mechanism"
+    "title_thumbnail_mismatch_risk": "generic monster packaging would hide the stronger occupational-care-rescue mechanism",
+    "compound_expansion": {
+      "standalone_requirement": "the compressed survival film must close on reciprocal rescue/contact and show whether the threatened survivors or infrastructure remain viable",
+      "prequel_window": "10-20 minutes can later establish the route, colony, or occupational duty before the disaster, ending directly on the opening role/creature/location contract",
+      "reuse_rule": "reused material must retain disaster-within-two-minutes and care-before-power ordering",
+      "tail_rule": "an expansion epilogue may show rebuilding or return home, but must not turn a clean survival ending into a cliffhanger substitute"
+    }
   },
   "evidence_boundaries": [
     "Inspired by mechanism-level evidence in compressed creature-survival research; characters, species mix, vehicle, object, and rescue chain are original.",
@@ -89,5 +95,30 @@
     "costly_protagonist_action": "she turns back toward the predator territory to free captives and a dust-blue giant moth whose wings react to light instead of escaping alone",
     "consent_or_personhood_repair": "the allied creature is never commanded as a weapon; it chooses contact or return freely, and survivors repair their earlier dismissal of the animal",
     "payoff_image": "the wrecked train transformed from crash site into a lighted rescue shelter; the freed moth carries its young back into the high cave dark while the survivors follow the train light out"
+  },
+  "character_psychology": {
+    "protagonist": {
+      "public_mask": "Ilsa appears self-sufficient, composed, and unwilling to owe anyone, even when exhaustion and precarity are visible",
+      "private_wound": "Ilsa believes the wreck proves she failed the people and animals under her care.",
+      "misbelief": "accepting help means surrendering control; only total self-reliance can prevent humiliation or exploitation",
+      "defensive_strategy": "overwork, concealment, proof control, preemptive refusal of help, and solving danger alone before anyone can use it against her",
+      "contradiction": "she protects another vulnerable person's freedom while trying to control every proof, choice, and outcome because she fears being powerless",
+      "moral_line": "she will not sell, cage, or use a vulnerable person's pain even when that choice costs home, safety, or public vindication",
+      "agency_mechanism": "freight conductor competence, mechanical improvisation, observation of animal behavior, and refusal to abandon weaker lives",
+      "attachment_pattern": "she trusts care proven through labor and consistency, but tests helpers by whether they respect her hands, evidence, and right to refuse",
+      "change_proof": "she accepts accountable help without surrendering authorship, opens or shares the resource rather than possessing it, and tells the truth before control is perfect"
+    },
+    "antagonist_shadow": {
+      "control_strategy": "uses debt, licenses, ledgers, public shame, legal paperwork, and craft ownership, status hierarchy, and institutional proof to make extraction appear orderly",
+      "fear": "being exposed as dependent on the labor, resources, or legitimacy of the people being controlled",
+      "self_justification": "claims scarcity, order, safety, or tradition requires centralized control and public obedience",
+      "contradiction": "claims to protect the community while starving, frightening, or humiliating the people who sustain it"
+    },
+    "vulnerable_anchor": {
+      "fear_response": "the child or vulnerable witness freezes, hides, withdraws, or reacts bodily to sudden hands, chains, raised voices, or ownership language",
+      "trust_signal": "trust appears through voluntary approach, eating, singing, touching, returning, or remaining near help without being forced",
+      "autonomy_boundary": "contact, testimony, rescue, homecoming, or intimacy must remain chosen after coercion is removed",
+      "change_proof": "the vulnerable anchor crosses, speaks, returns, or accepts contact by choice only after safety and non-possession are visible"
+    }
   }
 }

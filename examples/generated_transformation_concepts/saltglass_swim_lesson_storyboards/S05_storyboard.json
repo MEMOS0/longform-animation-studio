@@ -1,12 +1,12 @@
 {
   "scene_id": "S05",
-  "duration_seconds": 564.0,
+  "duration_seconds": 330.0,
   "coverage": "continuous_exact_format_director_seed",
   "shots": [
     {
       "shot_id": "S05_DS001",
-      "timecode": "0.00-32.00",
-      "duration_seconds": 32.0,
+      "timecode": "0.00-16.02",
+      "duration_seconds": 16.02,
       "scene_id": "S05",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
@@ -25,8 +25,48 @@
     },
     {
       "shot_id": "S05_DS002",
-      "timecode": "32.00-52.91",
-      "duration_seconds": 20.91,
+      "timecode": "16.02-23.23",
+      "duration_seconds": 7.21,
+      "scene_id": "S05",
+      "shot_size": "environment detail",
+      "camera_intent": "insert drift",
+      "visual_action": "a camera or rescue clock starts while the rival blocks the lane or stage entrance; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
+      "dialogue": "",
+      "sound_design": "object/room texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
+    },
+    {
+      "shot_id": "S05_DS003",
+      "timecode": "23.23-30.44",
+      "duration_seconds": 7.21,
+      "scene_id": "S05",
+      "shot_size": "environment detail",
+      "camera_intent": "insert drift",
+      "visual_action": "a camera or rescue clock starts while the rival blocks the lane or stage entrance; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
+      "dialogue": "",
+      "sound_design": "object/room texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
+    },
+    {
+      "shot_id": "S05_DS004",
+      "timecode": "30.44-40.05",
+      "duration_seconds": 9.61,
       "scene_id": "S05",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
@@ -44,29 +84,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
-      "shot_id": "S05_DS003",
-      "timecode": "52.91-73.83",
-      "duration_seconds": 20.91,
-      "scene_id": "S05",
-      "shot_size": "intimate closeup",
-      "camera_intent": "settle",
-      "visual_action": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
-      "dialogue": "",
-      "sound_design": "breath/room tone",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
-    },
-    {
-      "shot_id": "S05_DS004",
-      "timecode": "73.83-101.08",
-      "duration_seconds": 27.25,
+      "shot_id": "S05_DS005",
+      "timecode": "40.05-52.73",
+      "duration_seconds": 12.68,
       "scene_id": "S05",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -84,9 +104,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
-      "shot_id": "S05_DS005",
-      "timecode": "101.08-128.34",
-      "duration_seconds": 27.25,
+      "shot_id": "S05_DS006",
+      "timecode": "52.73-65.41",
+      "duration_seconds": 12.68,
       "scene_id": "S05",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -104,9 +124,29 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
-      "shot_id": "S05_DS006",
-      "timecode": "128.34-160.28",
-      "duration_seconds": 31.94,
+      "shot_id": "S05_DS007",
+      "timecode": "65.41-71.82",
+      "duration_seconds": 6.41,
+      "scene_id": "S05",
+      "shot_size": "witness reaction",
+      "camera_intent": "reaction insert",
+      "visual_action": "the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "dialogue": "",
+      "sound_design": "crowd/room response",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
+    },
+    {
+      "shot_id": "S05_DS008",
+      "timecode": "71.82-86.77",
+      "duration_seconds": 14.95,
       "scene_id": "S05",
       "shot_size": "power two-shot",
       "camera_intent": "slow tightening",
@@ -124,9 +164,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
     },
     {
-      "shot_id": "S05_DS007",
-      "timecode": "160.28-192.22",
-      "duration_seconds": 31.94,
+      "shot_id": "S05_DS009",
+      "timecode": "86.77-101.72",
+      "duration_seconds": 14.95,
       "scene_id": "S05",
       "shot_size": "power two-shot",
       "camera_intent": "slow tightening",
@@ -144,49 +184,29 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
     },
     {
-      "shot_id": "S05_DS008",
-      "timecode": "192.22-210.38",
-      "duration_seconds": 18.16,
-      "scene_id": "S05",
-      "shot_size": "pressure insert",
-      "camera_intent": "macro",
-      "visual_action": "a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
-      "dialogue": "",
-      "sound_design": "object/room texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
-    },
-    {
-      "shot_id": "S05_DS009",
-      "timecode": "210.38-228.53",
-      "duration_seconds": 18.16,
-      "scene_id": "S05",
-      "shot_size": "pressure insert",
-      "camera_intent": "macro",
-      "visual_action": "a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
-      "dialogue": "",
-      "sound_design": "object/room texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
-    },
-    {
       "shot_id": "S05_DS010",
-      "timecode": "228.53-251.10",
-      "duration_seconds": 22.57,
+      "timecode": "101.72-110.00",
+      "duration_seconds": 8.28,
+      "scene_id": "S05",
+      "shot_size": "pressure insert",
+      "camera_intent": "macro",
+      "visual_action": "a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
+      "dialogue": "",
+      "sound_design": "object/room texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
+    },
+    {
+      "shot_id": "S05_DS011",
+      "timecode": "110.00-120.41",
+      "duration_seconds": 10.41,
       "scene_id": "S05",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -204,9 +224,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
-      "shot_id": "S05_DS011",
-      "timecode": "251.10-273.67",
-      "duration_seconds": 22.57,
+      "shot_id": "S05_DS012",
+      "timecode": "120.41-130.83",
+      "duration_seconds": 10.41,
       "scene_id": "S05",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -224,9 +244,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
-      "shot_id": "S05_DS012",
-      "timecode": "273.67-303.68",
-      "duration_seconds": 30.01,
+      "shot_id": "S05_DS013",
+      "timecode": "130.83-144.84",
+      "duration_seconds": 14.02,
       "scene_id": "S05",
       "shot_size": "subtext two-shot",
       "camera_intent": "slow lateral drift",
@@ -244,16 +264,16 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
     },
     {
-      "shot_id": "S05_DS013",
-      "timecode": "303.68-333.69",
-      "duration_seconds": 30.01,
+      "shot_id": "S05_DS014",
+      "timecode": "144.84-152.58",
+      "duration_seconds": 7.74,
       "scene_id": "S05",
-      "shot_size": "subtext two-shot",
-      "camera_intent": "slow lateral drift",
-      "visual_action": "A second arena converts image into competence.; alternate coverage: alternate angle and detail coverage",
+      "shot_size": "objection detail",
+      "camera_intent": "insert or handheld detail",
+      "visual_action": "a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
-      "sound_design": "music enters only when relational power changes; it must not paper over unresolved tension",
-      "generation_lane": "mid",
+      "sound_design": "breath/object texture",
+      "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -261,12 +281,32 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
     {
-      "shot_id": "S05_DS014",
-      "timecode": "333.69-357.36",
-      "duration_seconds": 23.67,
+      "shot_id": "S05_DS015",
+      "timecode": "152.58-160.33",
+      "duration_seconds": 7.74,
+      "scene_id": "S05",
+      "shot_size": "objection detail",
+      "camera_intent": "insert or handheld detail",
+      "visual_action": "a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
+      "dialogue": "",
+      "sound_design": "breath/object texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
+    },
+    {
+      "shot_id": "S05_DS016",
+      "timecode": "160.33-171.27",
+      "duration_seconds": 10.95,
       "scene_id": "S05",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -284,9 +324,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
-      "shot_id": "S05_DS015",
-      "timecode": "357.36-381.03",
-      "duration_seconds": 23.67,
+      "shot_id": "S05_DS017",
+      "timecode": "171.27-182.22",
+      "duration_seconds": 10.95,
       "scene_id": "S05",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -304,9 +344,29 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
     },
     {
-      "shot_id": "S05_DS016",
-      "timecode": "381.03-413.03",
-      "duration_seconds": 32.0,
+      "shot_id": "S05_DS018",
+      "timecode": "182.22-189.43",
+      "duration_seconds": 7.21,
+      "scene_id": "S05",
+      "shot_size": "decision gesture insert",
+      "camera_intent": "macro",
+      "visual_action": "enter an arena where she must perform visibility rather than merely receive admiration; alternate coverage: gesture/consequence-facing coverage of the same decision",
+      "dialogue": "",
+      "sound_design": "contact/object sound",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
+    },
+    {
+      "shot_id": "S05_DS019",
+      "timecode": "189.43-207.32",
+      "duration_seconds": 17.89,
       "scene_id": "S05",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -324,9 +384,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S05_DS017",
-      "timecode": "413.03-445.03",
-      "duration_seconds": 32.0,
+      "shot_id": "S05_DS020",
+      "timecode": "207.32-225.21",
+      "duration_seconds": 17.89,
       "scene_id": "S05",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -344,9 +404,29 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S05_DS018",
-      "timecode": "445.03-471.46",
-      "duration_seconds": 26.43,
+      "shot_id": "S05_DS021",
+      "timecode": "225.21-232.95",
+      "duration_seconds": 7.74,
+      "scene_id": "S05",
+      "shot_size": "turn wide",
+      "camera_intent": "witness/relationship reaction",
+      "visual_action": "a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
+      "dialogue": "",
+      "sound_design": "breath/room tone shift",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
+    },
+    {
+      "shot_id": "S05_DS022",
+      "timecode": "232.95-245.23",
+      "duration_seconds": 12.28,
       "scene_id": "S05",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -364,9 +444,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
-      "shot_id": "S05_DS019",
-      "timecode": "471.46-497.89",
-      "duration_seconds": 26.43,
+      "shot_id": "S05_DS023",
+      "timecode": "245.23-257.51",
+      "duration_seconds": 12.28,
       "scene_id": "S05",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -384,9 +464,69 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
-      "shot_id": "S05_DS020",
-      "timecode": "497.89-514.94",
-      "duration_seconds": 17.06,
+      "shot_id": "S05_DS024",
+      "timecode": "257.51-264.85",
+      "duration_seconds": 7.34,
+      "scene_id": "S05",
+      "shot_size": "cost detail",
+      "camera_intent": "macro insert",
+      "visual_action": "visible consequence of enter an arena where she must perform visibility rather than merely receive admiration; alternate coverage: cost-detail coverage showing what materially changed",
+      "dialogue": "",
+      "sound_design": "material consequence texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
+    },
+    {
+      "shot_id": "S05_DS025",
+      "timecode": "264.85-272.60",
+      "duration_seconds": 7.74,
+      "scene_id": "S05",
+      "shot_size": "proof insert",
+      "camera_intent": "macro evidence detail",
+      "visual_action": "the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
+    },
+    {
+      "shot_id": "S05_DS026",
+      "timecode": "272.60-280.34",
+      "duration_seconds": 7.74,
+      "scene_id": "S05",
+      "shot_size": "proof insert",
+      "camera_intent": "macro evidence detail",
+      "visual_action": "the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "dialogue": "",
+      "sound_design": "object/motif texture",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
+    },
+    {
+      "shot_id": "S05_DS027",
+      "timecode": "280.34-288.08",
+      "duration_seconds": 7.74,
       "scene_id": "S05",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
@@ -404,16 +544,16 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
-      "shot_id": "S05_DS021",
-      "timecode": "514.94-532.00",
-      "duration_seconds": 17.06,
+      "shot_id": "S05_DS028",
+      "timecode": "288.08-299.30",
+      "duration_seconds": 11.21,
       "scene_id": "S05",
-      "shot_size": "sensory bridge",
-      "camera_intent": "insert or detail",
-      "visual_action": "the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
+      "shot_size": "evidence reaction",
+      "camera_intent": "slow push",
+      "visual_action": "A second arena converts image into competence.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
-      "sound_design": "object/motif texture",
-      "generation_lane": "draft",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -421,12 +561,32 @@
         "meaning_carrier_continuity",
         "sound_motif_continuity"
       ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
+      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
     {
-      "shot_id": "S05_DS022",
-      "timecode": "532.00-564.00",
-      "duration_seconds": 32.0,
+      "shot_id": "S05_DS029",
+      "timecode": "299.30-310.51",
+      "duration_seconds": 11.21,
+      "scene_id": "S05",
+      "shot_size": "evidence reaction",
+      "camera_intent": "slow push",
+      "visual_action": "A second arena converts image into competence.; alternate coverage: alternate angle and detail coverage",
+      "dialogue": "",
+      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "generation_lane": "mid",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
+    },
+    {
+      "shot_id": "S05_DS030",
+      "timecode": "310.51-330.00",
+      "duration_seconds": 19.49,
       "scene_id": "S05",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",

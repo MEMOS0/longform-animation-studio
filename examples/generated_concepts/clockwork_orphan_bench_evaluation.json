@@ -15,7 +15,7 @@
           "dragon",
           "family_child"
         ],
-        "similarity": 0.07352957402737968
+        "similarity": 0.07327533418582156
       },
       {
         "video_id": "xJUN_KOCnME",
@@ -26,7 +26,7 @@
           "family_child",
           "modern_wealth_power"
         ],
-        "similarity": 0.0714640286516182
+        "similarity": 0.07121693075173471
       },
       {
         "video_id": "0FSCS0YOgss",
@@ -38,7 +38,7 @@
           "royalty_status",
           "sea_mermaid"
         ],
-        "similarity": 0.05979109610789481
+        "similarity": 0.05958435917242179
       },
       {
         "video_id": "j3U5JsLvbLg",
@@ -51,7 +51,42 @@
           "royalty_status",
           "sea_mermaid"
         ],
-        "similarity": 0.04750714442405454
+        "similarity": 0.04734288114589721
+      },
+      {
+        "video_id": "u9acebqxR-8",
+        "title": "They Called Her a Curse… Unaware She Had the Divine Power to Bring the Forest Back to Life!#AIStory",
+        "cohort": "unknown",
+        "views_per_day": null,
+        "themes": [
+          "rebirth_second_chance",
+          "sacred_special_blood"
+        ],
+        "similarity": 0.041871619534755176
+      },
+      {
+        "video_id": "ULJ7-z1zm6M",
+        "title": "They Abandoned a Poor Orphan Girl… Now She's the DRAGON CLAN'S BELOVED PRINCESS!#AIStory",
+        "cohort": "outperforming",
+        "views_per_day": 102406.27272727272,
+        "themes": [
+          "dragon",
+          "romance_mate",
+          "royalty_status"
+        ],
+        "similarity": 0.03972290611494786
+      },
+      {
+        "video_id": "3C4Chi9g1d8",
+        "title": "She Saved a Little Wolf… Unaware He Was the WOLF KING'S SON—and She'd Become His QUEEN!#AIStory",
+        "cohort": "middle",
+        "views_per_day": 4303.0,
+        "themes": [
+          "family_child",
+          "royalty_status",
+          "wolf_werewolf"
+        ],
+        "similarity": 0.03626188621469475
       },
       {
         "video_id": "_I5I1l7DP3E",
@@ -64,42 +99,7 @@
           "sacred_special_blood",
           "wolf_werewolf"
         ],
-        "similarity": 0.04548462788368519
-      },
-      {
-        "video_id": "u9acebqxR-8",
-        "title": "They Called Her a Curse… Unaware She Had the Divine Power to Bring the Forest Back to Life!#AIStory",
-        "cohort": "unknown",
-        "views_per_day": null,
-        "themes": [
-          "rebirth_second_chance",
-          "sacred_special_blood"
-        ],
-        "similarity": 0.042016899444216965
-      },
-      {
-        "video_id": "ULJ7-z1zm6M",
-        "title": "They Abandoned a Poor Orphan Girl… Now She's the DRAGON CLAN'S BELOVED PRINCESS!#AIStory",
-        "cohort": "outperforming",
-        "views_per_day": 102406.27272727272,
-        "themes": [
-          "dragon",
-          "romance_mate",
-          "royalty_status"
-        ],
-        "similarity": 0.03986073073859654
-      },
-      {
-        "video_id": "3C4Chi9g1d8",
-        "title": "She Saved a Little Wolf… Unaware He Was the WOLF KING'S SON—and She'd Become His QUEEN!#AIStory",
-        "cohort": "middle",
-        "views_per_day": 4303.0,
-        "themes": [
-          "family_child",
-          "royalty_status",
-          "wolf_werewolf"
-        ],
-        "similarity": 0.03638770230694815
+        "similarity": 0.03626188621469475
       }
     ],
     "positive_missing_or_weak": [
@@ -117,6 +117,7 @@
     "inferred_flags": {
       "episodic": false,
       "compilation": false,
+      "compound_expansion": false,
       "serialized": false,
       "continuation_hook": false
     },

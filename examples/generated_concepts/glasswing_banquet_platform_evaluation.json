@@ -15,7 +15,7 @@
           "family_child",
           "modern_wealth_power"
         ],
-        "similarity": 0.09523809523809522
+        "similarity": 0.09519088924003372
       },
       {
         "video_id": "VhZV-djnfiA",
@@ -26,7 +26,7 @@
           "dragon",
           "family_child"
         ],
-        "similarity": 0.0839921051131616
+        "similarity": 0.08395047333607449
       },
       {
         "video_id": "artArYLREYE",
@@ -36,7 +36,7 @@
         "themes": [
           "rebirth_second_chance"
         ],
-        "similarity": 0.0734930919740164
+        "similarity": 0.07345666416906517
       },
       {
         "video_id": "j3U5JsLvbLg",
@@ -49,7 +49,7 @@
           "royalty_status",
           "sea_mermaid"
         ],
-        "similarity": 0.05698028822981897
+        "similarity": 0.056952045210373906
       },
       {
         "video_id": "0ofXaXWcfi0",
@@ -60,7 +60,7 @@
           "family_child",
           "sea_mermaid"
         ],
-        "similarity": 0.04367853486341326
+        "similarity": 0.043656885030676294
       },
       {
         "video_id": "u9acebqxR-8",
@@ -71,7 +71,7 @@
           "rebirth_second_chance",
           "sacred_special_blood"
         ],
-        "similarity": 0.0419960525565808
+        "similarity": 0.04197523666803724
       },
       {
         "video_id": "v03oauoFveU",
@@ -84,7 +84,7 @@
           "royalty_status",
           "sacred_special_blood"
         ],
-        "similarity": 0.03984095364447979
+        "similarity": 0.03982120595868443
       },
       {
         "video_id": "lcOFpT0B5Uc",
@@ -95,7 +95,7 @@
           "royalty_status",
           "wolf_werewolf"
         ],
-        "similarity": 0.03984095364447979
+        "similarity": 0.03982120595868443
       }
     ],
     "positive_missing_or_weak": [
@@ -113,6 +113,7 @@
     "inferred_flags": {
       "episodic": false,
       "compilation": false,
+      "compound_expansion": false,
       "serialized": false,
       "continuation_hook": false
     },

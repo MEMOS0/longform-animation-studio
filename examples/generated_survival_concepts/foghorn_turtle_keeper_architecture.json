@@ -1,11 +1,11 @@
 {
-  "target_minutes": 18.0,
+  "target_minutes": 42.0,
   "central_dramatic_question": "can she turn professional knowledge and care for vulnerable creatures into rescue before the predator owns the terrain?",
   "protagonist_need_arc": "from guilty survivor to rescue author who reads the ecosystem instead of dominating it",
   "sequences": [
     {
       "sequence": 1,
-      "time_range": "0-1.8 minutes",
+      "time_range": "0-4.2 minutes",
       "function": "role contract, disaster, and immediate survival stakes",
       "turn": "Noor is knocked against the radio desk as the ferry breaks apart outside the lighthouse",
       "protagonist_choice": "save whoever can still be reached before understanding what caused the disaster",
@@ -19,7 +19,7 @@
     },
     {
       "sequence": 2,
-      "time_range": "1.8-3.6 minutes",
+      "time_range": "4.2-8.4 minutes",
       "function": "predator reveal and terrain-rule establishment",
       "turn": "a barnacle-armored giant crab that hunts through tidal channels appears in scale relation to the protagonist and turns the disaster site into hunted terrain",
       "protagonist_choice": "run, hide, or protect the vulnerable animal while learning how the predator tracks movement/sound/light",
@@ -33,7 +33,7 @@
     },
     {
       "sequence": 3,
-      "time_range": "3.6-5.8 minutes",
+      "time_range": "8.4-13.4 minutes",
       "function": "creature ecology and moral differentiation",
       "turn": "an ancient leatherback turtle carrying moss and shell scars enters the ecosystem and proves that not every giant creature is the same kind of threat",
       "protagonist_choice": "risk stillness, gentleness, or contact rather than treating every creature as a monster",
@@ -47,7 +47,7 @@
     },
     {
       "sequence": 4,
-      "time_range": "5.8-8.1 minutes",
+      "time_range": "13.4-18.9 minutes",
       "function": "quiet animal-care hinge and first relational cost",
       "turn": "the protagonist slows down to free, feed, warm, or protect an injured seabird chick tangled in radio wire even though the predator may still be near",
       "protagonist_choice": "lose escape time to protect a vulnerable life that cannot yet help her",
@@ -61,7 +61,7 @@
     },
     {
       "sequence": 5,
-      "time_range": "8.1-10.4 minutes",
+      "time_range": "18.9-24.4 minutes",
       "function": "hostage discovery and escape-to-rescue conversion",
       "turn": "the protagonist finds survivors, victims, or an ancient leatherback turtle carrying moss and shell scars trapped inside the predator's web/nest/territory",
       "protagonist_choice": "escape alone or turn back toward the predator center with a rescue obligation",
@@ -75,7 +75,7 @@
     },
     {
       "sequence": 6,
-      "time_range": "10.4-13.3 minutes",
+      "time_range": "24.4-31.1 minutes",
       "function": "occupational preparation and object transformation",
       "turn": "the protagonist returns to the stranded ferry hull and the lighthouse foghorn/lens mechanism and converts wreckage into a rescue/trap system using lighthouse radio operator knowledge",
       "protagonist_choice": "risk noise, light, fire, or machinery that can attract the predator in order to control where it goes",
@@ -89,7 +89,7 @@
     },
     {
       "sequence": 7,
-      "time_range": "13.3-15.8 minutes",
+      "time_range": "31.1-37 minutes",
       "function": "lure, trap, and spatial climax",
       "turn": "the protagonist lures a barnacle-armored giant crab that hunts through tidal channels into the stranded ferry hull and the lighthouse foghorn/lens mechanism or its mechanism and pays a bodily cost to keep the plan aligned",
       "protagonist_choice": "remain exposed long enough for the trap/rescue mechanism to fire rather than abandoning the captives",
@@ -103,7 +103,7 @@
     },
     {
       "sequence": 8,
-      "time_range": "15.8-18 minutes",
+      "time_range": "37-42 minutes",
       "function": "reciprocal rescue, recognition, and chosen survival closure",
       "turn": "captives are freed, an ancient leatherback turtle carrying moss and shell scars receives contact or freedom rather than ownership, and the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home; the turtle returns to open water with the seabird chick safe on its mossy shell",
       "protagonist_choice": "accept help, apology, and shared survival without turning the creature ally into a possession",
@@ -116,22 +116,19 @@
       "retention_hook": "the ending answers the opening guilt through rescue, recognition, and free return rather than sequel spectacle"
     }
   ],
-  "midpoint_reversal": "public accusation/frame-up converts private humiliation into maximum social shame while seeding the proof chain that will reverse it",
+  "midpoint_reversal": "the planned escape becomes a reciprocal rescue obligation when trapped survivors and the allied creature are discovered",
   "ending_payoff": {
-    "justice": "the true manipulator loses the exact status/property/control they exploited, with material consequences rather than insults alone",
+    "justice": "the predator is contained through terrain knowledge and the opening vehicle/station mechanism while captives and the creature are freed; survival justice is protection, not social punishment",
     "belonging": "the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home; the turtle returns to open water with the seabird chick safe on its mossy shell",
     "future_image": "the protagonist's capability becomes public work/legacy, while bent brass foghorn valve key remains visible as transformed proof rather than nostalgia"
   },
   "anti_patterns_checked": [
-    "wealth or romance does not replace protagonist agency",
-    "hidden power/status creates relational consequences rather than instant reward",
-    "public accusation receives public repair",
-    "proof chain is seeded before the reversal",
-    "opening spatial wound returns transformed in the ending"
+    "spectacle does not replace repeated care behavior or muted visual clarity",
+    "predator threat and innocent/cooperative creature life are morally differentiated",
+    "escape does not solve the wound without reciprocal rescue",
+    "occupational competence becomes concrete climax machinery"
   ],
   "evidence_references": [
-    "knowledge/market/karma-floor-table-social-proof-deep-dive.md",
-    "knowledge/market/dramora-compressed-social-melodrama-deep-dive.md",
-    "knowledge/market/leso-faith-economic-reversal-deep-dive.md"
+    "knowledge/market/neural-pictures-compressed-creature-survival-deep-dive.md"
   ]
 }

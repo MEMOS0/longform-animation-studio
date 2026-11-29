@@ -1,6 +1,6 @@
 {
   "scene_id": "S06",
-  "time_range": "41.8-53.3 minutes",
+  "time_range": "24.4-31.1 minutes",
   "objective": "agency violation, protective intimacy, and danger setpiece",
   "conflict": "the coach and Eren enter Noa into the documentary without asking after seeing her secret practice footage; the objection is real even though the opportunity is attractive",
   "power_position_start": "beneficiary of arranged visibility",
@@ -8,6 +8,12 @@
   "turn": "the coach and Eren enter Noa into the documentary without asking after seeing her secret practice footage; the objection is real even though the opportunity is attractive",
   "protagonist_decision": "continue only after reclaiming consent and boundaries rather than accepting arranged visibility",
   "subtext": "Even helpful allies violate personhood when they arrange visibility without consent.",
+  "character_psychology": {
+    "mask_pressure": "self-reliance becomes insufficient",
+    "misbelief_test": "help still feels like loss of authorship",
+    "defensive_behavior": "accepts help only after controlling every term",
+    "change_seed": "shares part of the proof process while keeping agency"
+  },
   "visual_action": {
     "first_image": "the authority holds a consent form or entry list while machinery runs behind them",
     "face_reaction": "the protagonist's expression shifts from obligation toward controlled attention when the turn lands",
@@ -84,6 +90,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
     "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
     "silence_or_negative_space": "lower loudness, higher negative space, fewer words, and faster cutting during the danger peak",

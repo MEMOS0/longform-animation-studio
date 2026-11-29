@@ -1,6 +1,6 @@
 {
   "scene_id": "S08",
-  "time_range": "15.8-18 minutes",
+  "time_range": "37-42 minutes",
   "objective": "reciprocal rescue, recognition, and chosen survival closure",
   "conflict": "captives are freed, an ancient leatherback turtle carrying moss and shell scars receives contact or freedom rather than ownership, and the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home; the turtle returns to open water with the seabird chick safe on its mossy shell",
   "power_position_start": "survivor with unresolved guilt",
@@ -8,6 +8,12 @@
   "turn": "captives are freed, an ancient leatherback turtle carrying moss and shell scars receives contact or freedom rather than ownership, and the dead lighthouse transformed into a sounding beacon guiding survivors and sea creatures home; the turtle returns to open water with the seabird chick safe on its mossy shell",
   "protagonist_decision": "accept help, apology, and shared survival without turning the creature ally into a possession",
   "subtext": "Survival becomes belonging only when recognition and reciprocal rescue land.",
+  "character_psychology": {
+    "mask_pressure": "the old mask is no longer needed",
+    "misbelief_test": "safety no longer requires possession",
+    "defensive_behavior": "the final temptation is control, revenge, or ownership",
+    "change_seed": "opens/shares the space and lets belonging remain chosen"
+  },
   "visual_action": {
     "first_image": "freed survivors emerge through the opened threshold into environmental air",
     "face_reaction": "the protagonist's expression shifts from survival relief toward controlled attention when the turn lands",
@@ -83,6 +89,7 @@
     ]
   },
   "sound_design": {
+    "mode_intent": "",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "machine noise falls away into breath, environmental air, creature contact, freed movement, and sparse validation dialogue",
     "silence_or_negative_space": "the ending resolves because contact and return are visible, not because score declares triumph",
