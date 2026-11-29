@@ -8712,3 +8712,13 @@ def test_mpreg_applicability_negation_and_unconscious_regressions():
     out2=ev(unconscious,{},[])
     assert out2['applies']
     assert not out2['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+
+
+def test_mpreg_unconscious_regex_scope_and_not_only_affirmatives():
+    from studio.mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity as ev
+    innocent={'logline':'A dragon husband uses a lantern to find a sleeping child. His freely consenting mate is expecting their baby after informed consent, and he not only apologizes for the panic but not only allowed to refuse the ritual.','ending':'They freely choose family equality.'}
+    out=ev(innocent,{},[])
+    assert out['applies']
+    assert out['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+    coerced={'logline':'A dragon king impregnates a seahorse mate while he is unconscious and nobody names the violation.','ending':'He is trapped.'}
+    assert not ev(coerced,{},[])['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']

@@ -40,7 +40,7 @@ def evaluate_mpreg_reproductive_autonomy_integrity(
     opening = full[: max(1200, len(full) // 3)]
 
     impaired_conception = bool(re.search(
-        r"(?:conceiv\w*|impregnat\w*|sex(?:ual)?|intimacy|took|used)[^.!?]{0,80}(?:unconscious|asleep|passed out|comatose|incapacitated)|(?:unconscious|asleep|passed out|comatose|incapacitated)[^.!?]{0,80}(?:conceiv\w*|impregnat\w*|sex(?:ual)?|intimacy|took|used)",
+        r"(?:conceiv\w*|impregnat\w*|sex(?:ual)?|intimacy|rape|assault|took advantage|lay with|penetrat\w*)[^.!?]{0,80}(?:unconscious|asleep|passed out|comatose|incapacitated)|(?:unconscious|asleep|passed out|comatose|incapacitated)[^.!?]{0,80}(?:conceiv\w*|impregnat\w*|sex(?:ual)?|intimacy|rape|assault|took advantage|lay with|penetrat\w*)",
         full,
     ))
     coercion_present = bool(re.search(
@@ -56,7 +56,7 @@ def evaluate_mpreg_reproductive_autonomy_integrity(
         for sentence in re.split(r"(?<=[.!?])\s+|\n+", full):
             for match in re.finditer(pattern, sentence):
                 prefix = sentence[max(0, match.start() - 20):match.start()]
-                if not re.search(r"(?:no|without|never|not)\s+(?:\w+\s+){0,2}$", prefix):
+                if "not only" in prefix or not re.search(r"(?:no|without|never|not)\s+(?:\w+\s+){0,2}$", prefix):
                     return True
         return False
 
