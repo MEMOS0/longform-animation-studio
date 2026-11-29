@@ -14,6 +14,15 @@ Story Secrets had only three long uploads at collection time, making this a unus
 
 Package finding: these are horizontal standalone long-form candidates, not vertical stitched microdrama objects. No strong exact shared-module evidence was established here. The crucial packaging anomaly is not compilation but **low-film title/thumbnail mismatch**.
 
+## Machine audiovisual metrics
+
+These are descriptive production envelopes, not audience-response causes.
+
+- Hit `pHvqd6yGoLE`: 86:36, 157 shots, median shot length 16s, mean visual motion 0.099, brightness 0.330, 1,050 machine-transcription dialogue cues. Sound windows: 1,850s dialogue-forward, 2,790s mixed, 377s sparse reconsolidation, 180s action/event-dense.
+- Medium `6zD7gCxVcjY`: 82:08, 149 shots, median shot length 17s, mean visual motion 0.103, brightness 0.348, 1,219 cues. Sound windows: 2,170s dialogue-forward, 2,200s mixed, 320s sparse, 238s action/event-dense.
+
+Both successful comparators use long median shots and predominantly dialogue/mixed sound rather than constant action. This supports the channel's proof-dialogue melodrama contract.
+
 ## Target `pHvqd6yGoLE`: care becomes fiduciary proof, not miracle charity
 
 ### Opening moral test is immediate, specific, and costly
