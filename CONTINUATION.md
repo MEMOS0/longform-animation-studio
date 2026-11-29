@@ -846,3 +846,8 @@ Completed `knowledge/market/herdrama-care-contract-family-rewrite-hit-medium-low
 ## Peachmora checkpoint 2026-11-28
 
 Peachmora hit/medium/low media and thumbnail evidence downloaded and machine-analyzed. Report/doctrine integration is in progress. Do not treat low `sR8vV6xjkVo` as weak writing; it is a high-craft demon-transmigration counterexample. Latest review fix commit `521dbb9`; tests 710 passed before Peachmora integration.
+
+
+## 2026-11-29 HiddenCrown checkpoint
+
+Completed Lovelle magical-child/mafia comparison and HiddenCrown humble-labor hidden-power comparison. Latest pushed commit `d003b95`; full suite 717 passed before integration commit. HiddenCrown report: `knowledge/market/hiddencrown-humble-labor-hidden-power-hit-medium-low-comparison.md`; validator `humble_labor_hidden_power_integrity`; thumbnail concept `humble_labor_power_reveal`; evidence for `gi39-n75wAI`, `fDSwHRABMLw`, `Gbrxi3uM05U` committed. Key anti-overfit result: low `Gbrxi3uM05U` is polished, fast, dialogue-dense corporate-procedural revenge; do not infer weak writing. Review findings through job `pr-review-job-27f286a76e144fdda00f45378ef27ba5` triaged; five semantic regex-scope findings intentionally escalated for clause/entity/event parsing rather than more regex ping-pong. Next: handle any review on `d003b95`, then fresh low-subscriber breakout scan. Do not stop.
