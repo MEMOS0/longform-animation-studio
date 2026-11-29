@@ -195,6 +195,62 @@ def social_test_dialogue_materials(premise: dict[str, Any], index: int) -> dict[
             "room_sound": "object resonance, public silence, or communal movement carries the reversal",
         },
     }
+
+    power_move_focus = {
+        "external_pressure": [
+            "seating geography converted into caste procedure", "shelter framed as scarce labor rather than rescue", "license converted into ownership of competence", "shutdown ordered before evidence can be examined",
+            "confession used to convert accusation into identity", "speed of help threatening custody of proof", "restoration offered without admission", "satisfaction question asked only after unilateral control fails",
+        ],
+        "witness_objection": [
+            "child refusal of spatial caste", "testimony separating care from usefulness", "warning that independent skill becomes threatening", "verification through outcomes rather than sympathy",
+            "safer betrayal preserving immediate survival", "proof-custody warning against well-meaning takeover", "repair demanded before restored status", "community survival interrupting revenge",
+        ],
+        "protagonist_decision": [
+            "protects the child's dignity while needing protection herself", "ties payment to real work rather than pity", "invites a test of work instead of bloodline", "asks for a finite procedural test rather than belief",
+            "refuses ownership built on a lie", "accepts help while keeping proof authorship", "demands restitution before trust", "converts reversal into shared access",
+        ],
+        "evidence_or_cost": [
+            "kindness becomes public counter-evidence", "transparent shelter creates visible risk", "material proof interrupts status theater", "witnessed outcome and timing contradict the institution",
+            "proof escapes institutional narrative control", "aligned proof angles become procedural force", "closed-door testimony becomes public evidence", "chosen presence confirms the status order changed",
+        ],
+    }
+    listening_focus = {
+        "external_pressure": [
+            "the room hears seating law before hunger or shame", "scarcity answers need with work terms", "licensing answers competence with ownership", "fear of evidence answers repair with shutdown",
+            "the institution answers vulnerability with confession paper", "exhaustion answers the need for speed before authorship", "image repair answers exposure before restitution", "defeated power answers justice by asking for terms",
+        ],
+        "witness_objection": [
+            "the child answers exclusion by changing where she sits", "the witness answers doubt with behavior seen before advantage", "the caregiver answers refusal with the price of independent skill", "the witness answers accusation with verified outcome",
+            "the caregiver answers danger by naming the safer betrayal", "the witness answers speed by identifying custody risk", "the child/witness answers restoration with the need for repair", "the caregiver answers triumph with locked-out mouths and work",
+        ],
+        "protagonist_decision": [
+            "she answers the child's risk by protecting dignity rather than accepting shame geography", "she answers charity by converting help into real work", "she answers bloodline suspicion by offering the work to inspection", "she answers shutdown by narrowing the test to time and evidence",
+            "she answers survival pressure by refusing ownership through erasure", "she answers takeover risk by defining custody and accompaniment", "she answers apology by requiring restored names and conduct", "she answers revenge by opening access and demanding payment for labor",
+        ],
+        "evidence_or_cost": [
+            "the room reacts to kindness repeated before advantage", "the speaker reacts to shelter becoming visible rather than hidden", "the witness reacts to the object's material contradiction", "the witness reacts to outcome/timing rather than status",
+            "the speaker reacts to proof moving outside institutional control", "the group reacts to independent proof angles aligning", "the witness reacts to testimony that can no longer remain private", "the child reacts to the space becoming freely chosen",
+        ],
+    }
+    status_focus = {
+        "external_pressure": [
+            "authority owns height, seating, and permission", "scarcity owns the shelter bargain", "licensing owns the public meaning of skill", "institutional speed threatens evidence",
+            "confession paper owns the public identity of the accused", "urgency threatens custody of proof", "restoration language threatens to erase admission", "the defeated authority loses unilateral control",
+        ],
+        "witness_objection": [
+            "a child rewrites who the shame-space belongs to", "care becomes credible because it predates advantage", "the cost of independent competence becomes visible", "verified work begins to challenge institutional status",
+            "survival makes betrayal sound reasonable", "custody becomes the central power question", "repair becomes prerequisite to status", "material need interrupts moral triumph",
+        ],
+        "protagonist_decision": [
+            "she gains moral initiative while protecting another vulnerable person", "she preserves dignity through conditional labor", "she shifts conflict from bloodline to testable work", "she converts accusation into a finite evidence procedure",
+            "she chooses truth over owned survival", "she accepts help without surrendering authorship", "she redefines forgiveness as changed conduct", "she converts victory into shared infrastructure",
+        ],
+        "evidence_or_cost": [
+            "kindness becomes hard to dismiss as performance", "shelter transparency creates irreversible social risk", "material fact begins escaping status control", "the institution loses control of sequence and causality",
+            "truth escapes the confession frame", "proof gains independent procedural force", "private testimony becomes public consequence", "chosen presence replaces permission as the ending image",
+        ],
+    }
+
     voice_profiles = {
         "authority": {
             "voice_signature": "procedural extraction: rules, licenses, seating, confessions, restoration offers, and controlled permission",
@@ -225,6 +281,10 @@ def social_test_dialogue_materials(premise: dict[str, Any], index: int) -> dict[
 
     enriched_exchange = []
     for beat, (speaker, line, action), subtext in zip(beat_names, exchanges, subtexts):
+        craft = dict(craft_by_beat[beat])
+        craft["power_move"] = power_move_focus[beat][index - 1] + "; " + craft["power_move"]
+        craft["listening_response"] = listening_focus[beat][index - 1] + "; " + craft["listening_response"]
+        craft["status_shift"] = status_focus[beat][index - 1] + "; " + craft["status_shift"]
         enriched_exchange.append({
             "beat": beat,
             "speaker": speaker,
@@ -232,7 +292,7 @@ def social_test_dialogue_materials(premise: dict[str, Any], index: int) -> dict[
             "action": action,
             "subtext": subtext,
             **voice_profile(speaker),
-            **craft_by_beat[beat],
+            **craft,
         })
     return {
         "key_lines": key_lines,

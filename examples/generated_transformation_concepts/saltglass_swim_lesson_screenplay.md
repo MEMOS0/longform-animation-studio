@@ -43,7 +43,7 @@ SOUND — Phones, crowd murmur, breath, threshold noise, camera/stage/pool machi
 
 FINAL IMAGE — The protagonist lowers the performer's shaking hands and guides her through a side door.
 
-SOUND SPACE — A polished future-performance sound fragment collapses into phone noise, crowd murmur, breath, and object texture.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: why does the future need the person everyone is trained not to see?
 
@@ -74,7 +74,7 @@ SOUND — Phones, crowd murmur, breath, threshold noise, camera/stage/pool machi
 
 FINAL IMAGE — The protagonist opens the garment bag and lays it aside instead of wearing the imposed image.
 
-SOUND SPACE — Crowd noise thins into domestic silence and difficult breathing rather than swelling consolation music.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: can transformation begin as permission rather than self-hatred?
 
@@ -95,7 +95,7 @@ KEY DIALOGUE
 
 FINAL IMAGE — She lifts the object, opens the practice-room door, and enters again after failure.
 
-SOUND SPACE — Breath, repetitive training rhythm, room tone, and sparse encouragement replace montage gloss.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: will the new self survive re-entry into the same public space?
 
@@ -126,7 +126,7 @@ SOUND — Phones, crowd murmur, breath, threshold noise, camera/stage/pool machi
 
 FINAL IMAGE — She lowers her phone hand, holds the railing, and walks past without performing for the crowd.
 
-SOUND SPACE — Crowd murmur swells then drops into close footsteps/breath at the decisive threshold.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: if they knew who she was before, would they still look at her this way?
 
@@ -147,7 +147,7 @@ KEY DIALOGUE
 
 FINAL IMAGE — The protagonist enters the performance/training space and begins the work under witnesses.
 
-SOUND SPACE — Institutional instructions, camera/pool/stage machinery, countdowns, and withheld music.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: can she perform being seen without losing control of herself?
 
@@ -178,7 +178,7 @@ SOUND — Phones, crowd murmur, breath, threshold noise, camera/stage/pool machi
 
 FINAL IMAGE — The protagonist takes the form back, closes the pen in her hand, and waits until they ask.
 
-SOUND SPACE — Lower loudness, higher negative space, fewer words, and faster cutting during the danger peak.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: is protection love if it began by taking away her choice?
 
@@ -209,7 +209,7 @@ SOUND — Phones, crowd murmur, breath, threshold noise, camera/stage/pool machi
 
 FINAL IMAGE — Their hands close around the object as they step out of the staged pose and face each other.
 
-SOUND SPACE — Scene noise drops away; breath and close voice carry more weight than score.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: what was real once the performance ends?
 
@@ -232,6 +232,6 @@ SOUND — Phones, crowd murmur, breath, threshold noise, camera/stage/pool machi
 
 FINAL IMAGE — The protagonist steps into the same public space, lifts the object openly, and guides others forward.
 
-SOUND SPACE — Crowd sound returns but no longer overwhelms the close voice/breath/object signature.
+SOUND SPACE — Hold brief silence around consent questions, memory objects, and the decision to enter public light.
 
 EXIT HOOK: the ending answers the opening gaze wound through chosen authorship, not applause alone

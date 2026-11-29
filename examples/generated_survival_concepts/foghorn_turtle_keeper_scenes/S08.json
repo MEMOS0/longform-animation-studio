@@ -61,10 +61,12 @@
         "line": "I was wrong about them.",
         "action": "the survivor looks from the rescued animal to the freed creature ally",
         "subtext": "the apology admits misreading vulnerable life",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "fractured survivor orientation: pain, confusion, apology, or concrete observation spoken in short breath units",
+        "withheld_need": "understand what happened and survive without becoming a burden or repeating a misjudgment",
+        "power_move": "publicly reverses a prior misreading of vulnerable life",
+        "listening_response": "the survivor answers the creature's proven rescue behavior rather than preserving pride",
         "delivery": "quiet, ashamed",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
+        "status_shift": "witness testimony converts creature difference from threat into evidence",
         "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
       },
       {
@@ -73,10 +75,12 @@
         "line": "They saved us. We take everyone home.",
         "action": "Noor opens the final path instead of claiming the creature ally",
         "subtext": "recognition becomes shared rescue rather than possession",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "terse occupational protection: position, path, light, line, mechanism, and who must move now; no speeches about bravery",
+        "withheld_need": "repair the guilt of escape by protecting others without turning control into ownership",
+        "power_move": "opens the final path and refuses possession after reciprocal rescue",
+        "listening_response": "answers the apology by turning recognition into shared homecoming rather than self-congratulation",
         "delivery": "steady, warm",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
+        "status_shift": "the protagonist becomes a non-possessive protector inside a chosen survival community",
         "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
       }
     ],
@@ -89,7 +93,7 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
+    "mode_intent": "sparse_reconsolidation",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "machine noise falls away into breath, environmental air, creature contact, freed movement, and sparse validation dialogue",
     "silence_or_negative_space": "the ending resolves because contact and return are visible, not because score declares triumph",

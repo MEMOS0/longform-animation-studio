@@ -297,3 +297,18 @@ Production rules now encoded in `dialogue_craft.py`:
 - treat these as rewrite warnings, not proof that a film will fail.
 
 The creature-economic generator now varies scene rhythm by dramatic movement: threshold protection, shelter/labor negotiation, bodily bargain, procedural competence test, public shame/proof escape, proof-custody relay, restitution-before-absolution, and communal aftermath. It also varies delivery and acoustic layers so each scene has a distinct pressure/proof job. This does not make the scaffold a final script; it prevents template monotony from masquerading as structure.
+
+## Dialogue power-turn/listening integration (2026-11-29)
+
+`studio/dialogue_power_turn_integrity.py` now evaluates whether spoken exchanges function as power turns rather than adjacent speeches. The core unit is:
+
+1. external pressure that coerces through a concrete demand, threat, procedure, scarcity, or social move;
+2. a witness objection that makes the safe betrayal reasonable because it carries bodily, material, social, or relational cost;
+3. a protagonist decision expressed through behavior rather than thematic explanation;
+4. proof or irreversible cost that escapes verbal control through object behavior, witness reaction, creature response, infrastructure, or visible consequence.
+
+Every spoken turn should carry voice signature, withheld need, power move, listening response, delivery intention, status shift, and room sound. These are direction/writing metadata, not dialogue to be quoted aloud. Exact repetition of listening response, power move, or status shift across scenes is a template warning.
+
+Important anti-overfit rule: visual-first contracts must not be forced into four spoken beats per scene. In compressed creature-survival and transformation-romance packages, sparse or absent dialogue can be correct when opposition beats and visual action carry the same pressure/objection/decision/proof structure. The validator therefore distinguishes dialogue-forward scenes from visual-first scenes: absent speech is not automatically weak, but any speech that exists must remain short, practical, non-expository, and subordinate to visible action.
+
+Generated social, creature-economic, compressed-survival, and transformation-romance examples now pass this gate after scene-specific power-move/listening/status enrichment. Passing means the scaffold has the required dramatic mechanics; it does not prove final screenplay brilliance, acting quality, or audience retention.

@@ -61,10 +61,12 @@
         "line": "Everyone is filming. We should go.",
         "action": "the witness pulls at a sleeve while phones rise",
         "subtext": "escape is reasonable because exposure has already become harm",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "social visibility risk in concrete terms: phones, stairs, whispers, names, and who is looking",
+        "withheld_need": "avoid becoming part of the crowd's harm while still responding honestly to what is visible",
+        "power_move": "escape is offered as protection because filming has already become harm",
+        "listening_response": "the witness answers rising phones and bodily exposure rather than the protagonist's later transformation wish",
         "delivery": "whispered urgency",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
+        "status_shift": "public spectatorship owns the immediate danger",
         "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
       },
       {
@@ -73,10 +75,12 @@
         "line": "Don't film her.",
         "action": "Mina steps between the vulnerable person and the phones",
         "subtext": "protection precedes self-protection",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "short consent/authorship boundaries: what she will enter, refuse, return, choose, or stop; no confidence speeches",
+        "withheld_need": "be visible without letting visibility repeat erasure or become payment for love",
+        "power_move": "steps between the vulnerable person and the filming crowd",
+        "listening_response": "answers the witness's fear by protecting the more exposed person instead of escaping first",
         "delivery": "low, shaking but firm",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
+        "status_shift": "the protagonist becomes protector despite being misread herself",
         "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
       }
     ],
@@ -90,11 +94,11 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "a polished future-performance sound fragment collapses into phone noise, crowd murmur, breath, and object texture",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "dialogue_forward",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
+    "silence_or_negative_space": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
+    "motif": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound"
   },
   "edit_hook": {
     "entry_hook": "enter on the immediate consequence of the previous turn: the first bond is behavioral protection before admiration",

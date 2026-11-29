@@ -200,6 +200,62 @@ def creature_dialogue_materials(ctx: dict[str, Any], index: int) -> dict[str, An
         },
     }
 
+
+    power_move_focus = {
+        "external_pressure": [
+            "ration exclusion at the resource threshold", "shelter scarcity converted into labor pressure", "pain bargained as debt relief", "license gatekeeping against competence",
+            "public accusation forcing visibility", "speed of rescue threatening custody of proof", "pardon offered before restitution", "defeated power tempting revenge",
+        ],
+        "witness_objection": [
+            "sensory warning against sudden rescue", "labor boundary against monetized pain", "bodily trust cost of extraction", "verification caution before public defense",
+            "safer betrayal preserving the oven/home", "proof-custody warning against well-meaning takeover", "consent warning against legal coercion", "survival interruption of revenge",
+        ],
+        "protagonist_decision": [
+            "hide before explanation", "accept work while refusing pain-as-rent", "interpose body before argument", "demand proof testing rather than belief",
+            "protect creature before reputation", "share labor while keeping proof authorship", "delay legal rescue until consent is possible", "open infrastructure instead of accepting submission",
+        ],
+        "evidence_or_cost": [
+            "creature response becomes public evidence", "object separates access from ownership", "commodification makes bodily cost visible", "infrastructure contradicts the ledger",
+            "proof escapes institutional control", "proof becomes procedural arrangement", "voluntary approach confirms consent", "free crossing confirms non-possessive belonging",
+        ],
+    }
+    listening_focus = {
+        "external_pressure": [
+            "the room hears ration legality before creature distress", "shelter need answers miracle language with bread economics", "debt urgency makes the wound sound practical", "license procedure answers competence with exclusion",
+            "accusation answers proof fear with public shame", "the offer of speed answers exhaustion rather than authorship", "institutional rescue answers exposure with image control", "defeat answers justice with appetite for revenge",
+        ],
+        "witness_objection": [
+            "the objection answers the creature's panic rather than the crowd's rule", "the objection answers shelter pressure with a labor boundary", "the objection answers the bargain by naming irreversible trust damage", "the objection answers enthusiasm with verification discipline",
+            "the objection answers public danger by offering the safer betrayal", "the objection answers speed by identifying custody risk", "the objection answers legal language with consent impossibility", "the objection answers triumph with hunger and repair",
+        ],
+        "protagonist_decision": [
+            "she answers panic through covering/contact rather than debate", "she answers control by accepting work without selling pain", "she answers the bargain with immediate bodily refusal", "she answers suspicion by inviting a test",
+            "she answers shame by protecting the creature before herself", "she answers takeover risk by defining how help may stand beside her", "she answers rescue by requiring restitution first", "she answers revenge by converting infrastructure into shared survival",
+        ],
+        "evidence_or_cost": [
+            "the witness reacts to what the fire/creature has made visible", "the speaker reacts to the object's passage without claiming it", "the authority reacts to refusal by escalating bodily commodification", "the witness reacts to physical/infrastructure contradiction",
+            "the witness reacts to proof moving beyond the ledger", "the witness reacts to proof becoming ordered and portable", "the speaker reacts to the creature's voluntary movement", "the speaker reacts to free crossing rather than applause",
+        ],
+    }
+    status_focus = {
+        "external_pressure": [
+            "authority owns the threshold", "scarcity owns the shelter terms", "debt owns the moral temptation", "licensing owns the public definition of competence",
+            "accusation owns the crowd", "urgency threatens custody of proof", "legal paper owns the room before repair", "revenge threatens to inherit the victory",
+        ],
+        "witness_objection": [
+            "bodily fear reframes rescue as risk", "the boundary makes help conditional and non-possessive", "trust damage outranks debt relief", "verified work begins to counter institutional status",
+            "home survival makes betrayal sound reasonable", "custody becomes the central power question", "consent becomes impossible while coercion remains", "survival needs interrupt moral triumph",
+        ],
+        "protagonist_decision": [
+            "she gains protective initiative at social cost", "she preserves dignity through conditional labor", "she accepts immediate cost to stop extraction", "she shifts the conflict from belief to proof",
+            "she chooses creature safety over reputation", "she accepts help without surrendering authorship", "she redefines rescue as restitution", "she converts victory into shared infrastructure",
+        ],
+        "evidence_or_cost": [
+            "personhood becomes harder to erase", "access is separated from ownership", "bodily cost becomes publicly visible", "the ledger loses authority over fact",
+            "truth escapes institutional custody", "proof gains procedural force", "consent becomes materially visible", "belonging remains chosen rather than awarded",
+        ],
+    }
+
     scene_rhythms = [
         "threshold pressure first; hide/protect before explanation; end with creature response turning private care into public evidence",
         "shelter negotiation; labor boundary before comfort; end with the object separating access from ownership",
@@ -246,6 +302,10 @@ def creature_dialogue_materials(ctx: dict[str, Any], index: int) -> dict[str, An
             "voice_signature": "short embodied refusal or acceptance of cost: what she will do with her hands now, not abstract courage",
             "withheld_need": "survive without becoming complicit in the ownership system that victimized her",
         },
+        "worker": {
+            "voice_signature": "survival economics in plain nouns: bread, roof, debt, labor, hunger, and who eats first; pressure sounds practical rather than ideological",
+            "withheld_need": "keep shelter and food stable without admitting that survival is being used as leverage",
+        },
         "witness": {
             "voice_signature": "observed evidence: what was seen, measured, timed, or personally verified; no thematic explanation",
             "withheld_need": "tell the truth while minimizing retaliation or public exposure",
@@ -259,6 +319,8 @@ def creature_dialogue_materials(ctx: dict[str, Any], index: int) -> dict[str, An
             return voice_profiles["protagonist"]
         if "witness" in speaker_name:
             return voice_profiles["witness"]
+        if any(term in speaker_name for term in ["worker", "customer", "neighbor", "overseer", "creditor"]):
+            return voice_profiles["worker"]
         return voice_profiles["caregiver"]
 
     enriched_exchange = []
@@ -274,12 +336,15 @@ def creature_dialogue_materials(ctx: dict[str, Any], index: int) -> dict[str, An
             })
         elif beat == "evidence_or_cost" and speaker == authority:
             craft.update({
-                "power_move": "coercive bodily escalation or commodification threat",
+                "power_move": "coercive bodily escalation or commodification threat carrying irreversible cost",
                 "listening_response": "the authority answers refusal by forcing the creature's body to carry the cost",
                 "delivery": "sharp, transactional, threatening; cruelty is procedural rather than observational",
                 "status_shift": "authority tries to convert fear and bodily harm into control",
                 "room_sound": "chains, coin counts, hostile murmur, and creature distress overpower restraint",
             })
+        craft["power_move"] = power_move_focus[beat][index - 1] + "; " + craft["power_move"]
+        craft["listening_response"] = listening_focus[beat][index - 1] + "; " + craft["listening_response"]
+        craft["status_shift"] = status_focus[beat][index - 1] + "; " + craft["status_shift"]
         craft["delivery"] = delivery_focus[beat][index - 1] + "; " + craft["delivery"]
         craft["room_sound"] = craft["room_sound"] + "; " + scene_acoustic_layers[index - 1]
         enriched_exchange.append({

@@ -6792,6 +6792,199 @@
     "opening_wound_ending_overlap": 20,
     "craft_rule": "Retention is not constant jeopardy. Sequence emotion should move between pressure, relief, and mobilizing anger; hooks should be specific and varied; turns should change power, information, or relationship; and the ending must answer the central question while repaying the opening wound/material stakes."
   },
+  "dialogue_power_turns": {
+    "applies": true,
+    "score_0_to_1": 1.0,
+    "scene_rows": [
+      {
+        "scene_id": "S01",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S02",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      },
+      {
+        "scene_id": "S03",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S04",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S05",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 4,
+        "voice_signature_count": 4
+      },
+      {
+        "scene_id": "S06",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S07",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S08",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      }
+    ],
+    "warnings_by_scene": {},
+    "project_warnings": [],
+    "check_pass_ratios": {
+      "lines_are_power_turn_length": 1.0,
+      "listening_responses_are_specific": 1.0,
+      "proof_or_cost_is_sensory_and_escapes_verbal_control": 1.0,
+      "protagonist_decision_is_behavioral": 1.0,
+      "required_power_turn_beats_present": 1.0,
+      "scene_power_position_changes": 1.0,
+      "sparse_dialogue_subordinate_to_visual_action": 1.0,
+      "speakers_have_distinct_voice_signatures": 1.0,
+      "spoken_lines_do_not_name_emotion_as_exposition": 1.0,
+      "spoken_lines_do_not_state_theme_thesis": 1.0,
+      "subtext_is_not_redundant_with_spoken_line": 1.0,
+      "turns_carry_powercraft_metadata": 1.0,
+      "witness_objection_has_concrete_cost": 1.0
+    },
+    "warnings": [],
+    "craft_rule": "A strong dialogue power turn is not a clever line. External pressure must coerce, the witness objection must make the safe choice materially reasonable, the protagonist decision must be behavioral, and proof/cost must escape verbal control. Each speaker needs a distinct voice, withheld need, listening response, delivery, and status consequence."
+  },
   "meaning_carrier_intelligence": {
     "mode": "explicit",
     "object_or_space": "blue glass salt vial",
@@ -7588,17 +7781,16 @@
   },
   "incognito_moral_test_integrity": {
     "applies": true,
-    "score_0_to_1": 0.75,
+    "score_0_to_1": 0.875,
     "warnings": [
-      "the sympathetic character is merely nice instead of paying a visible cost before any reward",
-      "covert testing is framed as automatically wise instead of being challenged as manipulative and emotionally costly"
+      "the sympathetic character is merely nice instead of paying a visible cost before any reward"
     ],
     "checks": {
       "status_object_before_test": true,
       "test_targets_powerless_conduct": true,
       "kindness_is_active_and_costly_before_reward": false,
       "cruelty_has_material_consequences": true,
-      "covert_test_is_ethically_contested": false,
+      "covert_test_is_ethically_contested": true,
       "reveal_uses_procedure_or_evidence_not_wealth_alone": true,
       "ending_restores_independent_dignity_and_livelihood": true,
       "moral_test_engine_remains_dominant": true

@@ -5,14 +5,14 @@
   "shots": [
     {
       "shot_id": "S07_DS001",
-      "timecode": "0.00-17.21",
-      "duration_seconds": 17.21,
+      "timecode": "0.00-21.60",
+      "duration_seconds": 21.6,
       "scene_id": "S07",
       "shot_size": "wide establishing",
       "camera_intent": "slow push",
       "visual_action": "the love interest places a damaged memory object in the protagonist's hand during rehearsal",
       "dialogue": "",
-      "sound_design": "scene noise drops away; breath and close voice carry more weight than score",
+      "sound_design": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -25,8 +25,8 @@
     },
     {
       "shot_id": "S07_DS002",
-      "timecode": "17.21-24.96",
-      "duration_seconds": 7.75,
+      "timecode": "21.60-31.31",
+      "duration_seconds": 9.72,
       "scene_id": "S07",
       "shot_size": "environment detail",
       "camera_intent": "insert drift",
@@ -45,28 +45,8 @@
     },
     {
       "shot_id": "S07_DS003",
-      "timecode": "24.96-32.70",
-      "duration_seconds": 7.75,
-      "scene_id": "S07",
-      "shot_size": "environment detail",
-      "camera_intent": "insert drift",
-      "visual_action": "the love interest places a damaged memory object in the protagonist's hand during rehearsal; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
-      "dialogue": "",
-      "sound_design": "object/room texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation"
-    },
-    {
-      "shot_id": "S07_DS004",
-      "timecode": "32.70-43.03",
-      "duration_seconds": 10.33,
+      "timecode": "31.31-44.27",
+      "duration_seconds": 12.96,
       "scene_id": "S07",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
@@ -84,9 +64,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
-      "shot_id": "S07_DS005",
-      "timecode": "43.03-53.36",
-      "duration_seconds": 10.33,
+      "shot_id": "S07_DS004",
+      "timecode": "44.27-57.23",
+      "duration_seconds": 12.96,
       "scene_id": "S07",
       "shot_size": "intimate closeup",
       "camera_intent": "settle",
@@ -104,9 +84,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition"
     },
     {
-      "shot_id": "S07_DS006",
-      "timecode": "53.36-66.98",
-      "duration_seconds": 13.63,
+      "shot_id": "S07_DS005",
+      "timecode": "57.23-74.33",
+      "duration_seconds": 17.1,
       "scene_id": "S07",
       "shot_size": "action wide",
       "camera_intent": "lateral track",
@@ -124,55 +104,35 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement"
     },
     {
+      "shot_id": "S07_DS006",
+      "timecode": "74.33-82.97",
+      "duration_seconds": 8.64,
+      "scene_id": "S07",
+      "shot_size": "witness reaction",
+      "camera_intent": "reaction insert",
+      "visual_action": "the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
+      "dialogue": "",
+      "sound_design": "crowd/room response",
+      "generation_lane": "draft",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
+    },
+    {
       "shot_id": "S07_DS007",
-      "timecode": "66.98-73.87",
-      "duration_seconds": 6.88,
-      "scene_id": "S07",
-      "shot_size": "witness reaction",
-      "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
-      "dialogue": "",
-      "sound_design": "crowd/room response",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
-    },
-    {
-      "shot_id": "S07_DS008",
-      "timecode": "73.87-80.75",
-      "duration_seconds": 6.88,
-      "scene_id": "S07",
-      "shot_size": "witness reaction",
-      "camera_intent": "reaction insert",
-      "visual_action": "the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
-      "dialogue": "",
-      "sound_design": "crowd/room response",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue"
-    },
-    {
-      "shot_id": "S07_DS009",
-      "timecode": "80.75-96.82",
-      "duration_seconds": 16.06,
+      "timecode": "82.97-103.12",
+      "duration_seconds": 20.16,
       "scene_id": "S07",
       "shot_size": "power two-shot",
       "camera_intent": "slow tightening",
       "visual_action": "as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was",
       "dialogue": "You remembered me before anyone clapped.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -184,9 +144,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions"
     },
     {
-      "shot_id": "S07_DS010",
-      "timecode": "96.82-105.71",
-      "duration_seconds": 8.89,
+      "shot_id": "S07_DS008",
+      "timecode": "103.12-114.28",
+      "duration_seconds": 11.16,
       "scene_id": "S07",
       "shot_size": "pressure insert",
       "camera_intent": "macro",
@@ -204,29 +164,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
     },
     {
-      "shot_id": "S07_DS011",
-      "timecode": "105.71-114.61",
-      "duration_seconds": 8.89,
-      "scene_id": "S07",
-      "shot_size": "pressure insert",
-      "camera_intent": "macro",
-      "visual_action": "as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
-      "dialogue": "",
-      "sound_design": "object/room texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail"
-    },
-    {
-      "shot_id": "S07_DS012",
-      "timecode": "114.61-125.79",
-      "duration_seconds": 11.19,
+      "shot_id": "S07_DS009",
+      "timecode": "114.28-128.32",
+      "duration_seconds": 14.04,
       "scene_id": "S07",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -244,9 +184,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
-      "shot_id": "S07_DS013",
-      "timecode": "125.79-136.98",
-      "duration_seconds": 11.19,
+      "shot_id": "S07_DS010",
+      "timecode": "128.32-142.36",
+      "duration_seconds": 14.04,
       "scene_id": "S07",
       "shot_size": "vertical composition",
       "camera_intent": "high or low angle",
@@ -264,15 +204,15 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship"
     },
     {
-      "shot_id": "S07_DS014",
-      "timecode": "136.98-152.04",
-      "duration_seconds": 15.06,
+      "shot_id": "S07_DS011",
+      "timecode": "142.36-161.25",
+      "duration_seconds": 18.9,
       "scene_id": "S07",
       "shot_size": "subtext two-shot",
       "camera_intent": "slow lateral drift",
       "visual_action": "Romance becomes credible when memory proves love before transformation.",
       "dialogue": "",
-      "sound_design": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "sound_design": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -284,9 +224,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation"
     },
     {
-      "shot_id": "S07_DS015",
-      "timecode": "152.04-160.36",
-      "duration_seconds": 8.32,
+      "shot_id": "S07_DS012",
+      "timecode": "161.25-171.69",
+      "duration_seconds": 10.44,
       "scene_id": "S07",
       "shot_size": "objection detail",
       "camera_intent": "insert or handheld detail",
@@ -304,29 +244,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
     },
     {
-      "shot_id": "S07_DS016",
-      "timecode": "160.36-168.68",
-      "duration_seconds": 8.32,
-      "scene_id": "S07",
-      "shot_size": "objection detail",
-      "camera_intent": "insert or handheld detail",
-      "visual_action": "as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
-      "dialogue": "",
-      "sound_design": "breath/object texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable"
-    },
-    {
-      "shot_id": "S07_DS017",
-      "timecode": "168.68-180.44",
-      "duration_seconds": 11.76,
+      "shot_id": "S07_DS013",
+      "timecode": "171.69-186.45",
+      "duration_seconds": 14.76,
       "scene_id": "S07",
       "shot_size": "decision closeup",
       "camera_intent": "static intimate",
@@ -344,33 +264,13 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: desire is chosen after worth is known"
     },
     {
-      "shot_id": "S07_DS018",
-      "timecode": "180.44-192.20",
-      "duration_seconds": 11.76,
-      "scene_id": "S07",
-      "shot_size": "decision closeup",
-      "camera_intent": "static intimate",
-      "visual_action": "accept love only after separating gratitude from desire and performance from truth",
-      "dialogue": "",
-      "sound_design": "music drops before decision",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible"
-    },
-    {
-      "shot_id": "S07_DS019",
-      "timecode": "192.20-199.95",
-      "duration_seconds": 7.75,
+      "shot_id": "S07_DS014",
+      "timecode": "186.45-196.17",
+      "duration_seconds": 9.72,
       "scene_id": "S07",
       "shot_size": "decision gesture insert",
       "camera_intent": "macro",
-      "visual_action": "accept love only after separating gratitude from desire and performance from truth; alternate coverage: gesture/consequence-facing coverage of the same decision",
+      "visual_action": "accept love only after separating gratitude from desire and performance from truth",
       "dialogue": "",
       "sound_design": "contact/object sound",
       "generation_lane": "draft",
@@ -384,9 +284,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency"
     },
     {
-      "shot_id": "S07_DS020",
-      "timecode": "199.95-219.17",
-      "duration_seconds": 19.22,
+      "shot_id": "S07_DS015",
+      "timecode": "196.17-220.28",
+      "duration_seconds": 24.12,
       "scene_id": "S07",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -404,9 +304,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S07_DS021",
-      "timecode": "219.17-238.39",
-      "duration_seconds": 19.22,
+      "shot_id": "S07_DS016",
+      "timecode": "220.28-244.40",
+      "duration_seconds": 24.12,
       "scene_id": "S07",
       "shot_size": "turn wide",
       "camera_intent": "reframe",
@@ -424,9 +324,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space"
     },
     {
-      "shot_id": "S07_DS022",
-      "timecode": "238.39-246.71",
-      "duration_seconds": 8.32,
+      "shot_id": "S07_DS017",
+      "timecode": "244.40-254.84",
+      "duration_seconds": 10.44,
       "scene_id": "S07",
       "shot_size": "turn wide",
       "camera_intent": "witness/relationship reaction",
@@ -444,29 +344,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
     },
     {
-      "shot_id": "S07_DS023",
-      "timecode": "246.71-255.03",
-      "duration_seconds": 8.32,
-      "scene_id": "S07",
-      "shot_size": "turn wide",
-      "camera_intent": "witness/relationship reaction",
-      "visual_action": "as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
-      "dialogue": "",
-      "sound_design": "breath/room tone shift",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first"
-    },
-    {
-      "shot_id": "S07_DS024",
-      "timecode": "255.03-268.23",
-      "duration_seconds": 13.2,
+      "shot_id": "S07_DS018",
+      "timecode": "254.84-271.39",
+      "duration_seconds": 16.56,
       "scene_id": "S07",
       "shot_size": "consequence wide",
       "camera_intent": "backward track",
@@ -484,9 +364,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical"
     },
     {
-      "shot_id": "S07_DS025",
-      "timecode": "268.23-276.11",
-      "duration_seconds": 7.89,
+      "shot_id": "S07_DS019",
+      "timecode": "271.39-281.29",
+      "duration_seconds": 9.9,
       "scene_id": "S07",
       "shot_size": "cost detail",
       "camera_intent": "macro insert",
@@ -504,29 +384,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
     },
     {
-      "shot_id": "S07_DS026",
-      "timecode": "276.11-284.00",
-      "duration_seconds": 7.89,
-      "scene_id": "S07",
-      "shot_size": "cost detail",
-      "camera_intent": "macro insert",
-      "visual_action": "visible consequence of accept love only after separating gratitude from desire and performance from truth; alternate coverage: cost-detail coverage showing what materially changed",
-      "dialogue": "",
-      "sound_design": "material consequence texture",
-      "generation_lane": "draft",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent"
-    },
-    {
-      "shot_id": "S07_DS027",
-      "timecode": "284.00-292.32",
-      "duration_seconds": 8.32,
+      "shot_id": "S07_DS020",
+      "timecode": "281.29-291.73",
+      "duration_seconds": 10.44,
       "scene_id": "S07",
       "shot_size": "proof insert",
       "camera_intent": "macro evidence detail",
@@ -544,9 +404,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution"
     },
     {
-      "shot_id": "S07_DS028",
-      "timecode": "292.32-300.64",
-      "duration_seconds": 8.32,
+      "shot_id": "S07_DS021",
+      "timecode": "291.73-302.17",
+      "duration_seconds": 10.44,
       "scene_id": "S07",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
@@ -564,9 +424,9 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
-      "shot_id": "S07_DS029",
-      "timecode": "300.64-308.96",
-      "duration_seconds": 8.32,
+      "shot_id": "S07_DS022",
+      "timecode": "302.17-312.61",
+      "duration_seconds": 10.44,
       "scene_id": "S07",
       "shot_size": "sensory bridge",
       "camera_intent": "insert or detail",
@@ -584,15 +444,15 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition"
     },
     {
-      "shot_id": "S07_DS030",
-      "timecode": "308.96-321.01",
-      "duration_seconds": 12.05,
+      "shot_id": "S07_DS023",
+      "timecode": "312.61-327.72",
+      "duration_seconds": 15.12,
       "scene_id": "S07",
       "shot_size": "evidence reaction",
       "camera_intent": "slow push",
       "visual_action": "Romance becomes credible when memory proves love before transformation.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -604,35 +464,15 @@
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
     },
     {
-      "shot_id": "S07_DS031",
-      "timecode": "321.01-333.06",
-      "duration_seconds": 12.05,
-      "scene_id": "S07",
-      "shot_size": "evidence reaction",
-      "camera_intent": "slow push",
-      "visual_action": "Romance becomes credible when memory proves love before transformation.; alternate coverage: alternate angle and detail coverage",
-      "dialogue": "",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "generation_lane": "mid",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment"
-    },
-    {
-      "shot_id": "S07_DS032",
-      "timecode": "333.06-354.00",
-      "duration_seconds": 20.94,
+      "shot_id": "S07_DS024",
+      "timecode": "327.72-354.00",
+      "duration_seconds": 26.28,
       "scene_id": "S07",
       "shot_size": "final image",
       "camera_intent": "slow pull-back",
       "visual_action": "their hands close around the object as they step out of the staged pose and face each other",
       "dialogue": "You protected me before anyone clapped.",
-      "sound_design": "a restrained tactile sound motif unresolved",
+      "sound_design": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_face_costume",

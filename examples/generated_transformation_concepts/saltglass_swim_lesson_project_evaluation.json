@@ -5985,7 +5985,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 23
+        "shot_count": 20
       },
       {
         "scene_id": "S02",
@@ -5995,7 +5995,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 23
+        "shot_count": 20
       },
       {
         "scene_id": "S03",
@@ -6021,7 +6021,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 30
+        "shot_count": 32
       },
       {
         "scene_id": "S06",
@@ -6039,7 +6039,7 @@
         "actual_seconds": 354.0,
         "valid": true,
         "warnings": [],
-        "shot_count": 32
+        "shot_count": 24
       },
       {
         "scene_id": "S08",
@@ -6060,22 +6060,22 @@
     "rows": [
       {
         "scene_id": "S01",
-        "mode_intent": "mixed",
-        "shot_count": 23,
-        "average_shot_seconds": 10.96,
-        "median_shot_seconds": 10.57,
-        "longest_shot_seconds": 19.78,
-        "detail_or_reaction_ratio": 0.565,
+        "mode_intent": "dialogue_forward",
+        "shot_count": 20,
+        "average_shot_seconds": 12.6,
+        "median_shot_seconds": 11.63,
+        "longest_shot_seconds": 22.64,
+        "detail_or_reaction_ratio": 0.55,
         "dialogue_shot_count": 3
       },
       {
         "scene_id": "S02",
-        "mode_intent": "mixed",
-        "shot_count": 23,
-        "average_shot_seconds": 10.96,
-        "median_shot_seconds": 10.57,
-        "longest_shot_seconds": 19.78,
-        "detail_or_reaction_ratio": 0.565,
+        "mode_intent": "dialogue_forward",
+        "shot_count": 20,
+        "average_shot_seconds": 12.6,
+        "median_shot_seconds": 11.63,
+        "longest_shot_seconds": 22.64,
+        "detail_or_reaction_ratio": 0.55,
         "dialogue_shot_count": 2
       },
       {
@@ -6100,17 +6100,17 @@
       },
       {
         "scene_id": "S05",
-        "mode_intent": "mixed",
-        "shot_count": 30,
-        "average_shot_seconds": 11.0,
-        "median_shot_seconds": 10.68,
-        "longest_shot_seconds": 19.49,
-        "detail_or_reaction_ratio": 0.533,
+        "mode_intent": "action_or_event_dense",
+        "shot_count": 32,
+        "average_shot_seconds": 10.31,
+        "median_shot_seconds": 8.96,
+        "longest_shot_seconds": 19.52,
+        "detail_or_reaction_ratio": 0.625,
         "dialogue_shot_count": 2
       },
       {
         "scene_id": "S06",
-        "mode_intent": "mixed",
+        "mode_intent": "dialogue_forward",
         "shot_count": 32,
         "average_shot_seconds": 12.56,
         "median_shot_seconds": 10.91,
@@ -6120,12 +6120,12 @@
       },
       {
         "scene_id": "S07",
-        "mode_intent": "mixed",
-        "shot_count": 32,
-        "average_shot_seconds": 11.06,
-        "median_shot_seconds": 9.61,
-        "longest_shot_seconds": 20.94,
-        "detail_or_reaction_ratio": 0.625,
+        "mode_intent": "sparse_reconsolidation",
+        "shot_count": 24,
+        "average_shot_seconds": 14.75,
+        "median_shot_seconds": 13.5,
+        "longest_shot_seconds": 26.28,
+        "detail_or_reaction_ratio": 0.542,
         "dialogue_shot_count": 3
       },
       {
@@ -6251,7 +6251,7 @@
       "passive_wound_markers": 0,
       "rescue_markers": 4,
       "circular_payoff_markers": 4,
-      "early_agency_actions": 7
+      "early_agency_actions": 6
     },
     "strengths": [
       "protagonist has repeated visible choices/actions rather than only suffering",
@@ -6263,13 +6263,11 @@
     "evidence_basis": "Nana child-designed social test, Reborn Assassin competence transplantation, AI Sweet professional authority/circular generosity, Stormglass protective choices"
   },
   "sound_design_quality": {
-    "score_0_to_1": 0.38,
+    "score_0_to_1": 1.0,
     "scene_reports": [
       {
         "scene_id": "S01",
-        "warnings": [
-          "S01: motif is generic; tie it to object, creature, labor, or environment materials"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6280,9 +6278,7 @@
       },
       {
         "scene_id": "S02",
-        "warnings": [
-          "S02: motif is generic; tie it to object, creature, labor, or environment materials"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6293,9 +6289,7 @@
       },
       {
         "scene_id": "S03",
-        "warnings": [
-          "S03: motif is generic; tie it to object, creature, labor, or environment materials"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6306,9 +6300,7 @@
       },
       {
         "scene_id": "S04",
-        "warnings": [
-          "S04: motif is generic; tie it to object, creature, labor, or environment materials"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6319,10 +6311,7 @@
       },
       {
         "scene_id": "S05",
-        "warnings": [
-          "S05: motif is generic; tie it to object, creature, labor, or environment materials",
-          "S05: negative space is abstract rather than a audible transition"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6333,10 +6322,7 @@
       },
       {
         "scene_id": "S06",
-        "warnings": [
-          "S06: motif is generic; tie it to object, creature, labor, or environment materials",
-          "S06: negative space is abstract rather than a audible transition"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6347,9 +6333,7 @@
       },
       {
         "scene_id": "S07",
-        "warnings": [
-          "S07: motif is generic; tie it to object, creature, labor, or environment materials"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6360,9 +6344,7 @@
       },
       {
         "scene_id": "S08",
-        "warnings": [
-          "S08: motif is generic; tie it to object, creature, labor, or environment materials"
-        ],
+        "warnings": [],
         "sound_design_keys_present": [
           "dialogue_priority",
           "mode_intent",
@@ -6372,38 +6354,21 @@
         ]
       }
     ],
-    "warnings": [
-      "S01: motif is generic; tie it to object, creature, labor, or environment materials",
-      "S02: motif is generic; tie it to object, creature, labor, or environment materials",
-      "S03: motif is generic; tie it to object, creature, labor, or environment materials",
-      "S04: motif is generic; tie it to object, creature, labor, or environment materials",
-      "S05: motif is generic; tie it to object, creature, labor, or environment materials",
-      "S05: negative space is abstract rather than a audible transition",
-      "S06: motif is generic; tie it to object, creature, labor, or environment materials",
-      "S06: negative space is abstract rather than a audible transition",
-      "S07: motif is generic; tie it to object, creature, labor, or environment materials",
-      "S08: motif is generic; tie it to object, creature, labor, or environment materials"
-    ],
+    "warnings": [],
     "strengths": [
-      "S01: dialogue intelligibility is explicit",
-      "S01: motif has narrative evolution rather than wallpaper repetition",
-      "S02: dialogue intelligibility is explicit",
+      "S01: uses silence/negative space as an emotional transition",
       "S02: uses silence/negative space as an emotional transition",
-      "S03: dialogue intelligibility is explicit",
-      "S04: dialogue intelligibility is explicit",
+      "S03: uses silence/negative space as an emotional transition",
       "S04: uses silence/negative space as an emotional transition",
-      "S05: dialogue intelligibility is explicit",
-      "S06: dialogue intelligibility is explicit",
+      "S05: uses silence/negative space as an emotional transition",
       "S06: uses silence/negative space as an emotional transition",
-      "S07: dialogue intelligibility is explicit",
       "S07: uses silence/negative space as an emotional transition",
-      "S08: dialogue intelligibility is explicit",
-      "S08: motif has narrative evolution rather than wallpaper repetition"
+      "S08: uses silence/negative space as an emotional transition"
     ],
     "craft_rule": "Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation."
   },
   "sound_envelope_planning": {
-    "score_0_to_1": 0.46,
+    "score_0_to_1": 1.0,
     "contract": "transformation_romance",
     "reference_archetype": "transformation romance / social performance",
     "planning_rule": "Social performance may be loud, but recognition and consent repair need controlled quiet.",
@@ -6412,37 +6377,37 @@
     "scene_modes": [
       {
         "scene_id": "S01",
-        "mode": "sparse_reconsolidation",
+        "mode": "dialogue_forward",
         "dialogue_turns": 2,
         "objective": "future-pressure loop hook, public misreading, and protection-wound contract"
       },
       {
         "scene_id": "S02",
-        "mode": "action_or_event_dense",
+        "mode": "dialogue_forward",
         "dialogue_turns": 2,
         "objective": "false rescue, social annihilation, and family accountability"
       },
       {
         "scene_id": "S03",
-        "mode": "action_or_event_dense",
+        "mode": "mixed",
         "dialogue_turns": 0,
         "objective": "behavioral transformation cost and first self-authorship"
       },
       {
         "scene_id": "S04",
-        "mode": "sparse_reconsolidation",
+        "mode": "mixed",
         "dialogue_turns": 2,
         "objective": "gaze inversion and morally suspect attention"
       },
       {
         "scene_id": "S05",
-        "mode": "mixed",
+        "mode": "action_or_event_dense",
         "dialogue_turns": 0,
         "objective": "second performance/professional engine opens after the first transformation payoff"
       },
       {
         "scene_id": "S06",
-        "mode": "sparse_reconsolidation",
+        "mode": "dialogue_forward",
         "dialogue_turns": 2,
         "objective": "agency violation, protective intimacy, and danger setpiece"
       },
@@ -6454,24 +6419,22 @@
       },
       {
         "scene_id": "S08",
-        "mode": "action_or_event_dense",
+        "mode": "mixed",
         "dialogue_turns": 1,
         "objective": "public-space reversal, institutional consequence, and chosen visibility closure"
       }
     ],
     "mode_counts": {
-      "sparse_reconsolidation": 4,
-      "action_or_event_dense": 3,
-      "mixed": 1
+      "dialogue_forward": 3,
+      "mixed": 3,
+      "action_or_event_dense": 1,
+      "sparse_reconsolidation": 1
     },
-    "dialogue_or_mixed_ratio": 0.125,
-    "warnings": [
-      "transformation romance / social performance usually needs more dialogue/mixed sonic space for testimony, consent, labor, or procedure",
-      "the final loud/action movement has no later sonic reconsolidation or testimony space",
-      "final scene is action/event-dense; relational or institutional endings generally need aftermath, consent, or communal consequence space"
-    ],
+    "dialogue_or_mixed_ratio": 0.75,
+    "warnings": [],
     "strengths": [
       "quiet/reconsolidation space is explicit",
+      "dialogue-forward testimony/negotiation space is explicit",
       "sound modes alternate across action, dialogue/mixed, and quiet space"
     ],
     "evidence_boundary": "Reference envelopes are descriptive within-video craft evidence, not audience-response causality or retention targets. Validate against scene intent and actual generated audio later."
@@ -6546,6 +6509,179 @@
     "opening_wound_ending_overlap": 21,
     "craft_rule": "Retention is not constant jeopardy. Sequence emotion should move between pressure, relief, and mobilizing anger; hooks should be specific and varied; turns should change power, information, or relationship; and the ending must answer the central question while repaying the opening wound/material stakes."
   },
+  "dialogue_power_turns": {
+    "applies": true,
+    "score_0_to_1": 1.0,
+    "scene_rows": [
+      {
+        "scene_id": "S01",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      },
+      {
+        "scene_id": "S02",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      },
+      {
+        "scene_id": "S03",
+        "warnings": [],
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "scene_power_position_changes": true
+        },
+        "speaker_count": 0,
+        "voice_signature_count": 0
+      },
+      {
+        "scene_id": "S04",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      },
+      {
+        "scene_id": "S05",
+        "warnings": [],
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "scene_power_position_changes": true
+        },
+        "speaker_count": 0,
+        "voice_signature_count": 0
+      },
+      {
+        "scene_id": "S06",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      },
+      {
+        "scene_id": "S07",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      },
+      {
+        "scene_id": "S08",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 1,
+        "voice_signature_count": 1
+      }
+    ],
+    "warnings_by_scene": {},
+    "project_warnings": [],
+    "check_pass_ratios": {
+      "lines_are_power_turn_length": 1.0,
+      "listening_responses_are_specific": 1.0,
+      "proof_or_cost_is_sensory_and_escapes_verbal_control": 1.0,
+      "protagonist_decision_is_behavioral": 1.0,
+      "required_power_turn_beats_present": 1.0,
+      "scene_power_position_changes": 1.0,
+      "sparse_dialogue_subordinate_to_visual_action": 1.0,
+      "speakers_have_distinct_voice_signatures": 1.0,
+      "spoken_lines_do_not_name_emotion_as_exposition": 1.0,
+      "spoken_lines_do_not_state_theme_thesis": 1.0,
+      "subtext_is_not_redundant_with_spoken_line": 1.0,
+      "turns_carry_powercraft_metadata": 1.0,
+      "witness_objection_has_concrete_cost": 1.0
+    },
+    "warnings": [],
+    "craft_rule": "A strong dialogue power turn is not a clever line. External pressure must coerce, the witness objection must make the safe choice materially reasonable, the protagonist decision must be behavioral, and proof/cost must escape verbal control. Each speaker needs a distinct voice, withheld need, listening response, delivery, and status consequence."
+  },
   "meaning_carrier_intelligence": {
     "mode": "explicit",
     "object_or_space": "scratched rescue whistle",
@@ -6583,6 +6719,7 @@
     ],
     "inversion_signals": [
       "belonging",
+      "by choice",
       "choose",
       "chosen",
       "open",
@@ -7107,10 +7244,29 @@
     "checks": {}
   },
   "dual_incognito_workplace_integrity": {
-    "applies": false,
-    "score_0_to_1": 1.0,
-    "warnings": [],
-    "checks": {}
+    "applies": true,
+    "score_0_to_1": 0.4,
+    "warnings": [
+      "hidden institutional authority inspects from a distance instead of entering the same labor system it needs to understand",
+      "corruption is exposed through a single convenient clue rather than procedural multi-source evidence",
+      "hidden identity/wealth is treated as a reward without naming information-asymmetry consent debt",
+      "professional restoration depends on romantic patronage rather than merit, independence, or transparent review",
+      "villain punishment substitutes for converting the harm into worker-facing transparency or protection infrastructure",
+      "ending does not close the central concealment wound with a concrete shared truth/disclosure rule"
+    ],
+    "checks": {
+      "hidden_authority_enters_same_labor": false,
+      "stripped_protagonist_proves_labor_competence": true,
+      "anti_humiliation_precedes_intimacy": true,
+      "community_care_is_repeated_and_material": true,
+      "evidence_is_procedural_and_multi_source": false,
+      "concealment_creates_named_consent_debt": false,
+      "reconciliation_preserves_time_and_choice": true,
+      "career_restoration_is_not_romantic_patronage": false,
+      "harm_becomes_worker_facing_transparency_infrastructure": false,
+      "ending_establishes_shared_truth_rule": false
+    },
+    "craft_rule": "Dual-incognito workplace melodrama works when labor exposes institutional truth, dignity precedes intimacy, concealment creates repairable consent debt, evidence is procedural, and restoration preserves independence while converting harm into transparent worker protection."
   },
   "adversarial_coparent_integrity": {
     "applies": false,
@@ -7324,10 +7480,22 @@
     "checks": {}
   },
   "strategic_romantic_deception_integrity": {
-    "applies": false,
-    "score_0_to_1": 1.0,
-    "warnings": [],
-    "checks": {}
+    "applies": true,
+    "score_0_to_1": 0.714,
+    "warnings": [
+      "rejection is punished through money, business leverage, family pressure, or institutional power rather than respected",
+      "the ending keeps the pretense or coercive bargain instead of converting it into freely chosen commitment or independent truth"
+    ],
+    "checks": {
+      "deception_has_material_motive_and_visible_professional_competence": true,
+      "deception_is_bounded_by_terms_exit_or_compensation": true,
+      "partner_is_not_a_passive_fool_and_has_agency": true,
+      "intimacy_requires_consent_uncertainty_or_behavioral_trust": true,
+      "rejection_is_not_punished_through_money_or_institutional_power": false,
+      "truth_and_consequences_use_evidence_or_procedure": true,
+      "ending_replaces_pretense_with_freely_chosen_commitment_or_independent_truth": false
+    },
+    "craft_rule": "Strategic romantic deception works when the deception is materially motivated and professionally legible, bounded by terms or exit, met by partner agency rather than gullibility, intimacy is consented through uncertainty and trust, rejection is not punished through money or institutional power, wrongdoing is resolved through evidence, and the ending replaces pretense with freely chosen commitment or independent truth."
   },
   "retributive_romance_reversal_integrity": {
     "applies": false,
@@ -7342,10 +7510,22 @@
     "checks": {}
   },
   "institutional_vindication_care_integrity": {
-    "applies": false,
-    "score_0_to_1": 1.0,
-    "warnings": [],
-    "checks": {}
+    "applies": true,
+    "score_0_to_1": 0.875,
+    "warnings": [
+      "the protagonist is passively protected or rescued instead of investigating and setting explicit boundaries against protective control"
+    ],
+    "checks": {
+      "accusation_has_concrete_object_sentence_or_family_cost": true,
+      "caregiving_competence_reenters_before_status_or_romance": true,
+      "bond_is_behaviorally_earned_not_automatic_reward": true,
+      "institutional_suspicion_is_procedural_not_only_villainy": true,
+      "protagonist_remains_investigative_and_sets_autonomy_boundaries": false,
+      "evidence_chain_uses_documents_witnesses_or_preserved_procedure": true,
+      "reversal_includes_retraction_accountability_or_changed_conduct": true,
+      "ending_restores_name_family_agency_before_status": true
+    },
+    "craft_rule": "Institutional vindication works when a concrete accusation is answered through caregiving competence, behaviorally earned attachment, procedural suspicion, investigative agency, autonomy boundaries, document/witness evidence, accountable institutional reversal, and restored name/family/agency before status."
   },
   "epistemic_intimacy_integrity": {
     "applies": false,
@@ -7360,10 +7540,21 @@
     "checks": {}
   },
   "bounded_magic_livelihood_integrity": {
-    "applies": false,
+    "applies": true,
     "score_0_to_1": 1.0,
     "warnings": [],
-    "checks": {}
+    "checks": {
+      "magic_has_explicit_limits_costs_or_prohibitions": true,
+      "precarity_or_dispossession_is_concrete": true,
+      "magic_creates_inputs_not_final_wealth": true,
+      "labor_operations_and_learning_remain_necessary": true,
+      "resource_conflict_uses_documents_rights_or_procedure": true,
+      "scaling_uses_quality_scarcity_reputation_or_alliances": true,
+      "restoration_benefits_family_community_or_dependents": true,
+      "accountability_uses_evidence_or_institutions_not_magic_alone": true,
+      "ending_refuses_infinite_accumulation_and_proves_stewardship_or_self_sufficiency": true
+    },
+    "craft_rule": "Bounded-magic livelihood restoration works when magic is explicitly limited, precarity is concrete, magic creates inputs rather than final wealth, labor and operations remain necessary, resource conflicts use rights/evidence/procedure, scaling comes through quality/scarcity/reputation/alliances, restoration benefits dependents/community, accountability uses institutions, and the ending refuses infinite accumulation by proving stewardship or self-sufficiency."
   },
   "dignified_labor_craft_vindication_integrity": {
     "applies": true,
@@ -7565,9 +7756,9 @@
   },
   "education_theft_false_poverty_integrity": {
     "applies": true,
-    "score_0_to_1": 0.714,
+    "score_0_to_1": 0.643,
     "warnings": [
-      "Education-theft/false-poverty contract risks weakening: opening_makes_education_coercion_and_refusal_immediately_specific, false_poverty_is_contradicted_by_hidden_assets_or_luxury, favoritism_allocates_family_resources_to_another_child, sibling_appropriation_or_counterfeit_identity_is_confronted"
+      "Education-theft/false-poverty contract risks weakening: opening_makes_education_coercion_and_refusal_immediately_specific, false_poverty_is_contradicted_by_hidden_assets_or_luxury, favoritism_allocates_family_resources_to_another_child, sibling_appropriation_or_counterfeit_identity_is_confronted, ending_sets_boundary_without_reconciliation_or_gratuitous_cruelty"
     ],
     "checks": {
       "opening_makes_education_coercion_and_refusal_immediately_specific": false,
@@ -7581,7 +7772,7 @@
       "achievement_compounds_education_into_independent_capability": true,
       "sibling_appropriation_or_counterfeit_identity_is_confronted": false,
       "material_consequences_match_the_extraction": true,
-      "ending_sets_boundary_without_reconciliation_or_gratuitous_cruelty": true,
+      "ending_sets_boundary_without_reconciliation_or_gratuitous_cruelty": false,
       "education_or_self_defined_future_survives_after_revenge": true,
       "false_poverty_is_not_romanticized_without_accountability": true
     }
@@ -7594,9 +7785,9 @@
   },
   "supernatural_consent_rules_integrity": {
     "applies": true,
-    "score_0_to_1": 0.7,
+    "score_0_to_1": 0.8,
     "warnings": [
-      "Supernatural consent-rules story risks weakening: supernatural_rules_are_specific_and_actionable, coercive_consent_is_named_as_false_choice, ending_preserves_memory_or_continuing_agency"
+      "Supernatural consent-rules story risks weakening: supernatural_rules_are_specific_and_actionable, coercive_consent_is_named_as_false_choice"
     ],
     "checks": {
       "supernatural_rules_are_specific_and_actionable": false,
@@ -7607,7 +7798,7 @@
       "protector_respects_autonomy_instead_of_claiming_the_victim": true,
       "rescue_creates_capacity_for_self_direction": true,
       "community_or_witnesses_protect_the_choice_afterward": true,
-      "ending_preserves_memory_or_continuing_agency": false,
+      "ending_preserves_memory_or_continuing_agency": true,
       "supernatural_entity_is_not_reduced_to_a_generic_monster": true
     }
   },

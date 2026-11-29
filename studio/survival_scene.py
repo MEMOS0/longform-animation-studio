@@ -63,18 +63,69 @@ def compressed_survival_scene_materials(premise: dict[str, Any], index: int) -> 
             ("protagonist_decision", protagonist, "They saved us. We take everyone home.", f"{protagonist} opens the final path instead of claiming the creature ally", "recognition becomes shared rescue rather than possession", "steady, warm"),
         ],
     }
+    turn_craft = {
+        ("evidence_or_cost", 1): {
+            "power_move": "disorientation makes the disaster legible as a question that must be answered spatially",
+            "listening_response": "the survivor's question listens to impact, dust, injury, and missing orientation rather than backstory",
+            "status_shift": "surviving bodies become evidence that the wreck is still dangerous and inhabited",
+        },
+        ("protagonist_decision", 1): {
+            "power_move": "interposes her body before understanding the whole threat",
+            "listening_response": "answers the survivor's disorientation with immediate positioning rather than explanation",
+            "status_shift": "the protagonist becomes protector before she has knowledge or safety",
+        },
+        ("protagonist_decision", 3): {
+            "power_move": "lowers light/hand instead of reaching for capture or weapon",
+            "listening_response": "answers the creature's fear response with restraint rather than dominance",
+            "status_shift": "the protagonist becomes a safe presence inside creature territory",
+        },
+        ("protagonist_decision", 5): {
+            "power_move": "turns escape back into rescue after counting living captives",
+            "listening_response": "answers the discovery of breathing trapped bodies rather than the abstract desire to survive",
+            "status_shift": "escape competence becomes rescue obligation",
+        },
+        ("protagonist_decision", 6): {
+            "power_move": "braces the mechanism and delegates one concrete line of action without surrendering authorship",
+            "listening_response": "answers the risk of noise/light attracting the predator by coordinating the exact control path",
+            "status_shift": "professional knowledge becomes shared rescue agency",
+        },
+        ("witness_objection", 8): {
+            "power_move": "publicly reverses a prior misreading of vulnerable life",
+            "listening_response": "the survivor answers the creature's proven rescue behavior rather than preserving pride",
+            "status_shift": "witness testimony converts creature difference from threat into evidence",
+        },
+        ("protagonist_decision", 8): {
+            "power_move": "opens the final path and refuses possession after reciprocal rescue",
+            "listening_response": "answers the apology by turning recognition into shared homecoming rather than self-congratulation",
+            "status_shift": "the protagonist becomes a non-possessive protector inside a chosen survival community",
+        },
+    }
+
+    def survival_voice(speaker_name: str) -> dict[str, str]:
+        if speaker_name == protagonist:
+            return {
+                "voice_signature": "terse occupational protection: position, path, light, line, mechanism, and who must move now; no speeches about bravery",
+                "withheld_need": "repair the guilt of escape by protecting others without turning control into ownership",
+            }
+        return {
+            "voice_signature": "fractured survivor orientation: pain, confusion, apology, or concrete observation spoken in short breath units",
+            "withheld_need": "understand what happened and survive without becoming a burden or repeating a misjudgment",
+        }
+
     exchange = []
     for beat, speaker, line, action, subtext, delivery in spoken_exchange_by_scene.get(index, []):
+        craft = turn_craft.get((beat, index), {})
         exchange.append({
             "beat": beat,
             "speaker": speaker,
             "line": line,
             "action": action,
             "subtext": subtext,
-            "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-            "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+            **survival_voice(speaker),
+            "power_move": craft.get("power_move", "practical survival pressure answered through protection, restraint, rescue, or recognition"),
+            "listening_response": craft.get("listening_response", "the next action answers the immediate bodily danger rather than explaining theme"),
             "delivery": delivery,
-            "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
+            "status_shift": craft.get("status_shift", "the speaker converts fear or doubt into a concrete survival obligation"),
             "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line",
         })
     pressure_objection_decision_cost = [
@@ -205,6 +256,16 @@ def compressed_survival_scene_materials(premise: dict[str, Any], index: int) -> 
     ]
     music_function, negative_space = sound_pairs[index - 1]
     first_image, final_image = visual_pairs[index - 1]
+    mode_intent = [
+        "action_or_event_dense",
+        "action_or_event_dense",
+        "mixed",
+        "sparse_reconsolidation",
+        "sparse_reconsolidation",
+        "mixed",
+        "action_or_event_dense",
+        "sparse_reconsolidation",
+    ][index - 1]
     return {
         "key_lines": key_lines_by_scene[index],
         "spoken_exchange": exchange,
@@ -222,6 +283,7 @@ def compressed_survival_scene_materials(premise: dict[str, Any], index: int) -> 
         "power_end": power_positions[index - 1][1],
         "subtext": subtexts[index - 1],
         "sound_override": {
+            "mode_intent": mode_intent,
             "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
             "music_function": music_function,
             "silence_or_negative_space": negative_space,

@@ -65,11 +65,11 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "breath, repetitive training rhythm, room tone, and sparse encouragement replace montage gloss",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "mixed",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
+    "silence_or_negative_space": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
+    "motif": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound"
   },
   "edit_hook": {
     "entry_hook": "enter on the immediate consequence of the previous turn: the family/care network supports autonomy rather than controlling appearance",

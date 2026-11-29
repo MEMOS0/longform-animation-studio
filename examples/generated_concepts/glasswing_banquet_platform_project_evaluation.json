@@ -6512,6 +6512,199 @@
     "opening_wound_ending_overlap": 20,
     "craft_rule": "Retention is not constant jeopardy. Sequence emotion should move between pressure, relief, and mobilizing anger; hooks should be specific and varied; turns should change power, information, or relationship; and the ending must answer the central question while repaying the opening wound/material stakes."
   },
+  "dialogue_power_turns": {
+    "applies": true,
+    "score_0_to_1": 1.0,
+    "scene_rows": [
+      {
+        "scene_id": "S01",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S02",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S03",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 4,
+        "voice_signature_count": 4
+      },
+      {
+        "scene_id": "S04",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S05",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 4,
+        "voice_signature_count": 4
+      },
+      {
+        "scene_id": "S06",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 3,
+        "voice_signature_count": 3
+      },
+      {
+        "scene_id": "S07",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 4,
+        "voice_signature_count": 4
+      },
+      {
+        "scene_id": "S08",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 4,
+        "voice_signature_count": 4
+      }
+    ],
+    "warnings_by_scene": {},
+    "project_warnings": [],
+    "check_pass_ratios": {
+      "lines_are_power_turn_length": 1.0,
+      "listening_responses_are_specific": 1.0,
+      "proof_or_cost_is_sensory_and_escapes_verbal_control": 1.0,
+      "protagonist_decision_is_behavioral": 1.0,
+      "required_power_turn_beats_present": 1.0,
+      "scene_power_position_changes": 1.0,
+      "sparse_dialogue_subordinate_to_visual_action": 1.0,
+      "speakers_have_distinct_voice_signatures": 1.0,
+      "spoken_lines_do_not_name_emotion_as_exposition": 1.0,
+      "spoken_lines_do_not_state_theme_thesis": 1.0,
+      "subtext_is_not_redundant_with_spoken_line": 1.0,
+      "turns_carry_powercraft_metadata": 1.0,
+      "witness_objection_has_concrete_cost": 1.0
+    },
+    "warnings": [],
+    "craft_rule": "A strong dialogue power turn is not a clever line. External pressure must coerce, the witness objection must make the safe choice materially reasonable, the protagonist decision must be behavioral, and proof/cost must escape verbal control. Each speaker needs a distinct voice, withheld need, listening response, delivery, and status consequence."
+  },
   "meaning_carrier_intelligence": {
     "mode": "explicit",
     "object_or_space": "cracked blue measuring cup",
@@ -6700,6 +6893,7 @@
       "chosen",
       "choose",
       "repair",
+      "apolog",
       "dignity",
       "meal"
     ],
@@ -6978,10 +7172,28 @@
     "craft_rule": "Patronage transformation romance works when operational worth precedes beauty, consent design mitigates dependency, control transfers before romance, collapse inverts leverage, justice remains procedural, and success returns as communal consequence."
   },
   "attachment_repair_integrity": {
-    "applies": false,
-    "score_0_to_1": 1.0,
-    "warnings": [],
-    "checks": {}
+    "applies": true,
+    "score_0_to_1": 0.5,
+    "warnings": [
+      "reunion lacks a strong contradiction of the parent's fixed loss/death belief",
+      "parent does not publicly claim or protect the child's identity instead of hiding her/him",
+      "the story never explicitly corrects the child's belief that they must cure/fix/care for the parent",
+      "the child is treated as a replacement for the dead parent rather than a distinct person with partial resemblance",
+      "child abandonment fear is missing or not answered with listening, apology, truth, and behavioral repair"
+    ],
+    "checks": {
+      "living_child_contradicts_fixed_loss_belief": false,
+      "custody_or_reunion_is_procedurally_safeguarded": true,
+      "parent_publicly_claims_without_hiding_child": false,
+      "care_is_small_repeated_and_embodied": true,
+      "adult_grief_regulation_and_support": true,
+      "reliability_has_measurable_repair_protocol": true,
+      "parentification_is_explicitly_corrected": false,
+      "dead_parent_memory_differentiates_child": false,
+      "child_fear_is_named_and_repaired": false,
+      "ending_proves_ordinary_safety_systems": true
+    },
+    "craft_rule": "Child-reunion grief melodrama works when procedural safeguarding and adult support surround the reunion, reliability is behaviorally repaired, and the child is free to love without being responsible for curing the parent."
   },
   "coerced_rechoice_integrity": {
     "applies": false,
@@ -7068,9 +7280,8 @@
   },
   "restitution_pact_integrity": {
     "applies": true,
-    "score_0_to_1": 0.25,
+    "score_0_to_1": 0.333,
     "warnings": [
-      "supernatural pact/curse is decorative because betrayal does not trigger explicit restitution or consequence",
       "beneficiaries do not make a protection vow before violating it, weakening contractual accountability",
       "restored perception immediately becomes safety/exposition instead of hidden dramatic irony",
       "prior care is not inverted into resource ownership, so the antagonists' entitlement remains abstract",
@@ -7082,7 +7293,7 @@
     ],
     "checks": {
       "explicit_bodily_sacrifice_cost": true,
-      "conditional_accountability_mechanism": false,
+      "conditional_accountability_mechanism": true,
       "beneficiaries_vow_protection_before_betrayal": false,
       "restored_perception_creates_hidden_irony": false,
       "bodily_extraction_escalates_through_entitlement": true,
@@ -7097,10 +7308,31 @@
     "craft_rule": "Restitution-pact melodrama works when bodily sacrifice creates a conditional moral contract, betrayal restores perception as hidden dramatic irony, caretaker history is inverted into extraction, public choice reveals the betrayers' real hierarchy, consequences visualize the moral ledger, self-preserving repentance fails, and the alternative bond earns trust through care and consent before status."
   },
   "maternal_sovereignty_integrity": {
-    "applies": false,
-    "score_0_to_1": 1.0,
-    "warnings": [],
-    "checks": {}
+    "applies": true,
+    "score_0_to_1": 0.5,
+    "warnings": [
+      "maternal_sovereignty_integrity: pregnancy concealment is missing, unmotivated, or cost-free",
+      "maternal_sovereignty_integrity: rival exposure is allowed to substitute for diagnosing the partner's trust failure",
+      "maternal_sovereignty_integrity: male repair relies on apology/gifts rather than material cost or relinquished power",
+      "maternal_sovereignty_integrity: reunion occurs before control is released",
+      "maternal_sovereignty_integrity: the final yes is uninformed, compressed, or coerced",
+      "maternal_sovereignty_integrity: closure reduces the heroine to wife/mate instead of preserving craft and sovereignty"
+    ],
+    "checks": {
+      "opening_betrayal_endangers_dependent_not_only_pride": true,
+      "economic_sacrifice_protects_vulnerable_dependent": true,
+      "contract_terms_expose_control_precisely": true,
+      "child_functions_as_legal_or_political_leverage": true,
+      "pregnancy_concealment_is_protective_and_costly": false,
+      "professional_competence_is_independent_of_hidden_status": true,
+      "institutional_public_proof_carries_truth": true,
+      "trust_failure_is_named_beyond_rival_exposure": false,
+      "male_repair_requires_material_cost_not_only_apology": false,
+      "release_of_control_precedes_reunion": false,
+      "re_choice_is_informed_and_not_coerced": false,
+      "final_status_preserves_craft_and_sovereignty": false
+    },
+    "craft_rule": "Maternal-professional sovereignty melodrama works when pregnancy/heir leverage creates real institutional stakes, concealment is protective and costly, independent craft outranks hidden status, public proof exposes truth, the partner's trust failure is named, repair requires material sacrifice and release of control, and final re-choice preserves the heroine's sovereignty."
   },
   "protective_kinship_integrity": {
     "applies": false,
@@ -7818,11 +8050,10 @@
   },
   "ranked_conditional_kinship_rejection_integrity": {
     "applies": true,
-    "score_0_to_1": 0.364,
+    "score_0_to_1": 0.455,
     "warnings": [
       "rank power is asserted rather than institutionally tested, registered, scored, retested, or verified",
       "family rejection is generic cruelty rather than love explicitly conditioned on power, rank, talent, or utility",
-      "the favored/false claimant is defeated by assertion rather than test records, testimony, retesting, fraud exposure, or public verification",
       "the story treats the power reveal as proof that love existed all along instead of exposing conditional access",
       "the protagonist accepts the betrayer too easily instead of enforcing a durable boundary",
       "consequences remain emotional rather than revoked privileges, frozen assets, tribunal, prison, registration loss, or measurable restitution",
@@ -7833,7 +8064,7 @@
       "devaluation_is_tied_to_conditional_family_love": false,
       "caregiver_sacrifice_is_material_not_generic_devotion": true,
       "abandonment_carries_irreversible_cost": true,
-      "false_or_favored_claimant_is_procedurally_exposed": false,
+      "false_or_favored_claimant_is_procedurally_exposed": true,
       "power_reveal_does_not_retroactively_create_love": false,
       "late_kinship_claim_is_exposed_as_instrumental": true,
       "protagonist_refuses_reconciliation_or_access": false,
@@ -8013,10 +8244,9 @@
   },
   "creature_heir_consent_guardianship_integrity": {
     "applies": true,
-    "score_0_to_1": 0.7,
+    "score_0_to_1": 0.8,
     "warnings": [
       "inherited darkness is treated as pure evil rather than a wounded/hungry/afraid agency with history and possible choice",
-      "the solution depends on sacrificing or using the child rather than consent, free choice, or a non-sacrificial alternative",
       "light/shadow or two-world conflict is solved by extermination instead of integration, separation of hunger from agency, or balance"
     ],
     "checks": {
@@ -8025,7 +8255,7 @@
       "caretaker_protects_without_owning_destiny": true,
       "power_system_distinguishes_control_from_guardianship": true,
       "inherited_darkness_is_personalized_not_reduced_to_evil": false,
-      "seal_or_solution_requires_free_choice_not_sacrifice": false,
+      "seal_or_solution_requires_free_choice_not_sacrifice": true,
       "opposing_light_shadow_or_two_worlds_are_integrated": false,
       "violence_is_not_the_only_way_power_is_resolved": true,
       "community_or_ecology_benefits_beyond_the_bond_pair": true,

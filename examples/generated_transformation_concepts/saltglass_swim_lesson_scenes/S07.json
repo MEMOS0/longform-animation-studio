@@ -61,10 +61,12 @@
         "line": "You protected me before anyone clapped.",
         "action": "the love interest returns the damaged memory object that proves their shared past",
         "subtext": "memory proves recognition before transformation",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "memory-specific recognition: concrete shared details, returned objects, and careful questions rather than praise of transformation",
+        "withheld_need": "prove that desire predates the image without pressuring the protagonist to reward care",
+        "power_move": "memory evidence proves recognition before transformation",
+        "listening_response": "the love interest answers the fear of being loved only for the image by returning a pre-transformation object",
         "delivery": "barely above breath",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
+        "status_shift": "desire becomes credible because it is tied to shared history rather than applause",
         "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
       },
       {
@@ -73,10 +75,12 @@
         "line": "I choose you, not the gratitude.",
         "action": "Noa closes the distance only after the truth is separated from performance",
         "subtext": "desire is chosen after worth is known",
-        "power_move": "image pressure answered through consent, authorship, protection, or recognition",
-        "listening_response": "the next behavior answers the concrete boundary rather than explaining confidence",
+        "voice_signature": "short consent/authorship boundaries: what she will enter, refuse, return, choose, or stop; no confidence speeches",
+        "withheld_need": "be visible without letting visibility repeat erasure or become payment for love",
+        "power_move": "chooses intimacy only after memory and gratitude are separated",
+        "listening_response": "answers the returned memory object by choosing the person rather than the rescue narrative",
         "delivery": "quiet, certain",
-        "status_shift": "the speaker converts spectatorship or arranged visibility into chosen agency",
+        "status_shift": "romance becomes reciprocal recognition rather than reward",
         "room_sound": "phones, crowd murmur, breath, threshold noise, camera/stage/pool machinery, and object texture remain audible beneath the line"
       }
     ],
@@ -90,11 +94,11 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
-    "dialogue_priority": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-    "music_function": "music enters only when relational power changes; it must not paper over unresolved tension",
-    "silence_or_negative_space": "scene noise drops away; breath and close voice carry more weight than score",
-    "motif": "a restrained tactile sound motif"
+    "mode_intent": "sparse_reconsolidation",
+    "dialogue_priority": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+    "music_function": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
+    "silence_or_negative_space": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
+    "motif": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound"
   },
   "edit_hook": {
     "entry_hook": "enter on the immediate consequence of the previous turn: romance becomes reciprocal recognition rather than rescue debt",

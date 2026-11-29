@@ -5990,7 +5990,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 23
+        "shot_count": 30
       },
       {
         "scene_id": "S02",
@@ -6000,7 +6000,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 23
+        "shot_count": 30
       },
       {
         "scene_id": "S03",
@@ -6020,7 +6020,7 @@
         "warnings": [
           "core protection/trust/agency theme is not explicit in dialogue"
         ],
-        "shot_count": 30
+        "shot_count": 22
       },
       {
         "scene_id": "S05",
@@ -6028,7 +6028,7 @@
         "actual_seconds": 330.0,
         "valid": true,
         "warnings": [],
-        "shot_count": 30
+        "shot_count": 22
       },
       {
         "scene_id": "S06",
@@ -6054,7 +6054,7 @@
         "actual_seconds": 300.0,
         "valid": true,
         "warnings": [],
-        "shot_count": 27
+        "shot_count": 20
       }
     ],
     "missing": [],
@@ -6067,22 +6067,22 @@
     "rows": [
       {
         "scene_id": "S01",
-        "mode_intent": "mixed",
-        "shot_count": 23,
-        "average_shot_seconds": 10.96,
-        "median_shot_seconds": 10.57,
-        "longest_shot_seconds": 19.78,
-        "detail_or_reaction_ratio": 0.565,
+        "mode_intent": "action_or_event_dense",
+        "shot_count": 30,
+        "average_shot_seconds": 8.4,
+        "median_shot_seconds": 8.15,
+        "longest_shot_seconds": 14.88,
+        "detail_or_reaction_ratio": 0.533,
         "dialogue_shot_count": 2
       },
       {
         "scene_id": "S02",
-        "mode_intent": "mixed",
-        "shot_count": 23,
-        "average_shot_seconds": 10.96,
-        "median_shot_seconds": 10.57,
-        "longest_shot_seconds": 19.78,
-        "detail_or_reaction_ratio": 0.565,
+        "mode_intent": "action_or_event_dense",
+        "shot_count": 30,
+        "average_shot_seconds": 8.4,
+        "median_shot_seconds": 8.15,
+        "longest_shot_seconds": 14.88,
+        "detail_or_reaction_ratio": 0.533,
         "dialogue_shot_count": 0
       },
       {
@@ -6097,22 +6097,22 @@
       },
       {
         "scene_id": "S04",
-        "mode_intent": "mixed",
-        "shot_count": 30,
-        "average_shot_seconds": 11.0,
-        "median_shot_seconds": 10.68,
-        "longest_shot_seconds": 19.49,
-        "detail_or_reaction_ratio": 0.533,
+        "mode_intent": "sparse_reconsolidation",
+        "shot_count": 22,
+        "average_shot_seconds": 15.0,
+        "median_shot_seconds": 14.43,
+        "longest_shot_seconds": 26.34,
+        "detail_or_reaction_ratio": 0.5,
         "dialogue_shot_count": 0
       },
       {
         "scene_id": "S05",
-        "mode_intent": "mixed",
-        "shot_count": 30,
-        "average_shot_seconds": 11.0,
-        "median_shot_seconds": 10.68,
-        "longest_shot_seconds": 19.49,
-        "detail_or_reaction_ratio": 0.533,
+        "mode_intent": "sparse_reconsolidation",
+        "shot_count": 22,
+        "average_shot_seconds": 15.0,
+        "median_shot_seconds": 14.43,
+        "longest_shot_seconds": 26.34,
+        "detail_or_reaction_ratio": 0.5,
         "dialogue_shot_count": 1
       },
       {
@@ -6127,7 +6127,7 @@
       },
       {
         "scene_id": "S07",
-        "mode_intent": "mixed",
+        "mode_intent": "action_or_event_dense",
         "shot_count": 32,
         "average_shot_seconds": 11.06,
         "median_shot_seconds": 9.61,
@@ -6137,12 +6137,12 @@
       },
       {
         "scene_id": "S08",
-        "mode_intent": "mixed",
-        "shot_count": 27,
-        "average_shot_seconds": 11.11,
-        "median_shot_seconds": 10.83,
-        "longest_shot_seconds": 20.28,
-        "detail_or_reaction_ratio": 0.593,
+        "mode_intent": "sparse_reconsolidation",
+        "shot_count": 20,
+        "average_shot_seconds": 15.0,
+        "median_shot_seconds": 13.84,
+        "longest_shot_seconds": 26.95,
+        "detail_or_reaction_ratio": 0.55,
         "dialogue_shot_count": 2
       }
     ],
@@ -6154,7 +6154,6 @@
       "S04: varied pacing with reaction/detail coverage",
       "S05: varied pacing with reaction/detail coverage",
       "S06: varied pacing with reaction/detail coverage",
-      "S07: varied pacing with reaction/detail coverage",
       "S08: varied pacing with reaction/detail coverage"
     ],
     "craft_rule": "Director-seed pacing should be intentionally varied: dialogue/power turns need reaction and insert coverage, action needs shorter kinetic shots, sparse scenes may hold longer only when new information or emotional reconsolidation is visible.",
@@ -6385,7 +6384,7 @@
     "craft_rule": "Sound must mark power transitions: dialogue clarity first, motif evolution second, silence/negative space before bonding or revelation."
   },
   "sound_envelope_planning": {
-    "score_0_to_1": 0.82,
+    "score_0_to_1": 1.0,
     "contract": "compressed_creature_survival",
     "reference_archetype": "visual-first compressed creature survival",
     "planning_rule": "Action can dominate, but dialogue islands and quiet care must explain moral differentiation and consequence.",
@@ -6394,37 +6393,37 @@
     "scene_modes": [
       {
         "scene_id": "S01",
-        "mode": "sparse_reconsolidation",
+        "mode": "action_or_event_dense",
         "dialogue_turns": 2,
         "objective": "role contract, disaster, and immediate survival stakes"
       },
       {
         "scene_id": "S02",
-        "mode": "sparse_reconsolidation",
+        "mode": "action_or_event_dense",
         "dialogue_turns": 0,
         "objective": "predator reveal and terrain-rule establishment"
       },
       {
         "scene_id": "S03",
-        "mode": "action_or_event_dense",
+        "mode": "mixed",
         "dialogue_turns": 1,
         "objective": "creature ecology and moral differentiation"
       },
       {
         "scene_id": "S04",
-        "mode": "action_or_event_dense",
+        "mode": "sparse_reconsolidation",
         "dialogue_turns": 0,
         "objective": "quiet animal-care hinge and first relational cost"
       },
       {
         "scene_id": "S05",
-        "mode": "action_or_event_dense",
+        "mode": "sparse_reconsolidation",
         "dialogue_turns": 1,
         "objective": "hostage discovery and escape-to-rescue conversion"
       },
       {
         "scene_id": "S06",
-        "mode": "action_or_event_dense",
+        "mode": "mixed",
         "dialogue_turns": 1,
         "objective": "occupational preparation and object transformation"
       },
@@ -6436,21 +6435,21 @@
       },
       {
         "scene_id": "S08",
-        "mode": "action_or_event_dense",
+        "mode": "sparse_reconsolidation",
         "dialogue_turns": 2,
         "objective": "reciprocal rescue, recognition, and chosen survival closure"
       }
     ],
     "mode_counts": {
-      "sparse_reconsolidation": 2,
-      "action_or_event_dense": 6
+      "action_or_event_dense": 3,
+      "mixed": 2,
+      "sparse_reconsolidation": 3
     },
-    "dialogue_or_mixed_ratio": 0.0,
-    "warnings": [
-      "the final loud/action movement has no later sonic reconsolidation or testimony space"
-    ],
+    "dialogue_or_mixed_ratio": 0.25,
+    "warnings": [],
     "strengths": [
-      "quiet/reconsolidation space is explicit"
+      "quiet/reconsolidation space is explicit",
+      "sound modes alternate across action, dialogue/mixed, and quiet space"
     ],
     "evidence_boundary": "Reference envelopes are descriptive within-video craft evidence, not audience-response causality or retention targets. Validate against scene intent and actual generated audio later."
   },
@@ -6516,6 +6515,169 @@
     "central_question_ending_overlap": 7,
     "opening_wound_ending_overlap": 29,
     "craft_rule": "Retention is not constant jeopardy. Sequence emotion should move between pressure, relief, and mobilizing anger; hooks should be specific and varied; turns should change power, information, or relationship; and the ending must answer the central question while repaying the opening wound/material stakes."
+  },
+  "dialogue_power_turns": {
+    "applies": true,
+    "score_0_to_1": 1.0,
+    "scene_rows": [
+      {
+        "scene_id": "S01",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      },
+      {
+        "scene_id": "S02",
+        "warnings": [],
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "scene_power_position_changes": true
+        },
+        "speaker_count": 0,
+        "voice_signature_count": 0
+      },
+      {
+        "scene_id": "S03",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 1,
+        "voice_signature_count": 1
+      },
+      {
+        "scene_id": "S04",
+        "warnings": [],
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "scene_power_position_changes": true
+        },
+        "speaker_count": 0,
+        "voice_signature_count": 0
+      },
+      {
+        "scene_id": "S05",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 1,
+        "voice_signature_count": 1
+      },
+      {
+        "scene_id": "S06",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 1,
+        "voice_signature_count": 1
+      },
+      {
+        "scene_id": "S07",
+        "warnings": [],
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "scene_power_position_changes": true
+        },
+        "speaker_count": 0,
+        "voice_signature_count": 0
+      },
+      {
+        "scene_id": "S08",
+        "checks": {
+          "required_power_turn_beats_present": true,
+          "turns_carry_powercraft_metadata": true,
+          "speakers_have_distinct_voice_signatures": true,
+          "lines_are_power_turn_length": true,
+          "spoken_lines_do_not_name_emotion_as_exposition": true,
+          "spoken_lines_do_not_state_theme_thesis": true,
+          "listening_responses_are_specific": true,
+          "subtext_is_not_redundant_with_spoken_line": true,
+          "sparse_dialogue_subordinate_to_visual_action": true,
+          "witness_objection_has_concrete_cost": true,
+          "protagonist_decision_is_behavioral": true,
+          "proof_or_cost_is_sensory_and_escapes_verbal_control": true,
+          "scene_power_position_changes": true
+        },
+        "warnings": [],
+        "speaker_count": 2,
+        "voice_signature_count": 2
+      }
+    ],
+    "warnings_by_scene": {},
+    "project_warnings": [],
+    "check_pass_ratios": {
+      "lines_are_power_turn_length": 1.0,
+      "listening_responses_are_specific": 1.0,
+      "proof_or_cost_is_sensory_and_escapes_verbal_control": 1.0,
+      "protagonist_decision_is_behavioral": 1.0,
+      "required_power_turn_beats_present": 1.0,
+      "scene_power_position_changes": 1.0,
+      "sparse_dialogue_subordinate_to_visual_action": 1.0,
+      "speakers_have_distinct_voice_signatures": 1.0,
+      "spoken_lines_do_not_name_emotion_as_exposition": 1.0,
+      "spoken_lines_do_not_state_theme_thesis": 1.0,
+      "subtext_is_not_redundant_with_spoken_line": 1.0,
+      "turns_carry_powercraft_metadata": 1.0,
+      "witness_objection_has_concrete_cost": 1.0
+    },
+    "warnings": [],
+    "craft_rule": "A strong dialogue power turn is not a clever line. External pressure must coerce, the witness objection must make the safe choice materially reasonable, the protagonist decision must be behavioral, and proof/cost must escape verbal control. Each speaker needs a distinct voice, withheld need, listening response, delivery, and status consequence."
   },
   "meaning_carrier_intelligence": {
     "mode": "explicit",

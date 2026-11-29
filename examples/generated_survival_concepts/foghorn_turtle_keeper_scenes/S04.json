@@ -61,7 +61,7 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
+    "mode_intent": "sparse_reconsolidation",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "tiny animal vocalization, cloth/wire/water texture, wind or cave tone, footsteps, and close breath at the quietest density",
     "silence_or_negative_space": "music withdraws so care is audible as time lost and risk accepted",

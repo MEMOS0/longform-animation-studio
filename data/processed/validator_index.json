@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 134,
+  "validator_count": 135,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -377,6 +377,14 @@
       "domain": "general",
       "docstring": "Dialogue craft heuristics derived from cohort evidence.",
       "craft_rule": ""
+    },
+    {
+      "key": "dialogue_power_turns",
+      "function": "evaluate_dialogue_power_turns",
+      "module": "studio/dialogue_power_turn_integrity.py",
+      "domain": "general",
+      "docstring": "Dialogue power-turn and listening-quality integrity.",
+      "craft_rule": "A strong dialogue power turn is not a clever line. External pressure must coerce, the witness objection must make the safe choice materially reasonable, the protagonist decision must be behavioral, and proof/cost must escape verbal control. Each speaker needs a distinct voice, withheld need, listening response, delivery, and status consequence."
     },
     {
       "key": "dignified_labor_craft_vindication_integrity",

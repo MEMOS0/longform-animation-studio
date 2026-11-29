@@ -204,6 +204,7 @@ def scene_from_sequence(sequence: dict[str, Any], premise: dict[str, Any], index
         rewrite_directives = transformation_materials["rewrite_directives"]
         first_image_override = transformation_materials["first_image"]
         final_image_override = transformation_materials["final_image"]
+        sound_override = transformation_materials.get("sound_override")
     if premise.get("channel_contract") == "compressed_creature_survival":
         survival_materials = compressed_survival_scene_materials(premise, index)
         key_lines = survival_materials["key_lines"]

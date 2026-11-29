@@ -61,7 +61,7 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
+    "mode_intent": "action_or_event_dense",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "creature mass, machine crescendo, alarm/light hum, impact debris, breath, then one decisive mechanical click or silence",
     "silence_or_negative_space": "the loudest spectacle pauses around the exact release decision so causality is readable",

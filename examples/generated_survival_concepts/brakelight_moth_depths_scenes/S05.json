@@ -60,10 +60,12 @@
         "line": "They're alive. We save them.",
         "action": "Ilsa counts the trapped bodies and turns back toward the nest entrance",
         "subtext": "escape becomes rescue through choice",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "terse occupational protection: position, path, light, line, mechanism, and who must move now; no speeches about bravery",
+        "withheld_need": "repair the guilt of escape by protecting others without turning control into ownership",
+        "power_move": "turns escape back into rescue after counting living captives",
+        "listening_response": "answers the discovery of breathing trapped bodies rather than the abstract desire to survive",
         "delivery": "whispered, hard",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
+        "status_shift": "escape competence becomes rescue obligation",
         "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
       }
     ],
@@ -76,7 +78,7 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
+    "mode_intent": "sparse_reconsolidation",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "muffled living bodies, web/cave resonance, distant predator rhythm, dripping or structural creaks, suppressed breath",
     "silence_or_negative_space": "the protagonist's realization lands in near silence before the rescue decision",

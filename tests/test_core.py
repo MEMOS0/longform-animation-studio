@@ -9044,3 +9044,61 @@ def test_emotional_retention_loops_generated_contracts_pass():
       architecture=generate_architecture(premise)
       out=ev(premise,architecture,[])
       assert out['score_0_to_1']==1.0,(contract,out['warnings'])
+
+
+def test_dialogue_power_turns_generated_creature_scenes_pass():
+    import json,glob
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    scenes=[json.load(open(x,encoding='utf8')) for x in sorted(glob.glob('examples/generated_creature_concepts/emberseed_oven_cart_scenes/*.json'))]
+    out=ev(scenes)
+    assert out['score_0_to_1']==1.0,(out['project_warnings'],out['warnings_by_scene'])
+
+
+def test_dialogue_power_turns_flags_abstract_unlistened_exchange():
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    scene={'scene_id':'S01','power_position_start':'weak','power_position_end':'weak','dialogue_design':{'spoken_exchange':[
+      {'beat':'external_pressure','speaker':'villain','line':'I am angry and power is everything because power matters.','action':'talks','subtext':'power matters','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+      {'beat':'witness_objection','speaker':'friend','line':'You must be brave because courage is important.','action':'talks','subtext':'courage is important','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+      {'beat':'protagonist_decision','speaker':'hero','line':'I feel afraid but I understand dignity is important.','action':'talks','subtext':'dignity is important','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+      {'beat':'evidence_or_cost','speaker':'hero','line':'The truth is important and I will explain everything now.','action':'talks','subtext':'truth is important','voice_signature':'same','withheld_need':'x','power_move':'x','listening_response':'next','delivery':'x','status_shift':'x','room_sound':'x'},
+    ]}}
+    out=ev([scene])
+    assert out['score_0_to_1'] < 0.7
+    warnings=' '.join(out['warnings'])
+    assert 'listening responses' in warnings
+    assert 'abstract' in warnings or 'behavioral' in warnings
+    assert 'power position' in warnings
+
+
+def test_dialogue_power_turns_sparse_visual_scene_not_forced_into_talk():
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    premise={'channel_contract':'compressed_creature_survival'}
+    scene={
+      'scene_id':'S04','power_position_start':'escape-focused and exposed','power_position_end':'emotionally committed protector',
+      'visual_action':{'first_image':'the animal trembles in wire while the predator remains audible','final_image':'the protagonist frees it and notices the path'},
+      'sound_design':{'mode_intent':'sparse_reconsolidation'},
+      'dialogue_design':{
+        'spoken_exchange':[],
+        'opposition_beats':[
+          {'beat':'external_pressure','voice':'predator terrain','dramatic_job':'predator proximity makes every second spent caring dangerous'},
+          {'beat':'witness_objection','voice':'small animal','dramatic_job':'slowing down may cost escape and the animal cannot yet repay rescue'},
+          {'beat':'protagonist_decision','voice':'protagonist','dramatic_job':'she frees and protects the animal anyway'},
+          {'beat':'evidence_or_cost','voice':'object/path','dramatic_job':'the animal reveals a visible path sign toward survivors'},
+        ]
+      }
+    }
+    out=ev([scene],premise)
+    assert out['warnings_by_scene']=={},out
+    assert out['score_0_to_1']==1.0
+
+
+def test_dialogue_power_turns_generated_contract_scaffolds_pass():
+    import json,glob,os
+    from studio.dialogue_power_turn_integrity import evaluate_dialogue_power_turns as ev
+    for directory in ['generated_concepts','generated_creature_concepts','generated_survival_concepts','generated_transformation_concepts']:
+      premise_path=sorted(glob.glob(f'examples/{directory}/*_premise.json'))[0]
+      premise=json.load(open(premise_path,encoding='utf8'))
+      stem=os.path.basename(premise_path).replace('_premise.json','')
+      scenes=[json.load(open(path,encoding='utf8')) for path in sorted(glob.glob(f'examples/{directory}/{stem}_scenes/*.json'))]
+      out=ev(scenes,premise)
+      assert out['score_0_to_1']==1.0,(directory,out['warnings_by_scene'],out['project_warnings'])

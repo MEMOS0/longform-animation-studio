@@ -2,23 +2,23 @@
   "project_id": "saltglass_swim_lesson",
   "scope": "pre_generation_prompt_manifest_not_generated_media",
   "scene_count": 8,
-  "shot_count": 224,
+  "shot_count": 212,
   "lane_counts": {
     "hero": 30,
-    "draft": 126,
-    "mid": 68
+    "draft": 118,
+    "mid": 64
   },
   "scenes": [
     {
       "scene_id": "S01",
       "duration_seconds": 252.0,
-      "shot_count": 23,
+      "shot_count": 20,
       "source_path": "examples\\generated_transformation_concepts\\saltglass_swim_lesson_storyboards\\S01_storyboard.json"
     },
     {
       "scene_id": "S02",
       "duration_seconds": 252.0,
-      "shot_count": 23,
+      "shot_count": 20,
       "source_path": "examples\\generated_transformation_concepts\\saltglass_swim_lesson_storyboards\\S02_storyboard.json"
     },
     {
@@ -36,7 +36,7 @@
     {
       "scene_id": "S05",
       "duration_seconds": 330.0,
-      "shot_count": 30,
+      "shot_count": 32,
       "source_path": "examples\\generated_transformation_concepts\\saltglass_swim_lesson_storyboards\\S05_storyboard.json"
     },
     {
@@ -48,7 +48,7 @@
     {
       "scene_id": "S07",
       "duration_seconds": 354.0,
-      "shot_count": 32,
+      "shot_count": 24,
       "source_path": "examples\\generated_transformation_concepts\\saltglass_swim_lesson_storyboards\\S07_storyboard.json"
     },
     {
@@ -94,14 +94,14 @@
     {
       "shot_id": "S01_DS001",
       "scene_id": "S01",
-      "timecode": "0.00-16.26",
-      "duration_seconds": 16.26,
+      "timecode": "0.00-18.61",
+      "duration_seconds": 18.61,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; phones rise while the protagonist steps between a frightened performer and the crowd. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "a polished future-performance sound fragment collapses into phone noise, crowd murmur, breath, and object texture",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -143,8 +143,8 @@
     {
       "shot_id": "S01_DS002",
       "scene_id": "S01",
-      "timecode": "16.26-23.57",
-      "duration_seconds": 7.32,
+      "timecode": "18.61-26.98",
+      "duration_seconds": 8.37,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; phones rise while the protagonist steps between a frightened performer and the crowd; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -192,8 +192,8 @@
     {
       "shot_id": "S01_DS003",
       "scene_id": "S01",
-      "timecode": "23.57-33.33",
-      "duration_seconds": 9.75,
+      "timecode": "26.98-38.15",
+      "duration_seconds": 11.17,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from mystery toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -241,8 +241,8 @@
     {
       "shot_id": "S01_DS004",
       "scene_id": "S01",
-      "timecode": "33.33-46.20",
-      "duration_seconds": 12.87,
+      "timecode": "38.15-52.88",
+      "duration_seconds": 14.73,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; future-pressure loop hook, public misreading, and protection-wound contract. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -290,57 +290,8 @@
     {
       "shot_id": "S01_DS005",
       "scene_id": "S01",
-      "timecode": "46.20-59.07",
-      "duration_seconds": 12.87,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; future-pressure loop hook, public misreading, and protection-wound contract; alternate coverage: movement/detail coverage of the objective. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "lateral track",
-      "dialogue": "",
-      "audio_direction": "environmental action foley",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S01_DS006",
-      "scene_id": "S01",
-      "timecode": "59.07-65.57",
-      "duration_seconds": 6.5,
+      "timecode": "52.88-60.32",
+      "duration_seconds": 7.44,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from mystery toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -386,16 +337,16 @@
       ]
     },
     {
-      "shot_id": "S01_DS007",
+      "shot_id": "S01_DS006",
       "scene_id": "S01",
-      "timecode": "65.57-80.75",
-      "duration_seconds": 15.17,
+      "timecode": "60.32-77.69",
+      "duration_seconds": 17.37,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
       "dialogue": "Stop filming her.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -435,10 +386,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS008",
+      "shot_id": "S01_DS007",
       "scene_id": "S01",
-      "timecode": "80.75-89.15",
-      "duration_seconds": 8.4,
+      "timecode": "77.69-87.31",
+      "duration_seconds": 9.61,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -484,10 +435,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS009",
+      "shot_id": "S01_DS008",
       "scene_id": "S01",
-      "timecode": "89.15-99.72",
-      "duration_seconds": 10.57,
+      "timecode": "87.31-99.40",
+      "duration_seconds": 12.1,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -533,16 +484,16 @@
       ]
     },
     {
-      "shot_id": "S01_DS010",
+      "shot_id": "S01_DS009",
       "scene_id": "S01",
-      "timecode": "99.72-113.94",
-      "duration_seconds": 14.23,
+      "timecode": "99.40-115.69",
+      "duration_seconds": 16.28,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; the witness pulls at a sleeve while phones rise. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "Everyone is filming. We should go.",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: escape is reasonable because exposure has already become harm",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -582,10 +533,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS011",
+      "shot_id": "S01_DS010",
       "scene_id": "S01",
-      "timecode": "113.94-121.80",
-      "duration_seconds": 7.86,
+      "timecode": "115.69-124.68",
+      "duration_seconds": 8.99,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -631,10 +582,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS012",
+      "shot_id": "S01_DS011",
       "scene_id": "S01",
-      "timecode": "121.80-132.91",
-      "duration_seconds": 11.11,
+      "timecode": "124.68-137.40",
+      "duration_seconds": 12.72,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Noa steps between the vulnerable person and the phones. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -680,61 +631,12 @@
       ]
     },
     {
-      "shot_id": "S01_DS013",
+      "shot_id": "S01_DS012",
       "scene_id": "S01",
-      "timecode": "132.91-144.02",
-      "duration_seconds": 11.11,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "static intimate",
-      "dialogue": "",
-      "audio_direction": "music drops before decision",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S01_DS014",
-      "scene_id": "S01",
-      "timecode": "144.02-151.34",
-      "duration_seconds": 7.32,
+      "timecode": "137.40-145.77",
+      "duration_seconds": 8.37,
       "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "macro",
       "dialogue": "",
@@ -778,10 +680,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS015",
+      "shot_id": "S01_DS013",
       "scene_id": "S01",
-      "timecode": "151.34-169.49",
-      "duration_seconds": 18.15,
+      "timecode": "145.77-166.55",
+      "duration_seconds": 20.78,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -827,10 +729,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS016",
+      "shot_id": "S01_DS014",
       "scene_id": "S01",
-      "timecode": "169.49-177.35",
-      "duration_seconds": 7.86,
+      "timecode": "166.55-175.55",
+      "duration_seconds": 8.99,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a fragment of the future performance/casting pressure plays before the story cuts back to the original public humiliation; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -876,10 +778,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS017",
+      "shot_id": "S01_DS015",
       "scene_id": "S01",
-      "timecode": "177.35-189.81",
-      "duration_seconds": 12.46,
+      "timecode": "175.55-189.81",
+      "duration_seconds": 14.27,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -925,10 +827,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS018",
+      "shot_id": "S01_DS016",
       "scene_id": "S01",
-      "timecode": "189.81-197.26",
-      "duration_seconds": 7.45,
+      "timecode": "189.81-198.34",
+      "duration_seconds": 8.53,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect a vulnerable person or preserve a small dignity boundary while the crowd misreads her; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -974,10 +876,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS019",
+      "shot_id": "S01_DS017",
       "scene_id": "S01",
-      "timecode": "197.26-205.12",
-      "duration_seconds": 7.86,
+      "timecode": "198.34-207.34",
+      "duration_seconds": 8.99,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1023,59 +925,10 @@
       ]
     },
     {
-      "shot_id": "S01_DS020",
+      "shot_id": "S01_DS018",
       "scene_id": "S01",
-      "timecode": "205.12-212.98",
-      "duration_seconds": 7.86,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "macro evidence detail",
-      "dialogue": "",
-      "audio_direction": "object/motif texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S01_DS021",
-      "scene_id": "S01",
-      "timecode": "212.98-220.84",
-      "duration_seconds": 7.86,
+      "timecode": "207.34-216.33",
+      "duration_seconds": 8.99,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist lowers the performer's shaking hands and guides her through a side door; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1121,16 +974,16 @@
       ]
     },
     {
-      "shot_id": "S01_DS022",
+      "shot_id": "S01_DS019",
       "scene_id": "S01",
-      "timecode": "220.84-232.22",
-      "duration_seconds": 11.38,
+      "timecode": "216.33-229.36",
+      "duration_seconds": 13.03,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Protection is meaningful only when it crosses the gaze boundary at cost.. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -1170,16 +1023,16 @@
       ]
     },
     {
-      "shot_id": "S01_DS023",
+      "shot_id": "S01_DS020",
       "scene_id": "S01",
-      "timecode": "232.22-252.00",
-      "duration_seconds": 19.78,
+      "timecode": "229.36-252.00",
+      "duration_seconds": 22.64,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; the protagonist lowers the performer's shaking hands and guides her through a side door. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -1221,14 +1074,14 @@
     {
       "shot_id": "S02_DS001",
       "scene_id": "S02",
-      "timecode": "0.00-16.26",
-      "duration_seconds": 16.26,
+      "timecode": "0.00-18.61",
+      "duration_seconds": 18.61,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the caregiver hides a bright garment while the protagonist stands before a mirror. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "crowd noise thins into domestic silence and difficult breathing rather than swelling consolation music",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -1270,8 +1123,8 @@
     {
       "shot_id": "S02_DS002",
       "scene_id": "S02",
-      "timecode": "16.26-23.57",
-      "duration_seconds": 7.32,
+      "timecode": "18.61-26.98",
+      "duration_seconds": 8.37,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the caregiver hides a bright garment while the protagonist stands before a mirror; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1319,8 +1172,8 @@
     {
       "shot_id": "S02_DS003",
       "scene_id": "S02",
-      "timecode": "23.57-33.33",
-      "duration_seconds": 9.75,
+      "timecode": "26.98-38.15",
+      "duration_seconds": 11.17,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from romantic hope toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1368,8 +1221,8 @@
     {
       "shot_id": "S02_DS004",
       "scene_id": "S02",
-      "timecode": "33.33-46.20",
-      "duration_seconds": 12.87,
+      "timecode": "38.15-52.88",
+      "duration_seconds": 14.73,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; false rescue, social annihilation, and family accountability. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1417,57 +1270,8 @@
     {
       "shot_id": "S02_DS005",
       "scene_id": "S02",
-      "timecode": "46.20-59.07",
-      "duration_seconds": 12.87,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; false rescue, social annihilation, and family accountability; alternate coverage: movement/detail coverage of the objective. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "lateral track",
-      "dialogue": "",
-      "audio_direction": "environmental action foley",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S02_DS006",
-      "scene_id": "S02",
-      "timecode": "59.07-65.57",
-      "duration_seconds": 6.5,
+      "timecode": "52.88-60.32",
+      "duration_seconds": 7.44,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from romantic hope toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1513,16 +1317,16 @@
       ]
     },
     {
-      "shot_id": "S02_DS007",
+      "shot_id": "S02_DS006",
       "scene_id": "S02",
-      "timecode": "65.57-80.75",
-      "duration_seconds": 15.17,
+      "timecode": "60.32-77.69",
+      "duration_seconds": 17.37,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the caregiver cannot meet the mirror or the protagonist's eyes. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
       "dialogue": "I only wanted them not to hurt you.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: love is defending the control that caused the wound",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -1562,10 +1366,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS008",
+      "shot_id": "S02_DS007",
       "scene_id": "S02",
-      "timecode": "80.75-89.15",
-      "duration_seconds": 8.4,
+      "timecode": "77.69-87.31",
+      "duration_seconds": 9.61,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1611,10 +1415,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS009",
+      "shot_id": "S02_DS008",
       "scene_id": "S02",
-      "timecode": "89.15-99.72",
-      "duration_seconds": 10.57,
+      "timecode": "87.31-99.40",
+      "duration_seconds": 12.1,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1660,16 +1464,16 @@
       ]
     },
     {
-      "shot_id": "S02_DS010",
+      "shot_id": "S02_DS009",
       "scene_id": "S02",
-      "timecode": "99.72-113.94",
-      "duration_seconds": 14.23,
+      "timecode": "99.40-115.69",
+      "duration_seconds": 16.28,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Love distorted by fear can become the wound it tries to prevent.. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -1709,10 +1513,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS011",
+      "shot_id": "S02_DS010",
       "scene_id": "S02",
-      "timecode": "113.94-121.80",
-      "duration_seconds": 7.86,
+      "timecode": "115.69-124.68",
+      "duration_seconds": 8.99,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1758,10 +1562,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS012",
+      "shot_id": "S02_DS011",
       "scene_id": "S02",
-      "timecode": "121.80-132.91",
-      "duration_seconds": 11.11,
+      "timecode": "124.68-137.40",
+      "duration_seconds": 12.72,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Noa places the hidden garment/object down instead of obeying it. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1807,61 +1611,12 @@
       ]
     },
     {
-      "shot_id": "S02_DS013",
+      "shot_id": "S02_DS012",
       "scene_id": "S02",
-      "timecode": "132.91-144.02",
-      "duration_seconds": 11.11,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; stop performing for the crowd and tell the family what the protection strategy has cost. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "static intimate",
-      "dialogue": "",
-      "audio_direction": "music drops before decision",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S02_DS014",
-      "scene_id": "S02",
-      "timecode": "144.02-151.34",
-      "duration_seconds": 7.32,
+      "timecode": "137.40-145.77",
+      "duration_seconds": 8.37,
       "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; stop performing for the crowd and tell the family what the protection strategy has cost; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; stop performing for the crowd and tell the family what the protection strategy has cost. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "macro",
       "dialogue": "",
@@ -1905,10 +1660,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS015",
+      "shot_id": "S02_DS013",
       "scene_id": "S02",
-      "timecode": "151.34-169.49",
-      "duration_seconds": 18.15,
+      "timecode": "145.77-166.55",
+      "duration_seconds": 20.78,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -1954,10 +1709,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS016",
+      "shot_id": "S02_DS014",
       "scene_id": "S02",
-      "timecode": "169.49-177.35",
-      "duration_seconds": 7.86,
+      "timecode": "166.55-175.55",
+      "duration_seconds": 8.99,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -2003,10 +1758,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS017",
+      "shot_id": "S02_DS015",
       "scene_id": "S02",
-      "timecode": "177.35-189.81",
-      "duration_seconds": 12.46,
+      "timecode": "175.55-189.81",
+      "duration_seconds": 14.27,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of stop performing for the crowd and tell the family what the protection strategy has cost. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -2052,10 +1807,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS018",
+      "shot_id": "S02_DS016",
       "scene_id": "S02",
-      "timecode": "189.81-197.26",
-      "duration_seconds": 7.45,
+      "timecode": "189.81-198.34",
+      "duration_seconds": 8.53,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of stop performing for the crowd and tell the family what the protection strategy has cost; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -2101,10 +1856,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS019",
+      "shot_id": "S02_DS017",
       "scene_id": "S02",
-      "timecode": "197.26-205.12",
-      "duration_seconds": 7.86,
+      "timecode": "198.34-207.34",
+      "duration_seconds": 8.99,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist opens the garment bag and lays it aside instead of wearing the imposed image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -2150,59 +1905,10 @@
       ]
     },
     {
-      "shot_id": "S02_DS020",
+      "shot_id": "S02_DS018",
       "scene_id": "S02",
-      "timecode": "205.12-212.98",
-      "duration_seconds": 7.86,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist opens the garment bag and lays it aside instead of wearing the imposed image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "macro evidence detail",
-      "dialogue": "",
-      "audio_direction": "object/motif texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S02_DS021",
-      "scene_id": "S02",
-      "timecode": "212.98-220.84",
-      "duration_seconds": 7.86,
+      "timecode": "207.34-216.33",
+      "duration_seconds": 8.99,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist opens the garment bag and lays it aside instead of wearing the imposed image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -2248,16 +1954,16 @@
       ]
     },
     {
-      "shot_id": "S02_DS022",
+      "shot_id": "S02_DS019",
       "scene_id": "S02",
-      "timecode": "220.84-232.22",
-      "duration_seconds": 11.38,
+      "timecode": "216.33-229.36",
+      "duration_seconds": 13.03,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Love distorted by fear can become the wound it tries to prevent.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -2297,16 +2003,16 @@
       ]
     },
     {
-      "shot_id": "S02_DS023",
+      "shot_id": "S02_DS020",
       "scene_id": "S02",
-      "timecode": "232.22-252.00",
-      "duration_seconds": 19.78,
+      "timecode": "229.36-252.00",
+      "duration_seconds": 22.64,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; the protagonist opens the garment bag and lays it aside instead of wearing the imposed image. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -2355,7 +2061,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "breath, repetitive training rhythm, room tone, and sparse encouragement replace montage gloss",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -2698,7 +2404,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
       "dialogue": "Choose again. One more try.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -2894,7 +2600,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -3531,7 +3237,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -3580,7 +3286,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -3629,7 +3335,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -3678,7 +3384,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "crowd murmur swells then drops into close footsteps/breath at the decisive threshold",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -4021,7 +3727,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
       "dialogue": "Don't trust their mirror. They only know what they want to see.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -4070,7 +3776,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -4266,7 +3972,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "Do you know who she is?",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the crowd's desire is still ignorance",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -5001,7 +4707,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -5050,7 +4756,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -5099,7 +4805,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -5141,14 +4847,14 @@
     {
       "shot_id": "S05_DS001",
       "scene_id": "S05",
-      "timecode": "0.00-16.02",
-      "duration_seconds": 16.02,
+      "timecode": "0.00-16.05",
+      "duration_seconds": 16.05,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; a camera or rescue clock starts while the rival blocks the lane or stage entrance. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "institutional instructions, camera/pool/stage machinery, countdowns, and withheld music",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -5190,8 +4896,8 @@
     {
       "shot_id": "S05_DS002",
       "scene_id": "S05",
-      "timecode": "16.02-23.23",
-      "duration_seconds": 7.21,
+      "timecode": "16.05-23.27",
+      "duration_seconds": 7.22,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; a camera or rescue clock starts while the rival blocks the lane or stage entrance; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5239,8 +4945,8 @@
     {
       "shot_id": "S05_DS003",
       "scene_id": "S05",
-      "timecode": "23.23-30.44",
-      "duration_seconds": 7.21,
+      "timecode": "23.27-30.49",
+      "duration_seconds": 7.22,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; a camera or rescue clock starts while the rival blocks the lane or stage entrance; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5288,8 +4994,8 @@
     {
       "shot_id": "S05_DS004",
       "scene_id": "S05",
-      "timecode": "30.44-40.05",
-      "duration_seconds": 9.61,
+      "timecode": "30.49-40.11",
+      "duration_seconds": 9.63,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from social validation toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5337,8 +5043,57 @@
     {
       "shot_id": "S05_DS005",
       "scene_id": "S05",
-      "timecode": "40.05-52.73",
-      "duration_seconds": 12.68,
+      "timecode": "40.11-49.74",
+      "duration_seconds": 9.63,
+      "generation_lane": "mid",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "settle",
+      "dialogue": "",
+      "audio_direction": "breath/room tone",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S05_DS006",
+      "scene_id": "S05",
+      "timecode": "49.74-62.44",
+      "duration_seconds": 12.7,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; second performance/professional engine opens after the first transformation payoff. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5384,59 +5139,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS006",
-      "scene_id": "S05",
-      "timecode": "52.73-65.41",
-      "duration_seconds": 12.68,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; second performance/professional engine opens after the first transformation payoff; alternate coverage: movement/detail coverage of the objective. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "lateral track",
-      "dialogue": "",
-      "audio_direction": "environmental action foley",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
       "shot_id": "S05_DS007",
       "scene_id": "S05",
-      "timecode": "65.41-71.82",
-      "duration_seconds": 6.41,
+      "timecode": "62.44-68.86",
+      "duration_seconds": 6.42,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5484,15 +5190,15 @@
     {
       "shot_id": "S05_DS008",
       "scene_id": "S05",
-      "timecode": "71.82-86.77",
-      "duration_seconds": 14.95,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a training documentary about real rescue swimming that turns performance into dangerous physical competence. Emotional action must remain readable before spectacle.",
+      "timecode": "68.86-75.28",
+      "duration_seconds": 6.42,
+      "generation_lane": "draft",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from social validation toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "slow tightening",
-      "dialogue": "I don't know how to be watched yet.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
+      "camera_intent": "reaction insert",
+      "dialogue": "",
+      "audio_direction": "crowd/room response",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -5533,14 +5239,14 @@
     {
       "shot_id": "S05_DS009",
       "scene_id": "S05",
-      "timecode": "86.77-101.72",
-      "duration_seconds": 14.95,
+      "timecode": "75.28-90.26",
+      "duration_seconds": 14.98,
       "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; a training documentary about real rescue swimming that turns performance into dangerous physical competence. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
-      "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "dialogue": "I don't know how to be watched yet.",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -5582,8 +5288,8 @@
     {
       "shot_id": "S05_DS010",
       "scene_id": "S05",
-      "timecode": "101.72-110.00",
-      "duration_seconds": 8.28,
+      "timecode": "90.26-98.55",
+      "duration_seconds": 8.29,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5631,8 +5337,57 @@
     {
       "shot_id": "S05_DS011",
       "scene_id": "S05",
-      "timecode": "110.00-120.41",
-      "duration_seconds": 10.41,
+      "timecode": "98.55-106.84",
+      "duration_seconds": 8.29,
+      "generation_lane": "draft",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "macro",
+      "dialogue": "",
+      "audio_direction": "object/room texture",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S05_DS012",
+      "scene_id": "S05",
+      "timecode": "106.84-117.26",
+      "duration_seconds": 10.43,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5678,10 +5433,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS012",
+      "shot_id": "S05_DS013",
       "scene_id": "S05",
-      "timecode": "120.41-130.83",
-      "duration_seconds": 10.41,
+      "timecode": "117.26-127.69",
+      "duration_seconds": 10.43,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5727,66 +5482,17 @@
       ]
     },
     {
-      "shot_id": "S05_DS013",
+      "shot_id": "S05_DS014",
       "scene_id": "S05",
-      "timecode": "130.83-144.84",
-      "duration_seconds": 14.02,
+      "timecode": "127.69-141.73",
+      "duration_seconds": 14.04,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; A second arena converts image into competence.. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S05_DS014",
-      "scene_id": "S05",
-      "timecode": "144.84-152.58",
-      "duration_seconds": 7.74,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "insert or handheld detail",
-      "dialogue": "",
-      "audio_direction": "breath/object texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -5827,8 +5533,8 @@
     {
       "shot_id": "S05_DS015",
       "scene_id": "S05",
-      "timecode": "152.58-160.33",
-      "duration_seconds": 7.74,
+      "timecode": "141.73-149.49",
+      "duration_seconds": 7.76,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5876,8 +5582,57 @@
     {
       "shot_id": "S05_DS016",
       "scene_id": "S05",
-      "timecode": "160.33-171.27",
-      "duration_seconds": 10.95,
+      "timecode": "149.49-157.24",
+      "duration_seconds": 7.76,
+      "generation_lane": "draft",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "insert or handheld detail",
+      "dialogue": "",
+      "audio_direction": "breath/object texture",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S05_DS017",
+      "scene_id": "S05",
+      "timecode": "157.24-168.21",
+      "duration_seconds": 10.96,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; enter an arena where she must perform visibility rather than merely receive admiration. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5923,10 +5678,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS017",
+      "shot_id": "S05_DS018",
       "scene_id": "S05",
-      "timecode": "171.27-182.22",
-      "duration_seconds": 10.95,
+      "timecode": "168.21-179.17",
+      "duration_seconds": 10.96,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; enter an arena where she must perform visibility rather than merely receive admiration; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -5972,10 +5727,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS018",
+      "shot_id": "S05_DS019",
       "scene_id": "S05",
-      "timecode": "182.22-189.43",
-      "duration_seconds": 7.21,
+      "timecode": "179.17-186.39",
+      "duration_seconds": 7.22,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; enter an arena where she must perform visibility rather than merely receive admiration; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -6021,10 +5776,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS019",
+      "shot_id": "S05_DS020",
       "scene_id": "S05",
-      "timecode": "189.43-207.32",
-      "duration_seconds": 17.89,
+      "timecode": "186.39-204.31",
+      "duration_seconds": 17.92,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a training documentary about real rescue swimming that turns performance into dangerous physical competence. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -6070,10 +5825,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS020",
+      "shot_id": "S05_DS021",
       "scene_id": "S05",
-      "timecode": "207.32-225.21",
-      "duration_seconds": 17.89,
+      "timecode": "204.31-222.23",
+      "duration_seconds": 17.92,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -6119,10 +5874,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS021",
+      "shot_id": "S05_DS022",
       "scene_id": "S05",
-      "timecode": "225.21-232.95",
-      "duration_seconds": 7.74,
+      "timecode": "222.23-229.98",
+      "duration_seconds": 7.76,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -6168,10 +5923,59 @@
       ]
     },
     {
-      "shot_id": "S05_DS022",
+      "shot_id": "S05_DS023",
       "scene_id": "S05",
-      "timecode": "232.95-245.23",
-      "duration_seconds": 12.28,
+      "timecode": "229.98-237.74",
+      "duration_seconds": 7.76,
+      "generation_lane": "mid",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; a training documentary about real rescue swimming that turns performance into dangerous physical competence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "witness/relationship reaction",
+      "dialogue": "",
+      "audio_direction": "breath/room tone shift",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S05_DS024",
+      "scene_id": "S05",
+      "timecode": "237.74-250.04",
+      "duration_seconds": 12.3,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of enter an arena where she must perform visibility rather than merely receive admiration. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -6217,59 +6021,10 @@
       ]
     },
     {
-      "shot_id": "S05_DS023",
+      "shot_id": "S05_DS025",
       "scene_id": "S05",
-      "timecode": "245.23-257.51",
-      "duration_seconds": 12.28,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of enter an arena where she must perform visibility rather than merely receive admiration; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "backward track",
-      "dialogue": "",
-      "audio_direction": "consequence foley",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S05_DS024",
-      "scene_id": "S05",
-      "timecode": "257.51-264.85",
-      "duration_seconds": 7.34,
+      "timecode": "250.04-257.39",
+      "duration_seconds": 7.35,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of enter an arena where she must perform visibility rather than merely receive admiration; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -6315,66 +6070,17 @@
       ]
     },
     {
-      "shot_id": "S05_DS025",
-      "scene_id": "S05",
-      "timecode": "264.85-272.60",
-      "duration_seconds": 7.74,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "macro evidence detail",
-      "dialogue": "",
-      "audio_direction": "object/motif texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
       "shot_id": "S05_DS026",
       "scene_id": "S05",
-      "timecode": "272.60-280.34",
-      "duration_seconds": 7.74,
+      "timecode": "257.39-264.75",
+      "duration_seconds": 7.35,
       "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of enter an arena where she must perform visibility rather than merely receive admiration; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "macro evidence detail",
+      "camera_intent": "macro insert",
       "dialogue": "",
-      "audio_direction": "object/motif texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+      "audio_direction": "material consequence texture",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -6415,8 +6121,57 @@
     {
       "shot_id": "S05_DS027",
       "scene_id": "S05",
-      "timecode": "280.34-288.08",
-      "duration_seconds": 7.74,
+      "timecode": "264.75-272.50",
+      "duration_seconds": 7.76,
+      "generation_lane": "draft",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "macro evidence detail",
+      "dialogue": "",
+      "audio_direction": "object/motif texture",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S05_DS028",
+      "scene_id": "S05",
+      "timecode": "272.50-280.26",
+      "duration_seconds": 7.76,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -6462,66 +6217,17 @@
       ]
     },
     {
-      "shot_id": "S05_DS028",
-      "scene_id": "S05",
-      "timecode": "288.08-299.30",
-      "duration_seconds": 11.21,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; A second arena converts image into competence.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "slow push",
-      "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
       "shot_id": "S05_DS029",
       "scene_id": "S05",
-      "timecode": "299.30-310.51",
-      "duration_seconds": 11.21,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; A second arena converts image into competence.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+      "timecode": "280.26-288.01",
+      "duration_seconds": 7.76,
+      "generation_lane": "draft",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist enters the performance/training space and begins the work under witnesses; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "slow push",
+      "camera_intent": "insert or detail",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+      "audio_direction": "object/motif texture",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -6562,14 +6268,112 @@
     {
       "shot_id": "S05_DS030",
       "scene_id": "S05",
-      "timecode": "310.51-330.00",
-      "duration_seconds": 19.49,
+      "timecode": "288.01-299.25",
+      "duration_seconds": 11.23,
+      "generation_lane": "mid",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; A second arena converts image into competence.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "slow push",
+      "dialogue": "",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S05_DS031",
+      "scene_id": "S05",
+      "timecode": "299.25-310.48",
+      "duration_seconds": 11.23,
+      "generation_lane": "mid",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; A second arena converts image into competence.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "slow push",
+      "dialogue": "",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S05_DS032",
+      "scene_id": "S05",
+      "timecode": "310.48-330.00",
+      "duration_seconds": 19.52,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; the protagonist enters the performance/training space and begins the work under witnesses. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -6618,7 +6422,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "lower loudness, higher negative space, fewer words, and faster cutting during the danger peak",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -7010,7 +6814,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
       "dialogue": "We already arranged it. This is your chance.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: good outcomes do not erase consent violations",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -7255,7 +7059,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -8039,7 +7843,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -8088,7 +7892,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -8137,7 +7941,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "Stop deciding for me.",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -8179,14 +7983,14 @@
     {
       "shot_id": "S07_DS001",
       "scene_id": "S07",
-      "timecode": "0.00-17.21",
-      "duration_seconds": 17.21,
+      "timecode": "0.00-21.60",
+      "duration_seconds": 21.6,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the love interest places a damaged memory object in the protagonist's hand during rehearsal. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "scene noise drops away; breath and close voice carry more weight than score",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -8228,8 +8032,8 @@
     {
       "shot_id": "S07_DS002",
       "scene_id": "S07",
-      "timecode": "17.21-24.96",
-      "duration_seconds": 7.75,
+      "timecode": "21.60-31.31",
+      "duration_seconds": 9.72,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the love interest places a damaged memory object in the protagonist's hand during rehearsal; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8277,57 +8081,8 @@
     {
       "shot_id": "S07_DS003",
       "scene_id": "S07",
-      "timecode": "24.96-32.70",
-      "duration_seconds": 7.75,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the love interest places a damaged memory object in the protagonist's hand during rehearsal; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "insert drift",
-      "dialogue": "",
-      "audio_direction": "object/room texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS004",
-      "scene_id": "S07",
-      "timecode": "32.70-43.03",
-      "duration_seconds": 10.33,
+      "timecode": "31.31-44.27",
+      "duration_seconds": 12.96,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8373,10 +8128,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS005",
+      "shot_id": "S07_DS004",
       "scene_id": "S07",
-      "timecode": "43.03-53.36",
-      "duration_seconds": 10.33,
+      "timecode": "44.27-57.23",
+      "duration_seconds": 12.96,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8422,10 +8177,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS006",
+      "shot_id": "S07_DS005",
       "scene_id": "S07",
-      "timecode": "53.36-66.98",
-      "duration_seconds": 13.63,
+      "timecode": "57.23-74.33",
+      "duration_seconds": 17.1,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; reciprocal memory debt and real confession beneath performance. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8471,10 +8226,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS007",
+      "shot_id": "S07_DS006",
       "scene_id": "S07",
-      "timecode": "66.98-73.87",
-      "duration_seconds": 6.88,
+      "timecode": "74.33-82.97",
+      "duration_seconds": 8.64,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8482,6 +8237,55 @@
       "dialogue": "",
       "audio_direction": "crowd/room response",
       "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
+      "continuity_dependencies": [
+        "protagonist_face_costume",
+        "location_geography",
+        "relationship_continuity",
+        "meaning_carrier_continuity",
+        "sound_motif_continuity"
+      ],
+      "required_reference_assets": [
+        {
+          "dependency": "protagonist_face_costume",
+          "asset_prompt": "continuity reference asset for protagonist_face_costume"
+        },
+        {
+          "dependency": "location_geography",
+          "asset_prompt": "continuity reference asset for location_geography"
+        },
+        {
+          "dependency": "relationship_continuity",
+          "asset_prompt": "continuity reference asset for relationship_continuity"
+        },
+        {
+          "dependency": "meaning_carrier_continuity",
+          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
+        },
+        {
+          "dependency": "sound_motif_continuity",
+          "asset_prompt": "continuity reference asset for sound_motif_continuity"
+        }
+      ],
+      "qa_checks": [
+        "character/creature faces match approved reference sheets",
+        "story geography matches prior and following shots",
+        "emotion and power shift remain readable at full-screen playback",
+        "no text, watermark, logo, or subtitle artifact",
+        "dialogue lip/performance timing reviewed before upscale or final render"
+      ]
+    },
+    {
+      "shot_id": "S07_DS007",
+      "scene_id": "S07",
+      "timecode": "82.97-103.12",
+      "duration_seconds": 20.16,
+      "generation_lane": "mid",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was. Emotional action must remain readable before spectacle.",
+      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
+      "camera_intent": "slow tightening",
+      "dialogue": "You remembered me before anyone clapped.",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -8522,15 +8326,15 @@
     {
       "shot_id": "S07_DS008",
       "scene_id": "S07",
-      "timecode": "73.87-80.75",
-      "duration_seconds": 6.88,
+      "timecode": "103.12-114.28",
+      "duration_seconds": 11.16,
       "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; the protagonist's expression shifts from guarded gratitude toward controlled attention when the turn lands; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "reaction insert",
+      "camera_intent": "macro",
       "dialogue": "",
-      "audio_direction": "crowd/room response",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
+      "audio_direction": "object/room texture",
+      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
       "continuity_dependencies": [
         "protagonist_face_costume",
         "location_geography",
@@ -8571,155 +8375,8 @@
     {
       "shot_id": "S07_DS009",
       "scene_id": "S07",
-      "timecode": "80.75-96.82",
-      "duration_seconds": 16.06,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "slow tightening",
-      "dialogue": "You remembered me before anyone clapped.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS010",
-      "scene_id": "S07",
-      "timecode": "96.82-105.71",
-      "duration_seconds": 8.89,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "macro",
-      "dialogue": "",
-      "audio_direction": "object/room texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS011",
-      "scene_id": "S07",
-      "timecode": "105.71-114.61",
-      "duration_seconds": 8.89,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "macro",
-      "dialogue": "",
-      "audio_direction": "object/room texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS012",
-      "scene_id": "S07",
-      "timecode": "114.61-125.79",
-      "duration_seconds": 11.19,
+      "timecode": "114.28-128.32",
+      "duration_seconds": 14.04,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8765,10 +8422,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS013",
+      "shot_id": "S07_DS010",
       "scene_id": "S07",
-      "timecode": "125.79-136.98",
-      "duration_seconds": 11.19,
+      "timecode": "128.32-142.36",
+      "duration_seconds": 14.04,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; vulnerable or morally important figures remain visually legible while status power occupies height, threshold, or audience control; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8814,16 +8471,16 @@
       ]
     },
     {
-      "shot_id": "S07_DS014",
+      "shot_id": "S07_DS011",
       "scene_id": "S07",
-      "timecode": "136.98-152.04",
-      "duration_seconds": 15.06,
+      "timecode": "142.36-161.25",
+      "duration_seconds": 18.9,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Romance becomes credible when memory proves love before transformation.. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -8863,10 +8520,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS015",
+      "shot_id": "S07_DS012",
       "scene_id": "S07",
-      "timecode": "152.04-160.36",
-      "duration_seconds": 8.32,
+      "timecode": "161.25-171.69",
+      "duration_seconds": 10.44,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -8912,59 +8569,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS016",
+      "shot_id": "S07_DS013",
       "scene_id": "S07",
-      "timecode": "160.36-168.68",
-      "duration_seconds": 8.32,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "insert or handheld detail",
-      "dialogue": "",
-      "audio_direction": "breath/object texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS017",
-      "scene_id": "S07",
-      "timecode": "168.68-180.44",
-      "duration_seconds": 11.76,
+      "timecode": "171.69-186.45",
+      "duration_seconds": 14.76,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Noa closes the distance only after the truth is separated from performance. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9010,61 +8618,12 @@
       ]
     },
     {
-      "shot_id": "S07_DS018",
+      "shot_id": "S07_DS014",
       "scene_id": "S07",
-      "timecode": "180.44-192.20",
-      "duration_seconds": 11.76,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; accept love only after separating gratitude from desire and performance from truth. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "static intimate",
-      "dialogue": "",
-      "audio_direction": "music drops before decision",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS019",
-      "scene_id": "S07",
-      "timecode": "192.20-199.95",
-      "duration_seconds": 7.75,
+      "timecode": "186.45-196.17",
+      "duration_seconds": 9.72,
       "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; accept love only after separating gratitude from desire and performance from truth; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
+      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; accept love only after separating gratitude from desire and performance from truth. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "macro",
       "dialogue": "",
@@ -9108,10 +8667,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS020",
+      "shot_id": "S07_DS015",
       "scene_id": "S07",
-      "timecode": "199.95-219.17",
-      "duration_seconds": 19.22,
+      "timecode": "196.17-220.28",
+      "duration_seconds": 24.12,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9157,10 +8716,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS021",
+      "shot_id": "S07_DS016",
       "scene_id": "S07",
-      "timecode": "219.17-238.39",
-      "duration_seconds": 19.22,
+      "timecode": "220.28-244.40",
+      "duration_seconds": 24.12,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9206,10 +8765,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS022",
+      "shot_id": "S07_DS017",
       "scene_id": "S07",
-      "timecode": "238.39-246.71",
-      "duration_seconds": 8.32,
+      "timecode": "244.40-254.84",
+      "duration_seconds": 10.44,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9255,59 +8814,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS023",
+      "shot_id": "S07_DS018",
       "scene_id": "S07",
-      "timecode": "246.71-255.03",
-      "duration_seconds": 8.32,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; as children Noa pulled Eren away from a suction grate and told him to breathe before she knew who he was; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "witness/relationship reaction",
-      "dialogue": "",
-      "audio_direction": "breath/room tone shift",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS024",
-      "scene_id": "S07",
-      "timecode": "255.03-268.23",
-      "duration_seconds": 13.2,
+      "timecode": "254.84-271.39",
+      "duration_seconds": 16.56,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of accept love only after separating gratitude from desire and performance from truth. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9353,10 +8863,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS025",
+      "shot_id": "S07_DS019",
       "scene_id": "S07",
-      "timecode": "268.23-276.11",
-      "duration_seconds": 7.89,
+      "timecode": "271.39-281.29",
+      "duration_seconds": 9.9,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of accept love only after separating gratitude from desire and performance from truth; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9402,59 +8912,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS026",
+      "shot_id": "S07_DS020",
       "scene_id": "S07",
-      "timecode": "276.11-284.00",
-      "duration_seconds": 7.89,
-      "generation_lane": "draft",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of accept love only after separating gratitude from desire and performance from truth; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "macro insert",
-      "dialogue": "",
-      "audio_direction": "material consequence texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS027",
-      "scene_id": "S07",
-      "timecode": "284.00-292.32",
-      "duration_seconds": 8.32,
+      "timecode": "281.29-291.73",
+      "duration_seconds": 10.44,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; their hands close around the object as they step out of the staged pose and face each other; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9500,10 +8961,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS028",
+      "shot_id": "S07_DS021",
       "scene_id": "S07",
-      "timecode": "292.32-300.64",
-      "duration_seconds": 8.32,
+      "timecode": "291.73-302.17",
+      "duration_seconds": 10.44,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; their hands close around the object as they step out of the staged pose and face each other; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9549,10 +9010,10 @@
       ]
     },
     {
-      "shot_id": "S07_DS029",
+      "shot_id": "S07_DS022",
       "scene_id": "S07",
-      "timecode": "300.64-308.96",
-      "duration_seconds": 8.32,
+      "timecode": "302.17-312.61",
+      "duration_seconds": 10.44,
       "generation_lane": "draft",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; their hands close around the object as they step out of the staged pose and face each other; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
@@ -9598,16 +9059,16 @@
       ]
     },
     {
-      "shot_id": "S07_DS030",
+      "shot_id": "S07_DS023",
       "scene_id": "S07",
-      "timecode": "308.96-321.01",
-      "duration_seconds": 12.05,
+      "timecode": "312.61-327.72",
+      "duration_seconds": 15.12,
       "generation_lane": "mid",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Romance becomes credible when memory proves love before transformation.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -9647,65 +9108,16 @@
       ]
     },
     {
-      "shot_id": "S07_DS031",
+      "shot_id": "S07_DS024",
       "scene_id": "S07",
-      "timecode": "321.01-333.06",
-      "duration_seconds": 12.05,
-      "generation_lane": "mid",
-      "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Romance becomes credible when memory proves love before transformation.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
-      "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
-      "camera_intent": "slow push",
-      "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
-      "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
-      "continuity_dependencies": [
-        "protagonist_face_costume",
-        "location_geography",
-        "relationship_continuity",
-        "meaning_carrier_continuity",
-        "sound_motif_continuity"
-      ],
-      "required_reference_assets": [
-        {
-          "dependency": "protagonist_face_costume",
-          "asset_prompt": "continuity reference asset for protagonist_face_costume"
-        },
-        {
-          "dependency": "location_geography",
-          "asset_prompt": "continuity reference asset for location_geography"
-        },
-        {
-          "dependency": "relationship_continuity",
-          "asset_prompt": "continuity reference asset for relationship_continuity"
-        },
-        {
-          "dependency": "meaning_carrier_continuity",
-          "asset_prompt": "continuity reference asset for meaning_carrier_continuity"
-        },
-        {
-          "dependency": "sound_motif_continuity",
-          "asset_prompt": "continuity reference asset for sound_motif_continuity"
-        }
-      ],
-      "qa_checks": [
-        "character/creature faces match approved reference sheets",
-        "story geography matches prior and following shots",
-        "emotion and power shift remain readable at full-screen playback",
-        "no text, watermark, logo, or subtitle artifact",
-        "dialogue lip/performance timing reviewed before upscale or final render"
-      ]
-    },
-    {
-      "shot_id": "S07_DS032",
-      "scene_id": "S07",
-      "timecode": "333.06-354.00",
-      "duration_seconds": 20.94,
+      "timecode": "327.72-354.00",
+      "duration_seconds": 26.28,
       "generation_lane": "hero",
       "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; their hands close around the object as they step out of the staged pose and face each other. Emotional action must remain readable before spectacle.",
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "You protected me before anyone clapped.",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: memory proves recognition before transformation",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -9754,7 +9166,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "crowd sound returns but no longer overwhelms the close voice/breath/object signature",
+      "audio_direction": "hold brief silence around consent questions, memory objects, and the decision to enter public light",
       "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -10097,7 +9509,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow tightening",
       "dialogue": "I am not the person you filmed.",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -10293,7 +9705,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow lateral drift",
       "dialogue": "",
-      "audio_direction": "music enters only when relational power changes; it must not paper over unresolved tension",
+      "audio_direction": "music must not declare confidence before consent, competence, or recognition is behaviorally visible",
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -10930,7 +10342,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -10979,7 +10391,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow push",
       "dialogue": "",
-      "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture",
+      "audio_direction": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
       "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
       "continuity_dependencies": [
         "protagonist_face_costume",
@@ -11028,7 +10440,7 @@
       "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
       "camera_intent": "slow pull-back",
       "dialogue": "",
-      "audio_direction": "a restrained tactile sound motif unresolved",
+      "audio_direction": "phone clicks, mirror/glass texture, threshold noise, breath, and the recurring object sound unresolved",
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power",
       "continuity_dependencies": [
         "protagonist_face_costume",

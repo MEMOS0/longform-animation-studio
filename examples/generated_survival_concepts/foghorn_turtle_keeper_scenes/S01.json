@@ -61,10 +61,12 @@
         "line": "What hit us?",
         "action": "the survivor looks up through dust and debris",
         "subtext": "fear needs orientation before courage",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "fractured survivor orientation: pain, confusion, apology, or concrete observation spoken in short breath units",
+        "withheld_need": "understand what happened and survive without becoming a burden or repeating a misjudgment",
+        "power_move": "disorientation makes the disaster legible as a question that must be answered spatially",
+        "listening_response": "the survivor's question listens to impact, dust, injury, and missing orientation rather than backstory",
         "delivery": "fractured, breathless",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
+        "status_shift": "surviving bodies become evidence that the wreck is still dangerous and inhabited",
         "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
       },
       {
@@ -73,10 +75,12 @@
         "line": "Stay behind me.",
         "action": "Noor steps between the survivor and the shifting wreck",
         "subtext": "protection becomes responsibility before understanding",
-        "power_move": "practical survival pressure answered through protection, restraint, rescue, or recognition",
-        "listening_response": "the next action answers the immediate bodily danger rather than explaining theme",
+        "voice_signature": "terse occupational protection: position, path, light, line, mechanism, and who must move now; no speeches about bravery",
+        "withheld_need": "repair the guilt of escape by protecting others without turning control into ownership",
+        "power_move": "interposes her body before understanding the whole threat",
+        "listening_response": "answers the survivor's disorientation with immediate positioning rather than explanation",
         "delivery": "low, immediate",
-        "status_shift": "the speaker converts fear or doubt into a concrete survival obligation",
+        "status_shift": "the protagonist becomes protector before she has knowledge or safety",
         "room_sound": "breath, debris, creature texture, machinery, weather, and animal vocalization remain present beneath the sparse line"
       }
     ],
@@ -89,7 +93,7 @@
     ]
   },
   "sound_design": {
-    "mode_intent": "",
+    "mode_intent": "action_or_event_dense",
     "dialogue_priority": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
     "music_function": "impact metal, debris, wind/water, alarm remnants, breath, and small animal distress; no musical explanation",
     "silence_or_negative_space": "brief silence after impacts lets the audience locate bodies, animal sound, and the first object glint",
