@@ -22,13 +22,48 @@
   "shot_length_p90_seconds": 78.19999999999999,
   "visual_motion_mean": 0.0764402338210631,
   "visual_brightness_mean": 0.20325007175311818,
-  "dialogue_cues": 0,
+  "dialogue_cues": 118,
   "narrative_markers": {
     "first_conflict_language": null,
-    "first_power_or_identity_language": null,
-    "first_care_or_belonging_language": null,
-    "dialogue_words_per_minute": [],
-    "cue_count": 0
+    "first_power_or_identity_language": {
+      "time": 0.0,
+      "text": "The serpent queen's mark. Where is she?"
+    },
+    "first_care_or_belonging_language": {
+      "time": 23.28,
+      "text": "Home before dark, Jamsab."
+    },
+    "dialogue_words_per_minute": [
+      23,
+      24,
+      12,
+      20,
+      9,
+      31,
+      19,
+      24,
+      25,
+      27,
+      18,
+      31,
+      26,
+      29,
+      20,
+      30,
+      23,
+      13,
+      29,
+      26,
+      10,
+      24,
+      23,
+      27,
+      37,
+      26,
+      22,
+      3
+    ],
+    "cue_count": 118
   },
   "machine_transcript_cues": 118,
   "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
@@ -556,5 +591,19 @@
       }
     ],
     "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  },
+  "terminal_static_segment": {
+    "start_seconds": 1669,
+    "duration_seconds": 21,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 1690,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.03398433046036599,
+    "p90_histogram_diff": 0.12136896502926839,
+    "brightness_range": 0.09965859192652715,
+    "edge_density_range": 0.02364856363965373,
+    "colorfulness_range": 0.18135866516968235,
+    "dialogue_evidence_available": true
   }
 }

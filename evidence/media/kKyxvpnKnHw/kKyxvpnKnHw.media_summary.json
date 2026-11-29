@@ -22,13 +22,53 @@
   "shot_length_p90_seconds": 80.20000000000002,
   "visual_motion_mean": 0.0707999027752328,
   "visual_brightness_mean": 0.23662590134386766,
-  "dialogue_cues": 0,
+  "dialogue_cues": 82,
   "narrative_markers": {
-    "first_conflict_language": null,
+    "first_conflict_language": {
+      "time": 711.0,
+      "text": "Handier. You haven't changed old friend."
+    },
     "first_power_or_identity_language": null,
-    "first_care_or_belonging_language": null,
-    "dialogue_words_per_minute": [],
-    "cue_count": 0
+    "first_care_or_belonging_language": {
+      "time": 734.0,
+      "text": "Lost in the snow. He carried me home."
+    },
+    "dialogue_words_per_minute": [
+      15,
+      13,
+      32,
+      24,
+      16,
+      0,
+      11,
+      33,
+      14,
+      21,
+      40,
+      20,
+      22,
+      25,
+      22,
+      30,
+      23,
+      24,
+      19,
+      16,
+      10,
+      20,
+      23,
+      36,
+      21,
+      19,
+      9,
+      15,
+      31,
+      14,
+      14,
+      6,
+      3
+    ],
+    "cue_count": 82
   },
   "machine_transcript_cues": 82,
   "machine_transcript_evidence": "machine-assisted audio transcription; not independently verified verbatim",
@@ -686,5 +726,19 @@
       }
     ],
     "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  },
+  "terminal_static_segment": {
+    "start_seconds": 1882,
+    "duration_seconds": 21,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 1903,
+    "trailing_dialogue_cues": 2,
+    "trailing_dialogue_words": 6,
+    "mean_histogram_diff": 0.03759120796496364,
+    "p90_histogram_diff": 0.047123301008546156,
+    "brightness_range": 0.1586635890416801,
+    "edge_density_range": 0.02686190401436761,
+    "colorfulness_range": 0.13511571008712053,
+    "dialogue_evidence_available": true
   }
 }
