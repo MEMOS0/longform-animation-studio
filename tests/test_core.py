@@ -7691,3 +7691,59 @@ def test_backfill_transcript_timeline_rebuilds_dialogue_and_sound_arc(tmp_path):
     summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
     assert summary["machine_transcript_cues"] == 1
     assert summary["sound_arc"]["dialogue_evidence_available"] is True
+
+
+def test_backfill_accepts_machine_transcript_start_key_and_refreshes_summary(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("backfill_tool_start", "tools/backfill_transcript_timeline.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    media = tmp_path / "vid"
+    media.mkdir()
+    seconds = [
+        {"t": 0, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+        {"t": 1, "shot_id": 0, "shot_boundary": False, "brightness": 0.5, "saturation": 0.2, "edge_density": 0.1, "colorfulness": 0.1, "motion_mean_abs_diff": 0.1, "warm_ratio": 0.2},
+    ]
+    (media / "vid.seconds.jsonl").write_text("".join(json.dumps(row) + "\n" for row in seconds), encoding="utf-8")
+    (media / "vid.timeline.jsonl").write_text(json.dumps({"start": 0, "end": 2, "audio_rms_mean": 0.05, "audio_onsets_per_second": 2.0, "audio_silence_ratio": 0.1}) + "\n", encoding="utf-8")
+    (media / "vid.media_summary.json").write_text(json.dumps({"video_id": "vid", "dialogue_cues": 0, "narrative_markers": {"cue_count": 0}}), encoding="utf-8")
+    transcript = tmp_path / "transcript.jsonl"
+    transcript.write_text(json.dumps({"start": 0, "end": 1.5, "text": "hello dragon home"}) + "\n", encoding="utf-8")
+
+    module.backfill("vid", tmp_path, transcript)
+    summary = json.loads((media / "vid.media_summary.json").read_text(encoding="utf-8"))
+    assert summary["dialogue_cues"] == 1
+    assert summary["narrative_markers"]["cue_count"] == 1
+    assert summary["narrative_markers"]["first_power_or_identity_language"]["text"] == "hello dragon home"
+    assert summary["terminal_static_segment"]["effective_narrative_end_seconds"] == 2
+
+
+def test_transcribe_extract_audio_reextracts_when_video_bytes_change(tmp_path, monkeypatch):
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("transcribe_tool", "tools/transcribe_machine.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    video = tmp_path / "same-id.mp4"
+    wav = tmp_path / "work" / "same-id.wav"
+    video.write_bytes(b"first-video")
+
+    def fake_run(cmd, check, timeout):
+        source = module.Path(cmd[cmd.index("-i") + 1]).read_bytes()
+        output = module.Path(cmd[-1])
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_bytes(b"audio:" + source + b":" + b"x" * 1001)
+
+    monkeypatch.setattr(module.subprocess, "run", fake_run)
+    module.extract_audio(video, wav)
+    first = wav.read_bytes()
+    assert first.startswith(b"audio:first-video")
+
+    video.write_bytes(b"replacement-video")
+    module.extract_audio(video, wav)
+    assert wav.read_bytes().startswith(b"audio:replacement-video")
+    assert wav.read_bytes() != first

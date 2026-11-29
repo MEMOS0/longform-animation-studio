@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from studio.media_analysis import dialogue_word_count, merge_timeline
+from studio.media_analysis import dialogue_word_count, merge_timeline, summarize
 from studio.sound_arc import summarize_sound_arc
 
 
@@ -30,7 +30,7 @@ def backfill(video_id: str, evidence_root: Path, transcript_path: Path) -> dict:
     old_timeline = load_jsonl(timeline_path)
     transcript_rows = load_jsonl(transcript_path)
 
-    cues = [{"start": float(row["t"]), "end": float(row["end"]), "text": row["text"]} for row in transcript_rows]
+    cues = [{"start": float(row.get("t", row.get("start"))), "end": float(row["end"]), "text": row["text"]} for row in transcript_rows]
     audio = {}
     for row in old_timeline:
         audio[int(row["start"])] = {
@@ -43,6 +43,7 @@ def backfill(video_id: str, evidence_root: Path, transcript_path: Path) -> dict:
 
     summary = json.loads(summary_path.read_text(encoding="utf-8"))
     has_speech = any(dialogue_word_count(row.get("text", "")) > 0 for row in cues)
+    summary.update(summarize(timeline, visual_rows, cues))
     summary["machine_transcript_cues"] = len(cues)
     summary["machine_transcript_evidence"] = "machine-assisted audio transcription; not independently verified verbatim"
     summary["sound_arc"] = summarize_sound_arc(timeline, dialogue_evidence_available=has_speech)
