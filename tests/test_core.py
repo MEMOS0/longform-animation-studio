@@ -8366,3 +8366,16 @@ def test_review_regressions_vehicle_leveling_artifact_during_and_calls_it_violat
     base='A wife marries her comatose husband. ' + ('Estate politics expand. '*30) + 'She uses his body to breed an heir. The nurse calls it a violation.'
     out=incapacity({'logline':base,'ending':'They wait for recovery.'},{},[])
     assert out['checks']['nonconsensual_intimate_or_reproductive_use_is_marked_as_violation'] is True
+
+
+def test_deep_time_guardian_reciprocity_integrity():
+    from studio.deep_time_guardian_reciprocity_integrity import evaluate_deep_time_guardian_reciprocity_integrity as ev
+    good={'logline':'Rowan, the last giant king, has been asleep in a stone coffin for 300 years. A dragon pearl preserved his body and memories until he was willing to wake.','middle':'A witch uses a formation to suppress his consciousness. Orcs control the huge beast Thundercrown with a chained collar; dragon fire must melt the lock. The orcs say they need the human fortress to survive, but they slaughter civilians. Rowan remembers how they let his people die. The human princess and a small dragon descendant seek him because dragons once saved his life; their bond still endures.','ending':'His people are no longer waiting, but this generation of humans can still be saved. In the name of the dragons she asks for help, and he chooses to protect the fortress before a new sea threat appears.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= 0.9, out['warnings']
+    bad={'logline':'An ancient giant asleep for 300 years wakes and is used to protect humans only as a mindless weapon.','ending':'A bigger monster appears.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < 0.7
+    assert ev({'logline':'A modern couple opens a bakery.'},{},[])['applies'] is False

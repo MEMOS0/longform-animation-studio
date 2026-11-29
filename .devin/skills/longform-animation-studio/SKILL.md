@@ -1049,3 +1049,7 @@ For system/wealth/startup/reboot stories, make the first reward a concrete visib
 ## Artifact-Resource Ecology Doctrine
 
 For cultivation/artifact progression stories, treat the cheat as a resource ecology rather than free power. Define copying limits, transform raw abundance into labor/craft/knowledge/security problems, preserve failure and time costs, give markets concrete prices and danger, let factions compete over distribution, invert dependency between strong and weak characters, and never allow payment to purchase loyalty or intimacy. Sexual coercion and voyeurism must be morally consequential violations, not decorative reward. Evidence: `knowledge/market/grand-drama-hub-artifact-resource-hit-medium-low-comparison.md`; validator: `studio/artifact_resource_ecology_integrity.py`.
+
+## Deep-Time Guardian Reciprocity Doctrine
+
+For dormant ancient guardians or last-of-kind protectors, dormancy must have rules and agency; the guardian must retain memory, grief, and personhood rather than function as a weapon. Time displacement should create irreversible generational loss, but the moral turn should protect a living future. Cross-species or descendant reciprocity should be explicit; coercive control should use material infrastructure (collar, lock, formation, boundary) and liberation should be procedural. Scale must alter siege, transport, habitat, and tactical decisions. Evidence: `knowledge/market/dark-age-datacore-deep-time-guardian-hit-target-low-comparison.md`; validator: `studio/deep_time_guardian_reciprocity_integrity.py`.

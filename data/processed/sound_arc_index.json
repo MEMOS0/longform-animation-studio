@@ -1,7 +1,7 @@
 {
   "generated_by": "tools/build_sound_arc_index.py",
   "interpretation_warning": "Relative descriptive machine audio evidence only; not retention, emotion, CTR, or audience-response causality.",
-  "video_count": 264,
+  "video_count": 270,
   "videos": {
     "-5YdZLLKMqY": {
       "timeline_path": "evidence/media/-5YdZLLKMqY/-5YdZLLKMqY.timeline.jsonl",
@@ -3575,6 +3575,118 @@
           "silence_ratio": 0.2428,
           "dialogue_word_count": 41,
           "dialogue_excerpt": "But this is their home, too. Kaelen stood behind me. A few silver strands now streaked his hair, but"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "5ZXVo_BsGVM": {
+      "timeline_path": "evidence/media/5ZXVo_BsGVM/5ZXVo_BsGVM.timeline.jsonl",
+      "title": "【FULL】Mocked youth gets a pill-duplicating artifact, conquering the cultivation realm.#cdrama",
+      "uploader": "Grand Drama Hub",
+      "duration_seconds": 10059,
+      "views": 227437,
+      "likes": 2044,
+      "upload_date": "2026-11-19T19:00:14-08:00",
+      "category": "Film & Animation",
+      "window_count": 1006,
+      "mode_seconds": {
+        "sparse_reconsolidation": 2840,
+        "mixed": 4220,
+        "dialogue_forward": 2979,
+        "action_or_event_dense": 20
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 28.23,
+        "mixed": 41.95,
+        "dialogue_forward": 29.62,
+        "action_or_event_dense": 0.2
+      },
+      "segment_count": 206,
+      "onset_peaks": [
+        {
+          "start": 3630,
+          "end": 3640,
+          "rms_mean": 0.14128,
+          "onsets_per_second": 10.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 50,
+          "dialogue_excerpt": "spells of this art are after foundation building so we disciples can have something to look forward "
+        },
+        {
+          "start": 6880,
+          "end": 6890,
+          "rms_mean": 0.10922,
+          "onsets_per_second": 9.6,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 44,
+          "dialogue_excerpt": "infuse mana to summon an 8 color aura when fully activated taking a direct hit from an early foundat"
+        },
+        {
+          "start": 5180,
+          "end": 5190,
+          "rms_mean": 0.10814,
+          "onsets_per_second": 9.2,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 36,
+          "dialogue_excerpt": "this kid just arrived at our sect and crippled my top disciple he deserves death he must be a spy se"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 4610,
+          "end": 4620,
+          "rms_mean": 0.1614,
+          "onsets_per_second": 5.6,
+          "silence_ratio": 0.0224,
+          "dialogue_word_count": 60,
+          "dialogue_excerpt": "grudges instead of ambushing us here you misunderstand Immortal Master we aren't here to ambush you "
+        },
+        {
+          "start": 2120,
+          "end": 2130,
+          "rms_mean": 0.16028,
+          "onsets_per_second": 7.0,
+          "silence_ratio": 0.0096,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "if we don't hand in the massive supplies Long Xuan Sect demands on time our entire sect will be slau"
+        },
+        {
+          "start": 3620,
+          "end": 3630,
+          "rms_mean": 0.15824,
+          "onsets_per_second": 3.8,
+          "silence_ratio": 0.0192,
+          "dialogue_word_count": 48,
+          "dialogue_excerpt": "master said the Dragon profound three turn art is a rare method in the world not only does it have b"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 5000,
+          "end": 5010,
+          "rms_mean": 0.03948,
+          "onsets_per_second": 2.1,
+          "silence_ratio": 0.6006,
+          "dialogue_word_count": 33,
+          "dialogue_excerpt": "I didn't think much of it I was happy to do it then and I still am you've really suffered these year"
+        },
+        {
+          "start": 6210,
+          "end": 6220,
+          "rms_mean": 0.04039,
+          "onsets_per_second": 2.4,
+          "silence_ratio": 0.6006,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "Shuhan and help me find the traces I will reward you handsomely if you agree brother take this low g"
+        },
+        {
+          "start": 6950,
+          "end": 6960,
+          "rms_mean": 0.04286,
+          "onsets_per_second": 3.6,
+          "silence_ratio": 0.524,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": "we can trade items for the difference we'll work out the best deal I want them all what did you say "
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -9907,6 +10019,118 @@
           "silence_ratio": 0.2332,
           "dialogue_word_count": 27,
           "dialogue_excerpt": "vegetation's so thick, they probably didn't see us. They must have gone somewhere else. Right. If we"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "DJTCxmEPxzs": {
+      "timeline_path": "evidence/media/DJTCxmEPxzs/DJTCxmEPxzs.timeline.jsonl",
+      "title": "His Brother Left Him to Die... He Returned as a Dragon #FantasyMovie #Dragon",
+      "uploader": "Dark Age Datacore",
+      "duration_seconds": 1949,
+      "views": 86812,
+      "likes": 611,
+      "upload_date": "2026-10-25T18:06:12-07:00",
+      "category": "Film & Animation",
+      "window_count": 195,
+      "mode_seconds": {
+        "action_or_event_dense": 628,
+        "mixed": 490,
+        "dialogue_forward": 520,
+        "sparse_reconsolidation": 310
+      },
+      "mode_percent": {
+        "action_or_event_dense": 32.24,
+        "mixed": 25.15,
+        "dialogue_forward": 26.69,
+        "sparse_reconsolidation": 15.91
+      },
+      "segment_count": 40,
+      "onset_peaks": [
+        {
+          "start": 210,
+          "end": 220,
+          "rms_mean": 0.04153,
+          "onsets_per_second": 9.8,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "I told you an ambush up ahead would"
+        },
+        {
+          "start": 1190,
+          "end": 1200,
+          "rms_mean": 0.05182,
+          "onsets_per_second": 9.5,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "And that's just this form. And the other form. What's from here?"
+        },
+        {
+          "start": 850,
+          "end": 860,
+          "rms_mean": 0.04995,
+          "onsets_per_second": 8.6,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 10,
+          "dialogue_excerpt": "through. I'll draw them away. You over here. After them."
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 130,
+          "end": 140,
+          "rms_mean": 0.17963,
+          "onsets_per_second": 8.1,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 17,
+          "dialogue_excerpt": "HOW DARE YOU DEFY MY COMMAND? If I MAKE YOU BACK ALIVE, YOU CAN PUNISH ME THEN."
+        },
+        {
+          "start": 110,
+          "end": 120,
+          "rms_mean": 0.17846,
+          "onsets_per_second": 7.0,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 36,
+          "dialogue_excerpt": "Bald, fall back. Take everyone who can still walk. Cross the ashen spine and get back to the palace."
+        },
+        {
+          "start": 90,
+          "end": 100,
+          "rms_mean": 0.15536,
+          "onsets_per_second": 6.2,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1530,
+          "end": 1540,
+          "rms_mean": 0.01075,
+          "onsets_per_second": 2.9,
+          "silence_ratio": 0.8307,
+          "dialogue_word_count": 13,
+          "dialogue_excerpt": "the child is safe. We will care for him. Take it with you."
+        },
+        {
+          "start": 720,
+          "end": 730,
+          "rms_mean": 0.01328,
+          "onsets_per_second": 5.7,
+          "silence_ratio": 0.3674,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "How did you get out? They took you"
+        },
+        {
+          "start": 630,
+          "end": 640,
+          "rms_mean": 0.01446,
+          "onsets_per_second": 3.7,
+          "silence_ratio": 0.7284,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "In accordance with elven royal tradition, please kneel, close your eyes, and receive the blessing."
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -17327,6 +17551,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "lz_nDtdM1-I": {
+      "timeline_path": "evidence/media/lz_nDtdM1-I/lz_nDtdM1-I.timeline.jsonl",
+      "title": "【FULL】Born Unable to Cultivate, He's the Sun God Reborn! He Tops the Martial Arts Ranking!#cdrama",
+      "uploader": "Grand Drama Hub",
+      "duration_seconds": 6975,
+      "views": 16030,
+      "likes": 204,
+      "upload_date": "2026-11-06T03:00:38-08:00",
+      "category": "Film & Animation",
+      "window_count": 698,
+      "mode_seconds": {
+        "mixed": 2450,
+        "dialogue_forward": 3270,
+        "sparse_reconsolidation": 805,
+        "action_or_event_dense": 450
+      },
+      "mode_percent": {
+        "mixed": 35.13,
+        "dialogue_forward": 46.88,
+        "sparse_reconsolidation": 11.54,
+        "action_or_event_dense": 6.45
+      },
+      "segment_count": 151,
+      "onset_peaks": [
+        {
+          "start": 380,
+          "end": 390,
+          "rms_mean": 0.0967,
+          "onsets_per_second": 9.0,
+          "silence_ratio": 0.1661,
+          "dialogue_word_count": 35,
+          "dialogue_excerpt": "why does second uncle always think like this I'll have to teach him a lesson oud we three also suppo"
+        },
+        {
+          "start": 5740,
+          "end": 5750,
+          "rms_mean": 0.11659,
+          "onsets_per_second": 8.6,
+          "silence_ratio": 0.0639,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "I think that Canyon is the source of the mist why the dark mist we saw before mostly targeted those "
+        },
+        {
+          "start": 3830,
+          "end": 3840,
+          "rms_mean": 0.11201,
+          "onsets_per_second": 8.5,
+          "silence_ratio": 0.0351,
+          "dialogue_word_count": 28,
+          "dialogue_excerpt": "damn it it is a trap excellent little brat they're under the serpent dragon's blood curse this is th"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 3580,
+          "end": 3590,
+          "rms_mean": 0.26822,
+          "onsets_per_second": 3.6,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 2,
+          "dialogue_excerpt": "wait hold"
+        },
+        {
+          "start": 3810,
+          "end": 3820,
+          "rms_mean": 0.24866,
+          "onsets_per_second": 6.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 4390,
+          "end": 4400,
+          "rms_mean": 0.22649,
+          "onsets_per_second": 3.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "嗯嗯 Heaven's will"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1700,
+          "end": 1710,
+          "rms_mean": 0.02734,
+          "onsets_per_second": 2.4,
+          "silence_ratio": 0.5272,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "won't let him practice both body tempering methods 嗯 our Chris has really grown up"
+        },
+        {
+          "start": 6030,
+          "end": 6040,
+          "rms_mean": 0.04756,
+          "onsets_per_second": 4.5,
+          "silence_ratio": 0.3898,
+          "dialogue_word_count": 15,
+          "dialogue_excerpt": "we've been through so much worse together what he really let you die oh right"
+        },
+        {
+          "start": 4710,
+          "end": 4720,
+          "rms_mean": 0.04826,
+          "onsets_per_second": 3.1,
+          "silence_ratio": 0.6038,
+          "dialogue_word_count": 17,
+          "dialogue_excerpt": "if you don't want them brother then neither do we ah great all right let's go then"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "lZk283J-AV8": {
       "timeline_path": "evidence/media/lZk283J-AV8/lZk283J-AV8.timeline.jsonl",
       "title": "[FULL] My Husband Begged Me to Stay After Discovering I Was a Billionaire",
@@ -23025,6 +23361,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "SXzu-VMzSIc": {
+      "timeline_path": "evidence/media/SXzu-VMzSIc/SXzu-VMzSIc.timeline.jsonl",
+      "title": "The Secret Buried in the Dragon’s Bones Could Destroy the Realm |Full Fantasy Movie#MedievalFantasy",
+      "uploader": "Dark Age Datacore",
+      "duration_seconds": 3062,
+      "views": 11584163,
+      "likes": 48415,
+      "upload_date": "2026-09-16T03:00:04-07:00",
+      "category": "Film & Animation",
+      "window_count": 307,
+      "mode_seconds": {
+        "sparse_reconsolidation": 362,
+        "action_or_event_dense": 760,
+        "mixed": 480,
+        "dialogue_forward": 1460
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 11.82,
+        "action_or_event_dense": 24.82,
+        "mixed": 15.68,
+        "dialogue_forward": 47.68
+      },
+      "segment_count": 65,
+      "onset_peaks": [
+        {
+          "start": 1120,
+          "end": 1130,
+          "rms_mean": 0.23315,
+          "onsets_per_second": 9.6,
+          "silence_ratio": 0.0096,
+          "dialogue_word_count": 4,
+          "dialogue_excerpt": "Your age is over. [music]"
+        },
+        {
+          "start": 1920,
+          "end": 1930,
+          "rms_mean": 0.22943,
+          "onsets_per_second": 8.9,
+          "silence_ratio": 0.115,
+          "dialogue_word_count": 25,
+          "dialogue_excerpt": "GENERAL. Our right flank has collapsed. The soldiers cannot hold much longer. We have lost. Retreat."
+        },
+        {
+          "start": 2620,
+          "end": 2630,
+          "rms_mean": 0.26484,
+          "onsets_per_second": 8.9,
+          "silence_ratio": 0.0671,
+          "dialogue_word_count": 56,
+          "dialogue_excerpt": "stay in camp. Pack what you can. Move when word comes. Take all who can walk to the north gate. Brin"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 920,
+          "end": 930,
+          "rms_mean": 0.34042,
+          "onsets_per_second": 7.4,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 440,
+          "end": 450,
+          "rms_mean": 0.33315,
+          "onsets_per_second": 1.2,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 1160,
+          "end": 1170,
+          "rms_mean": 0.33282,
+          "onsets_per_second": 7.6,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": "[music]"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 2330,
+          "end": 2340,
+          "rms_mean": 0.10288,
+          "onsets_per_second": 4.1,
+          "silence_ratio": 0.7093,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "Leave the deer. They have come this far."
+        },
+        {
+          "start": 2320,
+          "end": 2330,
+          "rms_mean": 0.10709,
+          "onsets_per_second": 4.4,
+          "silence_ratio": 0.7732,
+          "dialogue_word_count": 8,
+          "dialogue_excerpt": "Leave the deer. They have come this far."
+        },
+        {
+          "start": 760,
+          "end": 770,
+          "rms_mean": 0.12018,
+          "onsets_per_second": 1.7,
+          "silence_ratio": 0.7444,
+          "dialogue_word_count": 14,
+          "dialogue_excerpt": "You really don't know. Know what? The power inside you. Do you know what"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "T2CKL2NwxlY": {
       "timeline_path": "evidence/media/T2CKL2NwxlY/T2CKL2NwxlY.timeline.jsonl",
       "title": "Full Series🔥After the Quarterback Cheated, His Teammate Claimed Me💕 BL Drama  #bl #bldrama",
@@ -28619,6 +29067,118 @@
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
     },
+    "yiCvMRbvwco": {
+      "timeline_path": "evidence/media/yiCvMRbvwco/yiCvMRbvwco.timeline.jsonl",
+      "title": "【FULL】His Family Was Killed! Trained by a Beauty, He Wins the Sect Contest and Kills His Foe!",
+      "uploader": "Grand Drama Hub",
+      "duration_seconds": 7352,
+      "views": 6975,
+      "likes": 42,
+      "upload_date": "2026-11-13T19:00:01-08:00",
+      "category": "Film & Animation",
+      "window_count": 736,
+      "mode_seconds": {
+        "mixed": 3290,
+        "sparse_reconsolidation": 1072,
+        "dialogue_forward": 2780,
+        "action_or_event_dense": 210
+      },
+      "mode_percent": {
+        "mixed": 44.75,
+        "sparse_reconsolidation": 14.58,
+        "dialogue_forward": 37.81,
+        "action_or_event_dense": 2.86
+      },
+      "segment_count": 173,
+      "onset_peaks": [
+        {
+          "start": 5400,
+          "end": 5410,
+          "rms_mean": 0.08112,
+          "onsets_per_second": 9.6,
+          "silence_ratio": 0.1118,
+          "dialogue_word_count": 39,
+          "dialogue_excerpt": "although the Nash family isn't what it used to be its legacy is still going strong you can rest assu"
+        },
+        {
+          "start": 6250,
+          "end": 6260,
+          "rms_mean": 0.09178,
+          "onsets_per_second": 9.5,
+          "silence_ratio": 0.0415,
+          "dialogue_word_count": 44,
+          "dialogue_excerpt": "speak many years ago a girl was born to a Warlock Branch family on the day she was born anomalies fi"
+        },
+        {
+          "start": 3660,
+          "end": 3670,
+          "rms_mean": 0.08424,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.0415,
+          "dialogue_word_count": 40,
+          "dialogue_excerpt": "finally done refining the heaven stealing technique and netherstorm drum are my greatest fortune sin"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 2660,
+          "end": 2670,
+          "rms_mean": 0.12176,
+          "onsets_per_second": 6.9,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 27,
+          "dialogue_excerpt": "the umbral woods is the most dangerous trial ground can I quit now I see the umbral woods are that d"
+        },
+        {
+          "start": 2830,
+          "end": 2840,
+          "rms_mean": 0.11123,
+          "onsets_per_second": 8.5,
+          "silence_ratio": 0.0511,
+          "dialogue_word_count": 38,
+          "dialogue_excerpt": "did you hear me complain nonsense your sun bright Sect disciples are utter trash how can they compar"
+        },
+        {
+          "start": 1530,
+          "end": 1540,
+          "rms_mean": 0.10932,
+          "onsets_per_second": 3.1,
+          "silence_ratio": 0.0128,
+          "dialogue_word_count": 9,
+          "dialogue_excerpt": "good good啊 Colin Ashford come out and die"
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 6190,
+          "end": 6200,
+          "rms_mean": 0.03588,
+          "onsets_per_second": 2.8,
+          "silence_ratio": 0.5911,
+          "dialogue_word_count": 19,
+          "dialogue_excerpt": "tell me why did you massacre the Ashford family I I'll speak I'll tell you everything I am Lancaster"
+        },
+        {
+          "start": 2360,
+          "end": 2370,
+          "rms_mean": 0.04132,
+          "onsets_per_second": 5.2,
+          "silence_ratio": 0.607,
+          "dialogue_word_count": 23,
+          "dialogue_excerpt": "I must report back to bamboo p 嗯哼 me by the river tonight didn't someone say cultivation should be s"
+        },
+        {
+          "start": 3140,
+          "end": 3150,
+          "rms_mean": 0.0419,
+          "onsets_per_second": 4.4,
+          "silence_ratio": 0.5751,
+          "dialogue_word_count": 18,
+          "dialogue_excerpt": "please companion please great wine glad you like it companion Ashford our blossom sect has many fine"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
     "YkTX6NIJ72o": {
       "timeline_path": "evidence/media/YkTX6NIJ72o/YkTX6NIJ72o.timeline.jsonl",
       "title": "【FULL】He Chose Another Woman on Their Anniversary, So His Wife Took Everything Back!",
@@ -28839,6 +29399,118 @@
           "silence_ratio": 0.0511,
           "dialogue_word_count": 22,
           "dialogue_excerpt": "and nobody knows me. Then go somewhere ordinary. Maybe I will. Daniel, [music] I need to talk to you"
+        }
+      ],
+      "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+    },
+    "YtY8xJvu3-k": {
+      "timeline_path": "evidence/media/YtY8xJvu3-k/YtY8xJvu3-k.timeline.jsonl",
+      "title": "He Slept for 300 Years... Now the Last Giant Must Save Humanity #FantasyMovie #EpicFantasy",
+      "uploader": "Dark Age Datacore",
+      "duration_seconds": 2558,
+      "views": 334519,
+      "likes": 2009,
+      "upload_date": "2026-11-21T05:02:11-08:00",
+      "category": "Film & Animation",
+      "window_count": 256,
+      "mode_seconds": {
+        "mixed": 470,
+        "action_or_event_dense": 1060,
+        "sparse_reconsolidation": 290,
+        "dialogue_forward": 738
+      },
+      "mode_percent": {
+        "mixed": 18.37,
+        "action_or_event_dense": 41.44,
+        "sparse_reconsolidation": 11.34,
+        "dialogue_forward": 28.85
+      },
+      "segment_count": 58,
+      "onset_peaks": [
+        {
+          "start": 1670,
+          "end": 1680,
+          "rms_mean": 0.13946,
+          "onsets_per_second": 9.1,
+          "silence_ratio": 0.1725,
+          "dialogue_word_count": 51,
+          "dialogue_excerpt": "I'm staying. Our soldiers cannot hold that monster. The fortress is falling. It's too dangerous for "
+        },
+        {
+          "start": 1970,
+          "end": 1980,
+          "rms_mean": 0.13367,
+          "onsets_per_second": 8.8,
+          "silence_ratio": 0.0607,
+          "dialogue_word_count": 17,
+          "dialogue_excerpt": "Tiny, lead him to the STONE BRIDGE. YOU LISTEN TO SUGGESTED NEXT IN THIS CRY that's altered. [music]"
+        },
+        {
+          "start": 1860,
+          "end": 1870,
+          "rms_mean": 0.11418,
+          "onsets_per_second": 8.7,
+          "silence_ratio": 0.1693,
+          "dialogue_word_count": 41,
+          "dialogue_excerpt": "Have the orcs already found him? They only found the stone coffin. The witch's sorcery used the anci"
+        }
+      ],
+      "loudness_peaks": [
+        {
+          "start": 830,
+          "end": 840,
+          "rms_mean": 0.25745,
+          "onsets_per_second": 6.5,
+          "silence_ratio": 0.0,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 1540,
+          "end": 1550,
+          "rms_mean": 0.25417,
+          "onsets_per_second": 3.7,
+          "silence_ratio": 0.0128,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        },
+        {
+          "start": 770,
+          "end": 780,
+          "rms_mean": 0.25309,
+          "onsets_per_second": 5.1,
+          "silence_ratio": 0.016,
+          "dialogue_word_count": 0,
+          "dialogue_excerpt": ""
+        }
+      ],
+      "quiet_dense_dialogue": [
+        {
+          "start": 1310,
+          "end": 1320,
+          "rms_mean": 0.04097,
+          "onsets_per_second": 2.6,
+          "silence_ratio": 0.8147,
+          "dialogue_word_count": 14,
+          "dialogue_excerpt": "I HAVE A FEELING THE ORCS WILL RETURN. YOU'RE AS cautious as ever. They've"
+        },
+        {
+          "start": 1380,
+          "end": 1390,
+          "rms_mean": 0.04795,
+          "onsets_per_second": 7.0,
+          "silence_ratio": 0.7923,
+          "dialogue_word_count": 12,
+          "dialogue_excerpt": "WHAT WAS THAT THING, THE ONE almost as tall as the wall?"
+        },
+        {
+          "start": 1400,
+          "end": 1410,
+          "rms_mean": 0.05793,
+          "onsets_per_second": 4.4,
+          "silence_ratio": 0.7316,
+          "dialogue_word_count": 21,
+          "dialogue_excerpt": "If it truly stands as tall as the wall, I think I know what it is. What is it? Thunder Crown."
         }
       ],
       "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
@@ -30008,6 +30680,26 @@
         "dialogue_forward": 58.52
       }
     },
+    "Grand Drama Hub": {
+      "video_count": 3,
+      "video_ids": [
+        "5ZXVo_BsGVM",
+        "lz_nDtdM1-I",
+        "yiCvMRbvwco"
+      ],
+      "mode_seconds": {
+        "sparse_reconsolidation": 4717,
+        "mixed": 9960,
+        "dialogue_forward": 9029,
+        "action_or_event_dense": 680
+      },
+      "mode_percent": {
+        "sparse_reconsolidation": 19.34,
+        "mixed": 40.84,
+        "dialogue_forward": 37.03,
+        "action_or_event_dense": 2.79
+      }
+    },
     "LESO STUDIO": {
       "video_count": 2,
       "video_ids": [
@@ -30622,6 +31314,26 @@
         "action_or_event_dense": 0.88,
         "dialogue_forward": 46.18,
         "sparse_reconsolidation": 14.72
+      }
+    },
+    "Dark Age Datacore": {
+      "video_count": 3,
+      "video_ids": [
+        "DJTCxmEPxzs",
+        "SXzu-VMzSIc",
+        "YtY8xJvu3-k"
+      ],
+      "mode_seconds": {
+        "action_or_event_dense": 2448,
+        "mixed": 1440,
+        "dialogue_forward": 2718,
+        "sparse_reconsolidation": 962
+      },
+      "mode_percent": {
+        "action_or_event_dense": 32.35,
+        "mixed": 19.03,
+        "dialogue_forward": 35.91,
+        "sparse_reconsolidation": 12.71
       }
     },
     "HUACE GLOBAL NOVA STUDIO": {

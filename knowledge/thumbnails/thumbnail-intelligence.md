@@ -330,3 +330,11 @@ Hit `Fu-5XeIlHyM` uses a bright campus exterior, foreground blue Bugatti, key he
 - Low `yiCvMRbvwco`: female master applying golden power to a bound/hanging male trainee is striking but relationally ambiguous and can read as eroticized discipline rather than a clear transformation contract.
 
 Observations only; no CTR or causal claim. Archived under `data/raw/thumbnails/grand_drama_hub/grand_drama_hub/`.
+
+## Dark Age Datacore deep-time fantasy packaging observations
+
+- Target `YtY8xJvu3-k`: winged beasts carry a chained ornate coffin over a storm citadel with a tiny ritual figure beneath. Object mystery + convergent scale + apocalyptic title hierarchy; notably it does not need the protagonist's face.
+- Hit `SXzu-VMzSIc`: woman/baby-dragon/adult-dragon triangle in a snowy kingdom clearly encodes relational protection and vulnerable scale.
+- Low `DJTCxmEPxzs`: huge fire-breathing dragon and armies communicate generic destruction/lineage but no specific vulnerable relationship or moral problem.
+
+Observations only; no CTR or causal claim. Archived under `data/raw/thumbnails/dark_age_datacore/dark_age_datacore/`.

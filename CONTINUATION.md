@@ -148,3 +148,11 @@ Next work:
 - After Grand Drama integration commit `8eb8cdec88676088ba4fa3690ea74fa861730994`, next selected fresh lead is `YtY8xJvu3-k` from Dark Age Datacore: “He Slept for 300 Years... Now the Last Giant Must Save Humanity,” ~334k views/7d, 42:39, unusual dormant-last-giant protector premise.
 - Channel inventory collected to `data/processed/dark_age_datacore_channel_inventory.json`: 17 videos. Channel-relative hit `SXzu-VMzSIc` 11M/51min; mid/high `zvWtPu0j7Hc` 3.8M/69min; low comparator candidates `DJTCxmEPxzs` 86k/32min or `UF2N38QVRNs` 109k/39min. Do not treat giant lead as covered until full audiovisual/channel-relative comparison is complete.
 - Next steps after rotation: download `YtY8xJvu3-k`, `SXzu-VMzSIc`, and one low comparator; collect thumbnails/subtitles; analyze package format/fingerprints/contact sheets/sound arcs; decide whether dormant-ancient-protector/time-displaced ecological guardianship is distinct from existing creature/protection doctrines before writing a validator.
+
+## 2026-11-29 Dark Age deep-time guardian integration checkpoint
+
+- Completed full hit/target/low comparison in `knowledge/market/dark-age-datacore-deep-time-guardian-hit-target-low-comparison.md` using downloaded media, platform subtitles, sampled contact sheets, package classification, exact subtitle fingerprinting, machine metrics, sound arcs, and thumbnails.
+- Added `studio/deep_time_guardian_reciprocity_integrity.py` and wired it into production; targeted tests pass. Full tests pending before commit.
+- Key doctrine: dormant last-of-kind guardians need memory/grief/agency, procedural liberation, reciprocal cross-generational alliances, scale logistics, and future-oriented protection before sequel hooks.
+- Latest review fixes before this work were pushed in `bf3ad0741b557c0e7304c34627d797ba153af289`; a newer review may be running.
+- Next: run full tests, remove audio wavs, force-add thumbnails/piped evidence, commit/push Dark Age integration, handle any new review findings, then continue uncovered fresh breakout dedupe (`j3U5JsLvbLg`, `PNhEiu1CtQM`, `pGDIoxXE9EM`) after grep/dedupe.
