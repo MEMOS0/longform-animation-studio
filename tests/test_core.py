@@ -8623,3 +8623,11 @@ def test_creature_heir_bloodless_and_named_choice_regressions():
     assert ev(bloodless,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
     named={'logline':'Ember, a dragon child and hatchling, is threatened because only heir blood can seal the gate. His guardian refuses to sacrifice him and finds another way.','ending':'Ember freely chooses the seal and the two worlds live in peace.'}
     assert ev(named,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+
+
+def test_creature_heir_fatal_song_and_guardian_choice_regressions():
+    from studio.creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity as ev
+    fatal={'logline':'A dragon child named Ember is required blood for the gate. His guardian refuses to sacrifice him, but Ember chooses to die in the ritual while a farewell song plays.','ending':'Ember dies to seal the gate.'}
+    assert not ev(fatal,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']
+    guardian={'logline':'A queen is the guardian of a dragon child. The ritual demands the child as blood, but the queen finds another way and chooses it alone.','ending':'The queen chooses the seal and the child survives.'}
+    assert not ev(guardian,{},[])['checks']['seal_or_solution_requires_free_choice_not_sacrifice']

@@ -38,19 +38,21 @@ def evaluate_creature_heir_consent_guardianship_integrity(
             ending_units.append(architecture["sequences"][-1])
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
-    sacrifice_pressure = bool(re.search(r"sacrifice|must die|only.*blood|owe(?:s)? the world|required blood|use the child|weapon|tool|key", full))
-    non_sacrificial_method = bool(re.search(r"without (?:blood|sacrifice)|bloodless|instead of blood|song|voice|music|freely seals?|seals? the gate without", full + " " + ending))
+    sacrifice_pressure = bool(re.search(r"sacrifice|must die|only.*blood|blood.*(?:seal|gate|ritual)|(?:seal|gate|ritual).*blood|demands?.*blood|owe(?:s)? the world|required blood|use the child|weapon|tool|key", full))
+    non_sacrificial_method = bool(re.search(r"without (?:blood|sacrifice)|bloodless|instead of blood|song instead|voice instead|music instead|freely seals?|seals? the gate without", full + " " + ending))
     anti_sacrifice = bool(
         re.search(r"not a sacrifice|another way|brings everyone home|does not owe|not a weapon|not yours to control|refuse(?:d)? to sacrifice|spare(?:d)? the child", full)
         or non_sacrificial_method
     )
-    creature_names = set(re.findall(r"(?:dragon child|child|hatchling|creature|baby dragon)(?: named| called)? ([a-z][a-z]+)", full[:4000]))
-    creature_names.update(re.findall(r"([a-z][a-z]+),? (?:a|the) [^.!?]{0,50}(?:dragon child|hatchling|baby dragon|creature)", full[:4000]))
+    creature_names = set(re.findall(r"(?:dragon child|hatchling|creature|baby dragon)(?: named| called) ([a-z][a-z]+)", full[:4000]))
+    creature_names.update(re.findall(r"([a-z][a-z]+)(?:,| is)? (?:a|the) (?:dragon child|hatchling|baby dragon)", full[:4000]))
     creature_names.difference_update({"the", "a", "an", "child", "dragon", "creature", "hatchling", "baby"})
     heir_terms = "heir|child|creature|hatchling|little one"
     if creature_names:
         heir_terms += "|" + "|".join(re.escape(name) for name in sorted(creature_names))
-    heir_free_choice = bool(re.search(r"free choice|consent|choice is yours|(?:" + heir_terms + r")[^.!?]{0,60}(?:freely )?chooses?|let (?:him|her|them|the child) choose", full + " " + ending))
+    heir_free_choice = bool(re.search(r"free choice|consent|choice is yours|(?:" + heir_terms + r")(?: freely)? chooses?|let (?:him|her|them|the child) choose", full + " " + ending))
+
+    fatal_sacrifice = bool(re.search(r"(?:heir|child|creature|hatchling|little one|" + "|".join(re.escape(name) for name in sorted(creature_names)) + r")[^.!?]{0,80}(?:dies?|death|give(?:s)? (?:his|her|their) life|sacrifices? (?:himself|herself|themself))|(?:dies?|death)[^.!?]{0,80}(?:seal|gate|ritual)", full + " " + ending)) if creature_names else bool(re.search(r"(?:heir|child|creature|hatchling|little one)[^.!?]{0,80}(?:dies?|death|give(?:s)? (?:his|her|their) life|sacrifices? (?:himself|herself|themself))|(?:dies?|death)[^.!?]{0,80}(?:seal|gate|ritual)", full + " " + ending))
 
     checks = {
         "bond_is_established_before_cosmic_exposition": bool(re.search(r"protect|care|hatch|egg|feed|little one|stay with me|bond|mother|raise|found", full[: max(1200, len(full) // 3)])),
@@ -58,7 +60,7 @@ def evaluate_creature_heir_consent_guardianship_integrity(
         "caretaker_protects_without_owning_destiny": bool(re.search(r"protect.*choose|let.*choose|not own|forgot to let.*live|not born to carry|choice is yours|you do not own", full)),
         "power_system_distinguishes_control_from_guardianship": bool(re.search(r"power is not|not control|guardian|protect|serve|mercy|shield|balance|restore", full)),
         "inherited_darkness_is_personalized_not_reduced_to_evil": bool(re.search(r"darkness.*(?:suffer|abandoned|afraid|heart|choice|free|once was|not born evil)|not remain in darkness|hunger.*soul", full)),
-        "seal_or_solution_requires_free_choice_not_sacrifice": (not sacrifice_pressure) or (anti_sacrifice and heir_free_choice),
+        "seal_or_solution_requires_free_choice_not_sacrifice": (not sacrifice_pressure) or (anti_sacrifice and heir_free_choice and not fatal_sacrifice),
         "opposing_light_shadow_or_two_worlds_are_integrated": bool(re.search(r"light.*shadow|shadow.*light|both worlds|two worlds|separate.*hunger|work together|balance|neither", full)),
         "violence_is_not_the_only_way_power_is_resolved": bool(re.search(r"mercy|forgive|free|consent|choice|separate|heal|protect|peace|not destroy", ending)),
         "community_or_ecology_benefits_beyond_the_bond_pair": bool(re.search(r"kingdom|people|creatures|world|humans and dragons|every living|future generations|peace", ending)),
