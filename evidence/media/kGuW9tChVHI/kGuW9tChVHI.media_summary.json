@@ -1,0 +1,158 @@
+{
+  "video_id": "kGuW9tChVHI",
+  "probe": {
+    "duration": 5042.97941,
+    "size": 356253649,
+    "width": 640,
+    "height": 360,
+    "fps": "30/1",
+    "has_audio": true
+  },
+  "contact_sheets": [
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_000.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_001.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_002.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_003.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_004.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_005.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_006.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_007.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_008.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_009.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_010.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_011.jpg",
+    "evidence\\media\\kGuW9tChVHI\\contact_sheets\\contact_012.jpg"
+  ],
+  "seconds_indexed": 5043,
+  "shot_count": 153,
+  "shot_length_mean_seconds": 32.96078431372549,
+  "shot_length_median_seconds": 21.0,
+  "shot_length_p90_seconds": 76.00000000000006,
+  "visual_motion_mean": 0.11768356457453472,
+  "visual_brightness_mean": 0.3905096007513992,
+  "dialogue_cues": 0,
+  "terminal_static_segment": {
+    "start_seconds": 5027,
+    "duration_seconds": 16,
+    "candidate_terminal_static_segment": false,
+    "effective_narrative_end_seconds": 5043,
+    "trailing_dialogue_cues": 0,
+    "trailing_dialogue_words": 0,
+    "mean_histogram_diff": 0.05676266797130582,
+    "p90_histogram_diff": 0.05528699058990566,
+    "brightness_range": 0.05042451620101929,
+    "edge_density_range": 0.044980376958847046,
+    "colorfulness_range": 0.07133921980857849,
+    "dialogue_evidence_available": false
+  },
+  "narrative_markers": {
+    "first_conflict_language": null,
+    "first_power_or_identity_language": null,
+    "first_care_or_belonging_language": null,
+    "dialogue_words_per_minute": [],
+    "cue_count": 0
+  },
+  "sound_arc": {
+    "available": true,
+    "dialogue_evidence_available": false,
+    "window_count": 505,
+    "mode_seconds": {},
+    "segments": [],
+    "onset_peaks": [
+      {
+        "start": 50,
+        "end": 60,
+        "rms_mean": 0.05855,
+        "onsets_per_second": 10.4,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "rms_mean": 0.06965,
+        "onsets_per_second": 8.9,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "rms_mean": 0.13684,
+        "onsets_per_second": 8.9,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 3260,
+        "end": 3270,
+        "rms_mean": 0.02571,
+        "onsets_per_second": 8.9,
+        "silence_ratio": 0.3419,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "rms_mean": 0.09977,
+        "onsets_per_second": 8.8,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      }
+    ],
+    "loudness_peaks": [
+      {
+        "start": 4500,
+        "end": 4510,
+        "rms_mean": 0.26407,
+        "onsets_per_second": 5.9,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "rms_mean": 0.24465,
+        "onsets_per_second": 6.2,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 4600,
+        "end": 4610,
+        "rms_mean": 0.24284,
+        "onsets_per_second": 3.4,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 1870,
+        "end": 1880,
+        "rms_mean": 0.23002,
+        "onsets_per_second": 5.0,
+        "silence_ratio": 0.0,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      },
+      {
+        "start": 3860,
+        "end": 3870,
+        "rms_mean": 0.22812,
+        "onsets_per_second": 5.3,
+        "silence_ratio": 0.0032,
+        "dialogue_word_count": 0,
+        "dialogue_excerpt": ""
+      }
+    ],
+    "quiet_dense_dialogue": [],
+    "classification_note": "Relative descriptive craft categories; not retention, emotional, or causal audience-response evidence. Dialogue-dependent modes require subtitle/dialogue evidence."
+  }
+}
