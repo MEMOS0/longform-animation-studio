@@ -9500,3 +9500,9 @@ def test_seed_board_infers_sound_mode_for_pacing():
     dialogue_scene['dialogue_design']={'spoken_exchange':[{'beat':'a','line':'one'},{'beat':'b','line':'two'},{'beat':'c','line':'three'}]}
     dialogue=build_seed_board(dialogue_scene)
     assert len(action['shots'])>len(dialogue['shots'])
+
+
+def test_package_format_classifier_roman_numeral_installment():
+    import tools.classify_package_format as clf
+    assert clf.text_terms('The Last Assassin IV | Dark Fantasy AI Film')['season_or_part'] is True
+    assert clf.text_terms('A standalone dark fantasy film')['season_or_part'] is False

@@ -25,7 +25,7 @@ def load_json(path: Path) -> Any:
 def text_terms(text: str) -> dict[str, bool]:
     low = text.lower()
     return {
-        "season_or_part": bool(re.search(r"(?<![A-Za-z0-9_])season\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])part\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])episode\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])ep\.?\s*\d+(?![A-Za-z0-9_])|\bprequel\b|\bsequel\b|\bchapter\s*\d+", low)),
+        "season_or_part": bool(re.search(r"(?<![A-Za-z0-9_])season\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])part\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])episode\s*\d+(?![A-Za-z0-9_])|(?<![A-Za-z0-9_])ep\.?\s*\d+(?![A-Za-z0-9_])|\bprequel\b|\bsequel\b|\bchapter\s*\d+|\b(?:ii|iii|iv|v|vi|vii|viii|ix|x)\s*(?:[|—–-])", low)),
         "compilation_claim": bool(re.search(r"complete series|all episodes?|collection|compilation|marathon|binge|merged|combined|통합본", low)),
         "full_movie_claim": bool(re.search(r"full movie", low)),
         "microdrama_terms": bool(re.search(r"short drama|mini drama|micro drama|short series|vertical drama", low)),
