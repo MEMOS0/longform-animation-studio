@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 144,
+  "validator_count": 145,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -304,6 +304,14 @@
       "module": "studio/creature_birth_cost_protection_chain_integrity.py",
       "domain": "creature/fantasy",
       "docstring": "Creative warnings for costly creature-birth protection-chain fantasy.",
+      "craft_rule": ""
+    },
+    {
+      "key": "creature_civic_reciprocity_integrity",
+      "function": "evaluate_creature_civic_reciprocity_integrity",
+      "module": "studio/creature_civic_reciprocity_integrity.py",
+      "domain": "creature/fantasy",
+      "docstring": "Creative warnings for creature-civic reciprocity fantasy.",
       "craft_rule": ""
     },
     {

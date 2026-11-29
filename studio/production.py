@@ -120,6 +120,7 @@ from .queer_visibility_autonomy_integrity import evaluate_queer_visibility_auton
 from .hidden_child_cross_class_integrity import evaluate_hidden_child_cross_class_integrity
 from .legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity
 from .creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity
+from .creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
 from .pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity
 from .care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity
 from .fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity
@@ -530,6 +531,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "hidden_child_cross_class_integrity": evaluate_hidden_child_cross_class_integrity(premise, architecture, scenes),
     "legal_status_care_transaction_integrity": evaluate_legal_status_care_transaction_integrity(premise, architecture, scenes),
     "creature_birth_cost_protection_chain_integrity": evaluate_creature_birth_cost_protection_chain_integrity(premise, architecture, scenes),
+    "creature_civic_reciprocity_integrity": evaluate_creature_civic_reciprocity_integrity(premise, architecture, scenes),
     "pregnancy_denial_corporate_control_integrity": evaluate_pregnancy_denial_corporate_control_integrity(premise, architecture, scenes),
     "care_debt_fake_relationship_integrity": evaluate_care_debt_fake_relationship_integrity(premise, architecture, scenes),
         "fatal_choice_ghost_testimony_integrity": evaluate_fatal_choice_ghost_testimony_integrity(premise, architecture, scenes),

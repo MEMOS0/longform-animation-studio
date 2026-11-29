@@ -247,3 +247,13 @@ Lighting/color direction and scene-specific room acoustics now propagate from sc
 ## End-to-end handoff completeness integration (2026-11-29)
 
 A generated concept is not handoff-ready when it only has premise/scene files. `generate-premises` now emits the complete cost-free planning chain—premise, architecture, scene packets, annotated screenplay, exact director-seed storyboards, production prompt manifest, and full project evaluation. `audit-handoff` verifies artifact presence, scene/storyboard/prompt alignment, schema cleanliness, modern consistency gates, complete exact coverage, specific reference assets, screenplay coverage, and explicit no-paid-generation status. Machine gate: `studio/handoff_package_integrity.py`.
+
+## Creature-civic reciprocity doctrine — 36 Dark Fairy Tales evidence
+
+Evidence source: `knowledge/market/dark-fairy-tales-dragon-egg-frost-legion-hit-low-comparison.md`. This is a two-video hit/low comparison, so treat it as a craft warning system rather than a performance law.
+
+The stronger dragon-egg film does not merely put a creature on screen. It opens inside institutional capture harm, transfers a vulnerable egg through material rescue, builds trust through repeated feeding/hiding/play before public power use, gives the dragon a legitimate grievance against the kingdom, widens the bond into civic stakes (water, prisoners, corrupt rule), requires collective organization, mirrors the captivity wound in the climax, and ends with creature agency plus civic restoration.
+
+The lower-performing undead-army counterexample is visually polished and active; do not overread it as failure caused by quality or editing speed. Its cautionary mechanism is architectural: hidden royal inheritance, magic sword, spectral animal, and undead army arrive closer to a power-up chain, with less visible reciprocal care, creature consent, grief, or trust cost. Sparse dialogue is not inherently weak, but sparse dialogue plus power acquisition can remove the moral interpretation that makes spectacle matter.
+
+Use `creature_civic_reciprocity_integrity` as a transparent warning layer when a premise combines creature fantasy with kingdom/village/public rebellion stakes. It should not stack on every creature story; apply it when the creature’s power affects civic order or collective liberation.

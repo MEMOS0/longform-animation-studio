@@ -1179,3 +1179,7 @@ Use `visual_sound_export_consistency` before prompt export. Lighting/color direc
 ## End-to-End Handoff Rule
 
 Use `python -m studio.cli audit-handoff --package-root <dir> --premise-id <id>` before handing any generated concept to another agent. Do not treat premise/scene files alone as production-ready. The package must align scenes, screenplays, storyboards, prompts, reference assets, evaluations, and no-paid-generation warnings.
+
+### Creature-civic reciprocity
+
+When a creature fantasy affects civic order (kingdom, village, prisoners, rebellion, forced labor, public ritual), evaluate whether the creature is a wronged subject with care history, consent, grievance, and limits — not a pet, weapon, or power-up. Strong compressed versions open inside exploitation/capture pressure, transfer vulnerable inheritance through material rescue, build trust through ordinary care before spectacle, widen stakes into material civic harm, organize collective action, mirror the captivity wound in the climax, and end with creature agency plus civic restoration. Use `creature_civic_reciprocity_integrity` as a warning layer; do not use it as a performance predictor.

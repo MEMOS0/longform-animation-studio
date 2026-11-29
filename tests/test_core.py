@@ -9337,3 +9337,34 @@ def test_handoff_package_integrity_flags_incomplete_package(tmp_path):
     evaluation = evaluate_handoff_package(tmp_path, "missing_project")
     assert evaluation["score_0_to_1"] < 0.4
     assert "core handoff artifacts are missing" in evaluation["warnings"]
+
+
+def test_creature_civic_reciprocity_integrity_accepts_subject_centered_civic_creature_story():
+    from studio.creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
+    premise = {
+        "title_candidates": ["The Last Dragon Egg"],
+        "summary": "After soldiers kill a mother dragon and order hunters to take the egg alive, a village woman hides the last dragon egg and raises the hatchling in secret while the kingdom suffers forced labor, no water, and prisoners under a corrupt crown.",
+    }
+    architecture = {
+        "structure": [
+            {"beat": "opening", "summary": "The army attack and dying mother transfer the egg through material rescue; feeding, cleaning, play, and hiding build trust before any public power use."},
+            {"beat": "middle", "summary": "The dragon has grief and fear because the kingdom killed his mother, yet chooses to protect villagers who organize a council, map a plan, free prisoners, and prove the crown's extraction ritual."},
+            {"beat": "ending", "summary": "The climax mirrors the opening captivity wound as the dragon is chained again; the protagonist publicly confesses 'It was me, I called the people together' and accepts cost. The creature is not a weapon or pet, belongs to no one, chooses coexistence, and the village rebuilds in open sky."},
+        ]
+    }
+    scenes = [{"scene_id": "S01", "summary": "The creature chooses to help after care; the community alliance uses proof and procedure; supernatural power has cost and trust limits."}]
+    evaluation = evaluate_creature_civic_reciprocity_integrity(premise, architecture, scenes)
+    assert evaluation["applies"] is True
+    assert evaluation["score_0_to_1"] >= 0.9
+    assert evaluation["warnings"] == []
+
+
+def test_creature_civic_reciprocity_integrity_flags_power_up_creature_story():
+    from studio.creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
+    premise = {"title_candidates": ["Frost Crown"], "summary": "A hidden royal blacksmith in a village finds a magic sword and commands a spectral dragon army."}
+    architecture = {"structure": [{"beat": "all", "summary": "She learns she is royal, receives the creature army, wins a battle, and becomes ruler."}]}
+    scenes = [{"scene_id": "S01", "summary": "A generic evil lord attacks; she uses the creature power and wins."}]
+    evaluation = evaluate_creature_civic_reciprocity_integrity(premise, architecture, scenes)
+    assert evaluation["applies"] is True
+    assert evaluation["score_0_to_1"] < 0.55
+    assert evaluation["warnings"]
