@@ -42,14 +42,22 @@ def evaluate_wordless_creature_survival_legibility(
     ending_units = resolution_units + final_scene_units
     ending = (_text(ending_units) or full[-max(1, len(full) // 3):]).lower()
 
-    hook_match = re.search(r"sequel|to be continued|not yet|mystery remains|what is station \d+ hiding|station \d+ (?:mystery|secret)|what is .* hiding|hook", ending)
+    hook_match = re.search(r"sequel|to be continued|not yet|mystery remains|what is station \d+ hiding|who runs station \d+|station \d+ (?:mystery|secret)|what is .* hiding|hook", ending)
     hooks = bool(hook_match)
     closure_pattern = r"\b(?:safe|safely|saved|rescued|free|home|together|protected|bond|trust|released?|escape(?:d)?|sanctuary)\b"
 
     def affirmative_closure_match() -> re.Match[str] | None:
         for match in re.finditer(closure_pattern, ending):
-            prefix = ending[max(0, match.start() - 24):match.start()]
-            if not re.search(r"(?:not|never|no longer|without)\s+$", prefix):
+            prefix = ending[max(0, match.start() - 40):match.start()]
+            sentence_start = max(ending.rfind(".", 0, match.start()), ending.rfind("!", 0, match.start()), ending.rfind("?", 0, match.start())) + 1
+            sentence_end = len(ending)
+            for mark in (".", "!", "?"):
+                pos = ending.find(mark, match.end())
+                if pos != -1:
+                    sentence_end = min(sentence_end, pos + 1)
+            sentence = ending[sentence_start:sentence_end]
+            modal_or_negated = re.search(r"(?:not|never|no longer|without)\s+$", prefix) or re.search(r"(?:cannot|can't|couldn't|can|could|may|might|will|would)\s+(?:\w+\s+){0,3}$", prefix)
+            if "?" not in sentence and not modal_or_negated:
                 return match
         return None
 

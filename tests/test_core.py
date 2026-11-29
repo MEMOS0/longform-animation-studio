@@ -8760,3 +8760,25 @@ def test_wordless_creature_survival_resolution_order_station_location_and_safely
     assert ev(station_location,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
     sanctuary={'logline':base,'ending':'The hatchling reaches sanctuary safely.'}
     assert ev(sanctuary,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+
+
+def test_sea_sacrifice_ecological_reciprocity_scope_positive_negative():
+    from studio.sea_sacrifice_ecological_reciprocity_integrity import evaluate_sea_sacrifice_ecological_reciprocity_integrity as ev
+    assert not ev({'logline':'A dragon heir fantasy'}, {}, [])['applies']
+    good={'logline':'A woman is thrown into the ocean as an unwilling sea god bride so her family can steal her inheritance. The sea god calls her a liar and tests gold and power, but she refuses humiliation, finds healing herbs in the dangerous deep sea, exposes the willing-sacrifice lie, asks sea creatures for help despite their distrust of human slaughter, and wins through a behemoth alliance.','ending':'The black sea and tsunami are over. She chooses the ocean because it suits her, trusts her brother with the land, and freely chooses her beloved.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.6
+    bad={'logline':'A family sacrifices an unwilling bride to the sea god for inheritance and he instantly makes her queen.'}
+    badout=ev(bad,{},[])
+    assert badout['applies'] and badout['warnings']
+
+
+def test_wordless_creature_survival_rephrased_hook_and_modal_closure_regressions():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    base='A near-wordless object-driven visual survival film on an island with a creature, artifact, map, flare, SOS, shelter, food, fire, soldiers, jungle tactics, nonverbal roars, feeding care, and trust.'
+    hook_first={'logline':base,'ending':'Who runs Station 9? Later they rescue the hatchling and reach home.'}
+    assert not ev(hook_first,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    unreached={'logline':base,'ending':'The hatchling cannot reach sanctuary.'}
+    assert not ev(unreached,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
+    question={'logline':base,'ending':'Can the hatchling land safely? What is Station 9 hiding?'}
+    assert not ev(question,{},[])['checks']['ending_answers_protection_arc_before_franchise_hook']
