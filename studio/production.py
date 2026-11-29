@@ -130,6 +130,7 @@ from .alien_gift_ecology_integrity import evaluate_alien_gift_ecology_integrity
 from .consensual_family_romance_integrity import evaluate_consensual_family_romance_integrity
 from .creature_heir_consent_guardianship_integrity import evaluate_creature_heir_consent_guardianship_integrity
 from .mpreg_reproductive_autonomy_integrity import evaluate_mpreg_reproductive_autonomy_integrity
+from .wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility
 from .mutual_protection_hidden_kin_integrity import evaluate_mutual_protection_hidden_kin_integrity
 from .public_humiliation_repair_autonomy_integrity import evaluate_public_humiliation_repair_autonomy_integrity
 from .visual_causality import evaluate_visual_causality
@@ -512,6 +513,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "consensual_family_romance_integrity": evaluate_consensual_family_romance_integrity(premise, architecture, scenes),
         "creature_heir_consent_guardianship_integrity": evaluate_creature_heir_consent_guardianship_integrity(premise, architecture, scenes),
         "mpreg_reproductive_autonomy_integrity": evaluate_mpreg_reproductive_autonomy_integrity(premise, architecture, scenes),
+        "wordless_creature_survival_legibility": evaluate_wordless_creature_survival_legibility(premise, architecture, scenes),
         "mutual_protection_hidden_kin_integrity": evaluate_mutual_protection_hidden_kin_integrity(premise, architecture, scenes),
         "public_humiliation_repair_autonomy_integrity": evaluate_public_humiliation_repair_autonomy_integrity(premise, architecture, scenes),
         "artifact_presence": {"architecture": bool(architecture), "scenes": bool(scenes), "storyboards": len(boards)},

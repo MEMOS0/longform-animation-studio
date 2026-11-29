@@ -8722,3 +8722,14 @@ def test_mpreg_unconscious_regex_scope_and_not_only_affirmatives():
     assert out['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
     coerced={'logline':'A dragon king impregnates a seahorse mate while he is unconscious and nobody names the violation.','ending':'He is trapped.'}
     assert not ev(coerced,{},[])['checks']['coerced_or_impaired_conception_is_named_accountable_and_reconsented']
+
+
+def test_wordless_creature_survival_legibility_scope_positive_negative():
+    from studio.wordless_creature_survival_legibility import evaluate_wordless_creature_survival_legibility as ev
+    assert not ev({'logline':'A dragon romance with dialogue'}, {}, [])['applies']
+    good={'logline':'A near-wordless object-driven visual survival film on an island: a woman finds a fossil artifact, hides a dinosaur from soldiers, ties red cloth as a token, feeds it, uses map flare wreck SOS and boat escape, and releases it free.'}
+    out=ev(good,{},[])
+    assert out['applies'] and out['score_0_to_1']>.5
+    bad={'logline':'A wordless visual survival film where a creature waits on an island and is kept as a pet reward.'}
+    badout=ev(bad,{},[])
+    assert badout['applies'] and badout['warnings']

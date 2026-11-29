@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "video_id": "Gps1UhcIblY",
+      "package_type": "compressed_standalone_or_special",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 1047.870113,
+      "title": "The Island Creature She Protected (Full Fantasy Movie) | Zulthra | The Dinosaur Movie",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "full_movie_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 0,
+        "repeated_long_line_count": 0,
+        "repetition_ratio": 0.0,
+        "opening_recap_like": false
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "short runtime relative to 60-120 minute features"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    },
+    {
+      "video_id": "oCbqHWl1iVo",
+      "package_type": "compressed_standalone_or_special",
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 1481.734966,
+      "title": "She Raised a Dragon as Her Son — The Lotus Egg (Full Fantasy Movie) | Zulthra",
+      "metadata_terms": {
+        "season_or_part": false,
+        "compilation_claim": false,
+        "full_movie_claim": false,
+        "microdrama_terms": false,
+        "anime_terms": false
+      },
+      "subtitle_repetition": {
+        "cue_count": 82,
+        "repeated_long_line_count": 1,
+        "repetition_ratio": 0.0122,
+        "opening_recap_like": false,
+        "terminal_hook_like": false,
+        "terminal_lines": "mama  whatever you are  wherever you follow my song and the song they called him a beast  but a beast doesn t come back for you  a son does father  did you find the beast not yet  my prince  not yet"
+      },
+      "terminal_static_packaging": false,
+      "classification_basis": [
+        "short runtime relative to 60-120 minute features"
+      ],
+      "comparison_warning": "Do not interpret retention, pacing, ending closure, or hit/low discovery against a different package type without explicit format-aware comparison."
+    }
+  ]
+}
