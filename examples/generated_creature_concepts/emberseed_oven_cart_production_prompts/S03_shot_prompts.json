@@ -5,11 +5,12 @@
     "timecode": "0.00-16.67",
     "duration_seconds": 16.67,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "institutional chains, coin counts, ledger paper, and hostile murmur press against small creature fear sounds",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -64,11 +65,12 @@
     "timecode": "16.67-24.17",
     "duration_seconds": 7.5,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert drift",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -118,11 +120,12 @@
     "timecode": "24.17-31.67",
     "duration_seconds": 7.5,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the antagonist's people chain the public oven while the emberseed bird child shakes behind the protagonist; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert drift",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -172,11 +175,12 @@
     "timecode": "31.67-41.67",
     "duration_seconds": 10.0,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -226,11 +230,12 @@
     "timecode": "41.67-54.86",
     "duration_seconds": 13.19,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; bond growth, antagonist retaliation, and object rule. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; bond growth, antagonist retaliation, and object rule. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "lateral track",
     "dialogue": "",
     "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -275,11 +280,12 @@
     "timecode": "54.86-61.53",
     "duration_seconds": 6.67,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reaction insert",
     "dialogue": "",
     "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -344,11 +350,12 @@
     "timecode": "61.53-68.19",
     "duration_seconds": 6.67,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her gaze catches the crucial object/mark and holds there while fear remains visible in her shoulders; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reaction insert",
     "dialogue": "",
     "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -413,11 +420,12 @@
     "timecode": "68.19-83.75",
     "duration_seconds": 15.56,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the offer converts creature pain into economic rescue. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the offer converts creature pain into economic rescue. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow tightening",
     "dialogue": "One feather, and the coal ledger closes tonight.",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "audio_direction": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; chain pressure against creature tremor; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: the offer is seductive because one small wound could erase an unbearable debt",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -482,11 +490,12 @@
     "timecode": "83.75-92.36",
     "duration_seconds": 8.61,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -536,11 +545,12 @@
     "timecode": "92.36-103.19",
     "duration_seconds": 10.83,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -585,11 +595,12 @@
     "timecode": "103.19-114.03",
     "duration_seconds": 10.83,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; institutional aisles, machinery, terrain, or social lanes compress the vulnerable body while witness sightlines quietly widen; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -634,17 +645,19 @@
     "timecode": "114.03-128.61",
     "duration_seconds": 14.58,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; a flour miller blocks the reach toward the creature. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; a flour miller blocks the reach toward the creature. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
     "dialogue": "Pull it, and no hand will ever mean safety again.",
-    "audio_direction": "keep the creature's fear acoustically close while power remains reverberant and distant",
+    "audio_direction": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; chain pressure against creature tremor; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the objection names the moral cost before anyone can call the bargain practical",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
       "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
       "lighting_color_arc_continuity",
       "spatial_status_power_position_continuity"
     ],
@@ -664,6 +677,10 @@
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
         "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
@@ -688,11 +705,12 @@
     "timecode": "128.61-136.67",
     "duration_seconds": 8.06,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or handheld detail",
     "dialogue": "",
     "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -747,18 +765,23 @@
     "timecode": "136.67-148.06",
     "duration_seconds": 11.39,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Lio steps into the reach instead of arguing abstractions. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Lio steps into the reach instead of arguing abstractions. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "static intimate",
     "dialogue": "Not while she's shaking.",
-    "audio_direction": "music drops before decision",
+    "audio_direction": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; chain pressure against creature tremor; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist refuses in the present tense because the creature's fear matters more than the argument",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:blackened brass oven key",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
-      "lighting_color_arc_continuity"
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
@@ -774,12 +797,28 @@
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
+        "dependency": "meaning_carrier:blackened brass oven key",
+        "asset_prompt": "blackened brass oven key continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
         "dependency": "sound_motif_and_room_tone_continuity",
         "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -796,11 +835,12 @@
     "timecode": "148.06-159.44",
     "duration_seconds": 11.39,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; continue helping or working openly despite wage loss, ridicule, or exclusion. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; continue helping or working openly despite wage loss, ridicule, or exclusion. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "static intimate",
     "dialogue": "",
     "audio_direction": "music drops before decision",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -840,11 +880,12 @@
     "timecode": "159.44-166.94",
     "duration_seconds": 7.5,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; continue helping or working openly despite wage loss, ridicule, or exclusion; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; continue helping or working openly despite wage loss, ridicule, or exclusion; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -899,11 +940,12 @@
     "timecode": "166.94-185.56",
     "duration_seconds": 18.61,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reframe",
     "dialogue": "",
     "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -953,11 +995,12 @@
     "timecode": "185.56-204.17",
     "duration_seconds": 18.61,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reframe",
     "dialogue": "",
     "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1007,11 +1050,12 @@
     "timecode": "204.17-212.22",
     "duration_seconds": 8.06,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the coal guildmaster and Lio's status-hungry stepbrother repeats the public punishment while treating the creature's suffering as a resource input; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "witness/relationship reaction",
     "dialogue": "",
     "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1061,11 +1105,12 @@
     "timecode": "212.22-225.00",
     "duration_seconds": 12.78,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of continue helping or working openly despite wage loss, ridicule, or exclusion. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of continue helping or working openly despite wage loss, ridicule, or exclusion. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "backward track",
     "dialogue": "",
     "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1105,11 +1150,12 @@
     "timecode": "225.00-232.64",
     "duration_seconds": 7.64,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of continue helping or working openly despite wage loss, ridicule, or exclusion; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of continue helping or working openly despite wage loss, ridicule, or exclusion; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro insert",
     "dialogue": "",
     "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1144,11 +1190,12 @@
     "timecode": "232.64-240.28",
     "duration_seconds": 7.64,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of continue helping or working openly despite wage loss, ridicule, or exclusion; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of continue helping or working openly despite wage loss, ridicule, or exclusion; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro insert",
     "dialogue": "",
     "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1183,11 +1230,12 @@
     "timecode": "240.28-248.33",
     "duration_seconds": 8.06,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist turns the blackened brass oven key in the oven lock and compares its maker mark with the first heat trace; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; the protagonist turns the blackened brass oven key in the oven lock and compares its maker mark with the first heat trace; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro evidence detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1232,11 +1280,12 @@
     "timecode": "248.33-256.39",
     "duration_seconds": 8.06,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist turns the blackened brass oven key in the oven lock and compares its maker mark with the first heat trace; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; the protagonist turns the blackened brass oven key in the oven lock and compares its maker mark with the first heat trace; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1281,11 +1330,12 @@
     "timecode": "256.39-268.06",
     "duration_seconds": 11.67,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Love and trust are shown through repeated protection, not declared as feelings.. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Love and trust are shown through repeated protection, not declared as feelings.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1355,11 +1405,12 @@
     "timecode": "268.06-279.72",
     "duration_seconds": 11.67,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Love and trust are shown through repeated protection, not declared as feelings.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Love and trust are shown through repeated protection, not declared as feelings.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1429,11 +1480,12 @@
     "timecode": "279.72-300.00",
     "duration_seconds": 20.28,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; the protagonist turns the blackened brass oven key in the oven lock and compares its maker mark with the first heat trace. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; the protagonist turns the blackened brass oven key in the oven lock and compares its maker mark with the first heat trace. Emotional action must remain readable before spectacle. Lighting/color direction: key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow pull-back",
     "dialogue": "Hold her still. Breathing creatures bring higher prices.",
-    "audio_direction": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance unresolved",
+    "audio_direction": "chains, coin counts, hostile murmur, and creature distress overpower restraint; chain pressure against creature tremor; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: institutional, mechanical, or territorial light cuts across the previous warmth; color temperature: cool institutional or hostile tones interrupted by the object's/material's identifying color; contrast: broken contrast and interrupted sightlines; visibility motivation: control systems trying to make competence illegible; final light change: the identifying mark or material trace becomes readable through a narrow beam",
     "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the antagonist tries to make the creature's body testify against its own personhood",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1444,7 +1496,8 @@
       "proof_object_surface_state_continuity",
       "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
-      "lighting_color_arc_continuity"
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
@@ -1482,6 +1535,10 @@
       {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [

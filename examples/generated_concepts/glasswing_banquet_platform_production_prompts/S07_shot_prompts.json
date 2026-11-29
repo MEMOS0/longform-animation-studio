@@ -5,11 +5,12 @@
     "timecode": "0.00-21.60",
     "duration_seconds": 21.6,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; preparation for the same-audience confrontation, with the original space reset as a trap for truth. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; preparation for the same-audience confrontation, with the original space reset as a trap for truth. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "near-silent resolve and restrained breathing rather than triumphant music",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -54,11 +55,12 @@
     "timecode": "21.60-31.31",
     "duration_seconds": 9.72,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; preparation for the same-audience confrontation, with the original space reset as a trap for truth; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; preparation for the same-audience confrontation, with the original space reset as a trap for truth; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert drift",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -108,11 +110,12 @@
     "timecode": "31.31-44.27",
     "duration_seconds": 12.96,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; tears reach her eyes without collapse; she keeps the object visible and waits for others to choose. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; tears reach her eyes without collapse; she keeps the object visible and waits for others to choose. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -162,11 +165,12 @@
     "timecode": "44.27-57.23",
     "duration_seconds": 12.96,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; tears reach her eyes without collapse; she keeps the object visible and waits for others to choose; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; tears reach her eyes without collapse; she keeps the object visible and waits for others to choose; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -221,11 +225,12 @@
     "timecode": "57.23-74.33",
     "duration_seconds": 17.1,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; proof chain completion and relational repair before public victory. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; proof chain completion and relational repair before public victory. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "lateral track",
     "dialogue": "",
     "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -270,11 +275,12 @@
     "timecode": "74.33-82.97",
     "duration_seconds": 8.64,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; tears reach her eyes without collapse; she keeps the object visible and waits for others to choose; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; tears reach her eyes without collapse; she keeps the object visible and waits for others to choose; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reaction insert",
     "dialogue": "",
     "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -339,11 +345,12 @@
     "timecode": "82.97-103.12",
     "duration_seconds": 20.16,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; guild authority offers status restoration before restitution. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; guild authority offers status restoration before restitution. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow tightening",
     "dialogue": "I can reinstate you. Isn't that what you came for?",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "audio_direction": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: restoration without admission lets the institution keep authorship of the harm",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -351,6 +358,8 @@
       "face_microexpression_performance_continuity",
       "meaning_carrier:cracked blue measuring cup",
       "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
+      "sound_motif_and_room_tone_continuity",
       "lighting_color_arc_continuity",
       "spatial_status_power_position_continuity"
     ],
@@ -376,6 +385,14 @@
         "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
+        "dependency": "sound_motif_and_room_tone_continuity",
+        "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
+      },
+      {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
       },
@@ -398,11 +415,12 @@
     "timecode": "103.12-114.28",
     "duration_seconds": 11.16,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -447,11 +465,12 @@
     "timecode": "114.28-128.32",
     "duration_seconds": 14.04,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; the original audience geometry returns, but the protagonist controls placement, distance, and timing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; the original audience geometry returns, but the protagonist controls placement, distance, and timing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -491,11 +510,12 @@
     "timecode": "128.32-142.36",
     "duration_seconds": 14.04,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; the original audience geometry returns, but the protagonist controls placement, distance, and timing; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; the original audience geometry returns, but the protagonist controls placement, distance, and timing; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -535,18 +555,23 @@
     "timecode": "142.36-161.25",
     "duration_seconds": 18.9,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; an elderly furnace keeper refuses to let restoration replace accountability. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; an elderly furnace keeper refuses to let restoration replace accountability. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
     "dialogue": "A title is easier than admitting who broke it.",
-    "audio_direction": "a restrained care motif may answer earlier kindness but must not become triumph before restitution",
+    "audio_direction": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; breath, object contact, work rhythm, and nearby movement replace public certainty; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: repair must name what was broken before status can mean anything",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:cracked blue measuring cup",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
-      "lighting_color_arc_continuity"
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
@@ -562,12 +587,28 @@
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
+        "dependency": "meaning_carrier:cracked blue measuring cup",
+        "asset_prompt": "cracked blue measuring cup continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
         "dependency": "sound_motif_and_room_tone_continuity",
         "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -584,11 +625,12 @@
     "timecode": "161.25-171.69",
     "duration_seconds": 10.44,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or handheld detail",
     "dialogue": "",
     "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -643,18 +685,23 @@
     "timecode": "171.69-186.45",
     "duration_seconds": 14.76,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Sefa keeps the demand material and specific. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Sefa keeps the demand material and specific. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "static intimate",
     "dialogue": "Return the name you erased first.",
-    "audio_direction": "music drops before decision",
+    "audio_direction": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist demands restitution in concrete form rather than revenge",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:cracked blue measuring cup",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
-      "lighting_color_arc_continuity"
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
@@ -670,12 +717,28 @@
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
+        "dependency": "meaning_carrier:cracked blue measuring cup",
+        "asset_prompt": "cracked blue measuring cup continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
         "dependency": "sound_motif_and_room_tone_continuity",
         "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -692,11 +755,12 @@
     "timecode": "186.45-196.17",
     "duration_seconds": 9.72,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -746,11 +810,12 @@
     "timecode": "196.17-220.28",
     "duration_seconds": 24.12,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reframe",
     "dialogue": "",
     "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -805,11 +870,12 @@
     "timecode": "220.28-244.40",
     "duration_seconds": 24.12,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reframe",
     "dialogue": "",
     "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -869,11 +935,12 @@
     "timecode": "244.40-254.84",
     "duration_seconds": 10.44,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "witness/relationship reaction",
     "dialogue": "",
     "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -933,11 +1000,12 @@
     "timecode": "254.84-271.39",
     "duration_seconds": 16.56,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "backward track",
     "dialogue": "",
     "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -987,11 +1055,12 @@
     "timecode": "271.39-281.29",
     "duration_seconds": 9.9,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro insert",
     "dialogue": "",
     "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1036,11 +1105,12 @@
     "timecode": "281.29-291.73",
     "duration_seconds": 10.44,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro evidence detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1090,11 +1160,12 @@
     "timecode": "291.73-302.17",
     "duration_seconds": 10.44,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1144,11 +1215,12 @@
     "timecode": "302.17-312.61",
     "duration_seconds": 10.44,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1198,11 +1270,12 @@
     "timecode": "312.61-327.72",
     "duration_seconds": 15.12,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Forgiveness is not owed before conduct changes.. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Forgiveness is not owed before conduct changes.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1262,11 +1335,12 @@
     "timecode": "327.72-354.00",
     "duration_seconds": 26.28,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she places cracked blue measuring cup openly before the same audience and steps back rather than claiming ownership of the truth. Emotional action must remain readable before spectacle. Lighting/color direction: key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow pull-back",
     "dialogue": "I heard what was said when the doors were closed.",
-    "audio_direction": "cracked blue measuring cup contact, material resonance, and restrained breath unresolved",
+    "audio_direction": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; object resonance, public silence, or communal movement carries the reversal; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
     "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the vulnerable witness becomes an agent whose testimony cannot be reduced to innocence symbolism",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",

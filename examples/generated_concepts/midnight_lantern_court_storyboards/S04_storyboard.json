@@ -13,6 +13,7 @@
       "visual_action": "craft demonstration intercut with antagonist moving pieces behind doors",
       "dialogue": "",
       "sound_design": "competence rhythm interrupted by institutional silence and door/lock sounds",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -32,6 +33,7 @@
       "visual_action": "craft demonstration intercut with antagonist moving pieces behind doors; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -52,6 +54,7 @@
       "visual_action": "craft demonstration intercut with antagonist moving pieces behind doors; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -72,6 +75,7 @@
       "visual_action": "her breath shortens when control interrupts the repair, but her fingers finish the exact motion",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -91,6 +95,7 @@
       "visual_action": "competence deepens while antagonist reaches for irreversible control",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -109,6 +114,7 @@
       "visual_action": "competence deepens while antagonist reaches for irreversible control; alternate coverage: movement/detail coverage of the objective",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -129,6 +135,7 @@
       "visual_action": "her breath shortens when control interrupts the repair, but her fingers finish the exact motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -151,7 +158,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "chief engineer displays the accusation before the evidence is examined",
       "dialogue": "We don't have time for experiments. Shut the bench down.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "sound_design": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -174,6 +182,7 @@
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -195,6 +204,7 @@
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -215,6 +225,7 @@
       "visual_action": "office doors, locks, and raised authority frames interrupt but cannot fully contain the bench-level repair",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -234,6 +245,7 @@
       "visual_action": "office doors, locks, and raised authority frames interrupt but cannot fully contain the bench-level repair; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -252,7 +264,8 @@
       "camera_intent": "slow lateral drift",
       "visual_action": "practical witness speaks from direct use, not loyalty",
       "dialogue": "Her repair held through the morning rush. I watched it myself.",
-      "sound_design": "a competent work pulse is interrupted by doors, locks, and institutional silence rather than becoming montage wallpaper",
+      "sound_design": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; breath, object contact, work rhythm, and nearby movement replace public certainty; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -262,7 +275,8 @@
         "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: a practical witness matters because they verify outcomes rather than emotions"
     },
@@ -276,6 +290,7 @@
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -297,6 +312,7 @@
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -317,7 +333,8 @@
       "camera_intent": "static intimate",
       "visual_action": "Ari reaches for the bench/control rather than pleading",
       "dialogue": "Give me one minute before you bury the evidence.",
-      "sound_design": "music drops before decision",
+      "sound_design": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -326,7 +343,8 @@
         "meaning_carrier:hairline-cracked lantern lens",
         "proof_object_surface_state_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist asks for a finite procedural test instead of demanding trust"
     },
@@ -340,6 +358,7 @@
       "visual_action": "tell a partial truth to protect someone weaker even though it increases personal risk",
       "dialogue": "",
       "sound_design": "music drops before decision",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -360,6 +379,7 @@
       "visual_action": "tell a partial truth to protect someone weaker even though it increases personal risk; alternate coverage: gesture/consequence-facing coverage of the same decision",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -383,6 +403,7 @@
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -402,6 +423,7 @@
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -423,6 +445,7 @@
       "visual_action": "the protagonist's craft identity becomes public enough to threaten the antagonist, who prepares a frame-up or institutional attack; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -444,6 +467,7 @@
       "visual_action": "visible consequence of tell a partial truth to protect someone weaker even though it increases personal risk",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -464,6 +488,7 @@
       "visual_action": "visible consequence of tell a partial truth to protect someone weaker even though it increases personal risk; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -484,6 +509,7 @@
       "visual_action": "visible consequence of tell a partial truth to protect someone weaker even though it increases personal risk; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -503,6 +529,7 @@
       "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -524,6 +551,7 @@
       "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -545,6 +573,7 @@
       "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -566,6 +595,7 @@
       "visual_action": "Competence threatens people whose power depends on others remaining illegible.",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -589,6 +619,7 @@
       "visual_action": "Competence threatens people whose power depends on others remaining illegible.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -611,7 +642,8 @@
       "camera_intent": "slow pull-back",
       "visual_action": "she uses hairline-cracked lantern lens to complete the repair as institutional witnesses record control instead of competence",
       "dialogue": "The lens fracture pattern doesn't match the time they wrote down.",
-      "sound_design": "hairline-cracked lantern lens contact, material resonance, and restrained breath unresolved",
+      "sound_design": "bench tools, mechanism clicks, office-door locks, customer movement, ledger taps, and interrupted work rhythm expose control; object resonance, public silence, or communal movement carries the reversal; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -622,7 +654,8 @@
         "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: time and material evidence begin contradicting the institution's authored sequence"
     }

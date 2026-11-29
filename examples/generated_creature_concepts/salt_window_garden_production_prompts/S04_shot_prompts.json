@@ -5,11 +5,12 @@
     "timecode": "0.00-18.70",
     "duration_seconds": 18.7,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the protagonist repairs a small oven fault while guild/customer witnesses watch. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; the protagonist repairs a small oven fault while guild/customer witnesses watch. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "practical repair textures and system mechanics carry competence; guild/customer murmur interrupts rhythm",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -49,11 +50,12 @@
     "timecode": "18.70-27.11",
     "duration_seconds": 8.41,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the protagonist repairs a small oven fault while guild/customer witnesses watch; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; the protagonist repairs a small oven fault while guild/customer witnesses watch; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert drift",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -103,11 +105,12 @@
     "timecode": "27.11-38.33",
     "duration_seconds": 11.22,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -147,11 +150,12 @@
     "timecode": "38.33-49.55",
     "duration_seconds": 11.22,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -196,11 +200,12 @@
     "timecode": "49.55-64.35",
     "duration_seconds": 14.8,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; competence deepens while antagonist reaches for irreversible control. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; competence deepens while antagonist reaches for irreversible control. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "lateral track",
     "dialogue": "",
     "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -235,11 +240,12 @@
     "timecode": "64.35-71.83",
     "duration_seconds": 7.48,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her breath shortens when control interrupts competence, but her fingers finish the exact necessary motion; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reaction insert",
     "dialogue": "",
     "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -299,16 +305,19 @@
     "timecode": "71.83-89.28",
     "duration_seconds": 17.45,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; competence is reframed as illegality. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; competence is reframed as illegality. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow tightening",
     "dialogue": "No guild mark, no hand on that oven.",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "audio_direction": "crowd texture, ledger paper, coin/metal, or machinery stays louder than the vulnerable body; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: competence is dangerous to the authority because it exposes whom the system actually depends on",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:blue glass salt vial",
+      "proof_object_surface_state_continuity",
       "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
       "lighting_color_arc_continuity",
@@ -326,6 +335,14 @@
       {
         "dependency": "face_microexpression_performance_continuity",
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:blue glass salt vial",
+        "asset_prompt": "blue glass salt vial continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
@@ -358,11 +375,12 @@
     "timecode": "89.28-106.73",
     "duration_seconds": 17.45,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow tightening",
     "dialogue": "",
     "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -422,11 +440,12 @@
     "timecode": "106.73-116.39",
     "duration_seconds": 9.66,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -476,11 +495,12 @@
     "timecode": "116.39-128.54",
     "duration_seconds": 12.15,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; doors, locks, clocks, predator paths, or authority frames interrupt but cannot contain bench/body-level competence. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -520,16 +540,19 @@
     "timecode": "128.54-144.90",
     "duration_seconds": 16.36,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; one practical witness breaks the crowd's certainty. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; one practical witness breaks the crowd's certainty. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
     "dialogue": "Nura's patch held through the morning rush. I watched it.",
-    "audio_direction": "use sound interruptions to show the antagonist converting competence into threat",
+    "audio_direction": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the witness is not defending the protagonist emotionally; they are defending results they personally verified",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:blue glass salt vial",
+      "proof_object_surface_state_continuity",
       "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
       "lighting_color_arc_continuity",
@@ -547,6 +570,14 @@
       {
         "dependency": "face_microexpression_performance_continuity",
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:blue glass salt vial",
+        "asset_prompt": "blue glass salt vial continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
@@ -579,11 +610,12 @@
     "timecode": "144.90-161.26",
     "duration_seconds": 16.36,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Competence threatens people whose power depends on others remaining illegible.. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; Competence threatens people whose power depends on others remaining illegible.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
     "dialogue": "",
     "audio_direction": "use sound interruptions to show the antagonist converting competence into threat",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -628,11 +660,12 @@
     "timecode": "161.26-170.30",
     "duration_seconds": 9.04,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or handheld detail",
     "dialogue": "",
     "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -687,18 +720,23 @@
     "timecode": "170.30-183.07",
     "duration_seconds": 12.78,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Nura keeps working instead of pleading. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Nura keeps working instead of pleading. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "static intimate",
     "dialogue": "Test the work before you invent a thief.",
-    "audio_direction": "music drops before decision",
+    "audio_direction": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist asks for evidence to be tested rather than asking to be believed",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:blue glass salt vial",
+      "proof_object_surface_state_continuity",
+      "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
-      "lighting_color_arc_continuity"
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
@@ -714,12 +752,28 @@
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
+        "dependency": "meaning_carrier:blue glass salt vial",
+        "asset_prompt": "blue glass salt vial continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
+        "dependency": "vulnerable_anchor_identity_behavior_continuity",
+        "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
+      },
+      {
         "dependency": "sound_motif_and_room_tone_continuity",
         "asset_prompt": "audio continuity note: recurring motif, room tone, negative-space placement, object/contact sounds, dialogue intelligibility and transformation state by scene"
       },
       {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -736,11 +790,12 @@
     "timecode": "183.07-191.49",
     "duration_seconds": 8.41,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the creature's consent even when selling it would solve the economic wound. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the creature's consent even when selling it would solve the economic wound. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -800,11 +855,12 @@
     "timecode": "191.49-199.90",
     "duration_seconds": 8.41,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the creature's consent even when selling it would solve the economic wound; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the creature's consent even when selling it would solve the economic wound; alternate coverage: gesture/consequence-facing coverage of the same decision. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -864,11 +920,12 @@
     "timecode": "199.90-220.78",
     "duration_seconds": 20.88,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reframe",
     "dialogue": "",
     "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -923,11 +980,12 @@
     "timecode": "220.78-229.82",
     "duration_seconds": 9.04,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the protagonist's proof literacy threatens the coal guild, which begins separating home, work, and creature; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "witness/relationship reaction",
     "dialogue": "",
     "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -987,11 +1045,12 @@
     "timecode": "229.82-244.15",
     "duration_seconds": 14.33,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the creature's consent even when selling it would solve the economic wound. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the creature's consent even when selling it would solve the economic wound. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "backward track",
     "dialogue": "",
     "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1036,11 +1095,12 @@
     "timecode": "244.15-258.48",
     "duration_seconds": 14.33,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the creature's consent even when selling it would solve the economic wound; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the creature's consent even when selling it would solve the economic wound; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "backward track",
     "dialogue": "",
     "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1085,11 +1145,12 @@
     "timecode": "258.48-267.05",
     "duration_seconds": 8.57,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect the creature's consent even when selling it would solve the economic wound; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect the creature's consent even when selling it would solve the economic wound; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro insert",
     "dialogue": "",
     "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1129,11 +1190,12 @@
     "timecode": "267.05-276.09",
     "duration_seconds": 9.04,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro evidence detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1183,11 +1245,12 @@
     "timecode": "276.09-285.13",
     "duration_seconds": 9.04,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1237,11 +1300,12 @@
     "timecode": "285.13-294.16",
     "duration_seconds": 9.04,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1291,11 +1355,12 @@
     "timecode": "294.16-307.25",
     "duration_seconds": 13.09,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Competence threatens people whose power depends on others remaining illegible.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Competence threatens people whose power depends on others remaining illegible.; alternate coverage: alternate angle and detail coverage. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1365,11 +1430,12 @@
     "timecode": "307.25-330.00",
     "duration_seconds": 22.75,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she pockets a marked ledger fragment and carries the moonfin child away from the offer of sale. Emotional action must remain readable before spectacle. Lighting/color direction: key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow pull-back",
     "dialogue": "This seam is still hot. Your ledger says the oven was closed.",
-    "audio_direction": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance unresolved",
+    "audio_direction": "object resonance, creature response, and negative space carry the reversal; repair tools, oven seam, and witness murmur; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+    "lighting_color_direction": "key light: task lighting follows hands, tools, movement, or creature response rather than heroic faces; color temperature: mixed work colors, neither glamorous nor uniformly dark; contrast: competence pools against door/lock/predator/authority shadow; visibility motivation: procedure and risk must be spatially legible; final light change: a completed action or proof detail remains visible as control interrupts the space",
     "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the infrastructure itself becomes a witness that contradicts institutional authorship",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -1380,7 +1446,8 @@
       "proof_object_surface_state_continuity",
       "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
-      "lighting_color_arc_continuity"
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
@@ -1418,6 +1485,10 @@
       {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [

@@ -13,6 +13,7 @@
       "visual_action": "the original audience/social space is reused for arrest, accusation, or expulsion",
       "dialogue": "",
       "sound_design": "public noise drops into a thin close perspective during the decisive accusation",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -32,6 +33,7 @@
       "visual_action": "the original audience/social space is reused for arrest, accusation, or expulsion; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -53,6 +55,7 @@
       "visual_action": "her face freezes under accusation, then turns toward the witness she can still protect",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -73,6 +76,7 @@
       "visual_action": "her face freezes under accusation, then turns toward the witness she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -93,6 +97,7 @@
       "visual_action": "midpoint public accusation and maximum shame",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -111,6 +116,7 @@
       "visual_action": "her face freezes under accusation, then turns toward the witness she can still protect; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -132,7 +138,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "guild authority offers survival as the price of false confession",
       "dialogue": "Admit the theft, and perhaps you keep working.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "sound_design": "public chairs scrape, fabric tears, accusation echoes, object impact, witness breath, and then the room drops into thin close silence; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -140,6 +147,8 @@
         "face_microexpression_performance_continuity",
         "meaning_carrier:cracked blue measuring cup",
         "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
         "lighting_color_arc_continuity",
         "spatial_status_power_position_continuity"
       ],
@@ -155,6 +164,7 @@
       "visual_action": "the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -176,6 +186,7 @@
       "visual_action": "the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -196,6 +207,7 @@
       "visual_action": "the audience circle closes around the accused body while the object remains visible at floor level",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -216,14 +228,19 @@
       "camera_intent": "slow lateral drift",
       "visual_action": "an elderly furnace keeper makes the safe betrayal understandable",
       "dialogue": "A quiet lie buys one more night. It also buys the next one.",
-      "sound_design": "music withholds resolution during accusation so public shame remains bodily and spatial",
+      "sound_design": "public chairs scrape, fabric tears, accusation echoes, object impact, witness breath, and then the room drops into thin close silence; breath, object contact, work rhythm, and nearby movement replace public certainty; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked blue measuring cup",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the safe betrayal is reasonable because survival is immediate and justice is uncertain"
     },
@@ -237,6 +254,7 @@
       "visual_action": "Public shame is an attack on identity before it is an attack on facts.",
       "dialogue": "",
       "sound_design": "music withholds resolution during accusation so public shame remains bodily and spatial",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -256,6 +274,7 @@
       "visual_action": "the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -276,14 +295,19 @@
       "camera_intent": "static intimate",
       "visual_action": "Sefa steps away from the offered protection",
       "dialogue": "A bench bought with a lie isn't mine.",
-      "sound_design": "music drops before decision",
+      "sound_design": "public chairs scrape, fabric tears, accusation echoes, object impact, witness breath, and then the room drops into thin close silence; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked blue measuring cup",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist refuses ownership built on erasing truth"
     },
@@ -297,6 +321,7 @@
       "visual_action": "defend truth without exposing or endangering the vulnerable ally",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -318,6 +343,7 @@
       "visual_action": "defend truth without exposing or endangering the vulnerable ally; alternate coverage: gesture/consequence-facing coverage of the same decision",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -340,6 +366,7 @@
       "visual_action": "the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -361,6 +388,7 @@
       "visual_action": "the protagonist is publicly accused/arrested/excluded using planted or manipulated evidence; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -384,6 +412,7 @@
       "visual_action": "visible consequence of defend truth without exposing or endangering the vulnerable ally",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -403,6 +432,7 @@
       "visual_action": "visible consequence of defend truth without exposing or endangering the vulnerable ally; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -422,6 +452,7 @@
       "visual_action": "visible consequence of defend truth without exposing or endangering the vulnerable ally; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -440,6 +471,7 @@
       "visual_action": "cracked blue measuring cup slides into public view while she shields the vulnerable witness instead of protecting her own image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -461,6 +493,7 @@
       "visual_action": "cracked blue measuring cup slides into public view while she shields the vulnerable witness instead of protecting her own image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -482,6 +515,7 @@
       "visual_action": "cracked blue measuring cup slides into public view while she shields the vulnerable witness instead of protecting her own image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -503,6 +537,7 @@
       "visual_action": "Public shame is an attack on identity before it is an attack on facts.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -525,7 +560,8 @@
       "camera_intent": "slow pull-back",
       "visual_action": "cracked blue measuring cup slides into public view while she shields the vulnerable witness instead of protecting her own image",
       "dialogue": "The alloy ratio in the measuring cup doesn't fit her hands or her hours.",
-      "sound_design": "cracked blue measuring cup contact, material resonance, and restrained breath unresolved",
+      "sound_design": "public chairs scrape, fabric tears, accusation echoes, object impact, witness breath, and then the room drops into thin close silence; object resonance, public silence, or communal movement carries the reversal; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -536,7 +572,8 @@
         "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: proof escapes narrative control when timing and bodily capability no longer align"
     }

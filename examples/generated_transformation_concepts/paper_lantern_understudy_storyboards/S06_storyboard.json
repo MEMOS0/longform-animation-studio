@@ -13,6 +13,7 @@
       "visual_action": "the authority holds a consent form or entry list while machinery runs behind them",
       "dialogue": "",
       "sound_design": "stop institutional noise around the returned pen/form so consent is audible",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -33,6 +34,7 @@
       "visual_action": "the authority holds a consent form or entry list while machinery runs behind them; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -53,6 +55,7 @@
       "visual_action": "the authority holds a consent form or entry list while machinery runs behind them; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -73,6 +76,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -95,6 +99,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -117,6 +122,7 @@
       "visual_action": "agency violation, protective intimacy, and danger setpiece",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -135,6 +141,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -159,6 +166,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -182,7 +190,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "the authority offers the opportunity as if refusal is ingratitude",
       "dialogue": "We already arranged it. This is your chance.",
-      "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "sound_design": "pen click, consent-form paper, machinery pause, institutional hum, and threshold silence make consent audible; dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -206,6 +215,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -225,6 +235,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -245,6 +256,7 @@
       "visual_action": "proof, objects, bodies, and material traces spread across horizontal surfaces rather than heroic elevation",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -266,6 +278,7 @@
       "visual_action": "proof, objects, bodies, and material traces spread across horizontal surfaces rather than heroic elevation; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -287,6 +300,7 @@
       "visual_action": "Even helpful allies violate personhood when they arrange visibility without consent.",
       "dialogue": "",
       "sound_design": "machinery and institutional momentum pause around the consent question",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -306,6 +320,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -327,6 +342,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -347,12 +363,15 @@
       "camera_intent": "static intimate",
       "visual_action": "Mina stops at the threshold until the choice is returned",
       "dialogue": "You decided for me. Then ask me now. Really ask.",
-      "sound_design": "music drops before decision",
+      "sound_design": "pen click, consent-form paper, machinery pause, institutional hum, and threshold silence make consent audible; dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked brass backstage key",
+        "proof_object_surface_state_continuity",
         "sound_motif_and_room_tone_continuity",
         "lighting_color_arc_continuity",
         "spatial_status_power_position_continuity"
@@ -369,6 +388,7 @@
       "visual_action": "continue only after reclaiming consent and boundaries rather than accepting arranged visibility",
       "dialogue": "",
       "sound_design": "music drops before decision",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -388,6 +408,7 @@
       "visual_action": "continue only after reclaiming consent and boundaries rather than accepting arranged visibility; alternate coverage: gesture/consequence-facing coverage of the same decision",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -410,6 +431,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -431,6 +453,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -454,6 +477,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -477,6 +501,7 @@
       "visual_action": "the director and Mina's aunt agree to cast her before asking whether she consents; the objection is real even though the opportunity is attractive; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -500,6 +525,7 @@
       "visual_action": "visible consequence of continue only after reclaiming consent and boundaries rather than accepting arranged visibility",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -519,6 +545,7 @@
       "visual_action": "visible consequence of continue only after reclaiming consent and boundaries rather than accepting arranged visibility; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -537,6 +564,7 @@
       "visual_action": "visible consequence of continue only after reclaiming consent and boundaries rather than accepting arranged visibility; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -555,6 +583,7 @@
       "visual_action": "the protagonist takes the form back, closes the pen in her hand, and waits until they ask; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -575,6 +604,7 @@
       "visual_action": "the protagonist takes the form back, closes the pen in her hand, and waits until they ask; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -595,6 +625,7 @@
       "visual_action": "the protagonist takes the form back, closes the pen in her hand, and waits until they ask; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -615,6 +646,7 @@
       "visual_action": "Even helpful allies violate personhood when they arrange visibility without consent.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -640,6 +672,7 @@
       "visual_action": "Even helpful allies violate personhood when they arrange visibility without consent.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -665,6 +698,7 @@
       "visual_action": "the protagonist takes the form back, closes the pen in her hand, and waits until they ask",
       "dialogue": "Stop deciding for me.",
       "sound_design": "pen click, consent-form paper, machinery pause, and threshold silence unresolved",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",

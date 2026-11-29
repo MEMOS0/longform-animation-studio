@@ -83,7 +83,10 @@ def shot_prompt(shot: dict[str, Any], scene_id: str) -> dict[str, Any]:
     size = shot.get("shot_size", "")
     lane = shot.get("generation_lane", "mid")
     dependencies = list(shot.get("continuity_dependencies", []))
+    lighting = str(shot.get("lighting_color_direction") or "")
     visual_prompt = f"{STYLE_ANCHOR}. {size}; {camera}; {visual}. Emotional action must remain readable before spectacle."
+    if lighting:
+        visual_prompt += " Lighting/color direction: " + lighting + "."
     return {
         "shot_id": shot.get("shot_id"),
         "scene_id": scene_id,
@@ -95,6 +98,7 @@ def shot_prompt(shot: dict[str, Any], scene_id: str) -> dict[str, Any]:
         "camera_intent": camera,
         "dialogue": shot.get("dialogue", ""),
         "audio_direction": shot.get("sound_design", ""),
+        "lighting_color_direction": shot.get("lighting_color_direction", ""),
         "director_note": shot.get("director_note", ""),
         "continuity_dependencies": dependencies,
         "required_reference_assets": infer_assets(dependencies),

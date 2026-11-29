@@ -13,6 +13,7 @@
       "visual_action": "the caregiver hides a bright garment while the protagonist stands before a mirror",
       "dialogue": "",
       "sound_design": "let the mirror/garment room drop to breath before the protagonist names the hiding system",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -33,6 +34,7 @@
       "visual_action": "the caregiver hides a bright garment while the protagonist stands before a mirror; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -54,6 +56,7 @@
       "visual_action": "the caregiver hides a bright garment while the protagonist stands before a mirror; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -75,6 +78,7 @@
       "visual_action": "her jaw tightens while her hands continue the practical task instead of pleading for permission",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -94,6 +98,7 @@
       "visual_action": "her jaw tightens while her hands continue the practical task instead of pleading for permission; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -114,6 +119,7 @@
       "visual_action": "false rescue, social annihilation, and family accountability",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -132,6 +138,7 @@
       "visual_action": "her jaw tightens while her hands continue the practical task instead of pleading for permission; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -154,6 +161,7 @@
       "visual_action": "her jaw tightens while her hands continue the practical task instead of pleading for permission; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -175,7 +183,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "the caregiver cannot meet the mirror or the protagonist's eyes",
       "dialogue": "I only wanted them not to hurt you.",
-      "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "sound_design": "mirror-room tone, garment zipper/cloth, held breath, and distant family noise make hiding acoustically exact; dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -200,6 +209,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -219,6 +229,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -239,6 +250,7 @@
       "visual_action": "horizontal labor, care, shelter, or threshold surfaces answer the opening hierarchy with shared practical ground",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -258,6 +270,7 @@
       "visual_action": "horizontal labor, care, shelter, or threshold surfaces answer the opening hierarchy with shared practical ground; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -277,6 +290,7 @@
       "visual_action": "Love distorted by fear can become the wound it tries to prevent.",
       "dialogue": "",
       "sound_design": "mirror-room music withdraws so hiding, fear, and the first act of naming remain exact",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -297,6 +311,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -318,6 +333,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -338,7 +354,8 @@
       "camera_intent": "static intimate",
       "visual_action": "Mina places the hidden garment/object down instead of obeying it",
       "dialogue": "You taught me hiding was love.",
-      "sound_design": "music drops before decision",
+      "sound_design": "mirror-room tone, garment zipper/cloth, held breath, and distant family noise make hiding acoustically exact; dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -347,7 +364,8 @@
         "meaning_carrier:cracked brass backstage key",
         "proof_object_surface_state_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: naming the system is the first act of authorship"
     },
@@ -361,6 +379,7 @@
       "visual_action": "stop performing for the crowd and tell the family what the protection strategy has cost",
       "dialogue": "",
       "sound_design": "music drops before decision",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -384,6 +403,7 @@
       "visual_action": "stop performing for the crowd and tell the family what the protection strategy has cost; alternate coverage: gesture/consequence-facing coverage of the same decision",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -407,6 +427,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -426,6 +447,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -447,6 +469,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -468,6 +491,7 @@
       "visual_action": "kindness is publicly reinterpreted as nothing or turned against the protagonist, confirming that being seen means being misjudged; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -489,6 +513,7 @@
       "visual_action": "visible consequence of stop performing for the crowd and tell the family what the protection strategy has cost",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -511,6 +536,7 @@
       "visual_action": "visible consequence of stop performing for the crowd and tell the family what the protection strategy has cost; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -532,6 +558,7 @@
       "visual_action": "visible consequence of stop performing for the crowd and tell the family what the protection strategy has cost; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -553,6 +580,7 @@
       "visual_action": "the protagonist opens the garment bag and lays it aside instead of wearing the imposed image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -573,6 +601,7 @@
       "visual_action": "the protagonist opens the garment bag and lays it aside instead of wearing the imposed image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -593,6 +622,7 @@
       "visual_action": "the protagonist opens the garment bag and lays it aside instead of wearing the imposed image; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -613,6 +643,7 @@
       "visual_action": "Love distorted by fear can become the wound it tries to prevent.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -638,6 +669,7 @@
       "visual_action": "Love distorted by fear can become the wound it tries to prevent.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "dialogue remains close and sparse; phones, mirrors, thresholds, water/stage machinery, breath, and object texture carry the gaze psychology beneath it",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -663,6 +695,7 @@
       "visual_action": "the protagonist opens the garment bag and lays it aside instead of wearing the imposed image",
       "dialogue": "",
       "sound_design": "mirror glass, garment zipper/cloth, held breath, and room tone unresolved",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",

@@ -13,6 +13,7 @@
       "visual_action": "freed survivors emerge through the opened threshold into environmental air",
       "dialogue": "",
       "sound_design": "the ending resolves because contact and return are visible, not because score declares triumph",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -32,6 +33,7 @@
       "visual_action": "freed survivors emerge through the opened threshold into environmental air; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -53,6 +55,7 @@
       "visual_action": "reciprocal rescue, recognition, and chosen survival closure",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -71,6 +74,7 @@
       "visual_action": "her face unguards into tired recognition as bodies, work, or movement become chosen rather than forced",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -93,6 +97,7 @@
       "visual_action": "captives are freed, a dust-blue giant moth whose wings react to light receives contact or freedom rather than ownership, and the wrecked train transformed from crash site into a lighted rescue shelter; the freed moth carries its young back into the high cave dark while the survivors follow the train light out",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -113,6 +118,7 @@
       "visual_action": "vertical hierarchy resolves into shared ground, open thresholds, free movement, or communal work rather than triumphant elevation",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -132,6 +138,7 @@
       "visual_action": "captives are freed, a dust-blue giant moth whose wings react to light receives contact or freedom rather than ownership, and the wrecked train transformed from crash site into a lighted rescue shelter; the freed moth carries its young back into the high cave dark while the survivors follow the train light out; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -153,12 +160,15 @@
       "camera_intent": "static intimate",
       "visual_action": "Ilsa opens the final path instead of claiming the creature ally",
       "dialogue": "They saved us. We take everyone home.",
-      "sound_design": "music drops before decision",
+      "sound_design": "falling machine noise, open environmental air, creature contact, freed movement, and communal breath resolve the sparse exchange; dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked red brake-light lens",
+        "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
         "lighting_color_arc_continuity"
@@ -175,6 +185,7 @@
       "visual_action": "captives are freed, a dust-blue giant moth whose wings react to light receives contact or freedom rather than ownership, and the wrecked train transformed from crash site into a lighted rescue shelter; the freed moth carries its young back into the high cave dark while the survivors follow the train light out",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -197,6 +208,7 @@
       "visual_action": "captives are freed, a dust-blue giant moth whose wings react to light receives contact or freedom rather than ownership, and the wrecked train transformed from crash site into a lighted rescue shelter; the freed moth carries its young back into the high cave dark while the survivors follow the train light out; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -220,6 +232,7 @@
       "visual_action": "visible consequence of accept help, apology, and shared survival without turning the creature ally into a possession",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -239,6 +252,7 @@
       "visual_action": "a dust-blue giant moth whose wings react to light leaves or chooses contact freely while cracked red brake-light lens remains visible in the transformed rescue shelter; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -260,6 +274,7 @@
       "visual_action": "Survival becomes belonging only when recognition and reciprocal rescue land.",
       "dialogue": "",
       "sound_design": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -284,6 +299,7 @@
       "visual_action": "a dust-blue giant moth whose wings react to light leaves or chooses contact freely while cracked red brake-light lens remains visible in the transformed rescue shelter",
       "dialogue": "I was wrong about them.",
       "sound_design": "cracked red brake-light lens clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm unresolved",
+      "lighting_color_direction": "key light: the opening hostile public light returns but is reorganized by shared action and open access; color temperature: the original cold/public palette transformed by warm communal, free, or environmental light; contrast: horizontal shared contrast replaces vertical spectacle; visibility motivation: restoration, return, consent, or communal consequence; final light change: the opening shadow/glare becomes shared visibility rather than erasing the cost",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",

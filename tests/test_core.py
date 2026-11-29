@@ -9285,3 +9285,34 @@ def test_screenplay_prose_integrity_flags_template_sound_and_action():
     evaluation = evaluate_screenplay_prose_integrity({"title_candidates": ["Test"], "premise_id": "test"}, scenes)
     assert evaluation["score_0_to_1"] < 0.75
     assert evaluation["warnings"]
+
+
+def test_visual_sound_export_consistency_generated_seed_chain_passes(tmp_path):
+    from studio.visual_sound_export_consistency import evaluate_visual_sound_export_consistency
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes, write_scenes
+    from studio.storyboard_seed import build_seed_board
+    from studio.storyboard_production import shot_prompt
+    for contract in ["social_test_melodrama", "compressed_creature_survival"]:
+        premise = generate_premises(contract, count=1)[0]
+        scenes = generate_scenes(premise, generate_architecture(premise))
+        boards = {scene["scene_id"]: {"data": build_seed_board(scene)} for scene in scenes}
+        prompts = {}
+        for scene in scenes:
+            for shot in boards[scene["scene_id"]]["data"]["shots"]:
+                row = shot_prompt(shot, scene["scene_id"])
+                prompts[row["shot_id"]] = row
+        evaluation = evaluate_visual_sound_export_consistency(scenes, boards, prompts)
+        assert evaluation["score_0_to_1"] >= 0.95
+        assert evaluation["warnings"] == []
+
+
+def test_visual_sound_export_consistency_flags_dropped_lighting_and_audio():
+    from studio.visual_sound_export_consistency import evaluate_visual_sound_export_consistency
+    scene = {"scene_id": "S01", "visual_action": {"lighting_color_design": {"key_light": "cold"}}, "dialogue_design": {"spoken_exchange": [{"line": "No.", "room_sound": "metal click"}]}}
+    boards = {"S01": {"data": {"shots": [{"shot_id": "x", "dialogue": "No.", "sound_design": "dialogue first"}]}}}
+    prompts = {"x": {"shot_id": "x", "audio_direction": "other", "lighting_color_direction": ""}}
+    evaluation = evaluate_visual_sound_export_consistency([scene], boards, prompts)
+    assert evaluation["score_0_to_1"] < 0.8
+    assert evaluation["warnings"]

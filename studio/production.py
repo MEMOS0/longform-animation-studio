@@ -27,6 +27,7 @@ from .edit_hook_causality_integrity import evaluate_edit_hook_causality
 from .storyboard_continuity_dependency_integrity import evaluate_storyboard_continuity_dependencies
 from .board_prompt_dependency_integrity import evaluate_board_prompt_dependency_integrity, load_prompt_shots
 from .screenplay_prose_integrity import evaluate_screenplay_prose_integrity
+from .visual_sound_export_consistency import evaluate_visual_sound_export_consistency
 from .character_psychology_integrity import evaluate_character_psychology_integrity
 from .emotional_retention_loops_integrity import evaluate_emotional_retention_loops
 from .dialogue_power_turn_integrity import evaluate_dialogue_power_turns
@@ -424,6 +425,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "storyboard_pacing": evaluate_storyboard_pacing(scenes, boards),
         "storyboard_continuity_dependencies": evaluate_storyboard_continuity_dependencies(boards),
         "board_prompt_dependency_integrity": evaluate_board_prompt_dependency_integrity(boards, prompt_shots),
+        "visual_sound_export_consistency": evaluate_visual_sound_export_consistency(scenes, boards, prompt_shots),
         "dialogue_craft": evaluate_scenes_dialogue(scenes),
         "agency_intelligence": evaluate_agency(premise, scenes),
         "sound_design_quality": evaluate_sound_design(scenes),

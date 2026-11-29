@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 143,
+  "validator_count": 144,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -1113,6 +1113,14 @@
       "domain": "general",
       "docstring": "Cross-scene visual causality and continuity integrity.",
       "craft_rule": "Visual continuity is causal direction: each scene must enter and exit through consequential images, carry object/space/body/proof continuity across boundaries, vary power geography, make reactions visible, and transform the opening world in the ending rather than merely labeling a power shift."
+    },
+    {
+      "key": "visual_sound_export_consistency",
+      "function": "evaluate_visual_sound_export_consistency",
+      "module": "studio/visual_sound_export_consistency.py",
+      "domain": "general",
+      "docstring": "Scene/storyboard/prompt visual-sound consistency validation.",
+      "craft_rule": "Visual/sound direction must survive the chain from scene packet to storyboard to production prompt: lighting/color direction cannot be dropped, dialogue shots need scene-specific room acoustics, and exported audio must match the board exactly."
     },
     {
       "key": "wordless_creature_survival_legibility",

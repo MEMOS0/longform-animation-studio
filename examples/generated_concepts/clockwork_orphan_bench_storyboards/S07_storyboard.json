@@ -13,6 +13,7 @@
       "visual_action": "preparation for the same-audience confrontation, with the original space reset as a trap for truth",
       "dialogue": "",
       "sound_design": "near-silent resolve and restrained breathing rather than triumphant music",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -33,6 +34,7 @@
       "visual_action": "preparation for the same-audience confrontation, with the original space reset as a trap for truth; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -54,6 +56,7 @@
       "visual_action": "tears reach her eyes without collapse; she keeps the object visible and waits for others to choose",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -75,6 +78,7 @@
       "visual_action": "tears reach her eyes without collapse; she keeps the object visible and waits for others to choose; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -97,6 +101,7 @@
       "visual_action": "proof chain completion and relational repair before public victory",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -117,6 +122,7 @@
       "visual_action": "tears reach her eyes without collapse; she keeps the object visible and waits for others to choose; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -140,7 +146,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "status betrothed offers status restoration before restitution",
       "dialogue": "I can reinstate you. Isn't that what you came for?",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "sound_design": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -148,6 +155,8 @@
         "face_microexpression_performance_continuity",
         "meaning_carrier:flat brass tuning key",
         "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
+        "sound_motif_and_room_tone_continuity",
         "lighting_color_arc_continuity",
         "spatial_status_power_position_continuity"
       ],
@@ -163,6 +172,7 @@
       "visual_action": "the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -183,6 +193,7 @@
       "visual_action": "the original audience geometry returns, but the protagonist controls placement, distance, and timing",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -202,6 +213,7 @@
       "visual_action": "the original audience geometry returns, but the protagonist controls placement, distance, and timing; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -220,14 +232,19 @@
       "camera_intent": "slow lateral drift",
       "visual_action": "a night cook refuses to let restoration replace accountability",
       "dialogue": "A title is easier than admitting who broke it.",
-      "sound_design": "a restrained care motif may answer earlier kindness but must not become triumph before restitution",
+      "sound_design": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; breath, object contact, work rhythm, and nearby movement replace public certainty; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:flat brass tuning key",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: repair must name what was broken before status can mean anything"
     },
@@ -241,6 +258,7 @@
       "visual_action": "the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -262,14 +280,19 @@
       "camera_intent": "static intimate",
       "visual_action": "Mina keeps the demand material and specific",
       "dialogue": "Return the name you erased first.",
-      "sound_design": "music drops before decision",
+      "sound_design": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:flat brass tuning key",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist demands restitution in concrete form rather than revenge"
     },
@@ -283,6 +306,7 @@
       "visual_action": "after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -304,6 +328,7 @@
       "visual_action": "the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -326,6 +351,7 @@
       "visual_action": "the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -349,6 +375,7 @@
       "visual_action": "the final witness/object/timeline locks into place; the protagonist claims the right to present the proof personally; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -372,6 +399,7 @@
       "visual_action": "visible consequence of after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -393,6 +421,7 @@
       "visual_action": "visible consequence of after the accusation, authority figures must trust her account, return control of the proof, and accept her conditions rather than buying forgiveness; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -413,6 +442,7 @@
       "visual_action": "she places flat brass tuning key openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -434,6 +464,7 @@
       "visual_action": "she places flat brass tuning key openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -455,6 +486,7 @@
       "visual_action": "she places flat brass tuning key openly before the same audience and steps back rather than claiming ownership of the truth; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -476,6 +508,7 @@
       "visual_action": "Forgiveness is not owed before conduct changes.",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -498,7 +531,8 @@
       "camera_intent": "slow pull-back",
       "visual_action": "she places flat brass tuning key openly before the same audience and steps back rather than claiming ownership of the truth",
       "dialogue": "I heard what was said when the doors were closed.",
-      "sound_design": "flat brass tuning key contact, material resonance, and restrained breath unresolved",
+      "sound_design": "near-silent table placement, careful breath, chair movement, object resonance, and witnesses choosing distance prepare public restitution; object resonance, public silence, or communal movement carries the reversal; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: controlled low-key light strips away spectacle while keeping hands, object, breath, and witness readable; color temperature: restrained near-monochrome with one recurring warm/cold motif color; contrast: quiet narrowed contrast; visibility motivation: reconsolidation and irreversible choice; final light change: the decisive object/proof/relationship remains visible without triumph lighting",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",

@@ -176,6 +176,10 @@ def build_seed_board(scene: dict[str, Any], continuity_dependencies: list[str] |
             "sparse motif": sound.get("music_function", "sparse motif"),
             "motif unresolved": str(sound.get("motif", "motif")) + " unresolved",
         }.get(sound_key, sound_key)
+        if exchange_turn and exchange_turn.get("room_sound"):
+            sound_text = str(exchange_turn["room_sound"]) + "; " + str(sound.get("dialogue_priority", "dialogue first"))
+        lighting = (scene.get("visual_action") or {}).get("lighting_color_design") or {}
+        lighting_text = "; ".join(f"{key.replace('_', ' ')}: {value}" for key, value in lighting.items() if value)
         shots.append({
             "shot_id": f"{scene.get('scene_id', 'SXX')}_DS{i:03d}",
             "timecode": f"{cursor:.2f}-{shot_end:.2f}",
@@ -186,6 +190,7 @@ def build_seed_board(scene: dict[str, Any], continuity_dependencies: list[str] |
             "visual_action": visual_action,
             "dialogue": dialogue,
             "sound_design": sound_text,
+            "lighting_color_direction": lighting_text,
             "generation_lane": lane,
             "continuity_dependencies": continuity_dependencies or infer_continuity_dependencies(scene, size, visual_action, dialogue, str(sound_text)),
             "director_note": "director seed generated from exact scene fields; refine staging before production: " + note + (("; subtext: " + str(exchange_turn.get("subtext"))) if exchange_turn and exchange_turn.get("subtext") and not repeated_dialogue_beat else ""),

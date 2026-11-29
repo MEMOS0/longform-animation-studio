@@ -1171,3 +1171,7 @@ Use `board_prompt_dependency_integrity` before any paid generation planning. Pro
 ## Screenplay Prose Rule
 
 Use `screenplay_prose_integrity` before treating a generated screenplay as a working draft. Reject repeated action prose, repeated acoustic lines, identical scene rhythm, template parentheticals, or metadata-only pages. Sparse visual-first scenes may stay sparse, but every designed spoken turn must render as readable action/speaker/line prose.
+
+## Visual/Sound Export Consistency Rule
+
+Use `visual_sound_export_consistency` before prompt export. Lighting/color direction must survive scene→storyboard→prompt, dialogue shots need scene-specific room acoustics, and prompt audio must match the board exactly. Dropped lighting or generic dialogue sound is a production failure.

@@ -13,6 +13,7 @@
       "visual_action": "a flour miller carries food into the shelter while the protagonist refuses payment for pain",
       "dialogue": "",
       "sound_design": "fire crackle, coal shift, oven-door metal, warm bakery labor replace crowd noise as care becomes labor",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -32,6 +33,7 @@
       "visual_action": "a flour miller carries food into the shelter while the protagonist refuses payment for pain; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -52,6 +54,7 @@
       "visual_action": "her jaw tightens while her hands continue the practical task instead of pleading for permission",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -71,6 +74,7 @@
       "visual_action": "care network, work identity, and dignity economy",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -89,6 +93,7 @@
       "visual_action": "her jaw tightens while her hands continue the practical task instead of pleading for permission; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -110,7 +115,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "shelter is offered as labor rather than charity",
       "dialogue": "This roof feeds workers. Miracles don't pay for bread.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "sound_design": "breath, cloth, footsteps, food/labor texture, and nearby danger crowd the vulnerable body; shelter labor, food, and roof timbre; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -133,6 +139,7 @@
       "visual_action": "a flour miller and night watchman offers food, shelter, and patient labor before understanding what the creature is worth",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -153,6 +160,7 @@
       "visual_action": "horizontal labor, care, shelter, or threshold surfaces answer the opening hierarchy with shared practical ground",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -171,17 +179,17 @@
       "camera_intent": "slow lateral drift",
       "visual_action": "the caregiver names the safe boundary before help becomes control",
       "dialogue": "Price her pain, and you eat somewhere else.",
-      "sound_design": "music may form a small rhythmic motif only after work/shelter becomes chosen rather than charitable",
+      "sound_design": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; shelter labor, food, and roof timbre; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
-        "meaning_carrier:blackened brass oven key",
-        "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the witness is warning that charity becomes exploitation the moment suffering gets priced"
     },
@@ -195,6 +203,7 @@
       "visual_action": "a flour miller and night watchman offers food, shelter, and patient labor before understanding what the creature is worth; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -216,14 +225,19 @@
       "camera_intent": "static intimate",
       "visual_action": "the protagonist accepts work while refusing monetized suffering",
       "dialogue": "Then I'll work the mill. Her pain isn't rent.",
-      "sound_design": "music drops before decision",
+      "sound_design": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; shelter labor, food, and roof timbre; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:blackened brass oven key",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: accepting work preserves dignity while refusing to convert pain into currency"
     },
@@ -237,6 +251,7 @@
       "visual_action": "accept honest help without turning the creature into payment",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -259,6 +274,7 @@
       "visual_action": "a flour miller and night watchman offers food, shelter, and patient labor before understanding what the creature is worth",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -279,6 +295,7 @@
       "visual_action": "a flour miller and night watchman offers food, shelter, and patient labor before understanding what the creature is worth; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -300,6 +317,7 @@
       "visual_action": "visible consequence of accept honest help without turning the creature into payment",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -320,6 +338,7 @@
       "visual_action": "visible consequence of accept honest help without turning the creature into payment; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -339,6 +358,7 @@
       "visual_action": "the protagonist places the blackened brass oven key beside the emberseed bird child instead of selling access to it; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -360,6 +380,7 @@
       "visual_action": "the protagonist places the blackened brass oven key beside the emberseed bird child instead of selling access to it; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -381,6 +402,7 @@
       "visual_action": "Help becomes dignity when it creates work rather than dependence.",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -405,7 +427,8 @@
       "camera_intent": "slow pull-back",
       "visual_action": "the protagonist places the blackened brass oven key beside the emberseed bird child instead of selling access to it",
       "dialogue": "The blackened brass oven key opens the oven seam. It doesn't make her yours.",
-      "sound_design": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance unresolved",
+      "sound_design": "object resonance, creature response, and negative space carry the reversal; shelter labor, food, and roof timbre; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: lower practical/work light moves closer to hand, body, shelter, or care labor; color temperature: cold edges warmed only by chosen labor or protection; contrast: softening horizontal contrast; visibility motivation: work and care must remain practically visible; final light change: object/body contact becomes easier to read without romanticizing scarcity",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -416,7 +439,8 @@
         "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the object is a means of passage, not a claim of ownership"
     }

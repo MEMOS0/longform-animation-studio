@@ -13,6 +13,7 @@
       "visual_action": "the nest/cave interior opens as a living map of victims, webs, shells, cages, tunnels, or root-like structures",
       "dialogue": "",
       "sound_design": "the protagonist's realization lands in near silence before the rescue decision",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -32,6 +33,7 @@
       "visual_action": "the nest/cave interior opens as a living map of victims, webs, shells, cages, tunnels, or root-like structures; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -52,6 +54,7 @@
       "visual_action": "hostage discovery and escape-to-rescue conversion",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -70,6 +73,7 @@
       "visual_action": "her face freezes under accusation or threat, then turns toward the person or creature she can still protect",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -92,6 +96,7 @@
       "visual_action": "the protagonist finds survivors, victims, or a dust-blue giant moth whose wings react to light trapped inside the predator's web/nest/territory",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -112,6 +117,7 @@
       "visual_action": "crowd, creature, family, or institutional geometry closes around the accused/protective body while proof remains visible at ground level",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -134,6 +140,7 @@
       "visual_action": "the protagonist finds survivors, victims, or a dust-blue giant moth whose wings react to light trapped inside the predator's web/nest/territory; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -155,12 +162,16 @@
       "camera_intent": "static intimate",
       "visual_action": "Ilsa counts the trapped bodies and turns back toward the nest entrance",
       "dialogue": "They're alive. We save them.",
-      "sound_design": "music drops before decision",
+      "sound_design": "muffled bodies, web/cave resonance, distant predator rhythm, and the protagonist's stopped breath carry recognition; dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:cracked red brake-light lens",
+        "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
         "lighting_color_arc_continuity"
       ],
@@ -176,6 +187,7 @@
       "visual_action": "the protagonist finds survivors, victims, or a dust-blue giant moth whose wings react to light trapped inside the predator's web/nest/territory",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -196,6 +208,7 @@
       "visual_action": "the protagonist finds survivors, victims, or a dust-blue giant moth whose wings react to light trapped inside the predator's web/nest/territory; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -217,6 +230,7 @@
       "visual_action": "visible consequence of escape alone or turn back toward the predator center with a rescue obligation",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -235,6 +249,7 @@
       "visual_action": "Ilsa sees survivors and a dust-blue giant moth whose wings react to light alive but trapped, then withdraws before the predator cycle returns; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -256,6 +271,7 @@
       "visual_action": "Escape without rescue would repeat the original guilt wound.",
       "dialogue": "",
       "sound_design": "dialogue is sparse and practical; breath, creature texture, machinery, weather, footsteps, and animal vocalization carry most narrative information",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -281,6 +297,7 @@
       "visual_action": "Ilsa sees survivors and a dust-blue giant moth whose wings react to light alive but trapped, then withdraws before the predator cycle returns",
       "dialogue": "",
       "sound_design": "cracked red brake-light lens clicks/scrapes, predator texture, small animal vocalization, and mechanical air/light rhythm unresolved",
+      "lighting_color_direction": "key light: harsh public/exposure light flattens the accused or protective body; color temperature: overbright public color against shadowed witness or vulnerable anchor; contrast: maximum public contrast; visibility motivation: humiliation, attack, accusation, or exposure; final light change: the decisive proof/object/vulnerable body stays visible at low or marginalized level",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",

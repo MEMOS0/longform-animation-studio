@@ -13,6 +13,7 @@
       "visual_action": "the protagonist lifts the blackened brass oven key over the work surface and reads pressure, timing, and witness geometry",
       "dialogue": "",
       "sound_design": "paper, pressure ticks, measurement scratches, witness whispers, and repeated object handling build the proof chain",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -34,6 +35,7 @@
       "visual_action": "the protagonist lifts the blackened brass oven key over the work surface and reads pressure, timing, and witness geometry; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -55,6 +57,7 @@
       "visual_action": "the protagonist lifts the blackened brass oven key over the work surface and reads pressure, timing, and witness geometry; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -76,6 +79,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -98,6 +102,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -120,6 +125,7 @@
       "visual_action": "agency reconstruction and first proof chain movement",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -140,6 +146,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -164,6 +171,7 @@
       "visual_action": "her eyes move between object, record, witness, and space as separate facts become one proof chain; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -187,7 +195,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "help threatens to become takeover",
       "dialogue": "Give me the proof. I run faster than you.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "sound_design": "breath, cloth, footsteps, food/labor texture, and nearby danger crowd the vulnerable body; paper, measurement ticks, and relay footsteps; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -212,6 +221,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -232,6 +242,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -253,6 +264,7 @@
       "visual_action": "proof, objects, bodies, and material traces spread across horizontal surfaces rather than heroic elevation",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -274,6 +286,7 @@
       "visual_action": "proof, objects, bodies, and material traces spread across horizontal surfaces rather than heroic elevation; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -294,7 +307,8 @@
       "camera_intent": "slow lateral drift",
       "visual_action": "the witness makes the cost of surrendering authorship concrete",
       "dialogue": "Fast hands can bury proof as easily as carry it.",
-      "sound_design": "let investigation rhythm replace battle music; each proof layer should have a distinct tactile sound",
+      "sound_design": "breath, cloth, small movement, and nearby labor noise replace the crowd's certainty; paper, measurement ticks, and relay footsteps; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -305,7 +319,8 @@
         "body_cost_damage_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the witness understands that whoever controls the proof can also erase it"
     },
@@ -319,6 +334,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -341,6 +357,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -362,7 +379,8 @@
       "camera_intent": "static intimate",
       "visual_action": "the protagonist accepts help while keeping control of the proof",
       "dialogue": "Then run beside me. Don't take it from my hands.",
-      "sound_design": "music drops before decision",
+      "sound_design": "contact, kneeling, object touch, or withheld breath lands before music can resolve the choice; paper, measurement ticks, and relay footsteps; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -370,8 +388,10 @@
         "face_microexpression_performance_continuity",
         "meaning_carrier:blackened brass oven key",
         "proof_object_surface_state_continuity",
+        "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist accepts support while keeping moral agency and public accountability"
     },
@@ -385,6 +405,7 @@
       "visual_action": "accept only accountable help/advance while retaining control of the proof",
       "dialogue": "",
       "sound_design": "music drops before decision",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -406,6 +427,7 @@
       "visual_action": "accept only accountable help/advance while retaining control of the proof; alternate coverage: gesture/consequence-facing coverage of the same decision",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -428,6 +450,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -450,6 +473,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -473,6 +497,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -496,6 +521,7 @@
       "visual_action": "the protagonist reads heat traces, pressure marks, ledgers, and witness geometry instead of waiting for rescue; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -519,6 +545,7 @@
       "visual_action": "visible consequence of accept only accountable help/advance while retaining control of the proof",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -540,6 +567,7 @@
       "visual_action": "visible consequence of accept only accountable help/advance while retaining control of the proof; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -560,6 +588,7 @@
       "visual_action": "visible consequence of accept only accountable help/advance while retaining control of the proof; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -580,6 +609,7 @@
       "visual_action": "the care network carries matched proof pieces toward the public hearing; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -600,6 +630,7 @@
       "visual_action": "the care network carries matched proof pieces toward the public hearing; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -620,6 +651,7 @@
       "visual_action": "the care network carries matched proof pieces toward the public hearing; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -640,6 +672,7 @@
       "visual_action": "Agency means accepting help without surrendering authorship of the proof.",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -665,6 +698,7 @@
       "visual_action": "Agency means accepting help without surrendering authorship of the proof.; alternate coverage: alternate angle and detail coverage",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -689,7 +723,8 @@
       "camera_intent": "slow pull-back",
       "visual_action": "the care network carries matched proof pieces toward the public hearing",
       "dialogue": "Heat marks, kiln times, witnesses—line them up.",
-      "sound_design": "blackened brass key clicks, ember breath, wing-feather tremor, and oven stone resonance unresolved",
+      "sound_design": "object resonance, creature response, and negative space carry the reversal; paper, measurement ticks, and relay footsteps; close dialogue remains intelligible beneath crowd, labor, weather, or institutional texture; creature/child breath and contact sounds remain specific rather than generic cute noise",
+      "lighting_color_direction": "key light: forensic side light rakes across objects, records, terrain, mechanisms, or witnesses; color temperature: alternating cool evidence light and warmer care/craft practicals; contrast: layered investigative contrast; visibility motivation: proof assembly and causal linkage; final light change: independent proof elements align in one readable visual path",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -700,7 +735,8 @@
         "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: the proof chain must become procedural and physical so emotion cannot be dismissed as rumor"
     }

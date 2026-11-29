@@ -5,11 +5,12 @@
     "timecode": "0.00-18.61",
     "duration_seconds": 18.61,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; Ari is made to eat in the flooded service tunnel while officials dine in the dry observation car. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. wide establishing; slow push; Ari is made to eat in the flooded service tunnel while officials dine in the dry observation car. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "public laughter and clatter thin into close breath/contact silence at the moment of alliance",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: open on the scene image",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -49,11 +50,12 @@
     "timecode": "18.61-26.98",
     "duration_seconds": 8.37,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; Ari is made to eat in the flooded service tunnel while officials dine in the dry observation car; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. environment detail; insert drift; Ari is made to eat in the flooded service tunnel while officials dine in the dry observation car; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert drift",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: establish labor, class, weather, or institutional texture before explanation",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -98,11 +100,12 @@
     "timecode": "26.98-38.15",
     "duration_seconds": 11.17,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. intimate closeup; settle; her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "settle",
     "dialogue": "",
     "audio_direction": "breath/room tone",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: read emotion before exposition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -147,11 +150,12 @@
     "timecode": "38.15-52.88",
     "duration_seconds": 14.73,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; spatial humiliation, vulnerable alliance, and promise payoff. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. action wide; lateral track; spatial humiliation, vulnerable alliance, and promise payoff. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "lateral track",
     "dialogue": "",
     "audio_direction": "environmental action foley",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: objective as visible movement",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -186,11 +190,12 @@
     "timecode": "52.88-60.32",
     "duration_seconds": 7.44,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. witness reaction; reaction insert; her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces; alternate coverage: witness or micro-expression coverage rather than the same facial staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reaction insert",
     "dialogue": "",
     "audio_direction": "crowd/room response",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: let the room register pressure without dialogue",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -245,11 +250,12 @@
     "timecode": "60.32-77.69",
     "duration_seconds": 17.37,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; chief engineer uses the room arrangement to make exclusion feel procedural. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. power two-shot; slow tightening; chief engineer uses the room arrangement to make exclusion feel procedural. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow tightening",
     "dialogue": "Your floor is below. Guests eat above.",
-    "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "audio_direction": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: conflict through voices and positions; subtext: public exclusion depends on making status geography look like neutral procedure",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -304,11 +310,12 @@
     "timecode": "77.69-87.31",
     "duration_seconds": 9.61,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. pressure insert; macro; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "object/room texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: insert pressure detail",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -353,11 +360,12 @@
     "timecode": "87.31-99.40",
     "duration_seconds": 12.1,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; status height stays above the grease-pit floor, but the vulnerable figures remain larger in the moral foreground. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. vertical composition; high or low angle; status height stays above the grease-pit floor, but the vulnerable figures remain larger in the moral foreground. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "high or low angle",
     "dialogue": "",
     "audio_direction": "negative space",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: spatial power relationship",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -397,16 +405,19 @@
     "timecode": "99.40-115.69",
     "duration_seconds": 16.28,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; the mayor's mute nephew lifts a plate and crosses toward Ari. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. subtext two-shot; slow lateral drift; the mayor's mute nephew lifts a plate and crosses toward Ari. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow lateral drift",
     "dialogue": "[signals with the plate: down here]",
-    "audio_direction": "no heroic score yet; public laughter and room geometry must expose the status ritual before music comments",
+    "audio_direction": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; breath, object contact, work rhythm, and nearby movement replace public certainty; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: subtext not explanation; subtext: the child refuses the premise that dignity is allocated by height, wealth, or permission",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
       "sound_motif_and_room_tone_continuity",
       "lighting_color_arc_continuity",
       "spatial_status_power_position_continuity"
@@ -423,6 +434,14 @@
       {
         "dependency": "face_microexpression_performance_continuity",
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "sound_motif_and_room_tone_continuity",
@@ -451,11 +470,12 @@
     "timecode": "115.69-124.68",
     "duration_seconds": 8.99,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. objection detail; insert or handheld detail; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or handheld detail",
     "dialogue": "",
     "audio_direction": "breath/object texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: make the safe betrayal physically reasonable",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -505,19 +525,23 @@
     "timecode": "124.68-137.40",
     "duration_seconds": 12.72,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Ari tries to stop the child without rejecting the kindness. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision closeup; static intimate; Ari tries to stop the child without rejecting the kindness. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "static intimate",
     "dialogue": "Don't make yourself small because they're watching.",
-    "audio_direction": "music drops before decision",
+    "audio_direction": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist protects the child's dignity even while needing the protection herself",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
       "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
-      "lighting_color_arc_continuity"
+      "lighting_color_arc_continuity",
+      "spatial_status_power_position_continuity"
     ],
     "required_reference_assets": [
       {
@@ -533,6 +557,14 @@
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
       },
       {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
+      },
+      {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",
         "asset_prompt": "vulnerable child/creature/anchor reference sheet: scale, face/body language, fear/trust states, movement limits, caregiver-distance behavior, nonverbal reaction range"
       },
@@ -543,6 +575,10 @@
       {
         "dependency": "lighting_color_arc_continuity",
         "asset_prompt": "lighting/color continuity chart: key-light direction, palette, contrast, visibility motivation, midpoint exposure shift and ending transformation by scene"
+      },
+      {
+        "dependency": "spatial_status_power_position_continuity",
+        "asset_prompt": "spatial power continuity map: who occupies height/threshold/center/edge, audience geometry, sightlines, and how positions reverse across scenes"
       }
     ],
     "qa_checks": [
@@ -559,11 +595,12 @@
     "timecode": "137.40-145.77",
     "duration_seconds": 8.37,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the vulnerable ally or preserve dignity before protecting personal safety. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. decision gesture insert; macro; protect the vulnerable ally or preserve dignity before protecting personal safety. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro",
     "dialogue": "",
     "audio_direction": "contact/object sound",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: hands and objects carry agency",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -618,11 +655,12 @@
     "timecode": "145.77-166.55",
     "duration_seconds": 20.78,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; reframe; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "reframe",
     "dialogue": "",
     "audio_direction": "sound motif shifts",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: power turn in space",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -667,11 +705,12 @@
     "timecode": "166.55-175.55",
     "duration_seconds": 8.99,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. turn wide; witness/relationship reaction; the forced status ritual is interrupted when the mayor's mute nephew physically crosses the status boundary; a canteen cook hides Ari and trades food for lamp repairs before power intervenes physically crosses toward the humiliated protagonist; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "witness/relationship reaction",
     "dialogue": "",
     "audio_direction": "breath/room tone shift",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show who understands the power shift first",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -721,11 +760,12 @@
     "timecode": "175.55-189.81",
     "duration_seconds": 14.27,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the vulnerable ally or preserve dignity before protecting personal safety. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. consequence wide; backward track; visible consequence of protect the vulnerable ally or preserve dignity before protecting personal safety. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "backward track",
     "dialogue": "",
     "audio_direction": "consequence foley",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: cost becomes physical",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -770,11 +810,12 @@
     "timecode": "189.81-198.34",
     "duration_seconds": 8.53,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect the vulnerable ally or preserve dignity before protecting personal safety; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. cost detail; macro insert; visible consequence of protect the vulnerable ally or preserve dignity before protecting personal safety; alternate coverage: cost-detail coverage showing what materially changed. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro insert",
     "dialogue": "",
     "audio_direction": "material consequence texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: show what the choice damaged, opened, or spent",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -814,11 +855,12 @@
     "timecode": "198.34-207.34",
     "duration_seconds": 8.99,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; she closes a protective hand around hairline-cracked lantern lens while the audience above misreads labor as shame; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. proof insert; macro evidence detail; she closes a protective hand around hairline-cracked lantern lens while the audience above misreads labor as shame; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "macro evidence detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: proof/object detail before resolution",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -868,11 +910,12 @@
     "timecode": "207.34-216.33",
     "duration_seconds": 8.99,
     "generation_lane": "draft",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she closes a protective hand around hairline-cracked lantern lens while the audience above misreads labor as shame; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. sensory bridge; insert or detail; she closes a protective hand around hairline-cracked lantern lens while the audience above misreads labor as shame; alternate coverage: object-detail coverage before or after the wider relational-resolution framing. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "insert or detail",
     "dialogue": "",
     "audio_direction": "object/motif texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: sensory transition",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -922,11 +965,12 @@
     "timecode": "216.33-229.36",
     "duration_seconds": 13.03,
     "generation_lane": "mid",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Care is meaningful only when it crosses a social boundary at cost.. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. evidence reaction; slow push; Care is meaningful only when it crosses a social boundary at cost.. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow push",
     "dialogue": "",
     "audio_direction": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: confirmation by witness, object, opponent, or environment",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
@@ -991,17 +1035,20 @@
     "timecode": "229.36-252.00",
     "duration_seconds": 22.64,
     "generation_lane": "hero",
-    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she closes a protective hand around hairline-cracked lantern lens while the audience above misreads labor as shame. Emotional action must remain readable before spectacle.",
+    "visual_prompt": "original cinematic animated feature film, emotionally readable faces, consistent character design, natural volumetric light, detailed but uncluttered composition, no photoreal celebrity likeness. final image; slow pull-back; she closes a protective hand around hairline-cracked lantern lens while the audience above misreads labor as shame. Emotional action must remain readable before spectacle. Lighting/color direction: key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light.",
     "negative_prompt": "watermark, logo, subtitles, UI text, duplicated limbs, distorted hands, inconsistent face, random extra characters, muddy composition, copied copyrighted character design, empty spectacle",
     "camera_intent": "slow pull-back",
     "dialogue": "[points from shared bread to heart]",
-    "audio_direction": "hairline-cracked lantern lens contact, material resonance, and restrained breath unresolved",
+    "audio_direction": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; object resonance, public silence, or communal movement carries the reversal; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+    "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
     "director_note": "director seed generated from exact scene fields; refine staging before production: exit on changed power; subtext: kindness becomes evidence because it repeats behavior that predates public advantage",
     "continuity_dependencies": [
       "protagonist_identity_costume_body_state",
       "location_geography_power_map",
       "relationship_distance_and_eyeline_continuity",
       "face_microexpression_performance_continuity",
+      "meaning_carrier:hairline-cracked lantern lens",
+      "proof_object_surface_state_continuity",
       "vulnerable_anchor_identity_behavior_continuity",
       "sound_motif_and_room_tone_continuity",
       "lighting_color_arc_continuity",
@@ -1023,6 +1070,14 @@
       {
         "dependency": "face_microexpression_performance_continuity",
         "asset_prompt": "face/performance continuity sheet: micro-expression sequence, gaze direction, breath/jaw/hand tension, emotional state before and after each turn"
+      },
+      {
+        "dependency": "meaning_carrier:hairline-cracked lantern lens",
+        "asset_prompt": "hairline-cracked lantern lens continuity prop sheet: materials, scale, wear/damage states, activation or proof-readable details, hand-size reference, clean neutral views plus in-scene lighting state"
+      },
+      {
+        "dependency": "proof_object_surface_state_continuity",
+        "asset_prompt": "proof-object macro continuity sheet: surface marks, timestamps/labels, damage, dirt, wear, readable evidence details before/after handling"
       },
       {
         "dependency": "vulnerable_anchor_identity_behavior_continuity",

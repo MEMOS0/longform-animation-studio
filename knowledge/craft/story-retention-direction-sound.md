@@ -239,3 +239,7 @@ Director-seed continuity dependencies are now inferred per shot function rather 
 ## Board-to-prompt dependency consistency integration (2026-11-29)
 
 Production prompt manifests now convert continuity dependencies into usable reference-sheet briefs rather than generic placeholders: protagonist identity/body state, geography/power maps, relationship eyelines, face/performance states, named meaning-carrier prop sheets, proof surfaces, body-cost progression, vulnerable-anchor behavior, sound motifs, lighting arcs, and spatial status continuity. Machine gate: `board_prompt_dependency_integrity` / `studio/board_prompt_dependency_integrity.py`.
+
+## Visual/sound export consistency integration (2026-11-29)
+
+Lighting/color direction and scene-specific room acoustics now propagate from scene packets into storyboards and production prompts. Dialogue shots cannot fall back to generic `dialogue first` sound when the screenplay defines concrete acoustic pressure. Machine gate: `visual_sound_export_consistency` / `studio/visual_sound_export_consistency.py`.

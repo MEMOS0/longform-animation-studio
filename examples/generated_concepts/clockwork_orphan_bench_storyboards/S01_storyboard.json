@@ -13,6 +13,7 @@
       "visual_action": "Mina is ordered to eat beside the grease pit while investors eat above the machinery hall",
       "dialogue": "",
       "sound_design": "public laughter and clatter thin into close breath/contact silence at the moment of alliance",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -32,6 +33,7 @@
       "visual_action": "Mina is ordered to eat beside the grease pit while investors eat above the machinery hall; alternate coverage: environmental coverage emphasizing a different spatial layer of the opening image",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -52,6 +54,7 @@
       "visual_action": "her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces",
       "dialogue": "",
       "sound_design": "breath/room tone",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -72,6 +75,7 @@
       "visual_action": "spatial humiliation, vulnerable alliance, and promise payoff",
       "dialogue": "",
       "sound_design": "environmental action foley",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -90,6 +94,7 @@
       "visual_action": "her eyes drop under public shame, then lift toward the vulnerable person's hands instead of the laughing faces; alternate coverage: witness or micro-expression coverage rather than the same facial staging",
       "dialogue": "",
       "sound_design": "crowd/room response",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -111,7 +116,8 @@
       "camera_intent": "slow tightening",
       "visual_action": "status betrothed uses the room arrangement to make exclusion feel procedural",
       "dialogue": "Your floor is below. Guests eat above.",
-      "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "sound_design": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; crowd texture, cutlery, machinery, ledger paper, or work noise dominates the vulnerable body; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -134,6 +140,7 @@
       "visual_action": "the forced status ritual is interrupted when the cable-car owner's lonely son physically crosses the status boundary; a night cook and cable mechanic feed her before the owner believes her physically crosses toward the humiliated protagonist",
       "dialogue": "",
       "sound_design": "object/room texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -155,6 +162,7 @@
       "visual_action": "status height stays above the grease-pit floor, but the vulnerable figures remain larger in the moral foreground",
       "dialogue": "",
       "sound_design": "negative space",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -173,12 +181,15 @@
       "camera_intent": "slow lateral drift",
       "visual_action": "the cable-car owner's lonely son lifts a plate and crosses toward Mina",
       "dialogue": "Then my plate goes down there too.",
-      "sound_design": "no heroic score yet; public laughter and room geometry must expose the status ritual before music comments",
+      "sound_design": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; breath, object contact, work rhythm, and nearby movement replace public certainty; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:flat brass tuning key",
+        "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
         "lighting_color_arc_continuity",
@@ -196,6 +207,7 @@
       "visual_action": "the forced status ritual is interrupted when the cable-car owner's lonely son physically crosses the status boundary; a night cook and cable mechanic feed her before the owner believes her physically crosses toward the humiliated protagonist; alternate coverage: pressure-detail coverage: hands, objects, crowd position, or institutional obstruction carries the conflict",
       "dialogue": "",
       "sound_design": "breath/object texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -217,15 +229,19 @@
       "camera_intent": "static intimate",
       "visual_action": "Mina tries to stop the child without rejecting the kindness",
       "dialogue": "Don't make yourself small because they're watching.",
-      "sound_design": "music drops before decision",
+      "sound_design": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; tool contact, footstep, withheld breath, or object placement lands before music resolves the choice; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
         "relationship_distance_and_eyeline_continuity",
         "face_microexpression_performance_continuity",
+        "meaning_carrier:flat brass tuning key",
+        "proof_object_surface_state_continuity",
         "vulnerable_anchor_identity_behavior_continuity",
         "sound_motif_and_room_tone_continuity",
-        "lighting_color_arc_continuity"
+        "lighting_color_arc_continuity",
+        "spatial_status_power_position_continuity"
       ],
       "director_note": "director seed generated from exact scene fields; refine staging before production: decision must be visible; subtext: the protagonist protects the child's dignity even while needing the protection herself"
     },
@@ -239,6 +255,7 @@
       "visual_action": "protect the vulnerable ally or preserve dignity before protecting personal safety",
       "dialogue": "",
       "sound_design": "contact/object sound",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -261,6 +278,7 @@
       "visual_action": "the forced status ritual is interrupted when the cable-car owner's lonely son physically crosses the status boundary; a night cook and cable mechanic feed her before the owner believes her physically crosses toward the humiliated protagonist",
       "dialogue": "",
       "sound_design": "sound motif shifts",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -282,6 +300,7 @@
       "visual_action": "the forced status ritual is interrupted when the cable-car owner's lonely son physically crosses the status boundary; a night cook and cable mechanic feed her before the owner believes her physically crosses toward the humiliated protagonist; alternate coverage: reaction coverage: show witnesses, threshold position, and power shift instead of repeating the same crossing staging",
       "dialogue": "",
       "sound_design": "breath/room tone shift",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -303,6 +322,7 @@
       "visual_action": "visible consequence of protect the vulnerable ally or preserve dignity before protecting personal safety",
       "dialogue": "",
       "sound_design": "consequence foley",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -323,6 +343,7 @@
       "visual_action": "visible consequence of protect the vulnerable ally or preserve dignity before protecting personal safety; alternate coverage: cost-detail coverage showing what materially changed",
       "dialogue": "",
       "sound_design": "material consequence texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -342,6 +363,7 @@
       "visual_action": "she closes a protective hand around flat brass tuning key while the audience above misreads labor as shame; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -363,6 +385,7 @@
       "visual_action": "she closes a protective hand around flat brass tuning key while the audience above misreads labor as shame; alternate coverage: object-detail coverage before or after the wider relational-resolution framing",
       "dialogue": "",
       "sound_design": "object/motif texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "draft",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -384,6 +407,7 @@
       "visual_action": "Care is meaningful only when it crosses a social boundary at cost.",
       "dialogue": "",
       "sound_design": "close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "mid",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
@@ -407,7 +431,8 @@
       "camera_intent": "slow pull-back",
       "visual_action": "she closes a protective hand around flat brass tuning key while the audience above misreads labor as shame",
       "dialogue": "You shared yours before anyone told you to.",
-      "sound_design": "flat brass tuning key contact, material resonance, and restrained breath unresolved",
+      "sound_design": "upper-table cutlery, investor laughter, machinery vibration, plate metal, and grease-pit air press down on the lower seat; object resonance, public silence, or communal movement carries the reversal; close dialogue remains intelligible beneath crowd, labor, machinery, ledger, or institutional texture",
+      "lighting_color_direction": "key light: cold overhead or public practicals press downward while the vulnerable figure remains readable; color temperature: cold/neutral public light with one small warm or saturated object glint; contrast: hard vertical contrast; visibility motivation: status spectacle and exposure; final light change: the meaning-carrier catches a small readable glint despite hostile light",
       "generation_lane": "hero",
       "continuity_dependencies": [
         "protagonist_identity_costume_body_state",
