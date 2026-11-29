@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 147,
+  "validator_count": 148,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -761,6 +761,14 @@
       "domain": "general",
       "docstring": "Creative warnings for pregnancy-denial/corporate-control melodrama.",
       "craft_rule": ""
+    },
+    {
+      "key": "production_lane_allocation",
+      "function": "evaluate_production_lane_allocation",
+      "module": "studio/production_lane_allocation_integrity.py",
+      "domain": "general",
+      "docstring": "Production-cost lane allocation warnings.",
+      "craft_rule": "Hero spend must follow dramatic/technical need: spectacle, proof-critical inserts, and payoff images; ordinary dialogue/reaction coverage stays draft or mid unless continuity demands otherwise."
     },
     {
       "key": "progression_system_survival_integrity",

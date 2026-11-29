@@ -1191,3 +1191,7 @@ After any explicit time jump, require place/time/age/light anchoring, visible pr
 ### Semantic shot coverage
 
 Check shot function, not only shot length: dialogue requires reaction/listening coverage, decisions require face/behavior proof, meaning-carriers require material insert/proof shots, and verbal walls must be broken by visual causality. Use `shot_semantic_coverage` as advisory craft validation.
+
+### Production lane allocation
+
+Use cost lanes deliberately: draft/mid for blocking and ordinary dialogue/reaction coverage, hero only for spectacle, proof-critical inserts, payoff images, complex motion, or continuity-critical transformation. Validate lane allocation before any generation; this is planning intelligence, never permission to spend.

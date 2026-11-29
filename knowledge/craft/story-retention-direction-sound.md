@@ -265,3 +265,7 @@ When chronology compresses (`years later`, `next morning`, epilogue, flash-forwa
 ### Semantic shot coverage
 
 Director-seed coverage is not merely a pacing ratio. Dialogue scenes need visible listening/reaction alternatives; decisions need face/behavior proof; meaning-carrier objects need material insert/proof coverage; action/process shots must carry spatial causality; and dialogue must not form an unbroken verbal wall. Machine warning layer: `shot_semantic_coverage` / `studio/shot_semantic_coverage_integrity.py`.
+
+### Production lane allocation intelligence
+
+Generation cost is a creative allocation decision, not a default quality setting. Hero lanes should concentrate on spectacle, proof-critical inserts, payoff images, complex motion, or continuity-critical transformation; ordinary dialogue/reaction coverage should remain draft/mid unless continuity truly demands more. Hero shots require strong continuity dependencies and prompts before paid generation. Machine warning layer: `production_lane_allocation` / `studio/production_lane_allocation_integrity.py`; it is a planning heuristic, never spend authorization.

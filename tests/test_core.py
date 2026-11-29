@@ -9403,3 +9403,23 @@ def test_shot_semantic_coverage_flags_dialogue_wall():
     shots=[{'shot_id':str(i),'shot_size':'medium','camera_intent':'static','visual_action':'two people talk','dialogue':'line','director_note':'dialogue'} for i in range(5)]
     r=evaluate_shot_semantic_coverage([scene],{'S01':{'data':{'shots':shots}}})
     assert r['score_0_to_1']<.7 and r['warnings']
+
+
+def test_production_lane_allocation_generated_seed_has_valid_lanes():
+    from studio.premise_generator import generate_premises
+    from studio.architecture_generator import generate_architecture
+    from studio.scene_generator import generate_scenes
+    from studio.storyboard_seed import build_seed_board
+    from studio.production_lane_allocation_integrity import evaluate_production_lane_allocation
+    premise=generate_premises('compressed_creature_survival',count=1)[0]
+    scenes=generate_scenes(premise,generate_architecture(premise))
+    boards={s['scene_id']:{'data':build_seed_board(s)} for s in scenes}
+    r=evaluate_production_lane_allocation(boards,{})
+    assert r['applies'] is True and r['checks']['lane_values_are_valid'] is True
+
+
+def test_production_lane_allocation_flags_hero_dialogue_wall():
+    from studio.production_lane_allocation_integrity import evaluate_production_lane_allocation
+    shots=[{'shot_id':str(i),'generation_lane':'hero','dialogue':'talk','visual_action':'reaction closeup of face','continuity_dependencies':['a','b','c']} for i in range(8)]
+    r=evaluate_production_lane_allocation({'S01':{'data':{'shots':shots}}},{})
+    assert r['score_0_to_1']<.75 and r['warnings']

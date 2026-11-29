@@ -1,5 +1,11 @@
 # Continuation checkpoint — current
 
+Latest local work: production lane allocation intelligence; tests `862 passed`. Added `production_lane_allocation` validator, wired into production evaluation, indexed/documented. It warns when hero lanes become default or simple dialogue/reaction consumes expensive generation. Next: commit/push if not done, then return to fresh breakout access or deepen cost estimation with actual lane seconds.
+
+---
+
+# Continuation checkpoint — current
+
 Latest pushed commit: `c66c803` — `Add semantic shot coverage intelligence`; tests `860 passed`. Added `studio/shot_semantic_coverage_integrity.py`, wired into production evaluation, indexed validator, documented skill/craft rule. Next: retry/redirect fresh breakout media access (BingeClip still blocked; do not fake analysis) or deepen production-cost/lane allocation intelligence. Repair branch refs after rotation using latest full SHA.
 
 ---

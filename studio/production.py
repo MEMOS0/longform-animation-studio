@@ -123,6 +123,7 @@ from .creature_birth_cost_protection_chain_integrity import evaluate_creature_bi
 from .creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
 from .time_jump_reorientation_integrity import evaluate_time_jump_reorientation
 from .shot_semantic_coverage_integrity import evaluate_shot_semantic_coverage
+from .production_lane_allocation_integrity import evaluate_production_lane_allocation
 from .pregnancy_denial_corporate_control_integrity import evaluate_pregnancy_denial_corporate_control_integrity
 from .care_debt_fake_relationship_integrity import evaluate_care_debt_fake_relationship_integrity
 from .fatal_choice_ghost_testimony_integrity import evaluate_fatal_choice_ghost_testimony_integrity
@@ -427,6 +428,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
         "storyboard_coverage": board_report,
         "storyboard_pacing": evaluate_storyboard_pacing(scenes, boards),
         "shot_semantic_coverage": evaluate_shot_semantic_coverage(scenes, boards),
+        "production_lane_allocation": evaluate_production_lane_allocation(boards, prompt_shots),
         "storyboard_continuity_dependencies": evaluate_storyboard_continuity_dependencies(boards),
         "board_prompt_dependency_integrity": evaluate_board_prompt_dependency_integrity(boards, prompt_shots),
         "visual_sound_export_consistency": evaluate_visual_sound_export_consistency(scenes, boards, prompt_shots),
