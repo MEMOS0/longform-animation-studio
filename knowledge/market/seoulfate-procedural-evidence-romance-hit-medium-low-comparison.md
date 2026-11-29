@@ -128,3 +128,28 @@ This doctrine is especially useful for original long-form animation because proc
 - Thumbnail concepts should externalize the transformation or moral stakes, not only attractive couple chemistry.
 - Do not use view count alone to judge writing quality in this channel; the low upload is a strong counterexample.
 - In generated scripts, audit scenes should name exact artifacts and consequences rather than using vague “evidence” or “proof.”
+
+## Sound-design evidence
+
+The machine audio profile is not a listener study, but it shows a consistent procedural-drama sound pattern across the three films: public evidentiary confrontation becomes louder and more event-dense, then the romantic resolution becomes quieter and less percussive.
+
+| Film | Opening 0–5m | Evidence/climax window | Resolution window | Interpretation boundary |
+|---|---:|---:|---:|---|
+| Hit `1CWrxsVxfUM` | rms .0611, onset 5.85/s, silence .220 | 19–23m rms .0652, onset 5.74/s, silence .199 | 23–25m rms .0508, onset 4.43/s, silence .215 | Boardroom proof remains loud/eventful; confession/child repair becomes quieter |
+| Medium `mDwMmlc0yJk` | rms .0574, onset 5.15/s, silence .191 | 16–19m rms .0665, onset 6.26/s, silence .265 | 19–21m rms .0578, onset 4.02/s, silence .251 | Audit reversal has strongest onset density; date/repair drops sharply |
+| Low `mLKolnzGaU0` | rms .0624, onset 5.47/s, silence .253 | 21–25m rms .0752, onset 6.01/s, silence .137 | 25–27m rms .0677, onset 3.66/s, silence .198 | Low upload has the strongest climax loudness/silence shift, again countering weak-writing assumptions |
+
+Specific alignment examples:
+
+- In the hit, the 21.3m window — reused hinge/photograph proof — has high onset density (8.6/s) and high rms (.091) while dialogue remains dense.
+- In the medium film, false-allegation/report consequences around 12.8–13.0m and the suspended-auditor confrontation around 14.3m form onset peaks; the apology/date sequence around 19.7m is much quieter.
+- In the low film, receipt/acceptance proof around 18.3m and the “second page is a later upload” sequence around 21.8–22.0m form onset peaks; the final van/coffee conversation is quieter and lower-onset.
+
+### Sound doctrine addition
+
+For procedural-evidence romance, do not use music or impact sound merely as generic tension. Let the sound envelope follow epistemic stakes:
+
+1. evidentiary confrontation can carry sharper attack density and higher energy because new facts are landing rapidly;
+2. confession and consent-aware romantic repair should often become quieter, slower, and less percussive;
+3. silence reduction during a boardroom review can signal social attention tightening, but this must be treated as a machine observation rather than a causal retention claim;
+4. the final intimacy can be sonically modest when the dialogue itself carries resolution.

@@ -958,3 +958,8 @@ For authoritarian-order or institutional fantasy, do not expose corruption throu
 ## Procedural-evidence romance doctrine
 
 In professional workplace romance, romantic credibility should be earned through evidence-handling rather than wealth, rescue, or status. Put the heroine inside a real operational system with inspectable artifacts — receipts, access logs, maintenance records, photographs, model numbers, gate entries, personnel files — and let her competence create career risk before reward. The powerful man becomes desirable only by submitting to evidence, admitting fault, paying repair costs, and accepting independent review. Separate institutional repair from romantic repair: records, wages, resident safety, and public accountability must be fixed even if romance remains conditional. Convert a technical object into the emotional motif, but do not reduce it to decoration. Evidence: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`.
+
+
+## Epistemic sound-envelope doctrine
+
+In procedural or evidence-driven drama, align sound with the cost of new information. Public confrontation/review scenes can use sharper attack density and higher energy as receipts, records, and testimony land. Confession, consent, and relational repair often work better quieter, slower, and less percussive when the words carry the turn. Treat machine loudness/onset observations as evidence to inspect, not causal retention proof. SeoulFate evidence: `knowledge/market/seoulfate-procedural-evidence-romance-hit-medium-low-comparison.md`.
