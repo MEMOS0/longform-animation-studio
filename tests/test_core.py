@@ -9588,3 +9588,17 @@ def test_piped_archive_media_host_validation_is_bounded_to_documented_instances(
             raise AssertionError('untrusted URL accepted: '+bad)
         except ValueError:
             pass
+
+
+
+def test_piped_archive_media_host_validation_is_bounded_to_documented_instance_hosts():
+    import tools.download_piped_archive as dl
+    assert dl.validate_media_url('https://pipedproxy-bom.kavin.rocks/videoplayback?id=x').startswith('https://')
+    assert dl.validate_media_url('https://maxtube-proxy.lawrie.co.nz/videoplayback?id=x').startswith('https://')
+    assert dl.validate_media_url('https://rr1---sn-example.googlevideo.com/videoplayback?id=x').startswith('https://')
+    for bad in ['http://pipedproxy-bom.kavin.rocks/videoplayback','https://evil.example/videoplayback','https://user:pass@pipedproxy-bom.kavin.rocks/videoplayback','https://unrelated.adminforge.de/videoplayback']:
+        try:
+            dl.validate_media_url(bad)
+            raise AssertionError('untrusted URL accepted: '+bad)
+        except ValueError:
+            pass

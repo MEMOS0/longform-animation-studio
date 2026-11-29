@@ -26,15 +26,21 @@ API_FALLBACKS = [
 ]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131 Safari/537.36"
 ALLOWED_MEDIA_HOSTS = {"maxtube-proxy.lawrie.co.nz", "www.youtube.com"}
-TRUSTED_MEDIA_SUFFIXES = {
-    "googlevideo.com",
-    "lawrie.co.nz",
-    "kavin.rocks",
-    "adminforge.de",
-    "ducks.party",
-    "private.coffee",
-    "orangenet.cc",
+TRUSTED_MEDIA_EXACT_HOSTS = {
+    "www.youtube.com",
+    "maxtube-proxy.lawrie.co.nz",
+    "maxtube-api.lawrie.co.nz",
+    "pipedapi.kavin.rocks",
+    "pipedapi-libre.kavin.rocks",
+    "pipedapi.adminforge.de",
+    "pipedapi.ducks.party",
+    "api.piped.private.coffee",
+    "pipedapi.orangenet.cc",
 }
+TRUSTED_MEDIA_PROXY_RE = re.compile(
+    r"^pipedproxy(?:-[a-z0-9-]+)?\.(?:kavin\.rocks|adminforge\.de|ducks\.party|private\.coffee|orangenet\.cc)$"
+)
+
 
 
 def safe_filename_component(value: str, fallback: str = "unknown") -> str:
@@ -45,11 +51,14 @@ def safe_filename_component(value: str, fallback: str = "unknown") -> str:
 def validate_media_url(url: str) -> str:
     parsed = urlparse(url)
     host = (parsed.hostname or "").lower()
-    trusted_suffix = any(host == suffix or host.endswith("." + suffix) for suffix in TRUSTED_MEDIA_SUFFIXES)
-    allowed = host in ALLOWED_MEDIA_HOSTS or trusted_suffix
+    google_media = host == "googlevideo.com" or host.endswith(".googlevideo.com")
+    exact_instance_host = host in TRUSTED_MEDIA_EXACT_HOSTS
+    documented_proxy = bool(TRUSTED_MEDIA_PROXY_RE.fullmatch(host))
+    allowed = google_media or exact_instance_host or documented_proxy
     if parsed.scheme != "https" or parsed.username or parsed.password or not allowed:
         raise ValueError(f"untrusted media URL host: {host or '<missing>'}")
     return url
+
 
 
 def get_json(url: str, timeout: int = 45) -> dict:
