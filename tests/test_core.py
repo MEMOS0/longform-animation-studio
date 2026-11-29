@@ -7455,3 +7455,13 @@ def test_humble_labor_hidden_power_review_regressions():
     coronation=ev(premise,{'opening_event':arch['opening_event'],'ending_payoff':'He disowns his family, takes the throne, and quits cooking forever.'},[])
     assert coronation['checks']['ending_values_chosen_ordinary_home_or_dignified_autonomy'] is False
     assert coronation['checks']['service_identity_survives_after_status_reveal'] is False
+
+
+def test_soul_debt_revenge_cost_integrity_regressions():
+    from studio.soul_debt_revenge_cost_integrity import evaluate_soul_debt_revenge_cost_integrity as ev
+    premise={'opening_event':{'first_10_seconds':'A demon massacres his family before he sells his soul for revenge.'}}
+    arch={'opening_event':'The demon massacres his family. He bargains his soul for revenge, one soul owed every year.','ending_payoff':'He refuses to kill an innocent child, remembers his brother, pays the debt, and finds peace at dawn.'}
+    out=ev(premise,arch,[])
+    assert out['applies'] is True
+    assert out['checks']['bargain_terms_price_and_deadline_are_explicit'] is True
+    assert out['checks']['violence_has_moral_boundary_not_indiscriminate_payback'] is True
