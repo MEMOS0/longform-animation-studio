@@ -7442,3 +7442,16 @@ def test_thumbnail_concepts_include_humble_labor_power_reveal():
     concept=next(c for c in concepts if c['concept_id']=='humble_labor_power_reveal')
     assert 'ordinary care labor' in concept['core_mechanic']
     assert 'avoid crowd collage' in concept['composition']
+
+
+def test_humble_labor_hidden_power_review_regressions():
+    import json
+    from studio.humble_labor_hidden_power_integrity import evaluate_humble_labor_hidden_power_integrity as ev
+    storm=json.load(open('examples/stormglass_keepers/architecture.json',encoding='utf8'))
+    assert ev({},storm,[])['applies'] is False
+    premise={'logline':'A supposedly useless househusband who cooks and cares for his wife family is secretly an immortal master.'}
+    arch={'opening_event':'He cooks dinner, cleans, farms the fields, and cares for the family while they mock him as useless. He hides his power because of a vow.','ending_payoff':'After protecting the family, justice exposes the villains. He chooses dignified autonomy and ordinary home care rather than status.'}
+    assert ev(premise,arch,[]) == ev(premise,dict(reversed(list(arch.items()))),[])
+    coronation=ev(premise,{'opening_event':arch['opening_event'],'ending_payoff':'He disowns his family, takes the throne, and quits cooking forever.'},[])
+    assert coronation['checks']['ending_values_chosen_ordinary_home_or_dignified_autonomy'] is False
+    assert coronation['checks']['service_identity_survives_after_status_reveal'] is False

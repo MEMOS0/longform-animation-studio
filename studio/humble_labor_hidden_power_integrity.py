@@ -16,17 +16,44 @@ def _text(value: Any) -> str:
     return "" if value is None else str(value)
 
 
+def _ordered_units(value: Any) -> list[Any]:
+    if isinstance(value, list):
+        return value
+    if isinstance(value, dict):
+        def sort_key(item: tuple[Any, Any]) -> str:
+            return str(item[0])
+        return [value for _, value in sorted(value.items(), key=sort_key)]
+    return []
+
+
+def _phase_text(architecture: dict[str, Any], scenes: list[dict[str, Any]], phase: str) -> str:
+    opening_keys = ("opening", "inciting", "establish", "first")
+    ending_keys = ("ending", "resolution", "final", "climax", "payoff", "future")
+    wanted = opening_keys if phase == "opening" else ending_keys
+    explicit = "\n".join(_text(value) for key, value in architecture.items() if any(token in key.lower() for token in wanted))
+    units: list[Any] = []
+    for key in ("sequences", "acts", "episodes", "structure"):
+        units.extend(_ordered_units(architecture.get(key)))
+    if units:
+        count = max(1, len(units) // 3) if phase == "opening" else max(1, len(units) // 2)
+        selected = units[:count] if phase == "opening" else units[-count:]
+    else:
+        selected = []
+    scene_count = max(1, len(scenes) // 3) if scenes else 0
+    selected_scenes = scenes[:scene_count] if phase == "opening" else scenes[-scene_count:]
+    return (explicit + "\n" + _text(selected) + "\n" + _text(selected_scenes)).lower()
+
+
 def evaluate_humble_labor_hidden_power_integrity(
     premise: dict[str, Any], architecture: dict[str, Any], scenes: list[dict[str, Any]]
 ) -> dict[str, Any]:
     full = "\n".join([_text(premise), _text(architecture), _text(scenes)]).lower()
-    arch = _text(architecture).lower()
-    opening = _text(premise).lower() + "\n" + arch[: max(1, len(arch) // 3)] + "\n" + _text(scenes[: max(1, len(scenes) // 3)]).lower()
-    late = arch[-max(1, len(arch) // 2):] + "\n" + _text(scenes[-max(1, len(scenes) // 3):]).lower()
+    opening = _phase_text(architecture, scenes, "opening")
+    late = _phase_text(architecture, scenes, "late")
 
-    labor = bool(re.search(r"farm\w*|cook\w*|clean\w*|househusband|housework|repair\w*|labor|labour|fields?|crop|shovel|servant|caregive\w*|care for|meal", full))
-    hidden_power = bool(re.search(r"hidden|secret|conceal\w*|useless|immortal|kung fu|dragon|invincible|master|power|identity|legendary", full))
-    misread = bool(re.search(r"useless|coward|trash|humiliat\w*|mock\w*|look down|underestimat\w*|divorce|abandon\w*|disrespect", full))
+    labor = bool(re.search(r"farm(?:er|ing|work)?|cook(?:ing)?|clean(?:ing|er)?|househusband|housework|fields?|crop|shovel|servant|caregiver|meal", full))
+    hidden_power = bool(re.search(r"hidden (?:power|identity|mastery)|concealed (?:power|identity)|secretly (?:an?|the)?\s*(?:immortal|master|invincible)|useless|immortal|kung fu|invincible|legendary master", full))
+    misread = bool(re.search(r"useless|coward|trash|humiliat\w*|mock(?:ed|s|ing)?|look(?:ed|s)? down|underestimat\w*|divorce\w*|disrespect\w*", full))
     if not (labor and hidden_power and misread):
         return {"applies": False, "score_0_to_1": 1.0, "warnings": [], "checks": {}}
 
@@ -38,10 +65,10 @@ def evaluate_humble_labor_hidden_power_integrity(
             re.search(r"for dinner|care for|protect|promise|vow|family|home|parents|daughter|wife|community|choose|content", full)
         ),
         "others_misread_service_as_low_status_or_uselessness": bool(
-            re.search(r"useless|coward|trash|just a|mere|humiliat\w*|mock\w*|look down|divorce|abandon", full)
+            re.search(r"useless|coward|trash|just a|mere|humiliat\w*|mock(?:ed|s|ing)?|look(?:ed|s)? down|divorce\w*|disrespect\w*", full)
         ),
         "hidden_mastery_is_established_before_public_vindication": bool(
-            re.search(r"hidden|conceal\w*|never hid|immortal|kung fu|master|legendary|power|invincible", opening)
+            re.search(r"hidden (?:power|identity|mastery)|concealed (?:power|identity)|never hid|hides? (?:his|her|their) power|immortal|kung fu|legendary master|invincible", opening)
         ),
         "power_reveal_is_triggered_by_protection_or_moral_boundary": bool(
             re.search(r"protect|hurt my (?:wife|daughter|family)|save|defend|threat|attack|villain|boundary|reason to", full)
@@ -53,10 +80,10 @@ def evaluate_humble_labor_hidden_power_integrity(
             re.search(r"arrest|court|expos\w*|defeat|apolog\w*|confess|lose|ruin|justice|evidence|proof|accountability", late)
         ),
         "ending_values_chosen_ordinary_home_or_dignified_autonomy": bool(
-            re.search(r"simple farmer|content living|farm work|home|choose|choice|dignif\w*|walked away|key|return|family|ordinary", late)
+            re.search(r"simple farmer|content living|farm work|chosen ordinary|dignified autonomy|walked away|key to (?:the )?home|free choice|independent life|ordinary home", late)
         ),
         "service_identity_survives_after_status_reveal": bool(
-            re.search(r"still (?:cook|farm|care|protect)|simple farmer|home|family|care|ordinary|content|return", late)
+            re.search(r"still (?:cook\w*|farm\w*|care\w*|clean\w*|protect\w*)|returns? to (?:the )?(?:farm|kitchen|home|work)|continues? (?:cook\w*|farm\w*|care\w*|clean\w*)|simple farmer|ordinary home care|ordinary labor|ordinary labour", late)
         ),
     }
     missing = [k for k, v in checks.items() if not v]
