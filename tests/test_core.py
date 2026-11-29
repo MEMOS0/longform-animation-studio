@@ -9447,3 +9447,17 @@ def test_package_format_classifier_vertical_terminal_fragment_and_closure(tmp_pa
     out=clf.classify_video('VID')
     assert out['package_type']=='closed_vertical_microdrama_binge_object'
     assert out['subtitle_repetition']['closure_evidence']=='closed_resolution_language'
+
+
+def test_material_proof_chain_integrity_positive_negative_and_neutral():
+    from studio.material_proof_chain_integrity import evaluate_material_proof_chain_integrity as ev
+    good={'logline':'A child asks whether she is the billionaire heir biological daughter after the family publicly accuses her mother of stealing inheritance money. She carries a teddy, map, DNA test, birth certificate, medical record, security footage, witness testimony, and broken recorder. The recorder does not prove everything, so a doctor verifies DNA, a lawyer checks chain of custody, and the family contests forgery. The antagonist deletes security footage, bribes the witness, and discredits documents.','ending':'At the public wedding truth is exposed, confession vindicates the mother, court strips the fraudster of position and assets, and the family photo answers the opening paternity question with restored chosen belonging.'}
+    out=ev(good,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] >= .85, out['warnings']
+    bad={'logline':'A child says a billionaire is her father amid inheritance accusations and secret fraud. Evidence is mentioned.','ending':'A stranger suddenly announces the truth and everyone believes it.'}
+    out=ev(bad,{},[])
+    assert out['applies'] is True
+    assert out['score_0_to_1'] < .6
+    neutral={'logline':'Two astronomers race a comet to save an observatory using orbital calculations.'}
+    assert ev(neutral,{},[])['applies'] is False

@@ -96,7 +96,7 @@ Use mechanisms, not plot copying:
 - Make public correction material: expose fraud, remove power, assign legal/economic consequence, and show the vulnerable person inside a new communal image.
 - If using serialized episode logic, still close the uploaded/feature-level contract. Ending in an identity question may work for an episode but fails as a complete film package.
 
-Existing validators already cover much of the hidden-child/cross-class mechanism; this report refines packaging classification rather than adding a duplicate child validator.
+Existing validators already cover much of the hidden-child/cross-class mechanism; this report therefore refined packaging classification and motivated the cross-genre `material_proof_chain_integrity` validator rather than adding a duplicate child validator.
 
 ## Evidence artifacts
 

@@ -1,6 +1,6 @@
 {
   "purpose": "Navigation index for reusable creative warning validators. These are advisory craft gates, not performance predictors.",
-  "validator_count": 148,
+  "validator_count": 149,
   "rows": [
     {
       "key": "adversarial_coparent_integrity",
@@ -649,6 +649,14 @@
       "domain": "family/kinship/care",
       "docstring": "Creative warnings for magical-child communal restoration melodrama.",
       "craft_rule": ""
+    },
+    {
+      "key": "material_proof_chain_integrity",
+      "function": "evaluate_material_proof_chain_integrity",
+      "module": "studio/material_proof_chain_integrity.py",
+      "domain": "general",
+      "docstring": "Material proof-chain integrity for accusation, identity, inheritance, and mystery stories.",
+      "craft_rule": "A material proof chain works when a specific truth question is carried by concrete emotionally meaningful evidence, corroborated through independent records/tests/witnesses/procedure, contested and attacked before it can win, and resolved through material public correction rather than surprise exposition."
     },
     {
       "key": "maternal_sovereignty_integrity",

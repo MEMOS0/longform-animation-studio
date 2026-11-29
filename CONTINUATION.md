@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 material proof-chain validator
+
+Latest completed work after BingeClip: added `studio/material_proof_chain_integrity.py`, wired it into `studio/production.py`, rebuilt validator index (149 validators), documented doctrine in craft/skill files, updated the BingeClip report linkage, and added positive/negative/neutral tests. Full tests: 865 passed. Doctrine: specific truth question + concrete emotionally meaningful evidence carriers + independent corroboration + procedure + antagonist suppression + material public correction; no unseeded surprise-evidence climax. Next: continue fresh breakout scan or deepen production intelligence.
+
 # Context checkpoint — 2026-11-29 BingeClip child-truth/package-closure evidence
 
 Latest completed work: BingeClip hit/medium/low full-video analysis integrated. Evidence includes closed vs fragmented vertical binge-object classification, full derived media batches, TTML captions, contact sheets, hit/medium/low report, thumbnail report, provenance, cookie-export fallback tool, and tests. Full tests: 864 passed. Key doctrine: child claimant + mission/evidence object chain + procedural verification + care/status alternation + complete public correction. Do not treat fragmented serialized vertical endings as feature-ending models. Next: continue fresh breakout scan or deepen sound/production intelligence; do not duplicate hidden-child validators already covered.

@@ -121,6 +121,7 @@ from .hidden_child_cross_class_integrity import evaluate_hidden_child_cross_clas
 from .legal_status_care_transaction_integrity import evaluate_legal_status_care_transaction_integrity
 from .creature_birth_cost_protection_chain_integrity import evaluate_creature_birth_cost_protection_chain_integrity
 from .creature_civic_reciprocity_integrity import evaluate_creature_civic_reciprocity_integrity
+from .material_proof_chain_integrity import evaluate_material_proof_chain_integrity
 from .time_jump_reorientation_integrity import evaluate_time_jump_reorientation
 from .shot_semantic_coverage_integrity import evaluate_shot_semantic_coverage
 from .production_lane_allocation_integrity import evaluate_production_lane_allocation
@@ -537,6 +538,7 @@ def evaluate_project(premise_path: Path, architecture_path: Path | None, scenes_
     "legal_status_care_transaction_integrity": evaluate_legal_status_care_transaction_integrity(premise, architecture, scenes),
     "creature_birth_cost_protection_chain_integrity": evaluate_creature_birth_cost_protection_chain_integrity(premise, architecture, scenes),
     "creature_civic_reciprocity_integrity": evaluate_creature_civic_reciprocity_integrity(premise, architecture, scenes),
+    "material_proof_chain_integrity": evaluate_material_proof_chain_integrity(premise, architecture, scenes),
     "time_jump_reorientation": evaluate_time_jump_reorientation(premise, architecture, scenes),
     "pregnancy_denial_corporate_control_integrity": evaluate_pregnancy_denial_corporate_control_integrity(premise, architecture, scenes),
     "care_debt_fake_relationship_integrity": evaluate_care_debt_fake_relationship_integrity(premise, architecture, scenes),

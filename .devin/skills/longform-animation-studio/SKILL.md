@@ -1199,3 +1199,7 @@ Use cost lanes deliberately: draft/mid for blocking and ordinary dialogue/reacti
 ### BingeClip child-truth melodrama evidence
 
 Use `knowledge/market/bingeclip-hit-medium-low-child-truth-melodrama.md` before generating hidden-child billionaire/family melodrama. Build one legible vulnerable claimant, a mission/evidence object chain, procedural verification, alternating care and status pressure, and complete public correction. Do not treat fragmented serial endings as feature-ending models.
+
+### Material proof-chain validation
+
+Use `material_proof_chain_integrity` whenever accusation, hidden identity, inheritance, theft, custody, fraud, or mystery depends on proof. Require a specific truth question, concrete emotionally meaningful carriers, multiple independent evidence legs, procedure/independent verification, antagonist attacks on proof, and material public correction. Do not let a late stranger/document solve the climax unless it was seeded earlier.
