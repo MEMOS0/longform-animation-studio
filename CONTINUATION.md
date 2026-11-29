@@ -1,3 +1,7 @@
+# Context checkpoint — 2026-11-29 test suite restored after VTT literal breakage
+
+`fef78eb` left `tests/test_core.py` with a collection-blocking unterminated string in the VTT fixture. `feb4fa2` repaired the fixture using newline joins instead of escaped string literals; full local suite now passes 871/871. Dreamy love life remains access-blocked; do not fake analysis. Next: choose another genuinely uncovered accessible candidate after dedupe or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.
+
 # Context checkpoint — 2026-11-29 meta-outro packaging detection
 
 Latest small tooling patch: package classifier now flags terminal non-narrative/meta outro language (`that’s a wrap`, behind-scenes, subscribe CTAs) so story closure is assessed separately from post-story packaging, directly informed by When Crowns Bleed IV. Targeted tests pass. Dreamy love life remains blocked; do not fake analysis. Next: choose another accessible uncovered candidate or continue production intelligence. If rotation corrupts refs, repair using latest full SHA.
