@@ -7747,3 +7747,24 @@ def test_transcribe_extract_audio_reextracts_when_video_bytes_change(tmp_path, m
     module.extract_audio(video, wav)
     assert wav.read_bytes().startswith(b"audio:replacement-video")
     assert wav.read_bytes() != first
+
+
+def test_missing_dialogue_videos_requires_empty_modes_and_existing_media(tmp_path):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("missing_sound_tool", "tools/backfill_missing_sound_transcripts.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    index = tmp_path / "index.json"
+    index.write_text(json.dumps({"videos": {
+        "empty_with_media": {"mode_seconds": {}},
+        "empty_without_media": {"mode_seconds": {}},
+        "filled": {"mode_seconds": {"mixed": 10}},
+    }}), encoding="utf-8")
+    media = tmp_path / "media"
+    media.mkdir()
+    (media / "empty_with_media.mp4").write_bytes(b"video")
+
+    assert module.missing_dialogue_videos(index, media) == ["empty_with_media"]
